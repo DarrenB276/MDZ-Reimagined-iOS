@@ -880,4 +880,24 @@
 <id>255</id>
 <name>Zbraň je bez proudu.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Ve vodě nemůžu vystoupit z vozidla.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Prší kyselina; měl bych mít ochranu proti dešti.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Potřebuji klíč od kapitánské kajuty.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Tahle motorka vypadá rozbitá; možná ji dokážu opravit.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Vstoupil jsem do zóny silné radiace.</name>
+</text>
 </list>

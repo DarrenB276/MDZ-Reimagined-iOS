@@ -880,4 +880,24 @@
 <id>255</id>
 <name>El arma se ha quedado sin energía</name>
 </text>
+<text>
+	<id>256</id>
+	<name>No puedo bajar del vehículo en el agua.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Está lloviendo ácido; más me vale protegerme de la lluvia.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Necesito la llave del camarote del capitán.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Esta moto parece averiada; quizá pueda arreglarla.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>He entrado en una zona de radiación intensa.</name>
+</text>
 </list>

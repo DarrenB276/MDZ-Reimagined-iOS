@@ -880,4 +880,24 @@
 <id>255</id>
 <name>Die Waffe hat keinen Strom mehr.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Im Wasser kann ich nicht aussteigen.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Es regnet Säure; ich sollte Regenschutz haben.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Ich brauche den Schlüssel zur Kapitänskajüte.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Dieses Motorrad scheint kaputt zu sein; vielleicht kann ich es reparieren.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Ich habe eine Zone starker Strahlung betreten.</name>
+</text>
 </list>

@@ -2675,4 +2675,107 @@ Dificultad requerida: "Legendario".</name>
 Desbloqueado
 Dónde encontrarlo: búnkeres subterráneos (la caja grande de armas)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>¿Quieres entrar en el submarino irradiado?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>¿Quieres salir del submarino irradiado?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Isla B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Isla C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Todoterreno ligero UAZ
+Se puede reforzar (reforzado, los choques no gastan durabilidad)
+Durabilidad: 800
+Depósito: 150
+Velocidad: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedán Volga
+Se puede reforzar (reforzado, los choques no gastan durabilidad)
+Durabilidad: 550
+Depósito: 100
+Velocidad: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militar
+Se puede reforzar (reforzado, los choques no gastan durabilidad)
+Durabilidad: 800
+Depósito: 150
+Velocidad: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Camión V3S
+Se puede reforzar (reforzado, los choques no gastan durabilidad), daño por embestida +50%
+Durabilidad: 800
+Depósito: 300
+Velocidad: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindado anfibio BRDM-2
+No se puede reforzar; los choques no gastan durabilidad; menos daño de bala
+Durabilidad: 800
+Depósito: 200
+Velocidad: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto pesada Ural M62
+Durabilidad: 100
+Depósito: 100
+Velocidad: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Granadero infectado
+Este infectado aún lleva varias granadas sin usar; atácalo de la forma adecuada y mantén la distancia.
+Salud: 100 / 200 (zona de radiación)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Destructor
+Una de las extremidades de este terrible infectado se ha atrofiado y en su lugar tiene una enorme garra poderosa.
+Salud: ninguna / 1500 (zona de radiación)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebelde con armadura pesada
+Una de las unidades más fuertes de la facción hostil, con armas excelentes y la armadura más resistente.
+Salud: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebelde con traje ghillie
+Una de las unidades más fuertes de la facción hostil, muy sigilosa y agresiva.
+Salud: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Colocar visera</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Quitar visera</name>
+</text>
+<text>
+	<id>711</id>
+	<name>Casco azul de la ONU
+Patrulla las carreteras en escuadras de tres, al mando de un soldado con boina azul. Combaten a bandidos e infectados, ofrecen suministros a los supervivientes y piden ayuda en misiones.
+Disparan sin avisar a quien tenga mal karma.
+Vida: 260</name>
+</text>
 </list>

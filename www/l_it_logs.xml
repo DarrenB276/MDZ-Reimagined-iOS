@@ -880,4 +880,24 @@
 <id>255</id>
 <name>La pistola è scarica.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Non posso scendere dal veicolo in acqua.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Sta piovendo acido; farei meglio a proteggermi dalla pioggia.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Mi serve la chiave della cabina del capitano.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Questa moto sembra rotta; forse posso ripararla.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Sono entrato in una zona ad alta radioattività.</name>
+</text>
 </list>

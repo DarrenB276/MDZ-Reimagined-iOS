@@ -2723,4 +2723,152 @@ Máu: 1500 / 2250 (nổi điên)</name>
 Đã mở khóa
 Nơi tìm thấy: boong-ke dưới lòng đất (thùng vũ khí lớn)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Bạn có muốn vào tàu ngầm nhiễm xạ không?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Bạn có muốn rời tàu ngầm nhiễm xạ không?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Đảo B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Đảo C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Xe địa hình hạng nhẹ UAZ
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 800
+Bình xăng: 150
+Tốc độ: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Xe sedan Volga
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 550
+Bình xăng: 100
+Tốc độ: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Xe quân sự Humvee
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 800
+Bình xăng: 150
+Tốc độ: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Xe tải V3S
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền), sát thương khi đâm +50%
+Độ bền: 800
+Bình xăng: 300
+Tốc độ: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Xe bọc thép lội nước BRDM-2
+Không thể gia cố; va chạm không làm giảm độ bền; giảm sát thương từ đạn
+Độ bền: 800
+Bình xăng: 200
+Tốc độ: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Mô tô hạng nặng Ural M62
+Độ bền: 100
+Bình xăng: 100
+Tốc độ: 300</name>
+</text>
+<text>
+	<id>707</id>
+	<name>Xe nhà di động
+Ngôi nhà trên bánh xe từ trước đại dịch. Đỗ xe là khoang mở ra: cửa khóa được, bếp có cốp 9 ô, chỗ để thùng phuy và giường.
+Thu dọn và mọi thứ bên trong đi cùng bạn.
+Chỗ ngồi: 2. Bọc giáp được 3 lần bằng tấm kim loại, mỗi lần giảm sát thương.
+Có ở sân bay hoặc ngoài trung tâm mua sắm lớn, từ đảo 5
+Độ bền: 1200
+Bình xăng: 200
+Tốc độ: 164</name>
+</text>
+<text>
+	<id>708</id>
+	<name>Bell 47G
+Trực thăng hai chỗ cũ kỹ. Nổ máy, chờ cánh quạt quay đủ rồi bay lên. Bay càng cao càng khó bị bắn trúng.
+Bay thấp trên thị trấn sẽ va vào mái nhà, cột, tháp và cây. Chỉ hạ cánh nơi trống.
+Chỗ ngồi: 2. Phi công không bắn được, hành khách thì được.
+Sửa bằng đèn khò. Đổ xăng bằng can hoặc tại bãi đáp.
+Có ở sân bay lớn, từ đảo 5, nhưng không phải lúc nào cũng có. Bị phá hủy thì một ngày sau sẽ có lại.
+Độ bền: 400
+Bình xăng: 100</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infected Grenadier
+Tên nhiễm bệnh này vẫn mang theo vài quả lựu đạn chưa dùng; hãy tấn công đúng cách và giữ khoảng cách.
+Máu: 100 / 200 (vùng phóng xạ)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Wrecker
+Một chi của kẻ nhiễm bệnh đáng sợ này đã teo lại, thay bằng một chiếc vuốt khổng lồ đầy sức mạnh.
+Máu: không / 1500 (vùng phóng xạ)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+
+<!-- round 65 c: the Vergil achievement (id 34) -->
+<text>
+	<id>134</id>
+	<name>Ngươi sẽ phải chết</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Hạ một kẻ địch bằng Phán Quyết của Yamato khi Máy đục lỗ ở cấp 2</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Xuồng cao su
+Xuồng hơi nhỏ có động cơ gắn ngoài. Tốn nhiên liệu như ô tô và chỉ đi trên nước: chạy vào bãi biển để xuống.
+Dừng lại giữa biển và bước ra: bạn đứng trong xuồng, có thể đi lại, câu cá và bắn súng. Bước qua mép xuồng là phải bơi.
+Chỗ ngồi: 4. Chứa đồ: 3 ô. Sửa bằng bộ dụng cụ sửa xe.
+Có trên mặt nước ngoài khơi bờ biển.</name>
+</text>
+<text>
+	<id>710</id>
+	<name>UH-1Y Venom
+Trực thăng quân sự hai động cơ: phi công, xạ thủ cửa và ba hành khách. Nhanh hơn và bền hơn Bell 47G.
+Xạ thủ cửa bắn súng M134 hoặc PKM từ cửa bên phải. Đổi súng khi ở dưới đất (X). Đổ nhiên liệu cũng nạp lại băng đạn.
+Chỗ ngồi: 5. Chứa đồ: 18 ô. Sửa bằng đèn khò.
+Có ở sân bay của phần đảo thứ hai (thường bị hỏng), hoặc cướp từ lính đánh thuê sau khi chúng đáp xuống giàn khoan dầu.</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Lính gìn giữ hòa bình LHQ]
+Tuần tra trên đường theo tổ ba người, do một người lính đội mũ nồi xanh chỉ huy. Họ chống lại bọn cướp và người nhiễm bệnh, cho người sống sót đồ tiếp tế và nhờ giúp làm nhiệm vụ.
+Một số tiểu đội có nhà nghiên cứu vũ trang mặc đồ CBRN xanh: phun lửa từng đợt ngắn, rồi dùng Glock 17 giảm thanh. Có thể mang thẻ khóa xanh.
+Một số đội tuần tra đi thành đoàn xe: sáu lính và một chiếc Humvee trắng chạy phía sau, tháp súng bắn vào kẻ họ đang đánh. Không ai được lái nó khi còn một người trong số họ sống.
+Ai có nghiệp xấu sẽ bị bắn ngay.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Sức khỏe: 260</name>
+</text>
+
 </list>

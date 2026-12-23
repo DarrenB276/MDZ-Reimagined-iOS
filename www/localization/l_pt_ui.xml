@@ -2708,4 +2708,107 @@ Dificuldade necessária: "Lendário".</name>
 Desbloqueado
 Onde encontrar: bunkers subterrâneos (a caixa grande de armas)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Quer entrar no submarino irradiado?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Quer sair do submarino irradiado?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Ilha B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Ilha C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Utilitário leve UAZ
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 800
+Tanque: 150
+Velocidade: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedã Volga
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 550
+Tanque: 100
+Velocidade: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militar
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 800
+Tanque: 150
+Velocidade: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Caminhão V3S
+Pode ser reforçado (reforçado, colisões não gastam durabilidade), dano de atropelamento +50%
+Durabilidade: 800
+Tanque: 300
+Velocidade: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindado anfíbio BRDM-2
+Não pode ser reforçado; colisões não gastam durabilidade; dano de bala reduzido
+Durabilidade: 800
+Tanque: 200
+Velocidade: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto pesada Ural M62
+Durabilidade: 100
+Tanque: 100
+Velocidade: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Granadeiro infectado
+Este infectado ainda carrega várias granadas não usadas; ataque do jeito certo e mantenha distância.
+Vida: 100 / 200 (zona de radiação)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Destruidor
+Um dos membros deste infectado terrível atrofiou e foi substituído por uma garra enorme e poderosa.
+Vida: nenhuma / 1500 (zona de radiação)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebelde de armadura pesada
+Uma das unidades mais fortes da facção hostil, com armas excelentes e a armadura mais resistente.
+Vida: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebelde de ghillie
+Uma das unidades mais fortes da facção hostil, muito furtiva e agressiva.
+Vida: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Colocar viseira</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Remover viseira</name>
+</text>
+<text>
+	<id>711</id>
+	<name>Capacete Azul da ONU
+Patrulha as estradas em esquadrões de três, liderados por um soldado de boina azul. Combatem bandidos e infectados, oferecem suprimentos aos sobreviventes e pedem ajuda em missões.
+Atiram à vista em quem tem karma ruim.
+Vida: 260</name>
+</text>
 </list>

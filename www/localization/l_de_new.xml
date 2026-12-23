@@ -232,7 +232,7 @@ Zutat für: Molotov Cocktail
 <id>26</id>
 <name>Eine Auswahl zerrissener Lappen mit großem Nutzen kann sogar zur Blutstillung verwendet werden.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Time to Applyː 5 s
+Anwendungszeit: 5 s
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Maximaler Stapel: 3
 Zutat für: Campfire Kit, Rope, Torch
@@ -349,7 +349,7 @@ Maximaler Stapel: 5
 <id>39</id>
 <name>Ein starkes, vielseitiges und flexibles breites Klebeband; Wenn es sich bewegt und nicht sollte, verwenden Sie Klebeband.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Patch: +15%
+Flicken: +15%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Zutat für: Makeshift suppressor
 Kann Bögen, Kleidung, Rucksäcke sowie ausgewählte Kopfbedeckungen und Rüstungen reparieren.
@@ -408,14 +408,11 @@ Stecken Sie ihn in einen Sturmstiefel, um ihn schnell zu häuten.
 </name>
 </text>
 <text>
-<id>45</id>
-<name>Adrenalin, medizinisch Adrenalin genannt, bereitet den Körper auf „Kampf-oder-Flucht“-Situationen vor, indem es die Herzfrequenz, den Blutfluss und die Aufmerksamkeit erhöht.
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Gesundheitsregeneration: +50 pro s Bewegungsgeschwindigkeit: +15%
-Zeit für die Bewerbung: 2 s Wirkungsdauer: 20 s      
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Maximaler Stapel: 3
-Health drops to 10 when the effect is over!
+	<id>45</id>
+	<name>Gesundheit -10
+Wirkung: schnelle Blutregeneration für eine Weile, Laufgeschwindigkeit +20%
+Dauer: 20 s (danach sinkt das Blut auf 10)
+Max. Stapel: 3
 </name>
 </text>
 <text>
@@ -472,7 +469,7 @@ Geladen in: Improvised Bow, Hunting Crossbow
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Herstellungsrezept: Wooden Sticks + Any Knife
 Maximaler Stapel: 10
-75% chance to break after firing!
+75 % Chance, nach dem Schuss zu brechen!
 </name>
 </text>
 <text>
@@ -558,7 +555,7 @@ Essen: +25          Wasser: +10
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Zutat für: Pepper Steak
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw!
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen!
 </name>
 </text>
 <text>
@@ -624,7 +621,7 @@ Essen: +25          Wasser: +10
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Zutat für: Pepper Steak
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw!
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen!
 </name>
 </text>
 <text>
@@ -661,7 +658,7 @@ Maximaler Stapel: 5
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Verwendung: 10          Neu laden: 9V Battery
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can find the exact location of crashed humvees, helicopters, and underground bunker within a 5 tile radius.
+Findet im Umkreis von 5 Feldern abgestürzte Hubschrauber, Humvee-Wracks und den unterirdischen Bunker.
 </name>
 </text>
 <text>
@@ -776,8 +773,8 @@ Kann zum Fangen von Fischen an den Ufern von Seen und im Meer verwendet werden, 
 <id>88</id>
 <name>Eine verlorene gelbe Schutzhülle, versiegelt mit Beute, gehört einer Gruppe neutraler Überlebender.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Returning the case to the owners will increase reputation by +10.
-Opening the case can provide random loot, but will be considered stealing and will decrease reputation by -20!
+Wer den Koffer den Besitzern zurückgibt, erhält +10 Ansehen.
+Der geöffnete Koffer gibt zufällige Beute, gilt aber als Diebstahl: -20 Ansehen!
 </name>
 </text>
 <text>
@@ -804,7 +801,7 @@ Angehängt am: IZh-43, Remington 870, Saiga-12K
 Essen: +10          Wasser: +10
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw.
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen.
 </name>
 </text>
 <text>
@@ -814,7 +811,7 @@ Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
 Essen: +35          Wasser: +15
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw.
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen.
 </name>
 </text>
 <text>
@@ -824,7 +821,7 @@ Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
 Essen: +10          Wasser: +10
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw.
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen.
 </name>
 </text>
 <text>
@@ -834,7 +831,7 @@ Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
 Essen: +35          Wasser: +15
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw.
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen.
 </name>
 </text>
 <text>
@@ -978,7 +975,7 @@ Es kann nicht auf sehr nahe Ziele geschossen werden!
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Gesundheit: −50          Zeit für die Bewerbung: 6 s
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Requires 50 or more health to use!
+Erfordert mindestens 50 Gesundheit!
 </name>
 </text>
 <text>
@@ -1078,7 +1075,7 @@ Hitze: +5          Wirkungsdauer: 30 s
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Arzneimittelwirkung: stops hunger and thirst while the effect is active.
 Maximaler Stapel: 10
-Can gift it to neutral survivors for +5 reputation.
+Als Geschenk an neutrale Überlebende: +5 Ansehen.
 </name>
 </text>
 <text>
@@ -1298,7 +1295,7 @@ Kann Reparaturfahrzeuge und andere Metallgeräte schweißen.
 <id>145</id>
 <name>Tarnanzug, der dazu dient, den Träger in einer natürlichen Umgebung aus der Ferne vollständig zu verbergen.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Provides a stealth effect when durability is ≥ 50%; In this state nearby enemies can't spot you; It can be stowed.
+Tarnt ab 50 % Haltbarkeit: Gegner in der Nähe entdecken dich nicht; kann verstaut werden.
 Kontinuierliche Bewegung oder Angriffe heben den Stealth-Effekt auf!
 </name>
 </text>
@@ -1334,11 +1331,9 @@ Herstellungsrezept: Laser Sight + Rail Grip
 
 <text>
 	<id>149</id>
-	<name>Ein schwerer Hybrid-Schalldämpfer für volle 7.62x54R- und .308-Gewehrpatronen; er dämpft den Knall eines Scharfschützengewehrs und verbirgt das Mündungsfeuer.
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Angehängt am: SV-98, M70 Tundra, SVD Dragunov, SCAR-17, MCX Spear
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Lockt beim Abfeuern keine Infizierten an.</name>
+	<name>Dämpft eine Schusswaffe
+
+Passt an: SVD, SV-98, PKM</name>
 </text>
 <text>
 <id>211</id>
@@ -1368,7 +1363,7 @@ Verschleiß pro Schuss: 0.5%     Verzögerung pro Schuss: 0.2s
 <id>213</id>
 <name>Ein leistungsstarker, sechsschüssiger Double-Action-Revolver; es kann außergewöhnlichen Schaden anrichten.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Schaden: 34-54              Verbreitung: 20-6                
+Schaden: 34-56              Verbreitung: 20-6                
 Zielgeschwindigkeit: 2                 Rückstoß: 15                      
 Run Penalty: 3               Nachladezeit: 3s           
 Magazinkapazität: 6             Munition: .357 M             
@@ -1532,7 +1527,7 @@ Run Penalty: 2               Nachladezeit: 3s
 Magazinkapazität: 1             Munition: .308 Win
 Verschleiß pro Schuss: 0.5%     Verzögerung pro Schuss: -
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-+15% Headshot chance at precise aim, ++ bonus range.
++15 % Kopfschusschance bei präzisem Zielen, ++ Reichweite.
 </name>
 </text>
 <text>
@@ -1778,7 +1773,7 @@ Kommt mit einem Zweibein.
 <id>253</id>
 <name>Ein Kampfgewehr mit dem Titel „Der rechte Arm der freien Welt“; 1953 in Belgien entwickelt und von der NATO übernommen.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Schaden: 54-90                Verbreitung: 25-4            
+Schaden: 64-106                Verbreitung: 25-4            
 Zielgeschwindigkeit: 1.5                Rückstoß: 6                   
 Run Penalty: 2                 Nachladezeit: 2.50s 
 Magazinkapazität: 20             Munition: .308 Win     
@@ -1808,7 +1803,7 @@ Run Penalty: 2.5            Nachladezeit: 3s
 Magazinkapazität: 30           Munition: 5.56x45      
 Verschleiß pro Schuss: 0.2%     Feuerrate: 650 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Has +15% bonus headshot chance.
++15 % Kopfschusschance.
 </name>
 </text>
 <text>
@@ -1833,7 +1828,7 @@ Run Penalty: 3               Nachladezeit: 3s
 Magazinkapazität: 30           Munition: 9x39           
 Verschleiß pro Schuss: 0.2%     Feuerrate: 600 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Has an integrated GP-25 grenade launcher.
+Mit integriertem Granatwerfer GP-25.
 </name>
 </text>
 <text>
@@ -1859,14 +1854,14 @@ Run Penalty: 5               Nachladezeit: 3s
 Magazinkapazität: 10           Munition: 7.62x54R    
 Verschleiß pro Schuss: 0.3%     Verzögerung pro Schuss: 0.9s
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-+10% Headshot chance at precise aim, ++ bonus range.
++10 % Kopfschusschance bei präzisem Zielen, ++ Reichweite.
 </name>
 </text>
 <text>
 <id>260</id>
 <name>Das weltweit erste echte LMG, das 1902 von der Königlich Dänischen Armee eingeführt wurde; sehr rustikal.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Schaden: 52-87              Verbreitung: 25-6           
+Schaden: 56-94              Verbreitung: 25-6           
 Zielgeschwindigkeit: 1.5              Rückstoß: 6                   
 Run Penalty: 2               Nachladezeit: 3s      
 Magazinkapazität: 30           Munition: 7.62x54R    
@@ -1933,7 +1928,7 @@ Verschleiß pro Schuss: 0.15%     Feuerrate: 1200 RPM
 Schaden: 22-38              Verbreitung: 25-4           
 Zielgeschwindigkeit: 1.5              Rückstoß: 3                   
 Run Penalty: 2               Nachladezeit: 2.5s  
-Magazinkapazität: 30           Munition: 5.56x45      
+Magazinkapazität: 100           Munition: 5.56x45      
 Verschleiß pro Schuss: 0.2%     Feuerrate: 600 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
@@ -1945,7 +1940,7 @@ Verschleiß pro Schuss: 0.2%     Feuerrate: 600 RPM
 Schaden: 30-50                Verbreitung: 25-5            
 Zielgeschwindigkeit: 1.5                Rückstoß: 5                   
 Run Penalty: 2                 Nachladezeit: 2.50s 
-Magazinkapazität: 30             Munition: 7.62x39      
+Magazinkapazität: 75             Munition: 7.62x39      
 Verschleiß pro Schuss: 0.15%     Feuerrate: 460 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
@@ -1970,7 +1965,7 @@ Hat ++ Bonusreichweite.
 Schaden: 22-188              Verbreitung: 30-17         
 Zielgeschwindigkeit: 1                   Rückstoß: 19                 
 Run Penalty: 2                 Nachladezeit: 3s      
-Magazinkapazität: 8               Munition: 12 Cal         
+Magazinkapazität: 20               Munition: 12 Cal         
 Verschleiß pro Schuss: 0.25%     Feuerrate: 200 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
@@ -1982,7 +1977,7 @@ Verschleiß pro Schuss: 0.25%     Feuerrate: 200 RPM
 Schaden: 30-50                Verbreitung: 20-5            
 Zielgeschwindigkeit: 1.5                Rückstoß: 6                   
 Run Penalty: 2                 Nachladezeit: 3s      
-Magazinkapazität: 40             Munition: 7.62x39      
+Magazinkapazität: 75             Munition: 7.62x39      
 Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kommt mit einem Zweibein.
@@ -1995,7 +1990,7 @@ Kommt mit einem Zweibein.
 Schaden: 22-38              Verbreitung: 25-4              
 Zielgeschwindigkeit: 1.5              Rückstoß: 3                      
 Run Penalty: 3               Nachladezeit: 2.50s   
-Magazinkapazität: 30           Munition: 5.56x45        
+Magazinkapazität: 100           Munition: 5.56x45        
 Verschleiß pro Schuss: 0.2%     Feuerrate: 1800 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann den Feuermodus wechseln.
@@ -2008,10 +2003,10 @@ Kann den Feuermodus wechseln.
 Schaden: 25-41              Verbreitung: 25-3           
 Zielgeschwindigkeit: 1.5              Rückstoß: 1.5               
 Run Penalty: 2.5            Nachladezeit: 3s     
-Magazinkapazität: 30           Munition: 5.56x45      
+Magazinkapazität: 100           Munition: 5.56x45      
 Verschleiß pro Schuss: 0.2%     Feuerrate: 650 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Has +15% bonus headshot chance.
++15 % Kopfschusschance.
 </name>
 </text>
 <text>
@@ -2071,7 +2066,7 @@ Hat ++ Bonusreichweite.
 Schaden: 26-44                Verbreitung: 25-5            
 Zielgeschwindigkeit: 1.5                Rückstoß: 4                   
 Run Penalty: 2                 Nachladezeit: 2.50s 
-Magazinkapazität: 30             Munition: 5.45x39      
+Magazinkapazität: 95             Munition: 5.45x39      
 Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
@@ -2083,7 +2078,7 @@ Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
 Schaden: 26-44                Verbreitung: 25-8           
 Zielgeschwindigkeit: 2                   Rückstoß: 4                  
 Run Penalty: 1                 Nachladezeit: 2.50s 
-Magazinkapazität: 30             Munition: 5.45x39      
+Magazinkapazität: 95             Munition: 5.45x39      
 Verschleiß pro Schuss: 0.15%     Feuerrate: 750 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
@@ -2148,7 +2143,7 @@ Run Penalty: 0                 Nachladezeit: 4s
 Magazinkapazität: 300         Munition: .308 Win       
 Verschleiß pro Schuss: 0.1%     Feuerrate: 1000 RPM
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-10% reduced movement speed, needs battery.
+10 % langsamer, braucht eine Batterie.
 </name>
 </text>
 <text>
@@ -2277,7 +2272,7 @@ Bewahren Sie Gegenstände und Ausrüstung darin auf, um sie aufzubewahren und in
 <id>313</id>
 <name>Ein robuster, flexibler Kraftstoffschlauch mit Stahlgeflecht, der mit automatischen Druckentlastungsventilen ausgestattet und mit Benzin gefüllt ist, das den Flammenwerfer M-40 versorgt.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can hold upto 200% fuel.
+Fasst bis zu 200 % Treibstoff.
 Kann auch zum Betanken von Fahrzeugen, Kettensägen, Generatoren und Flammenwerfern verwendet werden.
 </name>
 </text>
@@ -2310,7 +2305,7 @@ Slots: +1          Hitze: +3
 <name>Taktische Hosen, die von den in Gorka, Chernarus stationierten Einheiten verwendet werden; Sie bieten schnellen Zugriff auf große Cargotaschen, Panzerung und guten Schutz vor Witterungseinflüssen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Slots: +3          Hitze: +8                 
-Rüstung: +2       Meele-Block: +10%
+Rüstung: +2       Melee-Block: +10%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
 </text>
@@ -2336,7 +2331,7 @@ Rüstung: +1
 <name>Ein Satz strapazierfähiger Hosen mit Waldtarnmuster; Entwickelt für längere Jagdzeiten in der Wildnis.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Slots: +3          Hitze: +6               
-Rüstung: +1       Meele-Block: +5%
+Rüstung: +1       Melee-Block: +5%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
 </text>
@@ -2345,7 +2340,7 @@ Rüstung: +1       Meele-Block: +5%
 <name>Uniformhosen der Feuerwehr; Sie schützen und isolieren den Träger vor Feuer und extremer Hitze.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Slots: +2          Hitze: +5               
-Rüstung: +1       Meele-Block: +5%
+Rüstung: +1       Melee-Block: +5%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Gewährt Immunität gegen Feuer (muss mit der Firefigther-Jacke kombiniert werden).
 </name>
@@ -2354,7 +2349,7 @@ Gewährt Immunität gegen Feuer (muss mit der Firefigther-Jacke kombiniert werde
 <id>401</id>
 <name>Eine Stoffhülle, die über einer ballistischen Panzerplatte bedeckt ist; Es bietet einen guten Schutz für den vorderen Oberkörper.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Rüstung: +8        Meele-Block: +10%
+Rüstung: +8        Melee-Block: +10%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
 </text>
@@ -2365,7 +2360,7 @@ Rüstung: +8        Meele-Block: +10%
 Rüstung: +3          Nahkampfblock: +5%
 Slots: +2                                               
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can strap F1 or M18 grenades, upto 3 for quick use.
+Bis zu 3 F1- oder M18-Granaten lassen sich zum schnellen Einsatz anbringen.
 </name>
 </text>
 <text>
@@ -2384,7 +2379,7 @@ Slots: +1
 Rüstung: +3          Nahkampfblock: +5%
 Slots: +3                                              
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can strap F1 or M18 grenades, upto 3 for quick use.
+Bis zu 3 F1- oder M18-Granaten lassen sich zum schnellen Einsatz anbringen.
 </name>
 </text>
 <text>
@@ -2394,7 +2389,7 @@ Can strap F1 or M18 grenades, upto 3 for quick use.
 Rüstung: +10          Nahkampfblock: +10%
 Slots: +3                                                  
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can strap F1 or M18 grenades, upto 3 for quick use.
+Bis zu 3 F1- oder M18-Granaten lassen sich zum schnellen Einsatz anbringen.
 </name>
 </text>
 <text>
@@ -2408,7 +2403,7 @@ Slots: +2
 </text>
 <text>
 <id>407</id>
-<name>A versatile garment worn over clothes to protect the wearer's body and clothing from substances like dirt, guts, grease, and chemicals.
+<name>Ein vielseitiges Kleidungsstück, das über der Kleidung getragen wird und Körper und Kleidung vor Schmutz, Innereien, Fett und Chemikalien schützt.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Slots: +1
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
@@ -2418,7 +2413,7 @@ Slots: +1
 <id>408</id>
 <name>Tarnanzug, der dazu dient, den Träger in einer Waldumgebung vollständig zu verbergen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Provides a stealth effect when durability is ≥ 50%; In this state nearby enemies can't spot the player; It can be stowed.
+Tarnt ab 50 % Haltbarkeit: Gegner in der Nähe entdecken dich nicht; kann verstaut werden.
 Kontinuierliche Bewegung und Angriffe heben den Stealth-Effekt auf!
 </name>
 </text>
@@ -2426,7 +2421,7 @@ Kontinuierliche Bewegung und Angriffe heben den Stealth-Effekt auf!
 <id>409</id>
 <name>Erstklassige Militärpanzerung, beschichtet mit einer Schicht einer experimentellen Verbindung namens „Complex M“; kann Runden stoppen, als wäre es nichts.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Rüstung: +20        Meele-Block: +15%
+Rüstung: +20        Melee-Block: +15%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 </name>
 </text>
@@ -2434,10 +2429,10 @@ Rüstung: +20        Meele-Block: +15%
 <id>410</id>
 <name>Ein ABC-Anzug, der durch militärische Forschung zu einem Chemieanzug der Stufe „A“ aufgerüstet wurde, um vor gefährlichen giftigen Gasen zu schützen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can be sealed for immunity against toxic gas for 2 min; It can be stowed.
+Kann versiegelt werden: 2 Minuten immun gegen Giftgas; kann verstaut werden.
 </name>
 </text>
 <text>
@@ -2447,7 +2442,7 @@ Can be sealed for immunity against toxic gas for 2 min; It can be stowed.
 Rüstung: +10          Nahkampfblock: +10%
 Slots: +3                                                  
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can strap F1 or M18 grenades upto 3 for quick use.
+Bis zu 3 F1- oder M18-Granaten lassen sich zum schnellen Einsatz anbringen.
 Verfügt über alle Qualitäten eines CBRN-Anzugs.
 </name>
 </text>
@@ -2455,7 +2450,7 @@ Verfügt über alle Qualitäten eines CBRN-Anzugs.
 <id>412</id>
 <name>A M heavy armor layered on top of a CBRN suit; Beide Eigenschaften werden effektiv kombiniert.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Rüstung: +20        Meele-Block: +15%
+Rüstung: +20        Melee-Block: +15%
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Verfügt über alle Qualitäten eines CBRN-Anzugs.
 </name>
@@ -2464,7 +2459,7 @@ Verfügt über alle Qualitäten eines CBRN-Anzugs.
 <id>413</id>
 <name>Ein Ghillie-Anzug über einem CBRN-Anzug; Beide Eigenschaften werden effektiv kombiniert.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Provides a stealth effect when durability is ≥ 50%; In this state nearby enemies can't spot you.
+Tarnt ab 50 % Haltbarkeit: Gegner in der Nähe entdecken dich nicht.
 Kontinuierliche Bewegung oder Angriffe heben den Stealth-Effekt auf!
 Verfügt über alle Qualitäten eines CBRN-Anzugs.
 </name>
@@ -2473,7 +2468,7 @@ Verfügt über alle Qualitäten eines CBRN-Anzugs.
 <id>414</id>
 <name>Ein undurchlässiger Ganzkörperanzug zum Schutz vor gefährlichen chemischen und biologischen Bedrohungen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Es lässt sich verstauen.
@@ -2483,7 +2478,7 @@ Es lässt sich verstauen.
 <id>415</id>
 <name>Ein mehrschichtiger „Nuklearer, biologischer und chemischer“ Anzug; Es soll umfassenden Schutz vor diesen Bedrohungen bieten.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Es lässt sich verstauen.
@@ -2493,10 +2488,10 @@ Es lässt sich verstauen.
 <id>416</id>
 <name>Eine hochmoderne Version des Chem-Anzugs; It is designed very lightly so that it can layer select vests on top of it.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can be sealed for immunity against toxic gas for 2 min, can layer select vests on top of it; It can be stowed.
+Kann versiegelt werden: 2 Minuten immun gegen Giftgas; ausgewählte Westen passen darüber; kann verstaut werden.
 </name>
 </text>
 <text>
@@ -2692,7 +2687,7 @@ Eingehender Kopfschussschaden wird verringert.
 <id>472</id>
 <name>Eine leichte Gegenstückversion des berühmten „Altyn“-Helms; Es ist bei den Angriffseinheiten des russischen Innenministeriums im Einsatz.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Rüstung: +10          Nahkampfblock: +10%
+Rüstung: +9          Nahkampfblock: +10%
 Hitze: +3                                                 
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Eingehender Kopfschussschaden wird verringert.
@@ -3145,14 +3140,16 @@ Verbraucht beim Brennen ständig Haltbarkeit.
 
 <text>
 	<id>571</id>
-	<name>Ein schweres Stahlfass mit Deckel. Wird mit beiden Händen getragen.
+	<name>[Grünes Fass]
+Ein schweres Stahlfass mit Deckel. Wird mit beiden Händen getragen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Aufstellen, um es zu platzieren. Öffnen, um bis zu 42 Gegenstände darin zu lagern; ein leeres Fass kann wieder angehoben werden. Mit offenem Deckel sammelt es Regenwasser: fülle dort eine Flasche oder Feldflasche.</name>
 </text>
 
 <text>
 	<id>572</id>
-	<name>Ein schweres Stahlfass mit Deckel. Wird mit beiden Händen getragen.
+	<name>[Blaues Fass]
+Ein schweres Stahlfass mit Deckel. Wird mit beiden Händen getragen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Aufstellen, um es zu platzieren. Öffnen, um bis zu 42 Gegenstände darin zu lagern; ein leeres Fass kann wieder angehoben werden. Mit offenem Deckel sammelt es Regenwasser: fülle dort eine Flasche oder Feldflasche.</name>
 </text>
@@ -3601,7 +3598,7 @@ Standort: Städte, Supermarkt, Krankenhaus</name>
 <id>646</id>
 <name>Leichter
 Entsperrt
-Location: Fire station, Warehouse</name>
+Fundort: Feuerwache, Lagerhaus</name>
 </text>
 <text>
 <id>647</id>
@@ -3704,7 +3701,7 @@ Besondere Eigenart: Ruf -100, beginne mit einem Banditen-Kumpel, kann sich mit B
 • Alle Charaktere beginnen ohne Ausrüstung
 • Alle positiven Regeln deaktiviert
 • Alle negativen Regeln aktiviert
-• All expansion features disabled</name>
+• Alle Erweiterungsfunktionen aus</name>
 </text>
 <text>
 <id>700</id>
@@ -3728,17 +3725,17 @@ Gewährt Immunität gegen Strafen für Leichenplünderung.
 <id>702</id>
 <name>Ein ABC-Anzug, der durch militärische Forschung zu einem Chemieanzug der Stufe „A“ aufgerüstet wurde, um vor gefährlichen giftigen Gasen zu schützen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can be sealed for immunity against toxic gas for 2 min; It can be stowed.
+Kann versiegelt werden: 2 Minuten immun gegen Giftgas; kann verstaut werden.
 </name>
 </text>
 <text>
 <id>703</id>
 <name>Ein undurchlässiger Ganzkörperanzug zum Schutz vor gefährlichen chemischen und biologischen Bedrohungen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Es lässt sich verstauen.
@@ -3758,6 +3755,7 @@ Angehängt am: Saiga-12K
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann Oberteile, Hosen, Rucksäcke und Fahrzeuge in jeder beliebigen Farbe färben!
 Die Farben können auch wieder auf die Standardeinstellungen zurückgesetzt werden.
+Auch Sturm-, Trage- und Kevlarweste, Barett und die CBRN-Anzüge (Weste und Anzug getrennt).
 </name>
 </text>
 <text>
@@ -3796,39 +3794,32 @@ Der Hund kann Gegenstände schleppen.
 </name>
 </text>
 <text>
-<id>710</id>
-<name>Psychostimulierende Injektionen zur Verbesserung der Aufmerksamkeit, der Wahrnehmung und der körperlichen Leistungsfähigkeit.
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Gesundheit: +10                 Kopfschusschance: +20%
-Blockchance: +20%  Bewegungsgeschwindigkeit: +20%
-Wirkungsdauer: 120 s                                        
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Maximaler Stapel: 3
+	<id>710</id>
+	<name>Blut +10
+Wirkung: Kopfschusschance, Blockchance und Laufgeschwindigkeit je +20%
+Dauer: 120 s
+Max. Stapel: 3
 </name>
 </text>
 <text>
 <id>711</id>
 <name>Eine hochmoderne Version des Chem-Anzugs; It is designed very lightly so that it can layer select vests on top of it.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Can be sealed for immunity against toxic gas for 2 min, can layer select vests on top of it; It can be stowed.
+Kann versiegelt werden: 2 Minuten immun gegen Giftgas; ausgewählte Westen passen darüber; kann verstaut werden.
 </name>
 </text>
 <text>
-<id>712</id>
-<name>Eine spezielle Karte für die Seeschifffahrt; besteht aus einer detaillierten Karte, die die Wasserstraßen, Tiefen und Inseln grafisch darstellt, um eine sichere und genaue Reise zu gewährleisten.
-̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Kann verwendet werden, um die Art der Insel festzulegen und den Kriegsnebel der nächsten Insel zu beseitigen!
-Wird auf der nächsten Insel nicht aus dem Inventar verschwinden.
-</name>
+	<id>712</id>
+	<name>Deckt die Karte der nächsten Insel auf, zu der du reist</name>
 </text>
 <text>
 <id>713</id>
 <name>Ein mehrschichtiger „Nuklearer, biologischer und chemischer“ Anzug; Es soll umfassenden Schutz vor diesen Bedrohungen bieten.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Effective when durability is ≥ 50% w/NBC boots and gloves.
+Wirksam ab 50 % Haltbarkeit, mit ABC-Stiefeln und -Handschuhen.
 Bietet Widerstand gegen Regen, Strahlung und biologische Gefahren (für die Wirkung ist ein vollständiger Anzug erforderlich).
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Es lässt sich verstauen.
@@ -3884,7 +3875,7 @@ Essen: +25          Wasser: +10
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Zutat für: Pepper Steak
 Kann zum sicheren Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning when eaten raw.
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen.
 </name>
 </text>
 <text>
@@ -4161,7 +4152,7 @@ Run Penalty: 2               Nachladezeit: 3s
 Magazinkapazität: 1             Munition: .308 Win
 Verschleiß pro Schuss: 0.5%     Verzögerung pro Schuss: -
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-+15% Headshot chance at precise aim, ++ bonus range.
++15 % Kopfschusschance bei präzisem Zielen, ++ Reichweite.
 </name>
 </text>
 <text>
@@ -4192,7 +4183,7 @@ Verschleiß pro Schuss: 0.2%     Feuerrate: 600 RPM
 <id>747</id>
 <name>Zusammensetzung C-4; Ein äußerst stabiler Kunststoffsprengstoff in Militärqualität, der mit einer Sprengkapsel und einem zeitgesteuerten Zünder ausgestattet ist.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-An extremely powerful explosive! Once placed and activated, it emits a sound alarm, attracting the infected to explode after 15 seconds.
+Extrem starker Sprengstoff! Scharf gemacht gibt er einen Alarmton ab, lockt Infizierte an und explodiert nach 15 Sekunden.
 </name>
 </text>
 <text>
@@ -4216,7 +4207,7 @@ Ein Kosmetikartikel.
 Essen: +15          Wasser: +10
 Vitalität: -10                            
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-100% chance to get food poisoning when eaten raw!
+100 % Chance auf Lebensmittelvergiftung, wenn roh gegessen!
 </name>
 </text>
 <text>
@@ -4226,7 +4217,7 @@ Vitalität: -10
 Essen: +25          Wasser: +10
 Vitalität: -10                            
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-50% chance to get food poisoning when eaten!
+50 % Chance auf Lebensmittelvergiftung beim Verzehr!
 </name>
 </text>
 <text>
@@ -4314,112 +4305,112 @@ Kann mit Wasser aus Wasserpumpen befüllt werden, sammelt Regenwasser, wenn es b
 <id>761</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>762</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>763</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>764</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>765</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>766</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>767</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>768</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>769</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>770</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>771</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>772</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>773</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>774</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>775</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
 <id>776</id>
 <name>Eine robuste, olivfarbene Stahlkiste mit luftdichter Gummidichtung; sorgt dafür, dass Ihre Patronen trocken, sauber und schussbereit bleiben.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Holds 10 times the max stack limit of any ammunition.
+Fasst das 10-Fache des maximalen Stapels jeder Munition.
 </name>
 </text>
 <text>
@@ -4455,7 +4446,7 @@ Essen: +20          Wasser: +10
 Vitalität: -10                            
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning and sickness when eaten raw!
+50 % Chance auf Lebensmittelvergiftung und Krankheit, wenn roh gegessen!
 
 </name>
 </text>
@@ -4466,7 +4457,7 @@ Kann zum Verzehr über einem Lagerfeuer geröstet werden.
 Essen: +40          Wasser: +10
 Vitalität: -10                            
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-50% chance to get food poisoning when eaten!
+50 % Chance auf Lebensmittelvergiftung beim Verzehr!
 </name>
 </text>
 <text>
@@ -4477,7 +4468,7 @@ Essen: +30          Wasser: +10
 Vitalität: -10                            
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Kann zum Verzehr über einem Lagerfeuer geröstet werden.
-50% chance to get food poisoning and sickness when eaten!
+50 % Chance auf Lebensmittelvergiftung und Krankheit beim Verzehr!
 </name>
 </text>
 <text>
@@ -4487,7 +4478,7 @@ Kann zum Verzehr über einem Lagerfeuer geröstet werden.
 Essen: +60          Wasser: +10
 Vitalität: -10                            
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-50% chance to get food poisoning when eaten raw!
+50 % Chance auf Lebensmittelvergiftung, wenn roh gegessen!
 </name>
 </text>
 <text>
@@ -4567,7 +4558,7 @@ Bei der Bereitstellung werden Gegenstände durch Drücken von X nicht mehr ersta
 <id>67</id>
 <name>Tauschen Sie Erfahrungspunkte gegen eine Vielzahl nützlicher Ausrüstung und Gegenstände ein!
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
-Random supply list resets daily at 00:00.
+Die zufällige Vorratsliste wird täglich um 00:00 erneuert.
 </name>
 </text>
 <text>
@@ -4580,6 +4571,18 @@ Hitze: +1          Neu laden: 9V Battery
 Kann eingeschaltet werden, um im Dunkeln zu sehen.
 </name>
 </text>
+
+<!--GPNVG-18 device (round 70)-->
+<text>
+	<id>823</id>
+	<name>Panorama-Nachtsichtbrille mit vier Röhren am Kopfband; ein viel breiteres und helleres Bild als das normale Nachtsichtgerät.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Hitze: +1          Neu laden: 9V Battery
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Kann eingeschaltet werden, um im Dunkeln zu sehen.
+</name>
+</text>
+
 <text>
 <id>480</id>
 <name>Batteriebetriebene Nachtsichtbrille zur Intensivierung der Bilder bei schlechten Lichtverhältnissen; Es wird mit einem Kopfband geliefert.
@@ -4592,7 +4595,8 @@ Kann eingeschaltet werden, um im Dunkeln zu sehen.
 </text>
 <text>
 <id>481</id>
-<name>Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
+<name>[Assault Helmet P45]
+Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
 P45 weißer Leuchtstoff: ein klares, blau-weißes Bild.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Rüstung: +3          Nahkampfblock: +5%
@@ -4603,7 +4607,8 @@ Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Tasch
 </text>
 <text>
 <id>482</id>
-<name>Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
+<name>[Assault Helmet P45]
+Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
 P45 weißer Leuchtstoff: ein klares, blau-weißes Bild.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Rüstung: +3          Nahkampfblock: +5%
@@ -4645,2354 +4650,2354 @@ Rezept: Eschenholzstab + Seil. Benutze ihn, um einen Fahnenmast zu bauen; häng 
 <!-- round 40, Tarkov mode: the new items 1001-1384 (English for now) -->
 <text>
 	<id>1001</id>
-	<name>Common · Junk
-Corroded fastening bolts salvaged from machinery.</name>
+	<name>Gewöhnlich · Schrott
+Korrodierte Befestigungsbolzen, aus Maschinen geborgen.</name>
 </text>
 
 <text>
 	<id>1002</id>
-	<name>Common · Junk
-Assorted threaded nuts used to secure bolts.</name>
+	<name>Gewöhnlich · Schrott
+Verschiedene Gewindemuttern zum Sichern von Bolzen.</name>
 </text>
 
 <text>
 	<id>1003</id>
-	<name>Common · Junk
-Small metal rings that distribute pressure around fasteners.</name>
+	<name>Gewöhnlich · Schrott
+Kleine Metallringe, die den Druck um Befestigungen verteilen.</name>
 </text>
 
 <text>
 	<id>1004</id>
-	<name>Common · Junk
-A handful of old construction nails.</name>
+	<name>Gewöhnlich · Schrott
+Eine Handvoll alter Baunägel.</name>
 </text>
 
 <text>
 	<id>1005</id>
-	<name>Common · Junk
-Assorted screws recovered from dismantled equipment.</name>
+	<name>Gewöhnlich · Schrott
+Verschiedene Schrauben aus zerlegten Geräten.</name>
 </text>
 
 <text>
 	<id>1006</id>
-	<name>Uncommon · Junk
-A steel bearing that allows machinery to rotate smoothly.</name>
+	<name>Ungewöhnlich · Schrott
+Ein Stahllager, mit dem sich Maschinen leicht drehen.</name>
 </text>
 
 <text>
 	<id>1007</id>
-	<name>Uncommon · Junk
-A strong coil spring taken from an old mechanism.</name>
+	<name>Ungewöhnlich · Schrott
+Eine kräftige Spiralfeder aus einem alten Mechanismus.</name>
 </text>
 
 <text>
 	<id>1008</id>
-	<name>Common · Junk
-Bent, rusty pieces of unidentified metal.</name>
+	<name>Gewöhnlich · Schrott
+Verbogene, rostige Stücke unbekannten Metalls.</name>
 </text>
 
 <text>
 	<id>1009</id>
-	<name>Uncommon · Junk
-A coil of exposed copper wire.</name>
+	<name>Ungewöhnlich · Schrott
+Eine Rolle blanker Kupferdraht.</name>
 </text>
 
 <text>
 	<id>1010</id>
-	<name>Common · Junk
-A bundle of coloured electrical cables.</name>
+	<name>Gewöhnlich · Schrott
+Ein Bündel bunter Elektrokabel.</name>
 </text>
 
 <text>
 	<id>1011</id>
-	<name>Common · Consumable
-Insulating tape used to cover exposed electrical connections.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Isolierband zum Abdecken offener elektrischer Anschlüsse.</name>
 </text>
 
 <text>
 	<id>1012</id>
-	<name>Common · Consumable
-Tough adhesive tape suitable for improvised repairs.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Zähes Klebeband für behelfsmäßige Reparaturen.</name>
 </text>
 
 <text>
 	<id>1013</id>
-	<name>Common · Junk
-Plastic ties used to fasten cables and small components.</name>
+	<name>Gewöhnlich · Schrott
+Kunststoffbinder zum Befestigen von Kabeln und kleinen Teilen.</name>
 </text>
 
 <text>
 	<id>1014</id>
-	<name>Uncommon · Usable
-A replaceable fuse that protects an electrical circuit.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine austauschbare Sicherung, die einen Stromkreis schützt.</name>
 </text>
 
 <text>
 	<id>1015</id>
-	<name>Uncommon · Usable
-An intact bulb recovered from an abandoned building.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine intakte Birne aus einem verlassenen Gebäude.</name>
 </text>
 
 <text>
 	<id>1016</id>
-	<name>Uncommon · Usable
-An engine component that ignites the fuel mixture.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Motorteil, das das Kraftstoffgemisch zündet.</name>
 </text>
 
 <text>
 	<id>1017</id>
-	<name>Common · Consumable
-A small battery for portable electronic equipment.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine kleine Batterie für tragbare Elektronik.</name>
 </text>
 
 <text>
 	<id>1018</id>
-	<name>Common · Consumable
-A large cylindrical battery for heavier portable equipment.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine große Rundbatterie für schwerere tragbare Geräte.</name>
 </text>
 
 <text>
 	<id>1019</id>
-	<name>Common · Junk
-A ceramic fitting that separates electrical conductors.</name>
+	<name>Gewöhnlich · Schrott
+Ein Keramikteil, das elektrische Leiter voneinander trennt.</name>
 </text>
 
 <text>
 	<id>1020</id>
-	<name>Uncommon · Usable
-A compact pack of rechargeable cells.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes Paket wiederaufladbarer Zellen.</name>
 </text>
 
 <text>
 	<id>1021</id>
-	<name>Uncommon · Junk
-A salvaged board covered in electronic components.</name>
+	<name>Ungewöhnlich · Schrott
+Eine geborgene Platine voller elektronischer Bauteile.</name>
 </text>
 
 <text>
 	<id>1022</id>
-	<name>Common · Junk
-A computer memory module with exposed contacts.</name>
+	<name>Gewöhnlich · Schrott
+Ein Computerspeichermodul mit offenen Kontakten.</name>
 </text>
 
 <text>
 	<id>1023</id>
-	<name>Rare · Valuable
-A small computer processor with a metal heat spreader.</name>
+	<name>Selten · Wertsache
+Ein kleiner Computerprozessor mit Metall-Wärmeverteiler.</name>
 </text>
 
 <text>
 	<id>1024</id>
-	<name>Common · Junk
-A damaged phone with a shattered display.</name>
+	<name>Gewöhnlich · Schrott
+Ein beschädigtes Handy mit zersplittertem Display.</name>
 </text>
 
 <text>
 	<id>1025</id>
-	<name>Common · Junk
-A broken display panel with damaged glass.</name>
+	<name>Gewöhnlich · Schrott
+Ein kaputtes Display mit beschädigtem Glas.</name>
 </text>
 
 <text>
 	<id>1026</id>
-	<name>Common · Junk
-A small electric fan removed from a computer.</name>
+	<name>Gewöhnlich · Schrott
+Ein kleiner elektrischer Lüfter aus einem Computer.</name>
 </text>
 
 <text>
 	<id>1027</id>
-	<name>Rare · Valuable
-An old storage drive that may still contain recoverable data.</name>
+	<name>Selten · Wertsache
+Ein altes Laufwerk, auf dem vielleicht noch Daten zu retten sind.</name>
 </text>
 
 <text>
 	<id>1028</id>
-	<name>Common · Junk
-A bulky unit that converts electricity for electronic equipment.</name>
+	<name>Gewöhnlich · Schrott
+Ein klobiges Gerät, das Strom für Elektronik umwandelt.</name>
 </text>
 
 <text>
 	<id>1029</id>
-	<name>Common · Junk
-A compact motor salvaged from powered machinery.</name>
+	<name>Gewöhnlich · Schrott
+Ein kompakter Motor aus einer elektrischen Maschine.</name>
 </text>
 
 <text>
 	<id>1030</id>
-	<name>Common · Junk
-A switch operated by an electrical signal.</name>
+	<name>Gewöhnlich · Schrott
+Ein Schalter, der durch ein elektrisches Signal betätigt wird.</name>
 </text>
 
 <text>
 	<id>1031</id>
-	<name>Common · Junk
-A pair of electronic components that briefly store electrical energy.</name>
+	<name>Gewöhnlich · Schrott
+Ein Paar Bauteile, die kurz elektrische Energie speichern.</name>
 </text>
 
 <text>
 	<id>1032</id>
-	<name>Common · Junk
-A coil-based component used to change electrical voltage.</name>
+	<name>Gewöhnlich · Schrott
+Ein Spulenbauteil zum Ändern der Spannung.</name>
 </text>
 
 <text>
 	<id>1033</id>
-	<name>Uncommon · Usable
-A worn steel wrench for tightening nuts and bolts.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein abgenutzter Stahlschlüssel zum Anziehen von Muttern und Bolzen.</name>
 </text>
 
 <text>
 	<id>1034</id>
-	<name>Uncommon · Usable
-A gripping tool for bending wire and holding small parts.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Greifwerkzeug zum Biegen von Draht und Halten kleiner Teile.</name>
 </text>
 
 <text>
 	<id>1035</id>
-	<name>Uncommon · Usable
-A basic tool for removing and tightening screws.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein einfaches Werkzeug zum Lösen und Anziehen von Schrauben.</name>
 </text>
 
 <text>
 	<id>1036</id>
-	<name>Uncommon · Usable
-A simple hammer with a wooden handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein einfacher Hammer mit Holzstiel.</name>
 </text>
 
 <text>
 	<id>1037</id>
-	<name>Uncommon · Usable
-A hand saw fitted with a narrow metal-cutting blade.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Handsäge mit schmalem Metallsägeblatt.</name>
 </text>
 
 <text>
 	<id>1038</id>
-	<name>Uncommon · Usable
-A retractable tape used to measure construction materials.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein aufrollbares Band zum Messen von Baumaterial.</name>
 </text>
 
 <text>
 	<id>1039</id>
-	<name>Uncommon · Usable
-A rough steel tool used to shape and smooth metal.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein raues Stahlwerkzeug zum Formen und Glätten von Metall.</name>
 </text>
 
 <text>
 	<id>1040</id>
-	<name>Uncommon · Usable
-A manually operated drill for making small holes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein handbetriebener Bohrer für kleine Löcher.</name>
 </text>
 
 <text>
 	<id>1041</id>
-	<name>Common · Junk
-A discarded food can with little left inside.</name>
+	<name>Gewöhnlich · Schrott
+Eine weggeworfene Dose mit kaum noch Inhalt.</name>
 </text>
 
 <text>
 	<id>1042</id>
-	<name>Common · Junk
-A flattened drinks can.</name>
+	<name>Gewöhnlich · Schrott
+Eine plattgedrückte Getränkedose.</name>
 </text>
 
 <text>
 	<id>1043</id>
-	<name>Common · Junk
-An intact green glass bottle.</name>
+	<name>Gewöhnlich · Schrott
+Eine intakte grüne Glasflasche.</name>
 </text>
 
 <text>
 	<id>1044</id>
-	<name>Common · Junk
-Sharp fragments of shattered green glass.</name>
+	<name>Gewöhnlich · Schrott
+Scharfe Scherben aus grünem Glas.</name>
 </text>
 
 <text>
 	<id>1045</id>
-	<name>Common · Junk
-A small packet that absorbs moisture during storage.</name>
+	<name>Gewöhnlich · Schrott
+Ein kleiner Beutel, der bei der Lagerung Feuchtigkeit aufnimmt.</name>
 </text>
 
 <text>
 	<id>1046</id>
-	<name>Common · Junk
-A coiled length of flexible rubber tubing.</name>
+	<name>Gewöhnlich · Schrott
+Ein aufgerolltes Stück biegsamer Gummischlauch.</name>
 </text>
 
 <text>
 	<id>1047</id>
-	<name>Common · Junk
-Pieces of rubber cut from damaged equipment.</name>
+	<name>Gewöhnlich · Schrott
+Gummistücke aus beschädigter Ausrüstung.</name>
 </text>
 
 <text>
 	<id>1048</id>
-	<name>Common · Junk
-A section of an old tyre with some tread remaining.</name>
+	<name>Gewöhnlich · Schrott
+Ein Stück alter Reifen mit etwas Profil.</name>
 </text>
 
 <text>
 	<id>1049</id>
-	<name>Uncommon · Usable
-An instrument used to measure pressure in a sealed system.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Instrument, das den Druck in einem geschlossenen System misst.</name>
 </text>
 
 <text>
 	<id>1050</id>
-	<name>Uncommon · Usable
-A handwheel used to open and close a valve.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handrad zum Öffnen und Schließen eines Ventils.</name>
 </text>
 
 <text>
 	<id>1051</id>
-	<name>Common · Junk
-A rusty connector that changes a pipe's direction.</name>
+	<name>Gewöhnlich · Schrott
+Ein rostiges Verbindungsstück, das die Richtung eines Rohrs ändert.</name>
 </text>
 
 <text>
 	<id>1052</id>
-	<name>Common · Junk
-A short section of corroded metal pipe.</name>
+	<name>Gewöhnlich · Schrott
+Ein kurzes Stück korrodiertes Metallrohr.</name>
 </text>
 
 <text>
 	<id>1053</id>
-	<name>Common · Junk
-A length of linked steel chain.</name>
+	<name>Gewöhnlich · Schrott
+Ein Stück Stahlgliederkette.</name>
 </text>
 
 <text>
 	<id>1054</id>
-	<name>Common · Junk
-A toothed metal wheel taken from an old mechanism.</name>
+	<name>Gewöhnlich · Schrott
+Ein gezahntes Metallrad aus einem alten Mechanismus.</name>
 </text>
 
 <text>
 	<id>1055</id>
-	<name>Uncommon · Usable
-A small lock with a metal shackle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Schloss mit Metallbügel.</name>
 </text>
 
 <text>
 	<id>1056</id>
-	<name>Uncommon · Usable
-A collection of old keys with unknown owners.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Sammlung alter Schlüssel unbekannter Besitzer.</name>
 </text>
 
 <text>
 	<id>1057</id>
-	<name>Common · Consumable
-A spool of strong thread.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Spule kräftiger Faden.</name>
 </text>
 
 <text>
 	<id>1058</id>
-	<name>Common · Junk
-Small pieces of salvaged cloth.</name>
+	<name>Gewöhnlich · Schrott
+Kleine Stücke geborgener Stoff.</name>
 </text>
 
 <text>
 	<id>1059</id>
-	<name>Common · Junk
-Pieces of worn but usable leather.</name>
+	<name>Gewöhnlich · Schrott
+Abgenutzte, aber brauchbare Lederstücke.</name>
 </text>
 
 <text>
 	<id>1060</id>
-	<name>Common · Junk
-A coil of sturdy rope.</name>
+	<name>Gewöhnlich · Schrott
+Eine Rolle festes Seil.</name>
 </text>
 
 <text>
 	<id>1061</id>
-	<name>Common · Consumable
-A plain bar of cleaning soap.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein einfaches Stück Seife.</name>
 </text>
 
 <text>
 	<id>1062</id>
-	<name>Common · Consumable
-A partly used tube of toothpaste.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine angebrauchte Tube Zahnpasta.</name>
 </text>
 
 <text>
 	<id>1063</id>
-	<name>Common · Junk
-An empty metal container with traces of old oil.</name>
+	<name>Gewöhnlich · Schrott
+Ein leerer Metallbehälter mit Resten von altem Öl.</name>
 </text>
 
 <text>
 	<id>1064</id>
-	<name>Uncommon · Usable
-A pleated filter designed to trap airborne particles.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Faltenfilter, der Partikel aus der Luft fängt.</name>
 </text>
 
 <text>
 	<id>1065</id>
-	<name>Epic · Valuable
-A valuable gold-coloured wristwatch.</name>
+	<name>Episch · Wertsache
+Eine wertvolle goldfarbene Armbanduhr.</name>
 </text>
 
 <text>
 	<id>1066</id>
-	<name>Epic · Valuable
-An old pocket watch with a hinged metal case.</name>
+	<name>Episch · Wertsache
+Eine alte Taschenuhr mit aufklappbarem Metallgehäuse.</name>
 </text>
 
 <text>
 	<id>1067</id>
-	<name>Epic · Valuable
-A heavy chain made from precious metal.</name>
+	<name>Episch · Wertsache
+Eine schwere Kette aus Edelmetall.</name>
 </text>
 
 <text>
 	<id>1068</id>
-	<name>Epic · Valuable
-A gold ring set with a red gemstone.</name>
+	<name>Episch · Wertsache
+Ein Goldring mit einem roten Edelstein.</name>
 </text>
 
 <text>
 	<id>1069</id>
-	<name>Epic · Valuable
-A necklace made from polished pearls.</name>
+	<name>Episch · Wertsache
+Eine Halskette aus polierten Perlen.</name>
 </text>
 
 <text>
 	<id>1070</id>
-	<name>Rare · Valuable
-An ornamental brooch with a small red centrepiece.</name>
+	<name>Selten · Wertsache
+Eine Ziernadel mit kleinem rotem Mittelstück.</name>
 </text>
 
 <text>
 	<id>1071</id>
-	<name>Epic · Valuable
-A polished bracelet made from precious metal.</name>
+	<name>Episch · Wertsache
+Ein poliertes Armband aus Edelmetall.</name>
 </text>
 
 <text>
 	<id>1072</id>
-	<name>Legendary · Valuable
-A small bar of refined gold.</name>
+	<name>Legendär · Wertsache
+Ein kleiner Barren aus Feingold.</name>
 </text>
 
 <text>
 	<id>1073</id>
-	<name>Epic · Valuable
-A small bar of refined silver.</name>
+	<name>Episch · Wertsache
+Ein kleiner Barren aus Feinsilber.</name>
 </text>
 
 <text>
 	<id>1074</id>
-	<name>Rare · Valuable
-A stack of coins left over from before the collapse.</name>
+	<name>Selten · Wertsache
+Ein Stapel Münzen aus der Zeit vor dem Zusammenbruch.</name>
 </text>
 
 <text>
 	<id>1075</id>
-	<name>Rare · Valuable
-A tightly bundled roll of paper money.</name>
+	<name>Selten · Wertsache
+Eine fest gerollte Rolle Papiergeld.</name>
 </text>
 
 <text>
 	<id>1076</id>
-	<name>Rare · Valuable
-A worn wallet that may contain money or identification.</name>
+	<name>Selten · Wertsache
+Eine abgenutzte Brieftasche, vielleicht mit Geld oder Ausweis.</name>
 </text>
 
 <text>
 	<id>1077</id>
-	<name>Rare · Valuable
-An abandoned travel document.</name>
+	<name>Selten · Wertsache
+Ein zurückgelassenes Reisedokument.</name>
 </text>
 
 <text>
 	<id>1078</id>
-	<name>Rare · Valuable
-A bundle of papers marked as restricted.</name>
+	<name>Selten · Wertsache
+Ein Bündel Papiere mit Sperrvermerk.</name>
 </text>
 
 <text>
 	<id>1079</id>
-	<name>Uncommon · Usable
-An electronic card issued for a restricted area.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine elektronische Karte für einen Sperrbereich.</name>
 </text>
 
 <text>
 	<id>1080</id>
-	<name>Uncommon · Usable
-An electronic card issued for a different restricted area.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine elektronische Karte für einen anderen Sperrbereich.</name>
 </text>
 
 <text>
 	<id>1081</id>
-	<name>Rare · Valuable
-A small portable data-storage device.</name>
+	<name>Selten · Wertsache
+Ein kleiner tragbarer Datenspeicher.</name>
 </text>
 
 <text>
 	<id>1082</id>
-	<name>Rare · Valuable
-A tiny card used to store digital information.</name>
+	<name>Selten · Wertsache
+Eine winzige Karte zum Speichern digitaler Daten.</name>
 </text>
 
 <text>
 	<id>1083</id>
-	<name>Rare · Valuable
-A compact computer storage device.</name>
+	<name>Selten · Wertsache
+Ein kompakter Computer-Datenspeicher.</name>
 </text>
 
 <text>
 	<id>1084</id>
-	<name>Epic · Valuable
-A computer expansion card with a cooling fan.</name>
+	<name>Episch · Wertsache
+Eine Computer-Erweiterungskarte mit Lüfter.</name>
 </text>
 
 <text>
 	<id>1085</id>
-	<name>Uncommon · Usable
-A portable radio for short-range communication.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein tragbares Funkgerät für kurze Entfernungen.</name>
 </text>
 
 <text>
 	<id>1086</id>
-	<name>Uncommon · Usable
-A compact camera with an attached lens.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Kamera mit Objektiv.</name>
 </text>
 
 <text>
 	<id>1087</id>
-	<name>Rare · Valuable
-A detachable optical lens.</name>
+	<name>Selten · Wertsache
+Eine abnehmbare optische Linse.</name>
 </text>
 
 <text>
 	<id>1088</id>
-	<name>Rare · Valuable
-A portable entertainment device.</name>
+	<name>Selten · Wertsache
+Ein tragbares Unterhaltungsgerät.</name>
 </text>
 
 <text>
 	<id>1089</id>
-	<name>Uncommon · Usable
-A portable instrument that measures radiation exposure.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein tragbares Instrument, das die Strahlenbelastung misst.</name>
 </text>
 
 <text>
 	<id>1090</id>
-	<name>Uncommon · Usable
-A tool for checking electrical voltage and continuity.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Werkzeug zum Prüfen von Spannung und Durchgang.</name>
 </text>
 
 <text>
 	<id>1091</id>
-	<name>Uncommon · Usable
-A magnetic navigation instrument.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein magnetisches Navigationsinstrument.</name>
 </text>
 
 <text>
 	<id>1092</id>
-	<name>Common · Junk
-Cracked lenses and a bent hinge - nothing can be seen through them any more. Worth something only as barter or parts.</name>
+	<name>Gewöhnlich · Schrott
+Gesprungene Linsen und ein verbogenes Gelenk - man sieht nichts mehr hindurch. Nur noch als Tauschware oder Ersatzteile etwas wert.</name>
 </text>
 
 <text>
 	<id>1093</id>
-	<name>Uncommon · Usable
-A compact optical telescope with a brass body.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes optisches Fernrohr mit Messinggehäuse.</name>
 </text>
 
 <text>
 	<id>1094</id>
-	<name>Uncommon · Usable
-A handheld mechanical timing instrument.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein mechanisches Zeitmessgerät für die Hand.</name>
 </text>
 
 <text>
 	<id>1095</id>
-	<name>Uncommon · Usable
-A small electronic access token.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner elektronischer Zugangsschlüssel.</name>
 </text>
 
 <text>
 	<id>1096</id>
-	<name>Uncommon · Usable
-A handheld device that calculates its position.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handgerät, das seine Position berechnet.</name>
 </text>
 
 <text>
 	<id>1097</id>
-	<name>Rare · Valuable
-A small decorative cat with a golden finish.</name>
+	<name>Selten · Wertsache
+Eine kleine Zierkatze mit goldener Oberfläche.</name>
 </text>
 
 <text>
 	<id>1098</id>
-	<name>Rare · Valuable
-A cast-metal ornament shaped like a horse.</name>
+	<name>Selten · Wertsache
+Eine gegossene Metallfigur in Form eines Pferdes.</name>
 </text>
 
 <text>
 	<id>1099</id>
-	<name>Rare · Valuable
-A carved wooden bear.</name>
+	<name>Selten · Wertsache
+Ein geschnitzter Bär aus Holz.</name>
 </text>
 
 <text>
 	<id>1100</id>
-	<name>Rare · Valuable
-A delicate decorated cup that has survived intact.</name>
+	<name>Selten · Wertsache
+Eine zarte verzierte Tasse, die heil geblieben ist.</name>
 </text>
 
 <text>
 	<id>1101</id>
-	<name>Rare · Valuable
-A decorative spoon made from precious metal.</name>
+	<name>Selten · Wertsache
+Ein Zierlöffel aus Edelmetall.</name>
 </text>
 
 <text>
 	<id>1102</id>
-	<name>Rare · Valuable
-An old metal holder for a candle.</name>
+	<name>Selten · Wertsache
+Ein alter Kerzenhalter aus Metall.</name>
 </text>
 
 <text>
 	<id>1103</id>
-	<name>Rare · Valuable
-A polished green stone mounted as jewellery.</name>
+	<name>Selten · Wertsache
+Ein polierter grüner Stein, als Schmuck gefasst.</name>
 </text>
 
 <text>
 	<id>1104</id>
-	<name>Rare · Valuable
-A cut purple stone of uncertain origin.</name>
+	<name>Selten · Wertsache
+Ein geschliffener violetter Stein unklarer Herkunft.</name>
 </text>
 
 <text>
 	<id>1105</id>
-	<name>Common · Consumable
-A sealed packet of ground coffee.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine verschlossene Packung gemahlener Kaffee.</name>
 </text>
 
 <text>
 	<id>1106</id>
-	<name>Common · Consumable
-A small box containing dried tea.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine kleine Schachtel mit getrocknetem Tee.</name>
 </text>
 
 <text>
 	<id>1107</id>
-	<name>Common · Consumable
-A wrapped bar of chocolate.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine verpackte Tafel Schokolade.</name>
 </text>
 
 <text>
 	<id>1108</id>
-	<name>Common · Consumable
-A packet of sugar cubes.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung Würfelzucker.</name>
 </text>
 
 <text>
 	<id>1109</id>
-	<name>Common · Consumable
-A pack of wrapped chewing gum.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung einzeln verpackter Kaugummis.</name>
 </text>
 
 <text>
 	<id>1110</id>
-	<name>Rare · Valuable
-A supply of packaged cigarettes.</name>
+	<name>Selten · Wertsache
+Ein Vorrat verpackter Zigaretten.</name>
 </text>
 
 <text>
 	<id>1111</id>
-	<name>Rare · Valuable
-A small case containing cigars.</name>
+	<name>Selten · Wertsache
+Ein kleines Etui mit Zigarren.</name>
 </text>
 
 <text>
 	<id>1112</id>
-	<name>Common · Consumable
-A small supply of dry matches.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein kleiner Vorrat trockener Streichhölzer.</name>
 </text>
 
 <text>
 	<id>1113</id>
-	<name>Common · Consumable
-An additive intended to help preserve stored fuel.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Zusatz, der gelagerten Kraftstoff haltbarer machen soll.</name>
 </text>
 
 <text>
 	<id>1114</id>
-	<name>Common · Consumable
-A small tin of lubricant for firearm maintenance.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine kleine Dose Schmiermittel für die Waffenpflege.</name>
 </text>
 
 <text>
 	<id>1115</id>
-	<name>Uncommon · Usable
-A compact case containing needles and sewing supplies.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes Etui mit Nadeln und Nähzubehör.</name>
 </text>
 
 <text>
 	<id>1116</id>
-	<name>Uncommon · Junk
-A roll of thin copper sheet.</name>
+	<name>Ungewöhnlich · Schrott
+Eine Rolle dünnes Kupferblech.</name>
 </text>
 
 <text>
 	<id>1117</id>
-	<name>Common · Consumable
-A tube of sealant for closing gaps and joints.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Tube Dichtmasse für Fugen und Spalten.</name>
 </text>
 
 <text>
 	<id>1118</id>
-	<name>Common · Consumable
-A small tube of fast-setting adhesive.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine kleine Tube schnell härtender Kleber.</name>
 </text>
 
 <text>
 	<id>1119</id>
-	<name>Common · Consumable
-A tin of abrasive paste used to clean and polish surfaces.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Dose Schleifpaste zum Reinigen und Polieren.</name>
 </text>
 
 <text>
 	<id>1120</id>
-	<name>Common · Junk
-A packet of small permanent fasteners.</name>
+	<name>Gewöhnlich · Schrott
+Eine Packung kleiner dauerhafter Befestiger.</name>
 </text>
 
 <text>
 	<id>1121</id>
-	<name>Uncommon · Usable
-A protective pouch for carrying papers and small valuables.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Schutzhülle für Papiere und kleine Wertsachen.</name>
 </text>
 
 <text>
 	<id>1122</id>
-	<name>Uncommon · Usable
-A rolled drawing showing the construction of a device.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine gerollte Zeichnung, die den Aufbau eines Geräts zeigt.</name>
 </text>
 
 <text>
 	<id>1123</id>
-	<name>Rare · Valuable
-A reel containing photographed documents.</name>
+	<name>Selten · Wertsache
+Eine Rolle mit abfotografierten Dokumenten.</name>
 </text>
 
 <text>
 	<id>1124</id>
-	<name>Rare · Valuable
-An old magnetic audio recording.</name>
+	<name>Selten · Wertsache
+Eine alte magnetische Tonaufnahme.</name>
 </text>
 
 <text>
 	<id>1125</id>
-	<name>Rare · Valuable
-A magnetic video cassette with an unidentified recording.</name>
+	<name>Selten · Wertsache
+Eine Videokassette mit unbekannter Aufnahme.</name>
 </text>
 
 <text>
 	<id>1126</id>
-	<name>Rare · Valuable
-An obsolete computer-storage disk.</name>
+	<name>Selten · Wertsache
+Ein veralteter Computer-Datenträger.</name>
 </text>
 
 <text>
 	<id>1127</id>
-	<name>Rare · Valuable
-Identification tags belonging to an unknown soldier.</name>
+	<name>Selten · Wertsache
+Erkennungsmarken eines unbekannten Soldaten.</name>
 </text>
 
 <text>
 	<id>1128</id>
-	<name>Rare · Valuable
-An album containing a preserved stamp collection.</name>
+	<name>Selten · Wertsache
+Ein Album mit einer erhaltenen Briefmarkensammlung.</name>
 </text>
 
 <text>
 	<id>1129</id>
-	<name>Common · Consumable
-A sealed tube containing a swab for collecting samples.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossenes Röhrchen mit Tupfer für Proben.</name>
 </text>
 
 <text>
 	<id>1130</id>
-	<name>Uncommon · Usable
-A small screw-top jar for transporting collected material.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Schraubglas für gesammeltes Material.</name>
 </text>
 
 <text>
 	<id>1131</id>
-	<name>Common · Junk
-A shallow laboratory dish for holding cultures or samples.</name>
+	<name>Gewöhnlich · Schrott
+Eine flache Laborschale für Kulturen oder Proben.</name>
 </text>
 
 <text>
 	<id>1132</id>
-	<name>Uncommon · Usable
-A stand holding several laboratory sample tubes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Ständer mit mehreren Probenröhrchen.</name>
 </text>
 
 <text>
 	<id>1133</id>
-	<name>Common · Consumable
-A protective box holding thin glass slides.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Schutzbox mit dünnen Glasobjektträgern.</name>
 </text>
 
 <text>
 	<id>1134</id>
-	<name>Uncommon · Usable
-A narrow glass tube for transferring small amounts of liquid.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein schmales Glasröhrchen zum Umfüllen kleiner Flüssigkeitsmengen.</name>
 </text>
 
 <text>
 	<id>1135</id>
-	<name>Uncommon · Usable
-A tall glass vessel marked with volume measurements.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein hohes Glasgefäß mit Volumenskala.</name>
 </text>
 
 <text>
 	<id>1136</id>
-	<name>Uncommon · Usable
-A broad-based laboratory flask with a narrow neck.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Laborkolben mit breitem Boden und engem Hals.</name>
 </text>
 
 <text>
 	<id>1137</id>
-	<name>Rare · Valuable
-A dark glass vial protecting an unidentified laboratory reagent.</name>
+	<name>Selten · Wertsache
+Ein dunkles Glasfläschchen mit unbekanntem Laborreagenz.</name>
 </text>
 
 <text>
 	<id>1138</id>
-	<name>Common · Consumable
-A booklet of paper strips used to check acidity.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Heft mit Papierstreifen zum Prüfen des Säuregehalts.</name>
 </text>
 
 <text>
 	<id>1139</id>
-	<name>Common · Consumable
-A metal tin holding analytical test strips.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Metalldose mit Analyse-Teststreifen.</name>
 </text>
 
 <text>
 	<id>1140</id>
-	<name>Uncommon · Usable
-A plain glass rod for mixing laboratory liquids.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein einfacher Glasstab zum Mischen von Laborflüssigkeiten.</name>
 </text>
 
 <text>
 	<id>1141</id>
-	<name>Uncommon · Usable
-A heat-resistant ceramic vessel with a small lid.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein hitzebeständiges Keramikgefäß mit kleinem Deckel.</name>
 </text>
 
 <text>
 	<id>1142</id>
-	<name>Uncommon · Usable
-A small bowl and grinding tool.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine Schale mit Mahlwerkzeug.</name>
 </text>
 
 <text>
 	<id>1143</id>
-	<name>Uncommon · Usable
-A glass funnel for transferring liquids into narrow containers.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Glastrichter zum Umfüllen in enge Behälter.</name>
 </text>
 
 <text>
 	<id>1144</id>
-	<name>Uncommon · Usable
-A small scoop for handling powdered materials.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine Schaufel für pulverförmige Stoffe.</name>
 </text>
 
 <text>
 	<id>1145</id>
-	<name>Uncommon · Usable
-Fine scissors designed for cutting medical materials.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine feine Schere zum Schneiden von medizinischem Material.</name>
 </text>
 
 <text>
 	<id>1146</id>
-	<name>Uncommon · Usable
-Locking metal forceps with narrow jaws.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine feststellbare Metallklemme mit schmalen Backen.</name>
 </text>
 
 <text>
 	<id>1147</id>
-	<name>Rare · Usable
-Fine metal tweezers for gripping small objects.</name>
+	<name>Selten · Nutzbar
+Eine feine Metallpinzette zum Greifen kleiner Dinge.</name>
 </text>
 
 <text>
 	<id>1148</id>
-	<name>Rare · Usable
-A small precision blade with a metal handle.</name>
+	<name>Selten · Nutzbar
+Eine kleine Präzisionsklinge mit Metallgriff.</name>
 </text>
 
 <text>
 	<id>1149</id>
-	<name>Uncommon · Usable
-A tiny round mirror mounted on a metal handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein winziger runder Spiegel an einem Metallgriff.</name>
 </text>
 
 <text>
 	<id>1150</id>
-	<name>Uncommon · Usable
-A slender tool with a curved pointed tip.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein schlankes Werkzeug mit gebogener Spitze.</name>
 </text>
 
 <text>
 	<id>1151</id>
-	<name>Uncommon · Usable
-A medical listening instrument with flexible tubing.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein medizinisches Abhörgerät mit flexiblem Schlauch.</name>
 </text>
 
 <text>
 	<id>1152</id>
-	<name>Uncommon · Usable
-A handheld examination instrument with a small viewing head.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handgerät zur Untersuchung mit kleinem Sichtkopf.</name>
 </text>
 
 <text>
 	<id>1153</id>
-	<name>Uncommon · Usable
-A small electronic clip that displays pulse and oxygen readings.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner elektronischer Clip, der Puls und Sauerstoff anzeigt.</name>
 </text>
 
 <text>
 	<id>1154</id>
-	<name>Uncommon · Usable
-A compact electronic temperature-measuring instrument.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes elektronisches Fieberthermometer.</name>
 </text>
 
 <text>
 	<id>1155</id>
-	<name>Uncommon · Usable
-An inflatable cuff with an attached measuring unit.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine aufblasbare Manschette mit Messgerät.</name>
 </text>
 
 <text>
 	<id>1156</id>
-	<name>Uncommon · Usable
-A handheld instrument used to examine eyes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handgerät zur Untersuchung der Augen.</name>
 </text>
 
 <text>
 	<id>1157</id>
-	<name>Uncommon · Usable
-A small medical hammer with a rubber head.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner medizinischer Hammer mit Gummikopf.</name>
 </text>
 
 <text>
 	<id>1158</id>
-	<name>Common · Consumable
-A sealed packet of flat wooden examination sticks.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine verschlossene Packung flacher Holzspatel.</name>
 </text>
 
 <text>
 	<id>1159</id>
-	<name>Legendary · Valuable
-A small replacement tooth covering with a metallic finish.</name>
+	<name>Legendär · Wertsache
+Eine kleine Zahnkappe mit metallischem Glanz.</name>
 </text>
 
 <text>
 	<id>1160</id>
-	<name>Common · Junk
-A protective case containing an artificial dental plate.</name>
+	<name>Gewöhnlich · Schrott
+Eine Schutzdose mit einer Zahnprothese.</name>
 </text>
 
 <text>
 	<id>1161</id>
-	<name>Uncommon · Consumable
-A sealed bag labelled as medical saline solution.</name>
+	<name>Ungewöhnlich · Verbrauchsgut
+Ein verschlossener Beutel mit Kochsalzlösung.</name>
 </text>
 
 <text>
 	<id>1162</id>
-	<name>Uncommon · Consumable
-A sealed medical bag containing stored blood.</name>
+	<name>Ungewöhnlich · Verbrauchsgut
+Ein verschlossener Beutel mit Blutkonserve.</name>
 </text>
 
 <text>
 	<id>1163</id>
-	<name>Common · Consumable
-Coiled tubing with connectors and a flow-control fitting.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Aufgerollter Schlauch mit Anschlüssen und Durchflussregler.</name>
 </text>
 
 <text>
 	<id>1164</id>
-	<name>Common · Consumable
-A sealed single-use syringe.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine verschlossene Einwegspritze.</name>
 </text>
 
 <text>
 	<id>1165</id>
-	<name>Common · Consumable
-A sealed packet holding a medical needle.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine verschlossene Packung mit einer Kanüle.</name>
 </text>
 
 <text>
 	<id>1166</id>
-	<name>Common · Consumable
-A small sterile pack containing wound-closure supplies.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein kleines steriles Set zum Verschließen von Wunden.</name>
 </text>
 
 <text>
 	<id>1167</id>
-	<name>Uncommon · Usable
-A compact strap with a tightening mechanism.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompakter Gurt mit Spannmechanismus.</name>
 </text>
 
 <text>
 	<id>1168</id>
-	<name>Uncommon · Usable
-A support intended to immobilise an injured limb.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Schiene zum Ruhigstellen eines verletzten Glieds.</name>
 </text>
 
 <text>
 	<id>1169</id>
-	<name>Common · Consumable
-A sealed pack that becomes cold when activated.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung, die beim Aktivieren kalt wird.</name>
 </text>
 
 <text>
 	<id>1170</id>
-	<name>Common · Consumable
-A sealed warming patch.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossenes Wärmepflaster.</name>
 </text>
 
 <text>
 	<id>1171</id>
-	<name>Common · Consumable
-A small packet labelled as burn-treatment gel.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Beutelchen mit Gel gegen Verbrennungen.</name>
 </text>
 
 <text>
 	<id>1172</id>
-	<name>Common · Consumable
-A sealed cleaning wipe for medical equipment or skin preparation.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossenes Reinigungstuch für Geräte oder Haut.</name>
 </text>
 
 <text>
 	<id>1173</id>
-	<name>Common · Consumable
-A pocket-sized medication inhaler.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Inhalator im Taschenformat.</name>
 </text>
 
 <text>
 	<id>1174</id>
-	<name>Common · Consumable
-A small medical spray bottle.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein kleines medizinisches Sprühfläschchen.</name>
 </text>
 
 <text>
 	<id>1175</id>
-	<name>Common · Consumable
-A small dropper bottle of labelled eye solution.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein kleines Tropffläschchen mit Augenlösung.</name>
 </text>
 
 <text>
 	<id>1176</id>
-	<name>Common · Consumable
-A sealed container of dental repair material.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossener Behälter mit Zahnfüllmaterial.</name>
 </text>
 
 <text>
 	<id>1177</id>
-	<name>Uncommon · Usable
-Close-fitting goggles with a clear lens.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eng anliegende Brille mit klarem Glas.</name>
 </text>
 
 <text>
 	<id>1178</id>
-	<name>Uncommon · Consumable
-A sealed packet of disposable gloves.</name>
+	<name>Ungewöhnlich · Verbrauchsgut
+Eine verschlossene Packung Einweghandschuhe.</name>
 </text>
 
 <text>
 	<id>1179</id>
-	<name>Common · Consumable
-A light disposable cap for keeping hair contained.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine leichte Einwegmütze, die die Haare bedeckt.</name>
 </text>
 
 <text>
 	<id>1180</id>
-	<name>Common · Consumable
-A pack of disposable protective shoe covers.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung Einweg-Überschuhe.</name>
 </text>
 
 <text>
 	<id>1181</id>
-	<name>Common · Consumable
-A folded sheet intended to cover a clean working area.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein gefaltetes Tuch zum Abdecken einer sauberen Arbeitsfläche.</name>
 </text>
 
 <text>
 	<id>1182</id>
-	<name>Uncommon · Usable
-A folded protective apron.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine gefaltete Schutzschürze.</name>
 </text>
 
 <text>
 	<id>1183</id>
-	<name>Uncommon · Usable
-A marked case for carrying sealed biological samples.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein markierter Koffer für versiegelte biologische Proben.</name>
 </text>
 
 <text>
 	<id>1184</id>
-	<name>Common · Consumable
-A passive badge intended to record accumulated radiation exposure.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Plakette, die die gesammelte Strahlendosis aufzeichnet.</name>
 </text>
 
 <text>
 	<id>1185</id>
-	<name>Rare · Valuable
-A small precision lens assembly from a microscope.</name>
+	<name>Selten · Wertsache
+Eine kleine Präzisionslinse aus einem Mikroskop.</name>
 </text>
 
 <text>
 	<id>1186</id>
-	<name>Common · Junk
-A balanced rotor with spaces for sample tubes.</name>
+	<name>Gewöhnlich · Schrott
+Ein ausgewuchteter Rotor mit Plätzen für Probenröhrchen.</name>
 </text>
 
 <text>
 	<id>1187</id>
-	<name>Rare · Valuable
-An optical eyepiece removed from a microscope.</name>
+	<name>Selten · Wertsache
+Ein Okular aus einem Mikroskop.</name>
 </text>
 
 <text>
 	<id>1188</id>
-	<name>Common · Junk
-A fitted stopper for a laboratory vacuum vessel.</name>
+	<name>Gewöhnlich · Schrott
+Ein passender Stopfen für ein Labor-Vakuumgefäß.</name>
 </text>
 
 <text>
 	<id>1189</id>
-	<name>Common · Junk
-A thick rubber plug with a central opening.</name>
+	<name>Gewöhnlich · Schrott
+Ein dicker Gummistopfen mit Loch in der Mitte.</name>
 </text>
 
 <text>
 	<id>1190</id>
-	<name>Uncommon · Usable
-A narrow brush for cleaning laboratory glassware.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine schmale Bürste zum Reinigen von Laborglas.</name>
 </text>
 
 <text>
 	<id>1191</id>
-	<name>Common · Junk
-A few replacement caps for laboratory bottles.</name>
+	<name>Gewöhnlich · Schrott
+Einige Ersatzkappen für Laborflaschen.</name>
 </text>
 
 <text>
 	<id>1192</id>
-	<name>Common · Consumable
-A marked envelope for carrying a sealed sample package.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein markierter Umschlag für ein versiegeltes Probenpaket.</name>
 </text>
 
 <text>
 	<id>1193</id>
-	<name>Uncommon · Usable
-A socket driver with a reversible ratcheting head.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Steckschlüsselgriff mit umschaltbarer Ratsche.</name>
 </text>
 
 <text>
 	<id>1194</id>
-	<name>Uncommon · Usable
-A fitted case holding interchangeable metal sockets.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Koffer mit austauschbaren Stecknüssen.</name>
 </text>
 
 <text>
 	<id>1195</id>
-	<name>Uncommon · Usable
-A bundle of L-shaped drivers for hexagonal fasteners.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Bündel L-förmiger Schlüssel für Sechskantschrauben.</name>
 </text>
 
 <text>
 	<id>1196</id>
-	<name>Uncommon · Usable
-Heavy cutters with long handles and short jaws.</name>
+	<name>Ungewöhnlich · Nutzbar
+Schwerer Schneider mit langen Griffen und kurzen Backen.</name>
 </text>
 
 <text>
 	<id>1197</id>
-	<name>Uncommon · Usable
-A curved steel bar for levering objects apart.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine gebogene Stahlstange zum Aufhebeln.</name>
 </text>
 
 <text>
 	<id>1198</id>
-	<name>Uncommon · Usable
-An adjustable toothed wrench for gripping pipes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine verstellbare gezahnte Zange zum Greifen von Rohren.</name>
 </text>
 
 <text>
 	<id>1199</id>
-	<name>Uncommon · Usable
-A hand tool for removing insulation from cables.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handwerkzeug zum Abisolieren von Kabeln.</name>
 </text>
 
 <text>
 	<id>1200</id>
-	<name>Uncommon · Usable
-Strong shears intended for cutting thin metal sheets.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kräftige Schere für dünnes Blech.</name>
 </text>
 
 <text>
 	<id>1201</id>
-	<name>Uncommon · Usable
-A steel cutting tool with a broad sharpened edge.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Stahlwerkzeug mit breiter geschärfter Schneide.</name>
 </text>
 
 <text>
 	<id>1202</id>
-	<name>Uncommon · Usable
-A pointed tool for marking a drilling position.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein spitzes Werkzeug zum Anreißen von Bohrstellen.</name>
 </text>
 
 <text>
 	<id>1203</id>
-	<name>Uncommon · Usable
-A small screw-operated clamp fixed to a solid base.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine Schraubklemme auf festem Sockel.</name>
 </text>
 
 <text>
 	<id>1204</id>
-	<name>Uncommon · Usable
-A screw clamp with a rigid curved frame.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Schraubklemme mit starrem gebogenem Rahmen.</name>
 </text>
 
 <text>
 	<id>1205</id>
-	<name>Uncommon · Usable
-A tool with bubble vials for checking alignment.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Werkzeug mit Libellen zum Prüfen der Ausrichtung.</name>
 </text>
 
 <text>
 	<id>1206</id>
-	<name>Rare · Usable
-A sliding-jaw instrument for measuring small dimensions.</name>
+	<name>Selten · Nutzbar
+Ein Messgerät mit Schiebebacke für kleine Maße.</name>
 </text>
 
 <text>
 	<id>1207</id>
-	<name>Uncommon · Usable
-A heated tool for joining electrical connections.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein beheiztes Werkzeug zum Verbinden elektrischer Anschlüsse.</name>
 </text>
 
 <text>
 	<id>1208</id>
-	<name>Common · Consumable
-A reel of metal solder wire.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Rolle Lötdraht.</name>
 </text>
 
 <text>
 	<id>1209</id>
-	<name>Uncommon · Usable
-A case of drill bits in several sizes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Koffer mit Bohrern in mehreren Größen.</name>
 </text>
 
 <text>
 	<id>1210</id>
-	<name>Common · Consumable
-An abrasive disc intended to smooth metal.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Schleifscheibe zum Glätten von Metall.</name>
 </text>
 
 <text>
 	<id>1211</id>
-	<name>Common · Consumable
-A thin abrasive disc intended to cut metal.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine dünne Scheibe zum Schneiden von Metall.</name>
 </text>
 
 <text>
 	<id>1212</id>
-	<name>Common · Consumable
-Sheets of abrasive paper with a rough working surface.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Blätter Schleifpapier mit rauer Oberfläche.</name>
 </text>
 
 <text>
 	<id>1213</id>
-	<name>Uncommon · Usable
-A stiff metal-bristled brush with a wooden handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine harte Metallbürste mit Holzgriff.</name>
 </text>
 
 <text>
 	<id>1214</id>
-	<name>Common · Consumable
-A packet of coated welding rods.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung ummantelter Schweißstäbe.</name>
 </text>
 
 <text>
 	<id>1215</id>
-	<name>Common · Consumable
-A portable cylinder containing pressurised fuel gas.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine tragbare Flasche mit Brenngas unter Druck.</name>
 </text>
 
 <text>
 	<id>1216</id>
-	<name>Uncommon · Usable
-A torch attachment with a valve and nozzle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Brenneraufsatz mit Ventil und Düse.</name>
 </text>
 
 <text>
 	<id>1217</id>
-	<name>Uncommon · Usable
-A compact lifting device with a hydraulic cylinder.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes Hebegerät mit Hydraulikzylinder.</name>
 </text>
 
 <text>
 	<id>1218</id>
-	<name>Uncommon · Usable
-A metal frame holding a lifting pulley.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Metallrahmen mit einer Umlenkrolle.</name>
 </text>
 
 <text>
 	<id>1219</id>
-	<name>Common · Junk
-A threaded fitting for adjusting the tension of a line.</name>
+	<name>Gewöhnlich · Schrott
+Ein Gewindeteil zum Spannen einer Leine.</name>
 </text>
 
 <text>
 	<id>1220</id>
-	<name>Uncommon · Usable
-A metal loop with an opening gate.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Metallöse mit Schnapper.</name>
 </text>
 
 <text>
 	<id>1221</id>
-	<name>Common · Junk
-A spool of stranded steel cable.</name>
+	<name>Gewöhnlich · Schrott
+Eine Spule geflochtenes Stahlseil.</name>
 </text>
 
 <text>
 	<id>1222</id>
-	<name>Common · Junk
-A heavy curved hook with an attachment point.</name>
+	<name>Gewöhnlich · Schrott
+Ein schwerer gebogener Haken mit Befestigungspunkt.</name>
 </text>
 
 <text>
 	<id>1223</id>
-	<name>Common · Junk
-A metal loop secured by a removable pin.</name>
+	<name>Gewöhnlich · Schrott
+Eine Metallöse, gesichert mit einem Bolzen.</name>
 </text>
 
 <text>
 	<id>1224</id>
-	<name>Uncommon · Usable
-A reinforced strap with an attachment loop.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein verstärkter Gurt mit Schlaufe.</name>
 </text>
 
 <text>
 	<id>1225</id>
-	<name>Common · Junk
-A three-way fitting for joining pipes.</name>
+	<name>Gewöhnlich · Schrott
+Ein Dreiwege-Stück zum Verbinden von Rohren.</name>
 </text>
 
 <text>
 	<id>1226</id>
-	<name>Common · Junk
-A metal plate used to join or mount pipework.</name>
+	<name>Gewöhnlich · Schrott
+Eine Metallplatte zum Verbinden oder Befestigen von Rohren.</name>
 </text>
 
 <text>
 	<id>1227</id>
-	<name>Uncommon · Usable
-A brass tap with a small operating handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Messinghahn mit kleinem Griff.</name>
 </text>
 
 <text>
 	<id>1228</id>
-	<name>Common · Junk
-A threaded brass connector for joining fittings.</name>
+	<name>Gewöhnlich · Schrott
+Ein Messing-Gewindestück zum Verbinden von Armaturen.</name>
 </text>
 
 <text>
 	<id>1229</id>
-	<name>Uncommon · Usable
-A pressure cap removed from a vehicle cooling system.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Druckdeckel aus dem Kühlsystem eines Fahrzeugs.</name>
 </text>
 
 <text>
 	<id>1230</id>
-	<name>Uncommon · Usable
-A metal casing from an engine cooling system.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Metallgehäuse aus dem Motorkühlsystem.</name>
 </text>
 
 <text>
 	<id>1231</id>
-	<name>Uncommon · Usable
-A cylindrical engine component with ring grooves.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein zylindrisches Motorteil mit Ringnuten.</name>
 </text>
 
 <text>
 	<id>1232</id>
-	<name>Uncommon · Usable
-A metal link between an engine piston and crankshaft.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Metallverbindung zwischen Kolben und Kurbelwelle.</name>
 </text>
 
 <text>
 	<id>1233</id>
-	<name>Uncommon · Usable
-A shaft with shaped lobes that operate engine valves.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Welle mit Nocken, die die Motorventile betätigen.</name>
 </text>
 
 <text>
 	<id>1234</id>
-	<name>Uncommon · Usable
-A shaped engine shaft that converts piston movement into rotation.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine geformte Welle, die Kolbenbewegung in Drehung umwandelt.</name>
 </text>
 
 <text>
 	<id>1235</id>
-	<name>Uncommon · Usable
-A vehicle component that generates electrical power.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Fahrzeugteil, das Strom erzeugt.</name>
 </text>
 
 <text>
 	<id>1236</id>
-	<name>Uncommon · Usable
-A compact motor used to start an engine.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompakter Motor zum Starten eines Verbrennungsmotors.</name>
 </text>
 
 <text>
 	<id>1237</id>
-	<name>Uncommon · Usable
-A circular friction component from a transmission.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine runde Reibscheibe aus einem Getriebe.</name>
 </text>
 
 <text>
 	<id>1238</id>
-	<name>Uncommon · Usable
-A pair of friction pads from a braking system.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Paar Reibbeläge aus einer Bremsanlage.</name>
 </text>
 
 <text>
 	<id>1239</id>
-	<name>Uncommon · Usable
-A metal rotor from a vehicle braking system.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Metallscheibe aus einer Fahrzeugbremse.</name>
 </text>
 
 <text>
 	<id>1240</id>
-	<name>Uncommon · Usable
-An inline filter with fittings at either end.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Leitungsfilter mit Anschlüssen an beiden Enden.</name>
 </text>
 
 <text>
 	<id>1241</id>
-	<name>Common · Junk
-An intact tile salvaged from a wall or floor.</name>
+	<name>Gewöhnlich · Schrott
+Eine intakte Fliese von einer Wand oder einem Boden.</name>
 </text>
 
 <text>
 	<id>1242</id>
-	<name>Common · Junk
-A solid fired-clay construction brick.</name>
+	<name>Gewöhnlich · Schrott
+Ein massiver gebrannter Lehmziegel.</name>
 </text>
 
 <text>
 	<id>1243</id>
-	<name>Common · Consumable
-A paper sack containing powdered cement.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Papiersack mit Zementpulver.</name>
 </text>
 
 <text>
 	<id>1244</id>
-	<name>Common · Consumable
-A paper sack containing powdered plaster.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Papiersack mit Gipspulver.</name>
 </text>
 
 <text>
 	<id>1245</id>
-	<name>Common · Junk
-A stack of overlapping roof-covering pieces.</name>
+	<name>Gewöhnlich · Schrott
+Ein Stapel überlappender Dachdeckungsteile.</name>
 </text>
 
 <text>
 	<id>1246</id>
-	<name>Common · Junk
-A block of rigid insulating foam.</name>
+	<name>Gewöhnlich · Schrott
+Ein Block aus festem Dämmschaum.</name>
 </text>
 
 <text>
 	<id>1247</id>
-	<name>Common · Junk
-Stacked sheets of layered wood.</name>
+	<name>Gewöhnlich · Schrott
+Gestapelte Platten aus Schichtholz.</name>
 </text>
 
 <text>
 	<id>1248</id>
-	<name>Common · Junk
-A roll of fibrous insulation material.</name>
+	<name>Gewöhnlich · Schrott
+Eine Rolle faseriges Dämmmaterial.</name>
 </text>
 
 <text>
 	<id>1249</id>
-	<name>Common · Junk
-A sealed container of propellant powder.</name>
+	<name>Gewöhnlich · Schrott
+Ein verschlossener Behälter mit Treibladungspulver.</name>
 </text>
 
 <text>
 	<id>1250</id>
-	<name>Common · Junk
-A marked sack of yellow mineral material.</name>
+	<name>Gewöhnlich · Schrott
+Ein markierter Sack mit gelbem Mineral.</name>
 </text>
 
 <text>
 	<id>1251</id>
-	<name>Common · Consumable
-A dark piece of mined coal.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein dunkles Stück abgebaute Kohle.</name>
 </text>
 
 <text>
 	<id>1252</id>
-	<name>Common · Consumable
-A piece of carbonised wood.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Stück verkohltes Holz.</name>
 </text>
 
 <text>
 	<id>1253</id>
-	<name>Common · Junk
-Heavy offcuts of dull grey metal.</name>
+	<name>Gewöhnlich · Schrott
+Schwere Reststücke aus mattgrauem Metall.</name>
 </text>
 
 <text>
 	<id>1254</id>
-	<name>Common · Junk
-Small pieces of bluish-grey metal.</name>
+	<name>Gewöhnlich · Schrott
+Kleine Stücke bläulich-grauen Metalls.</name>
 </text>
 
 <text>
 	<id>1255</id>
-	<name>Common · Junk
-Several short reinforcing bars tied together.</name>
+	<name>Gewöhnlich · Schrott
+Mehrere kurze, zusammengebundene Bewehrungsstäbe.</name>
 </text>
 
 <text>
 	<id>1256</id>
-	<name>Common · Junk
-A shaped length of lightweight metal profile.</name>
+	<name>Gewöhnlich · Schrott
+Ein geformtes Stück leichtes Metallprofil.</name>
 </text>
 
 <text>
 	<id>1257</id>
-	<name>Rare · Valuable
-A faded photograph of a couple at their wedding.</name>
+	<name>Selten · Wertsache
+Ein verblasstes Foto eines Paares bei seiner Hochzeit.</name>
 </text>
 
 <text>
 	<id>1258</id>
-	<name>Rare · Valuable
-A framed portrait rescued from an abandoned home.</name>
+	<name>Selten · Wertsache
+Ein gerahmtes Porträt aus einem verlassenen Haus.</name>
 </text>
 
 <text>
 	<id>1259</id>
-	<name>Rare · Valuable
-A metal decoration hanging from a coloured ribbon.</name>
+	<name>Selten · Wertsache
+Ein Metallabzeichen an einem farbigen Band.</name>
 </text>
 
 <text>
 	<id>1260</id>
-	<name>Rare · Valuable
-A small ribbon bar from an old uniform.</name>
+	<name>Selten · Wertsache
+Eine kleine Bandschnalle von einer alten Uniform.</name>
 </text>
 
 <text>
 	<id>1261</id>
-	<name>Rare · Valuable
-A small decorative pin with coloured enamel.</name>
+	<name>Selten · Wertsache
+Ein kleiner Zieranstecker mit farbiger Emaille.</name>
 </text>
 
 <text>
 	<id>1262</id>
-	<name>Rare · Valuable
-A star-shaped law-enforcement badge.</name>
+	<name>Selten · Wertsache
+Ein sternförmiges Polizeiabzeichen.</name>
 </text>
 
 <text>
 	<id>1263</id>
-	<name>Uncommon · Usable
-A rigid sports mask with ventilation holes.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine harte Sportmaske mit Lüftungslöchern.</name>
 </text>
 
 <text>
 	<id>1264</id>
-	<name>Rare · Valuable
-An intact decorated vase.</name>
+	<name>Selten · Wertsache
+Eine intakte verzierte Vase.</name>
 </text>
 
 <text>
 	<id>1265</id>
-	<name>Uncommon · Usable
-A small metal instrument played by blowing through its reeds.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Metallinstrument, das man durch seine Zungen bläst.</name>
 </text>
 
 <text>
 	<id>1266</id>
-	<name>Uncommon · Usable
-A wind-up ornament that plays a short melody.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Aufziehschmuckstück, das eine kurze Melodie spielt.</name>
 </text>
 
 <text>
 	<id>1267</id>
-	<name>Rare · Valuable
-A horse-shaped piece from a chess set.</name>
+	<name>Selten · Wertsache
+Eine pferdeförmige Figur aus einem Schachspiel.</name>
 </text>
 
 <text>
 	<id>1268</id>
-	<name>Rare · Valuable
-A few marked tiles from a domino set.</name>
+	<name>Selten · Wertsache
+Einige markierte Steine aus einem Dominospiel.</name>
 </text>
 
 <text>
 	<id>1269</id>
-	<name>Uncommon · Usable
-A worn deck of illustrated cards.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein abgegriffenes Kartenspiel mit Bildern.</name>
 </text>
 
 <text>
 	<id>1270</id>
-	<name>Uncommon · Usable
-Two small numbered dice.</name>
+	<name>Ungewöhnlich · Nutzbar
+Zwei kleine Zahlenwürfel.</name>
 </text>
 
 <text>
 	<id>1271</id>
-	<name>Uncommon · Usable
-A coloured mechanical puzzle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein buntes mechanisches Puzzle.</name>
 </text>
 
 <text>
 	<id>1272</id>
-	<name>Uncommon · Usable
-A small toy with a string wound around its axle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Spielzeug mit aufgewickelter Schnur.</name>
 </text>
 
 <text>
 	<id>1273</id>
-	<name>Uncommon · Usable
-A plastic brush with a short head of bristles.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Kunststoffbürste mit kurzem Borstenkopf.</name>
 </text>
 
 <text>
 	<id>1274</id>
-	<name>Uncommon · Usable
-A toothed tool for tidying hair.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein gezahntes Werkzeug für die Haare.</name>
 </text>
 
 <text>
 	<id>1275</id>
-	<name>Rare · Usable
-A straight razor with a blade that folds into its handle.</name>
+	<name>Selten · Nutzbar
+Ein Rasiermesser, dessen Klinge sich in den Griff klappen lässt.</name>
 </text>
 
 <text>
 	<id>1276</id>
-	<name>Uncommon · Usable
-A short-handled brush with a soft bristle head.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kurzer Pinsel mit weichem Borstenkopf.</name>
 </text>
 
 <text>
 	<id>1277</id>
-	<name>Common · Consumable
-A small packet containing replacement blades.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine kleine Packung Ersatzklingen.</name>
 </text>
 
 <text>
 	<id>1278</id>
-	<name>Uncommon · Usable
-A compact hinged tool for trimming nails.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes Klappwerkzeug zum Nägelschneiden.</name>
 </text>
 
 <text>
 	<id>1279</id>
-	<name>Uncommon · Usable
-A small framed mirror with a short handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner gerahmter Spiegel mit kurzem Griff.</name>
 </text>
 
 <text>
 	<id>1280</id>
-	<name>Uncommon · Junk
-A simple spring-loaded hair fastener.</name>
+	<name>Ungewöhnlich · Schrott
+Eine einfache Haarklammer mit Feder.</name>
 </text>
 
 <text>
 	<id>1281</id>
-	<name>Uncommon · Usable
-A small reusable cloth for wiping surfaces.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines wiederverwendbares Wischtuch.</name>
 </text>
 
 <text>
 	<id>1282</id>
-	<name>Uncommon · Usable
-A sponge with an abrasive cleaning layer.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Schwamm mit Scheuerseite.</name>
 </text>
 
 <text>
 	<id>1283</id>
-	<name>Common · Consumable
-A tangled pad of fine metal strands.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verknäultes Pad aus feinen Metallfasern.</name>
 </text>
 
 <text>
 	<id>1284</id>
-	<name>Common · Consumable
-A container of abrasive cleaning powder.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Dose Scheuerpulver.</name>
 </text>
 
 <text>
 	<id>1285</id>
-	<name>Common · Consumable
-A sealed sachet of cleaning detergent.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossenes Beutelchen Spülmittel.</name>
 </text>
 
 <text>
 	<id>1286</id>
-	<name>Common · Consumable
-A cardboard box containing powdered laundry detergent.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Karton mit Waschpulver.</name>
 </text>
 
 <text>
 	<id>1287</id>
-	<name>Common · Junk
-A small block of yellow natural wax.</name>
+	<name>Gewöhnlich · Schrott
+Ein kleiner Block gelbes Naturwachs.</name>
 </text>
 
 <text>
 	<id>1288</id>
-	<name>Common · Consumable
-A round tin of dark footwear polish.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine runde Dose dunkle Schuhcreme.</name>
 </text>
 
 <text>
 	<id>1289</id>
-	<name>Uncommon · Usable
-A clear glass jar with a fitted lid.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein klares Glas mit passendem Deckel.</name>
 </text>
 
 <text>
 	<id>1290</id>
-	<name>Uncommon · Usable
-A hand tool for opening sealed metal food cans.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Handwerkzeug zum Öffnen von Konservendosen.</name>
 </text>
 
 <text>
 	<id>1291</id>
-	<name>Uncommon · Usable
-A spiral tool with a handle for removing corks.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Spiralwerkzeug mit Griff zum Entkorken.</name>
 </text>
 
 <text>
 	<id>1292</id>
-	<name>Uncommon · Usable
-A fine-mesh strainer with a small handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein feines Sieb mit kleinem Griff.</name>
 </text>
 
 <text>
 	<id>1293</id>
-	<name>Uncommon · Usable
-A metal eating utensil with several prongs.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Essbesteck aus Metall mit mehreren Zinken.</name>
 </text>
 
 <text>
 	<id>1294</id>
-	<name>Uncommon · Usable
-A deep spoon with a long handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein tiefer Löffel mit langem Stiel.</name>
 </text>
 
 <text>
 	<id>1295</id>
-	<name>Uncommon · Usable
-A small cooking pot with a long handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner Kochtopf mit langem Stiel.</name>
 </text>
 
 <text>
 	<id>1296</id>
-	<name>Uncommon · Usable
-A lidded metal food container.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Metallbehälter für Essen mit Deckel.</name>
 </text>
 
 <text>
 	<id>1297</id>
-	<name>Common · Consumable
-A spool of thin fishing line.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Spule dünner Angelschnur.</name>
 </text>
 
 <text>
 	<id>1298</id>
-	<name>Common · Consumable
-A packet of small metal fishing hooks.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine Packung kleiner Metallangelhaken.</name>
 </text>
 
 <text>
 	<id>1299</id>
-	<name>Common · Junk
-Small metal weights with attachment points.</name>
+	<name>Gewöhnlich · Schrott
+Kleine Metallgewichte mit Ösen.</name>
 </text>
 
 <text>
 	<id>1300</id>
-	<name>Uncommon · Usable
-A buoyant fishing indicator with a bright coloured top.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein schwimmender Bissanzeiger mit leuchtender Spitze.</name>
 </text>
 
 <text>
 	<id>1301</id>
-	<name>Uncommon · Usable
-A shiny artificial lure fitted with hooks.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein glänzender Kunstköder mit Haken.</name>
 </text>
 
 <text>
 	<id>1302</id>
-	<name>Uncommon · Usable
-An elongated float used to support a fishing line.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein länglicher Schwimmer, der eine Angelschnur trägt.</name>
 </text>
 
 <text>
 	<id>1303</id>
-	<name>Uncommon · Usable
-A folded fishing net with floats around its edge.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein gefaltetes Fischernetz mit Schwimmern am Rand.</name>
 </text>
 
 <text>
 	<id>1304</id>
-	<name>Uncommon · Usable
-A compact mesh trap with a rigid frame.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Netzfalle mit festem Rahmen.</name>
 </text>
 
 <text>
 	<id>1305</id>
-	<name>Common · Junk
-Several metal ground pegs tied together.</name>
+	<name>Gewöhnlich · Schrott
+Mehrere zusammengebundene Metallheringe.</name>
 </text>
 
 <text>
 	<id>1306</id>
-	<name>Uncommon · Usable
-A folded weather-resistant sheet with reinforced corners.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine gefaltete wetterfeste Plane mit verstärkten Ecken.</name>
 </text>
 
 <text>
 	<id>1307</id>
-	<name>Uncommon · Usable
-A lightweight insulating mat secured with straps.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine leichte Isoliermatte, mit Riemen gesichert.</name>
 </text>
 
 <text>
 	<id>1308</id>
-	<name>Uncommon · Usable
-A compact folded reflective survival blanket.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakt gefaltete reflektierende Rettungsdecke.</name>
 </text>
 
 <text>
 	<id>1309</id>
-	<name>Uncommon · Usable
-A folded fine-mesh net for covering a resting area.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein gefaltetes feines Netz zum Abdecken eines Schlafplatzes.</name>
 </text>
 
 <text>
 	<id>1310</id>
-	<name>Uncommon · Usable
-A brightly coloured whistle with a lanyard.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine knallbunte Pfeife mit Umhängeband.</name>
 </text>
 
 <text>
 	<id>1311</id>
-	<name>Uncommon · Usable
-A small reflective signalling plate.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine reflektierende Signalplatte.</name>
 </text>
 
 <text>
 	<id>1312</id>
-	<name>Common · Consumable
-A sealed packet that produces warmth when activated.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein verschlossenes Päckchen, das beim Aktivieren Wärme abgibt.</name>
 </text>
 
 <text>
 	<id>1313</id>
-	<name>Uncommon · Usable
-A protective case intended to hold folded maps.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Schutzhülle für gefaltete Karten.</name>
 </text>
 
 <text>
 	<id>1314</id>
-	<name>Uncommon · Usable
-A durable notebook made for use outdoors.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein robustes Notizbuch für draußen.</name>
 </text>
 
 <text>
 	<id>1315</id>
-	<name>Common · Consumable
-Several pencils tied together.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Mehrere zusammengebundene Bleistifte.</name>
 </text>
 
 <text>
 	<id>1316</id>
-	<name>Uncommon · Usable
-A refillable pen with a metal nib.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein nachfüllbarer Füller mit Metallfeder.</name>
 </text>
 
 <text>
 	<id>1317</id>
-	<name>Common · Consumable
-A small bottle of dark writing ink.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein kleines Fläschchen dunkle Tinte.</name>
 </text>
 
 <text>
 	<id>1318</id>
-	<name>Uncommon · Usable
-A handheld lens in a small round frame.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Handlupe in kleinem runden Rahmen.</name>
 </text>
 
 <text>
 	<id>1319</id>
-	<name>Rare · Valuable
-A worn book with a hard protective cover.</name>
+	<name>Selten · Wertsache
+Ein abgenutztes Buch mit festem Einband.</name>
 </text>
 
 <text>
 	<id>1320</id>
-	<name>Uncommon · Usable
-A padded case for protecting optical equipment.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine gepolsterte Tasche zum Schutz optischer Geräte.</name>
 </text>
 
 <text>
 	<id>1321</id>
-	<name>Rare · Usable
-A framed photovoltaic panel covered in blue cells.</name>
+	<name>Selten · Nutzbar
+Ein gerahmtes Solarmodul voller blauer Zellen.</name>
 </text>
 
 <text>
 	<id>1322</id>
-	<name>Rare · Usable
-A portable solar panel that folds into connected sections.</name>
+	<name>Selten · Nutzbar
+Ein tragbares Solarmodul aus klappbaren Teilen.</name>
 </text>
 
 <text>
 	<id>1323</id>
-	<name>Common · Junk
-A damaged photovoltaic panel with fractured glass.</name>
+	<name>Gewöhnlich · Schrott
+Ein beschädigtes Solarmodul mit gesprungenem Glas.</name>
 </text>
 
 <text>
 	<id>1324</id>
-	<name>Common · Junk
-A single blue solar cell removed from a panel.</name>
+	<name>Gewöhnlich · Schrott
+Eine einzelne blaue Solarzelle aus einem Modul.</name>
 </text>
 
 <text>
 	<id>1325</id>
-	<name>Common · Junk
-A shaped metal rail used to support solar panels.</name>
+	<name>Gewöhnlich · Schrott
+Eine Profilschiene zum Tragen von Solarmodulen.</name>
 </text>
 
 <text>
 	<id>1326</id>
-	<name>Uncommon · Usable
-An adjustable triangular bracket for angling a panel.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine verstellbare dreieckige Halterung zum Schrägstellen eines Moduls.</name>
 </text>
 
 <text>
 	<id>1327</id>
-	<name>Uncommon · Usable
-A small sealed connection box with short leads.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine versiegelte Anschlussdose mit kurzen Kabeln.</name>
 </text>
 
 <text>
 	<id>1328</id>
-	<name>Common · Junk
-A pair of locking connectors for solar-panel cables.</name>
+	<name>Gewöhnlich · Schrott
+Ein Paar Verriegelungsstecker für Solarkabel.</name>
 </text>
 
 <text>
 	<id>1329</id>
-	<name>Uncommon · Usable
-A basic solar charge controller with a small display.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein einfacher Solar-Laderegler mit kleiner Anzeige.</name>
 </text>
 
 <text>
 	<id>1330</id>
-	<name>Uncommon · Usable
-A larger solar charge controller with a finned casing.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein größerer Solar-Laderegler mit Kühlrippen.</name>
 </text>
 
 <text>
 	<id>1331</id>
-	<name>Rare · Usable
-A compact power-conversion unit with a cooling grille.</name>
+	<name>Selten · Nutzbar
+Ein kompakter Spannungswandler mit Lüftungsgitter.</name>
 </text>
 
 <text>
 	<id>1332</id>
-	<name>Uncommon · Usable
-A small module for converting one DC supply level to another.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Modul, das eine Gleichspannung in eine andere wandelt.</name>
 </text>
 
 <text>
 	<id>1333</id>
-	<name>Uncommon · Usable
-A compact protective switch in a small housing.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompakter Schutzschalter in kleinem Gehäuse.</name>
 </text>
 
 <text>
 	<id>1334</id>
-	<name>Uncommon · Usable
-A covered fuse socket fitted between two short leads.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein abgedeckter Sicherungshalter zwischen zwei kurzen Kabeln.</name>
 </text>
 
 <text>
 	<id>1335</id>
-	<name>Common · Junk
-A covered metal distribution block with several terminals.</name>
+	<name>Gewöhnlich · Schrott
+Ein abgedeckter Metall-Verteilerblock mit mehreren Klemmen.</name>
 </text>
 
 <text>
 	<id>1336</id>
-	<name>Common · Junk
-A pointed metal rod with an attachment clamp.</name>
+	<name>Gewöhnlich · Schrott
+Ein spitzer Metallstab mit Anschlussklemme.</name>
 </text>
 
 <text>
 	<id>1337</id>
-	<name>Uncommon · Usable
-A heavy storage battery designed for repeated discharge cycles.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine schwere Batterie für wiederholtes Entladen.</name>
 </text>
 
 <text>
 	<id>1338</id>
-	<name>Uncommon · Usable
-A compact enclosed storage battery with external terminals.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte geschlossene Batterie mit Außenpolen.</name>
 </text>
 
 <text>
 	<id>1339</id>
-	<name>Uncommon · Usable
-A rotary disconnect switch with a bright red handle.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Drehtrennschalter mit leuchtend rotem Griff.</name>
 </text>
 
 <text>
 	<id>1340</id>
-	<name>Uncommon · Junk
-A pair of heavy metal clamps for battery posts.</name>
+	<name>Ungewöhnlich · Schrott
+Ein Paar schwere Metallklemmen für Batteriepole.</name>
 </text>
 
 <text>
 	<id>1341</id>
-	<name>Uncommon · Usable
-A pair of thick red and black power leads.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Paar dicke rote und schwarze Stromkabel.</name>
 </text>
 
 <text>
 	<id>1342</id>
-	<name>Uncommon · Junk
-A small board intended to manage a compatible cell assembly.</name>
+	<name>Ungewöhnlich · Schrott
+Eine kleine Platine zur Steuerung eines passenden Zellenpakets.</name>
 </text>
 
 <text>
 	<id>1343</id>
-	<name>Uncommon · Usable
-A small digital voltage display in a rectangular case.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine digitale Spannungsanzeige in rechteckigem Gehäuse.</name>
 </text>
 
 <text>
 	<id>1344</id>
-	<name>Uncommon · Usable
-A sampling instrument for checking a compatible flooded battery.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Messgerät zum Prüfen einer passenden Nassbatterie.</name>
 </text>
 
 <text>
 	<id>1345</id>
-	<name>Rare · Usable
-A small rotor and generator assembly for collecting wind energy.</name>
+	<name>Selten · Nutzbar
+Ein kleiner Rotor mit Generator, der Windenergie sammelt.</name>
 </text>
 
 <text>
 	<id>1346</id>
-	<name>Uncommon · Usable
-A compact turbine assembly with a small impeller.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Turbine mit kleinem Laufrad.</name>
 </text>
 
 <text>
 	<id>1347</id>
-	<name>Rare · Usable
-A small generator fitted with a folding crank handle.</name>
+	<name>Selten · Nutzbar
+Ein kleiner Generator mit klappbarer Kurbel.</name>
 </text>
 
 <text>
 	<id>1348</id>
-	<name>Common · Junk
-A square plate with two coloured electrical leads.</name>
+	<name>Gewöhnlich · Schrott
+Eine quadratische Platte mit zwei farbigen Kabeln.</name>
 </text>
 
 <text>
 	<id>1349</id>
-	<name>Rare · Usable
-A compact pedal and flywheel generator assembly.</name>
+	<name>Selten · Nutzbar
+Ein kompakter Generator mit Pedalen und Schwungrad.</name>
 </text>
 
 <text>
 	<id>1350</id>
-	<name>Rare · Usable
-A recoil starter assembly with a cord handle.</name>
+	<name>Selten · Nutzbar
+Ein Seilzugstarter mit Griff.</name>
 </text>
 
 <text>
 	<id>1351</id>
-	<name>Rare · Usable
-A sealed voltage-regulator module with a short wiring loom.</name>
+	<name>Selten · Nutzbar
+Ein versiegeltes Spannungsreglermodul mit kurzem Kabelbaum.</name>
 </text>
 
 <text>
 	<id>1352</id>
-	<name>Uncommon · Junk
-A pair of small carbon contacts with springs and leads.</name>
+	<name>Ungewöhnlich · Schrott
+Ein Paar kleiner Kohlekontakte mit Federn und Kabeln.</name>
 </text>
 
 <text>
 	<id>1353</id>
-	<name>Uncommon · Usable
-A reel holding a long electrical extension cable.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Trommel mit langem Verlängerungskabel.</name>
 </text>
 
 <text>
 	<id>1354</id>
-	<name>Uncommon · Usable
-A covered distribution strip with several protected outlets.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine abgedeckte Leiste mit mehreren geschützten Steckdosen.</name>
 </text>
 
 <text>
 	<id>1355</id>
-	<name>Uncommon · Usable
-A wall socket protected by a hinged cover.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Wandsteckdose mit Klappdeckel.</name>
 </text>
 
 <text>
 	<id>1356</id>
-	<name>Common · Junk
-A row of screw terminals in an insulating housing.</name>
+	<name>Gewöhnlich · Schrott
+Eine Reihe Schraubklemmen in isolierendem Gehäuse.</name>
 </text>
 
 <text>
 	<id>1357</id>
-	<name>Common · Junk
-A small organiser containing assorted wire-end terminals.</name>
+	<name>Gewöhnlich · Schrott
+Eine kleine Sortierbox mit verschiedenen Kabelendhülsen.</name>
 </text>
 
 <text>
 	<id>1358</id>
-	<name>Common · Junk
-Sealing fittings used where cables enter an enclosure.</name>
+	<name>Gewöhnlich · Schrott
+Dichtteile für Kabeleinführungen in Gehäuse.</name>
 </text>
 
 <text>
 	<id>1359</id>
-	<name>Common · Consumable
-A bundle of short insulating sleeves in several sizes.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Bündel kurzer Isolierschläuche in mehreren Größen.</name>
 </text>
 
 <text>
 	<id>1360</id>
-	<name>Common · Junk
-A curved protective fitting for enclosed electrical cables.</name>
+	<name>Gewöhnlich · Schrott
+Ein gebogenes Schutzstück für verlegte Elektrokabel.</name>
 </text>
 
 <text>
 	<id>1361</id>
-	<name>Uncommon · Usable
-A small floodlight mounted on a portable stand.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner Strahler auf tragbarem Ständer.</name>
 </text>
 
 <text>
 	<id>1362</id>
-	<name>Uncommon · Usable
-A compact lantern with an integrated solar-charging top.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Laterne mit eingebautem Solardeckel.</name>
 </text>
 
 <text>
 	<id>1363</id>
-	<name>Uncommon · Usable
-A small sensor with a curved detection window.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner Sensor mit gewölbtem Erfassungsfenster.</name>
 </text>
 
 <text>
 	<id>1364</id>
-	<name>Uncommon · Usable
-A compact sensor that responds to ambient light.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompakter Sensor, der auf Umgebungslicht reagiert.</name>
 </text>
 
 <text>
 	<id>1365</id>
-	<name>Uncommon · Usable
-A small switching unit with a mechanical or digital timer.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Schaltgerät mit mechanischem oder digitalem Timer.</name>
 </text>
 
 <text>
 	<id>1366</id>
-	<name>Uncommon · Usable
-A buoyant switch attached to a short electrical cable.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein schwimmender Schalter an einem kurzen Kabel.</name>
 </text>
 
 <text>
 	<id>1367</id>
-	<name>Uncommon · Usable
-A temperature-operated switch with an adjustment dial.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein temperaturgesteuerter Schalter mit Stellrad.</name>
 </text>
 
 <text>
 	<id>1368</id>
-	<name>Common · Junk
-A weather-resistant cabinet for housing electrical components.</name>
+	<name>Gewöhnlich · Schrott
+Ein wetterfester Kasten für elektrische Bauteile.</name>
 </text>
 
 <text>
 	<id>1369</id>
-	<name>Uncommon · Usable
-A compact pump with an outlet and an attached power lead.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Pumpe mit Auslass und Stromkabel.</name>
 </text>
 
 <text>
 	<id>1370</id>
-	<name>Uncommon · Usable
-A small powered pump with hose connections at either end.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kleine elektrische Pumpe mit Schlauchanschlüssen an beiden Enden.</name>
 </text>
 
 <text>
 	<id>1371</id>
-	<name>Uncommon · Usable
-A transparent filter housing designed to trap larger debris.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein durchsichtiges Filtergehäuse für gröbere Schwebstoffe.</name>
 </text>
 
 <text>
 	<id>1372</id>
-	<name>Common · Consumable
-A cylindrical cartridge intended to collect suspended particles.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Eine runde Patrone, die Schwebeteilchen sammelt.</name>
 </text>
 
 <text>
 	<id>1373</id>
-	<name>Common · Consumable
-A ceramic filter element with a threaded mounting base.</name>
+	<name>Gewöhnlich · Verbrauchsgut
+Ein Keramikfilter mit Gewindesockel.</name>
 </text>
 
 <text>
 	<id>1374</id>
-	<name>Uncommon · Usable
-A fitting that redirects water from a downpipe.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein Teil, das Wasser aus einem Fallrohr umleitet.</name>
 </text>
 
 <text>
 	<id>1375</id>
-	<name>Uncommon · Usable
-A small controlled-outlet fitting for watering plants.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner Auslass zum gezielten Gießen von Pflanzen.</name>
 </text>
 
 <text>
 	<id>1376</id>
-	<name>Common · Junk
-A locking connector for attaching a flexible hose.</name>
+	<name>Gewöhnlich · Schrott
+Ein Schnellverschluss zum Anschließen eines Schlauchs.</name>
 </text>
 
 <text>
 	<id>1377</id>
-	<name>Uncommon · Usable
-A compact radio antenna with a hinged base.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Funkantenne mit Klappsockel.</name>
 </text>
 
 <text>
 	<id>1378</id>
-	<name>Uncommon · Usable
-A coil of antenna cable with fitted connectors.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine Rolle Antennenkabel mit Steckern.</name>
 </text>
 
 <text>
 	<id>1379</id>
-	<name>Uncommon · Usable
-A small power-and-data adapter with network ports.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleiner Strom- und Datenadapter mit Netzwerkbuchsen.</name>
 </text>
 
 <text>
 	<id>1380</id>
-	<name>Uncommon · Usable
-A compact box with several wired-network ports.</name>
+	<name>Ungewöhnlich · Nutzbar
+Eine kompakte Box mit mehreren Netzwerkbuchsen.</name>
 </text>
 
 <text>
 	<id>1381</id>
-	<name>Uncommon · Usable
-A small networking unit fitted with short antennas.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kleines Netzwerkgerät mit kurzen Antennen.</name>
 </text>
 
 <text>
 	<id>1382</id>
-	<name>Uncommon · Usable
-A compact electric heating component in an insulating holder.</name>
+	<name>Ungewöhnlich · Nutzbar
+Ein kompaktes Heizelement in isolierender Halterung.</name>
 </text>
 
 <text>
 	<id>1383</id>
-	<name>Common · Junk
-A rectangular high-power resistor with metal leads.</name>
+	<name>Gewöhnlich · Schrott
+Ein rechteckiger Hochlastwiderstand mit Metallanschlüssen.</name>
 </text>
 
 <text>
 	<id>1384</id>
-	<name>Uncommon · Junk
-A finned copper block for dissipating heat.</name>
+	<name>Ungewöhnlich · Schrott
+Ein gerippter Kupferblock zur Wärmeableitung.</name>
 </text>
 
 <text>
 	<id>1385</id>
-	<name>Rare · Key
-A key with a red head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Schlüssel mit rotem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1386</id>
-	<name>Rare · Key
-A key with a blue head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Schlüssel mit blauem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1387</id>
-	<name>Rare · Key
-A key with a green head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Schlüssel mit grünem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1388</id>
-	<name>Rare · Key
-A brass key with a yellow head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Messingschlüssel mit gelbem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1389</id>
-	<name>Rare · Key
-A brass key with a orange head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Messingschlüssel mit orangem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1390</id>
-	<name>Rare · Key
-A key with a white head. Somewhere there is a lock it opens.</name>
+	<name>Selten · Schlüssel
+Ein Schlüssel mit weißem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1391</id>
-	<name>Epic · Key
-A key with a purple head. Somewhere there is a lock it opens.</name>
+	<name>Episch · Schlüssel
+Ein Schlüssel mit violettem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
 	<id>1392</id>
-	<name>Legendary · Key
-A key with a black head. Somewhere there is a lock it opens.</name>
+	<name>Legendär · Schlüssel
+Ein Schlüssel mit schwarzem Kopf. Irgendwo gibt es ein Schloss, das er öffnet.</name>
 </text>
 
 <text>
@@ -7008,13 +7013,13 @@ An old corroded key. Somewhere there is a lock it still opens.</name>
 <!-- round 40: the SCAR-17, the ALICE backpack (English for now) -->
 <text>
 	<id>284</id>
-	<name>A modern 7.62x51mm NATO battle rifle from FN Herstal; the US special operations forces' Mk 17.
+	<name>Modernes Kampfgewehr in 7.62x51mm NATO von FN Herstal; das Mk 17 der US-Spezialeinheiten.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
-Damage: 54-90                Spread: 16-3
-Aim Speed: 2                   Recoil: 4
-Run Penalty: 1.5             Reload Time: 2.20s
-Mag Capacity: 25             Ammo: .308 Win
-Wear per Shot: 0.15%     Fire-Rate: 600 RPM
+Schaden: 54-90                Verbreitung: 16-3         
+Zielgeschwindigkeit: 2                   Rückstoß: 4                    
+Run Penalty: 1.5                 Nachladezeit: 2.20s      
+Magazinkapazität: 25             Munition: .308 Win        
+Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
 Fire Modes: Full-auto / Semi (tap the weapon slot)
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
 Range: 400 (Long Range Scope 600)
@@ -7024,13 +7029,14 @@ Suppressors: 7.62/.308, Makeshift. Dye Bucket: Tan / Black / Grey</name>
 
 <text>
 	<id>285</id>
-	<name>A modern 7.62x51mm NATO battle rifle from FN Herstal; the US special operations forces' Mk 17.
+	<name>[SCAR-17]
+Modernes Kampfgewehr in 7.62x51mm NATO von FN Herstal; das Mk 17 der US-Spezialeinheiten.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
-Damage: 54-90                Spread: 16-3
-Aim Speed: 2                   Recoil: 4
-Run Penalty: 1.5             Reload Time: 2.20s
-Mag Capacity: 25             Ammo: .308 Win
-Wear per Shot: 0.15%     Fire-Rate: 600 RPM
+Schaden: 54-90                Verbreitung: 16-3         
+Zielgeschwindigkeit: 2                   Rückstoß: 4                    
+Run Penalty: 1.5                 Nachladezeit: 2.20s      
+Magazinkapazität: 25             Munition: .308 Win        
+Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
 Fire Modes: Full-auto / Semi (tap the weapon slot)
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
 Range: 400 (Long Range Scope 600)
@@ -7040,13 +7046,14 @@ Suppressors: 7.62/.308, Makeshift. Dye Bucket: Tan / Black / Grey</name>
 
 <text>
 	<id>286</id>
-	<name>A modern 7.62x51mm NATO battle rifle from FN Herstal; the US special operations forces' Mk 17.
+	<name>[SCAR-17]
+Modernes Kampfgewehr in 7.62x51mm NATO von FN Herstal; das Mk 17 der US-Spezialeinheiten.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
-Damage: 54-90                Spread: 16-3
-Aim Speed: 2                   Recoil: 4
-Run Penalty: 1.5             Reload Time: 2.20s
-Mag Capacity: 25             Ammo: .308 Win
-Wear per Shot: 0.15%     Fire-Rate: 600 RPM
+Schaden: 54-90                Verbreitung: 16-3         
+Zielgeschwindigkeit: 2                   Rückstoß: 4                    
+Run Penalty: 1.5                 Nachladezeit: 2.20s      
+Magazinkapazität: 25             Munition: .308 Win        
+Verschleiß pro Schuss: 0.15%     Feuerrate: 600 RPM
 Fire Modes: Full-auto / Semi (tap the weapon slot)
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
 Range: 400 (Long Range Scope 600)
@@ -7056,11 +7063,12 @@ Suppressors: 7.62/.308, Makeshift. Dye Bucket: Tan / Black / Grey</name>
 
 <text>
 	<id>314</id>
-	<name>The US Army's All-purpose Lightweight Individual Carrying Equipment: a large field pack on a metal frame, with three outer pouches.
+	<name>[ALICE-Rucksack]
+Das Tragesystem ALICE der US-Armee: ein großer Feldrucksack auf einem Metallrahmen mit drei Außentaschen.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
-Slots: +33 (3 pages)
+Slots: +33 (3 Seiten)
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶
-Can be dyed with the Dye Bucket.</name>
+Kann mit dem Farbeimer gefärbt werden.</name>
 </text>
 
 <!-- round 44: the weapon attachments 797-815 -->
@@ -7200,7 +7208,8 @@ Rückstoß: -30%     Max. Streuung: -10%</name>
 
 <text>
 	<id>287</id>
-	<name>Das SIG MCX Spear (XM7): das Kampfgewehr der nächsten Generation der US Army, hier im Kaliber .308 Win. Ein ziviles .308-Spear, auf Dauerfeuer umgebaut, indem das Griffstück gegen das militärische für .277 Fury getauscht wurde: es nimmt AR-10-Magazine für 7.62/.308.
+	<name>[SIG MCX Spear]
+Das SIG MCX Spear (XM7): das Kampfgewehr der nächsten Generation der US Army, hier im Kaliber .308 Win. Ein ziviles .308-Spear, auf Dauerfeuer umgebaut, indem das Griffstück gegen das militärische für .277 Fury getauscht wurde: es nimmt AR-10-Magazine für 7.62/.308.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Schaden: 54-90                Verbreitung: 16-3            
 Zielgeschwindigkeit: 2                Rückstoß: 4                   
@@ -7213,13 +7222,156 @@ Anbauteile: Spear QD-Schalldämpfer, PMAG D-50 (50 Schuss)</name>
 
 <text>
 	<id>486</id>
-	<name>Der T65 (DH132): ein gepolsterter Panzer- / Pilotenhelm mit Ohrmuscheln und Mikrofon; er dämpft Schläge gegen den Kopf.
+	<name>[T65-Helm]
+Der T65 (DH132): ein gepolsterter Panzer- / Pilotenhelm mit Ohrmuscheln und Mikrofon; er dämpft Schläge gegen den Kopf.
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Rüstung: +4          Nahkampfblock: +5%
 Hitze: +2                                              
 ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Eingehender Kopfschussschaden wird verringert.</name>
 </text>
+
+<!--GPNVG-18, Ops-Core FAST MT, Maska-1SCh Killa (round 70)-->
+<text>
+	<id>487</id>
+	<name>Panorama-Nachtsichtbrille mit vier Röhren am Kopfband; ein viel breiteres und helleres Bild als das normale Nachtsichtgerät.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Hitze: +1          Neu laden: 9V Battery
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Kann eingeschaltet werden, um im Dunkeln zu sehen.
+</name>
+</text>
+
+<text>
+	<id>488</id>
+	<name>Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
+GPNVG-18: vier Röhren - ein breiteres, helleres Bild.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +3          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>489</id>
+	<name>Ballistischer Helm mit NVG-Hülle und Schienen für anderes Zubehör; Es ist für Kampfeinsätze im Dunkeln konzipiert und schützt gleichzeitig den Kopf.
+GPNVG-18: vier Röhren - ein breiteres, helleres Bild.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +3          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>490</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>491</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>492</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+Mit Nachtsichtgerät.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>493</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+Mit Nachtsichtgerät.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>494</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+Mit NVG P45 (weißer Phosphor).
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>495</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+Mit NVG P45 (weißer Phosphor).
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>496</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+GPNVG-18: vier Röhren - ein breiteres, helleres Bild.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>497</id>
+	<name>Ein leichter High-Cut-Gefechtshelm mit Schienen und NVG-Halterung; robuster als der Sturmhelm und nimmt trotzdem Nachtsicht und Lampe auf.
+GPNVG-18: vier Röhren - ein breiteres, helleres Bild.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird reduziert, kann mit einem NVG und einer Taschenlampe unter dem Lauf ausgestattet werden.
+</name>
+</text>
+
+<text>
+	<id>498</id>
+	<name>Ein Titanhelm Maska-1SCh mit Vollgesichtsschild, bemalt wie der eines berüchtigten Plünderer-Bosses; hervorragender Schutz, doch das Visier schränkt die Sicht ein.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +8          Nahkampfblock: +10%
+Hitze: +3                                                 
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird verringert.
+Das Visier schränkt die Sicht ein (-10 % Sichtweite).
+</name>
+</text>
+
 
 <text>
 	<id>816</id>
@@ -7241,7 +7393,8 @@ Magazin: 50 Schuss</name>
 
 <text>
 	<id>288</id>
-	<name>Das Knight's Armament SR-25: ein halbautomatisches .308-Präzisionsgewehr auf AR-10-Basis; genau, mit frei schwingender Schiene für Optiken und Zweibeine.
+	<name>[KAC SR-25]
+Das Knight's Armament SR-25: ein halbautomatisches .308-Präzisionsgewehr auf AR-10-Basis; genau, mit frei schwingender Schiene für Optiken und Zweibeine.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Schaden: 54-90                Verbreitung: 16-3            
 Zielgeschwindigkeit: 2                Rückstoß: 4                   
@@ -7254,7 +7407,8 @@ Anbauteile: Leupold Mark 5HD, Weitbereichsvisier, ACOG, Trijicon MRO, Holografis
 
 <text>
 	<id>289</id>
-	<name>Das Knight's Armament SR-25: ein halbautomatisches .308-Präzisionsgewehr auf AR-10-Basis; genau, mit frei schwingender Schiene für Optiken und Zweibeine.
+	<name>[KAC SR-25]
+Das Knight's Armament SR-25: ein halbautomatisches .308-Präzisionsgewehr auf AR-10-Basis; genau, mit frei schwingender Schiene für Optiken und Zweibeine.
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Schaden: 54-90                Verbreitung: 16-3            
 Zielgeschwindigkeit: 2                Rückstoß: 4                   
@@ -7293,4 +7447,399 @@ Rückstoß: -40%     Streuung: -1
  ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Montierbar an: KAC SR-25</name>
 </text>
+<text>
+	<id>1394</id>
+	<name>Eine kompakte Maschinenpistole mit Wechselmagazin
+Schaden: 18-30
+Streuung: 10
+Zielgeschwindigkeit: 3
+Rückstoß: 2
+Streuung in Bewegung: 0
+Feuerrate: 900 Schuss/min
+Munition: 9x18
+Magazingröße: 20
+
+Kann als Gegenstand in einen Platz gelegt werden</name>
+</text>
+<text>
+	<id>1395</id>
+	<name>Streuung -3
+Kopfschusschance +25%
+Zielreichweite +50%
+
+Passt an: AK-74, AN-94, AKM, Groza
+SVD, VSS, OSV-96</name>
+</text>
+<text>
+	<id>1397</id>
+	<name>Dämpft eine Schusswaffe
+
+Passt an: FN-FAL, M14, M70 Tundra, SCAR-17, MCX Spear, SR-25</name>
+</text>
+<text>
+	<id>1398</id>
+	<name>Ignoriert die Strafe für das Plündern von Leichen
+Wärme +3</name>
+</text>
+<text>
+	<id>1399</id>
+	<name>Ignoriert die Strafe für das Plündern von Leichen
+Wärme +2
+Nahkampf-Kritchance +5%
+Nahkampf-Blockchance +5%</name>
+</text>
+<text>
+	<id>1400</id>
+	<name>Wärme +2
+Laufgeschwindigkeit +15%</name>
+</text>
+<text>
+	<id>1401</id>
+	<name>Keine Verlangsamung im Sumpf
+Wärme +2
+Laufgeschwindigkeit +5%</name>
+</text>
+<text>
+	<id>1402</id>
+	<name>Nahrung +15
+Wasser +20
+</name>
+</text>
+<text>
+	<id>1403</id>
+	<name>Nahrung +25
+Wasser +10
+</name>
+</text>
+<text>
+	<id>1404</id>
+	<name>Nahrung +0 bis 40
+Wasser +0 bis 20
+Gesundheit -0 bis 20
+</name>
+</text>
+<text>
+	<id>1405</id>
+	<name>Nahrung +15
+Wasser +10
+</name>
+</text>
+<text>
+	<id>1406</id>
+	<name>Schaden: 30-50
+Kritische Trefferchance: 25%
+Blockchance: 10%
+Angriffsintervall: 0.8 s
+
+Kann gehäutet werden
+
+Gibt einer Schusswaffe Nahkampfangriffe und -blocks
+Passt an: AKs-74u, AN-94, AK-74, AKM
+</name>
+</text>
+<text>
+	<id>1407</id>
+	<name>Schaden: 30-50
+Kritische Trefferchance: 25%
+Blockchance: 10%
+Angriffsintervall: 0.8 s
+
+Kann gehäutet werden
+
+Gibt einer Schusswaffe Nahkampfangriffe und -blocks
+Passt an: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+<text>
+	<id>1408</id>
+	<name>Ein geheimnisvoller Schlüssel; vielleicht öffnet er eine Tür in einem gefährlichen Gebiet
+
+Das ist ein Story-Gegenstand und wird nicht neu erzeugt</name>
+</text>
+<text>
+	<id>1409</id>
+	<name>Eine Zugangskarte aus der Zone starker Strahlung; öffnet das Spezialtor des Bunkers auf Insel C
+
+Das ist ein Story-Gegenstand und wird nicht neu erzeugt</name>
+</text>
+<text>
+	<id>1411</id>
+	<name>Ignoriert die Strafe für das Plündern von Leichen
+</name>
+</text>
+<text>
+	<id>1412</id>
+	<name>Wärme +1
+Laufgeschwindigkeit +5%
+</name>
+</text>
+<text>
+	<id>1413</id>
+	<name>Wärme +2
+Nahkampf-Blockchance +5%
+</name>
+</text>
+<text>
+	<id>1414</id>
+	<name>Wärme +3
+Laufgeschwindigkeit +10%</name>
+</text>
+<text>
+	<id>1415</id>
+	<name>Ignoriert die Strafe für das Plündern von Leichen
+Wärme +1
+Nahkampf-Blockchance +5%</name>
+</text>
+<text>
+	<id>1416</id>
+	<name>Ignoriert die Strafe für das Plündern von Leichen
+Wärme +2
+Nahkampf-Kritchance +5%
+</name>
+</text>
+<!-- Skorpion vz. 61 -->
+    <text>
+	<id>229</id>
+	<name>Eine kompakte Maschinenpistole mit Wechselmagazin
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Schaden: 18-30             Verbreitung: 20-10          
+Zielgeschwindigkeit: 3                Rückstoß: 2                   
+Run Penalty: 0              Nachladezeit: 2s       
+Magazinkapazität: 20          Munition: 9x18       
+Verschleiß pro Schuss: 0.2%     Feuerrate: 1000 RPM
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+
+Kann als Gegenstand in einen Platz gelegt werden
+</name>
+</text>
+<!-- M14 -->
+    <text>
+	<id>290</id>
+	<name>Ein äußerst starkes Präzisionsschützengewehr für genaue Schüsse auf große Entfernung
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Schaden: 79-131                Verbreitung: 25-3            
+Zielgeschwindigkeit: 1.5                Rückstoß: 13                   
+Run Penalty: 5                 Nachladezeit: 2.50s 
+Magazinkapazität: 20             Munition: .308 Win     
+Verschleiß pro Schuss: 0.3%     Feuerrate: 150 RPM
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+</name>
+</text>
+<!--Vulkan helmet, face shields, UN Army Helmet (round 73)-->
+<text>
+	<id>2049</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Nimmt ein Nachtsichtgerät oder einen Gesichtsschutz sowie eine Taschenlampe auf.
+</name>
+</text>
+<text>
+	<id>2050</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Nimmt ein Nachtsichtgerät oder einen Gesichtsschutz sowie eine Taschenlampe auf.
+</name>
+</text>
+<text>
+	<id>2051</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2052</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet. Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2053</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2054</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet. Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2055</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2056</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit einem Nachtsichtgerät ausgerüstet. Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +6          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Gesichtsschutz passt erst, wenn das Nachtsichtgerät abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2057</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit dem Gesichtsschutz aus Panzerglas: Rüstung +1.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Nachtsichtgerät passt erst, wenn der Gesichtsschutz abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2058</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit dem Gesichtsschutz aus Panzerglas: Rüstung +1. Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +5%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Nachtsichtgerät passt erst, wenn der Gesichtsschutz abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2059</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit dem gepanzerten Stahl-Gesichtsschutz: Rüstung +1, und er hält weit mehr Schläge auf.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +12%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Nachtsichtgerät passt erst, wenn der Gesichtsschutz abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2060</id>
+	<name>Russischer Sturmhelm mit dicker Panzerschale, gebaut, um Gewehrkugeln aufzuhalten. Schwer, aber kaum ein Helm schützt besser.
+Mit dem gepanzerten Stahl-Gesichtsschutz: Rüstung +1, und er hält weit mehr Schläge auf. Mit einer Taschenlampe ausgerüstet.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +7          Nahkampfblock: +12%
+Hitze: +3                                               
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Verringert den Schaden durch Kopftreffer. Ein Nachtsichtgerät passt erst, wenn der Gesichtsschutz abgenommen ist.
+</name>
+</text>
+<text>
+	<id>2061</id>
+	<name>Ein Armeehelm im Blau der UN-Friedenstruppen; die harte Schale hält Schläge besser aus.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +4          Nahkampfblock: +8%
+Hitze: +2                                              
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird verringert.
+</name>
+</text>
+<text>
+	<id>1426</id>
+	<name>Klarer Gesichtsschutz aus Panzerglas für den Helm LShZ-2DTM Vulkan. Er bedeckt das ganze Gesicht und lässt die Sicht frei.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +1
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Wird am getragenen Vulkan-Helm angebracht. Nicht mit einem Nachtsichtgerät kombinierbar.
+</name>
+</text>
+<text>
+	<id>1427</id>
+	<name>Stahlschild mit schmalem Sehschlitz für den Helm LShZ-2DTM Vulkan. Nichts schützt das Gesicht im Nahkampf besser.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +1          Nahkampfblock: +12%
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Wird am getragenen Vulkan-Helm angebracht. Nicht mit einem Nachtsichtgerät kombinierbar.
+</name>
+</text>
+
+
+<!--QGF-03 UN Helmet (round 78)-->
+<text>
+	<id>2062</id>
+	<name>Ein ballistischer Helm QGF-03 im Blau der Vereinten Nationen, getragen von Friedenstruppen; die dickere Schale hält mehr ab und steckt Schläge besser weg.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +5          Nahkampfblock: +9%
+Hitze: +2                                              
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Eingehender Kopfschussschaden wird verringert.
+</name>
+</text>
+<!--Yellow King (round 78)-->
+<text>
+	<id>2063</id>
+	<name>„Du hast den Thron und das Reich an dich gerissen. Wehe! Wehe dir, der du mit der Krone des Königs in Gelb gekrönt bist!“ - Robert W. Chambers
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Rüstung: +3          Nahkampfblock: +10%
+Hitze: +2                                                 
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+</name>
+</text>
+<text>
+	<id>2100</id>
+	<name>Der König in Gelb
+Freischaltung: Alle Charaktere freischalten, den Helm des Gelben Königs finden, 50 Überlebende in einem Durchgang töten, 30 Tage auf Albtraum überleben.</name>
+</text>
+<text>
+	<id>2101</id>
+	<name>Der König in Gelb
+Startausrüstung: Helm des Gelben Königs, Sturmhaube, Mantel, Kevlarweste, Arbeitshose, Kampfhandschuhe, Kampfstiefel, M4A1, 5.56x45 x130, Gewehrriemen, Bandagen x3, Jagdmesser
+Freigeschaltete Vorteile: Lvl.2 Rot+, Lvl.2 Überlebenskünstler, Lvl.2 Späher, Lvl.2 Wachsamkeit
+Besondere Eigenart: Ruf +100, beginnt mit 3 Rebellen-Kumpeln (2 VSS, 1 SVD), kann sich mit Banditen, Rebellen und Überlebenden befreunden; der Ruf sinkt nie, außer beim Handel mit Überlebenden.</name>
+</text>
+<text>
+	<id>2102</id>
+	<name>Hier ruht der König in Gelb. Seine Krone gehört jetzt dir... Wehe!</name>
+</text>
+<!--Potato / Carrot (round 79)-->
+<text>
+	<id>880</id>
+	<name>Eine Kartoffel. Sättigend und leicht anzubauen: mit einer Schaufel im Garten gepflanzt, bringt sie zwei neue.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Essen: +15          Wasser: +5
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Maximaler Stapel: 3</name>
+</text>
+<text>
+	<id>881</id>
+	<name>Eine Karotte. Knackig und süß, gut für die Augen; mit einer Schaufel im Garten gepflanzt, bringt sie zwei neue.
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Essen: +15          Wasser: +5
+̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Maximaler Stapel: 3</name>
+</text>
+
 </list>

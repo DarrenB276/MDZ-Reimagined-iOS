@@ -2708,4 +2708,151 @@ Dificuldade necessária: "Lendário".</name>
 Desbloqueado
 Onde encontrar: bunkers subterrâneos (a caixa grande de armas)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Quer entrar no submarino irradiado?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Quer sair do submarino irradiado?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Ilha B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Ilha C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Utilitário leve UAZ
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 800
+Tanque: 150
+Velocidade: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedã Volga
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 550
+Tanque: 100
+Velocidade: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militar
+Pode ser reforçado (reforçado, colisões não gastam durabilidade)
+Durabilidade: 800
+Tanque: 150
+Velocidade: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Caminhão V3S
+Pode ser reforçado (reforçado, colisões não gastam durabilidade), dano de atropelamento +50%
+Durabilidade: 800
+Tanque: 300
+Velocidade: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindado anfíbio BRDM-2
+Não pode ser reforçado; colisões não gastam durabilidade; dano de bala reduzido
+Durabilidade: 800
+Tanque: 200
+Velocidade: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto pesada Ural M62
+Durabilidade: 100
+Tanque: 100
+Velocidade: 300</name>
+</text>
+<text>
+	<id>707</id>
+	<name>Motorhome
+Uma casa sobre rodas de antes do surto. Estacione e a cabine se abre: porta com tranca, cozinha com porta-malas de 9 espaços, lugar para barris e uma cama.
+Desmonte e tudo o que está dentro viaja com você.
+Assentos: 2. Pode ser blindado 3 vezes com chapas de metal, menos dano a cada vez.
+Encontrado no aeródromo ou em frente ao grande shopping, a partir da ilha 5
+Durabilidade: 1200
+Tanque: 200
+Velocidade: 164</name>
+</text>
+<text>
+	<id>708</id>
+	<name>Bell 47G
+Um helicóptero gasto de dois lugares. Ligue o motor, deixe o rotor girar e suba. Quanto mais alto, menos te acertam.
+Voando baixo sobre uma cidade ele bate em telhados, postes, torres e árvores. Pouse só em terreno aberto.
+Assentos: 2. O piloto não pode atirar, o passageiro pode.
+Conserta-se com um maçarico. Abasteça com um galão ou num heliponto.
+Encontrado no aeródromo grande, a partir da ilha 5, mas nem sempre. Destruído, volta após um dia.
+Durabilidade: 400
+Tanque: 100</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Granadeiro infectado
+Este infectado ainda carrega várias granadas não usadas; ataque do jeito certo e mantenha distância.
+Vida: 100 / 200 (zona de radiação)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Destruidor
+Um dos membros deste infectado terrível atrofiou e foi substituído por uma garra enorme e poderosa.
+Vida: nenhuma / 1500 (zona de radiação)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebelde de armadura pesada
+Uma das unidades mais fortes da facção hostil, com armas excelentes e a armadura mais resistente.
+Vida: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebelde de ghillie
+Uma das unidades mais fortes da facção hostil, muito furtiva e agressiva.
+Vida: 300</name>
+</text>
+
+<!-- round 65 c: the Vergil achievement (id 34) -->
+<text>
+	<id>134</id>
+	<name>Você vai morrer</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Mate um inimigo com o Julgamento da Yamato com Golpe Letal no nível 2</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Bote inflável
+Um pequeno bote inflável com motor de popa. Gasta combustível como um carro e só anda na água: leve-o até uma praia para descer.
+Pare-o no mar e saia: você fica de pé nele e pode andar, pescar e atirar. Saindo pela borda, você nada.
+Assentos: 4. Carga: 3 espaços. Reparado com um kit de ferramentas de carro.
+Encontrado na água perto das costas.</name>
+</text>
+<text>
+	<id>710</id>
+	<name>UH-1Y Venom
+Um helicóptero militar bimotor: piloto, atirador de porta e três passageiros. Mais rápido e resistente que o Bell 47G.
+O atirador dispara uma minigun M134 ou uma PKM pela porta direita. A arma é trocada em terra (X). Abastecer recarrega a fita.
+Assentos: 5. Carga: 18 espaços. Reparado com um maçarico.
+Fica no aeródromo da segunda parte da ilha (muitas vezes danificado) ou é tomado dos mercenários após o pouso deles numa plataforma de petróleo.</name>
+</text>
+<text>
+	<id>711</id>
+	<name>Capacete Azul da ONU
+Patrulha as estradas em esquadrões de três, liderados por um soldado de boina azul. Combatem bandidos e infectados, oferecem suprimentos aos sobreviventes e pedem ajuda em missões.
+Alguns esquadrões trazem um pesquisador armado com traje NBQ azul: rajadas curtas de lança-chamas, depois uma Glock 17 com supressor. Pode carregar o cartão azul.
+Algumas patrulhas vêm em comboio: seis soldados e um Humvee branco atrás deles, cuja torre atira no que eles combatem. Ninguém pode dirigi-lo enquanto um deles viver.
+Atiram à vista em quem tem karma ruim.
+Vida: 260</name>
+</text>
+
 </list>

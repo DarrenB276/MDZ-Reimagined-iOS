@@ -2727,4 +2727,108 @@ Tingkat kesulitan: "Legendaris".</name>
 Terbuka
 Lokasi: bunker bawah tanah (peti senjata besar)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Masuk ke kapal selam yang terkontaminasi radiasi?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Keluar dari kapal selam yang terkontaminasi radiasi?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Pulau B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Pulau C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Mobil offroad ringan UAZ
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 800
+Tangki bahan bakar: 150
+Kecepatan: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedan Volga
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 550
+Tangki bahan bakar: 100
+Kecepatan: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Kendaraan militer Humvee
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 800
+Tangki bahan bakar: 150
+Kecepatan: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Truk V3S
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan), kerusakan tabrakan +50%
+Ketahanan: 800
+Tangki bahan bakar: 300
+Kecepatan: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Kendaraan lapis baja amfibi BRDM-2
+Tidak bisa diperkuat; tabrakan tidak mengurangi ketahanan; kerusakan peluru berkurang
+Ketahanan: 800
+Tangki bahan bakar: 200
+Kecepatan: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Sepeda motor berat Ural M62
+Ketahanan: 100
+Tangki bahan bakar: 100
+Kecepatan: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infected Grenadier
+Terinfeksi ini masih membawa beberapa granat yang belum dipakai; serang dengan cara yang benar dan jaga jarak.
+Nyawa: 100 / 200 (zona radiasi)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Wrecker
+Salah satu anggota tubuh terinfeksi mengerikan ini telah layu, diganti cakar raksasa yang kuat.
+Nyawa: tidak ada / 1500 (zona radiasi)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Pasang pelindung wajah</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Lepas pelindung wajah</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Pasukan Perdamaian PBB]
+Berpatroli di jalan dalam regu tiga orang, dipimpin prajurit berbaret biru. Mereka melawan bandit dan yang terinfeksi, menawarkan perbekalan kepada penyintas dan meminta bantuan untuk misi.
+Mereka langsung menembak siapa pun yang karmanya buruk.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Kesehatan: 260</name>
+</text>
 </list>

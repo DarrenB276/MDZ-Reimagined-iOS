@@ -2639,4 +2639,108 @@ Difficulté requise : "Légendaire".</name>
 Débloqué
 Où le trouver : bunkers souterrains (la grande caisse d'armes)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Voulez-vous entrer dans le sous-marin irradié ?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Voulez-vous quitter le sous-marin irradié ?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Île B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Île C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Tout-terrain léger UAZ
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité)
+Durabilité : 800
+Réservoir : 150
+Vitesse : 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Berline Volga
+Peut être renforcée (renforcée, les collisions ne coûtent pas de durabilité)
+Durabilité : 550
+Réservoir : 100
+Vitesse : 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militaire
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité)
+Durabilité : 800
+Réservoir : 150
+Vitesse : 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Camion V3S
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité), dégâts d'impact +50 %
+Durabilité : 800
+Réservoir : 300
+Vitesse : 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindé amphibie BRDM-2
+Ne peut pas être renforcé ; les collisions ne coûtent pas de durabilité ; dégâts des balles réduits
+Durabilité : 800
+Réservoir : 200
+Vitesse : 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto lourde Ural M62
+Durabilité : 100
+Réservoir : 100
+Vitesse : 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Grenadier infecté
+Cet infecté porte encore plusieurs grenades inutilisées ; attaquez-le de la bonne manière et gardez vos distances.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Destructeur
+L'un des membres de cet infecté terrifiant s'est atrophié, remplacé par une énorme griffe puissante.
+Santé : aucune / 1500 (zone irradiée)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebelle en armure lourde
+L'une des unités les plus fortes de la faction hostile, avec d'excellentes armes et l'armure la plus solide.
+Santé : 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebelle en tenue ghillie
+L'une des unités les plus fortes de la faction hostile, très discrète et agressive.
+Santé : 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Fixer la visière</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Retirer la visière</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Casque bleu de l'ONU]
+Patrouille sur les routes par groupes de trois, menés par un soldat au béret bleu. Ils combattent bandits et infectés, offrent des vivres aux survivants et demandent de l'aide pour des missions.
+Ils tirent à vue sur ceux qui ont un mauvais karma.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Santé : 260</name>
+</text>
 </list>

@@ -14,19 +14,19 @@
 </text>
 <text>
 <id>3</id>
-<name>Ich blute.</name>
+<name>Ich spüre, wie Blut tropft!</name>
 </text>
 <text>
 <id>4</id>
-<name>Mir ist eiskalt.</name>
+<name>Ich friere!</name>
 </text>
 <text>
 <id>5</id>
-<name>Ich verhungere.</name>
+<name>Ich verhungere!</name>
 </text>
 <text>
 <id>6</id>
-<name>Ich verdurste.</name>
+<name>Ich verdurste!</name>
 </text>
 <text>
 <id>7</id>
@@ -34,27 +34,27 @@
 </text>
 <text>
 <id>8</id>
-<name>In diesem Kofferraum ist nichts.</name>
+<name>Der Kofferraum ist leer.</name>
 </text>
 <text>
 <id>9</id>
-<name>Keine Munition.</name>
+<name>Mir ist die Munition ausgegangen!</name>
 </text>
 <text>
 <id>10</id>
-<name>Magazin leer.</name>
+<name>Magazin leer!</name>
 </text>
 <text>
 <id>11</id>
-<name>Waffe ruiniert!</name>
+<name>Waffe zerstört!</name>
 </text>
 <text>
 <id>12</id>
-<name>In dieser Pumpe ist kein Wasser.</name>
+<name>Die Wasserpumpe ist leer.</name>
 </text>
 <text>
 <id>13</id>
-<name>Ich möchte nichts trinken.</name>
+<name>Mein Durst ist gestillt.</name>
 </text>
 <text>
 <id>14</id>
@@ -66,7 +66,7 @@
 </text>
 <text>
 <id>16</id>
-<name>Ich habe sie an der Wasserpumpe aufgefüllt.</name>
+<name>Ich habe es mit Wasser gefüllt.</name>
 </text>
 <text>
 <id>17</id>
@@ -86,11 +86,11 @@
 </text>
 <text>
 <id>33</id>
-<name>Munition nachgeladen.</name>
+<name>Munition geladen.</name>
 </text>
 <text>
 <id>34</id>
-<name>Das passt da nicht rein.</name>
+<name>Das passt dort nicht hinein.</name>
 </text>
 <text>
 <id>35</id>
@@ -106,31 +106,31 @@
 </text>
 <text>
 <id>38</id>
-<name>Schon aufgeladen.</name>
+<name>Bereits aufgeladen.</name>
 </text>
 <text>
 <id>39</id>
-<name>Ich brauche eine Kopflampe oder ein Nachtsichtgerät.</name>
+<name>Ich brauche eine Stirnlampe oder ein Nachtsichtgerät.</name>
 </text>
 <text>
 <id>40</id>
-<name>Ich brauche ein Lagerfeuer-Set auf dem Boden, das ich anzünden kann. </name>
+<name>Ich muss ein Lagerfeuer-Set auf dem Boden aufstellen.</name>
 </text>
 <text>
 <id>41</id>
-<name>Ich habe Whiskey getrunken.</name>
+<name>Ich habe Whisky getrunken.</name>
 </text>
 <text>
 <id>42</id>
-<name>Kochsalzlösung verwendet.</name>
+<name>Kochsalzlösung verabreicht.</name>
 </text>
 <text>
 <id>43</id>
-<name>Ich habe Vitamine genommen.</name>
+<name>Ich habe Vitamine eingenommen.</name>
 </text>
 <text>
 <id>44</id>
-<name>Waffe ruiniert.</name>
+<name>Waffe zerstört!</name>
 </text>
 <text>
 <id>45</id>
@@ -138,19 +138,19 @@
 </text>
 <text>
 <id>46</id>
-<name>Ich habe Tetracyclin genommen.</name>
+<name>Ich habe Tetracyclin eingenommen.</name>
 </text>
 <text>
 <id>47</id>
-<name>Fahrzeug aufgetankt.</name>
+<name>Das Fahrzeug wurde betankt.</name>
 </text>
 <text>
 <id>48</id>
-<name>Dafür brauche ich ein fahrtüchtiges Fahrzeug.</name>
+<name>Dafür brauche ich ein fahrbereites Fahrzeug.</name>
 </text>
 <text>
 <id>49</id>
-<name>Flasche leer.</name>
+<name>Die Wasserflasche ist leer.</name>
 </text>
 <text>
 <id>50</id>
@@ -158,7 +158,7 @@
 </text>
 <text>
 <id>51</id>
-<name>Feldflasche leer.</name>
+<name>Die Feldflasche ist leer.</name>
 </text>
 <text>
 <id>52</id>
@@ -166,19 +166,19 @@
 </text>
 <text>
 <id>53</id>
-<name>Landmine gelegt.</name>
+<name>Tretmine platziert.</name>
 </text>
 <text>
 <id>54</id>
-<name>Bärenfalle gelegt.</name>
+<name>Bärenfalle aufgestellt.</name>
 </text>
 <text>
 <id>55</id>
-<name>Fahrzeug repariert.</name>
+<name>Das Fahrzeug wurde repariert.</name>
 </text>
 <text>
 <id>56</id>
-<name>Ich habe ein Steak gekocht.</name>
+<name>Ich habe Fleisch gebraten.</name>
 </text>
 <text>
 <id>57</id>
@@ -186,27 +186,27 @@
 </text>
 <text>
 <id>58</id>
-<name>Ich habe etwas gebratenes Fleisch gegessen.</name>
+<name>Ich habe gebratenes Fleisch gegessen.</name>
 </text>
 <text>
 <id>59</id>
-<name>Ich habe eine Nuko Cola getrunken. Das fühlt sich toll an!</name>
+<name>Ich habe eine Nuka-Cola getrunken ... Das tut gut!</name>
 </text>
 <text>
 <id>60</id>
-<name>Beute ausgenommen.</name>
+<name>Beute gehäutet.</name>
 </text>
 <text>
 <id>61</id>
-<name>Nicht zum Ausnehmen.</name>
+<name>Nichts zum Häuten vorhanden.</name>
 </text>
 <text>
 <id>62</id>
-<name>Keine freien Slots.</name>
+<name>Keine freien Plätze.</name>
 </text>
 <text>
 <id>63</id>
-<name>Messer ruiniert.</name>
+<name>Messer zerstört.</name>
 </text>
 <text>
 <id>64</id>
@@ -214,15 +214,15 @@
 </text>
 <text>
 <id>65</id>
-<name>Kopflampe ruiniert.</name>
+<name>Die Stirnlampe ist entladen.</name>
 </text>
 <text>
 <id>66</id>
-<name>Nachtsichtgerät ruiniert.</name>
+<name>Das Nachtsichtgerät ist entladen.</name>
 </text>
 <text>
 <id>67</id>
-<name>Ich habe Kvas getrunken.</name>
+<name>Ich habe Kwas getrunken.</name>
 </text>
 <text>
 <id>68</id>
@@ -230,19 +230,19 @@
 </text>
 <text>
 <id>69</id>
-<name>Das kann hier nicht gepflanzt werden.</name>
+<name>Ich kann hier nicht graben.</name>
 </text>
 <text>
 <id>70</id>
-<name>Gepflanzt.</name>
+<name>Ich habe die Pflanze eingesetzt.</name>
 </text>
 <text>
 <id>71</id>
-<name>Im Einsatz.</name>
+<name>Platziert.</name>
 </text>
 <text>
 <id>72</id>
-<name>Ich brauche ein Messer, um Beute auszunehmen.</name>
+<name>Ich brauche ein Messer, um das Tier zu häuten.</name>
 </text>
 <text>
 <id>73</id>
@@ -250,15 +250,15 @@
 </text>
 <text>
 <id>74</id>
-<name>Antippen, wo die Fackel hingeworfen werden soll.</name>
+<name>Tippen, um die Signalrakete zu werfen.</name>
 </text>
 <text>
 <id>75</id>
-<name>Antippen, wo die Granate hingeworfen werden soll.</name>
+<name>Tippen, um die Granate zu werfen.</name>
 </text>
 <text>
 <id>76</id>
-<name>Schon voll.</name>
+<name>Es ist bereits voll.</name>
 </text>
 <text>
 <id>77</id>
@@ -274,59 +274,59 @@
 </text>
 <text>
 <id>80</id>
-<name>Es ist ziemlich kalt.</name>
+<name>Mir ist sehr kalt.</name>
 </text>
 <text>
 <id>81</id>
-<name>Ich kühle mich ab.</name>
+<name>Ich erfriere!</name>
 </text>
 <text>
 <id>82</id>
-<name>Ich wärme mich auf.</name>
+<name>Mir wird warm.</name>
 </text>
 <text>
 <id>83</id>
-<name>Ich brauche mehr Batterien.</name>
+<name>Ich brauche mehr Batterieladung.</name>
 </text>
 <text>
 <id>84</id>
-<name>Anscheinend ist in der Nähe nichts abgestürzt.</name>
+<name>In der Nähe scheint es keine abgestürzten Militärflugzeuge zu geben.</name>
 </text>
 <text>
 <id>85</id>
-<name>Anscheinend ist in der Nähe etwas abgestürzt.</name>
+<name>Ein abgestürztes Militärflugzeug scheint in der Nähe zu sein.</name>
 </text>
 <text>
 <id>100</id>
-<name>Verdammt, ich bin schwer verwundet.</name>
+<name>Verdammt ... Ich bin schwer verletzt!</name>
 </text>
 <text>
 <id>101</id>
-<name>Ok, ich stehe Wache.</name>
+<name>Okay, ich halte dir den Rücken frei, Kumpel.</name>
 </text>
 <text>
 <id>102</id>
-<name>Ich halte dir den Rücke frei, während du die Beute einsammelst.</name>
+<name>Ich gebe dir Deckung, während du plünderst, Kumpel.</name>
 </text>
 <text>
 <id>103</id>
-<name>Du blockierst das Ziel!</name>
+<name>Du versperrst mir das Ziel!</name>
 </text>
 <text>
 <id>104</id>
-<name>Hey, lass uns zusammenarbeiten!</name>
+<name>Hey, du da ... Lass uns zusammentun.</name>
 </text>
 <text>
 <id>105</id>
-<name>Unfair!</name>
+<name>Mutterfi...!</name>
 </text>
 <text>
 <id>106</id>
-<name>Verdammt, er hat eine Waffe!</name>
+<name>Verdammt! Der Mistkerl hat eine Waffe!</name>
 </text>
 <text>
 <id>107</id>
-<name>Scheiße!</name>
+<name>Scheiße! Ich mach mich aus dem Staub!</name>
 </text>
 <text>
 <id>108</id>
@@ -334,7 +334,7 @@
 </text>
 <text>
 <id>109</id>
-<name>Friss das!</name>
+<name>Friss Blei!</name>
 </text>
 <text>
 <id>110</id>
@@ -342,15 +342,15 @@
 </text>
 <text>
 <id>111</id>
-<name>Hab ich dich, du Mistkerl!</name>
+<name>Hab den Mistkerl erwischt!</name>
 </text>
 <text>
 <id>112</id>
-<name>Dieser Wichser hier!</name>
+<name>Dieser Dreckskerl hier!</name>
 </text>
 <text>
 <id>125</id>
-<name>Ich bin freundlich!</name>
+<name>Ich bin freundlich.</name>
 </text>
 <text>
 <id>126</id>
@@ -358,7 +358,7 @@
 </text>
 <text>
 <id>127</id>
-<name>Danke, dass du das Boot für uns repariert hast.</name>
+<name>Danke, dass ihr das Boot für uns repariert habt.</name>
 </text>
 <text>
 <id>86</id>
@@ -366,39 +366,39 @@
 </text>
 <text>
 <id>87</id>
-<name>Diese Tür ist völlig ruiniert.</name>
+<name>Diese Tür ist völlig kaputt.</name>
 </text>
 <text>
 <id>88</id>
-<name>Gas liegt in der Luft. Ich brauche eine Gasmaske!</name>
+<name>Hier ist giftiges Gas! Ich brauche eine Gasmaske.</name>
 </text>
 <text>
 <id>89</id>
-<name>Dafür brauche ich ein fahrtüchtiges Fahrzeug.</name>
+<name>Dafür brauche ich ein fahrbereites Fahrzeug.</name>
 </text>
 <text>
 <id>90</id>
-<name>Dazu muss ich aussteigen.</name>
+<name>Das kann ich nicht vom Fahrzeuginneren aus erledigen.</name>
 </text>
 <text>
 <id>91</id>
-<name>Dieses Fahrzeug ist nicht beschädigt.</name>
+<name>Dieses Fahrzeug ist bereits in gutem Zustand.</name>
 </text>
 <text>
 <id>92</id>
-<name>Dieses Fahrzeug ist schon vollgetankt.</name>
+<name>Der Tank dieses Fahrzeugs ist bereits voll.</name>
 </text>
 <text>
 <id>131</id>
-<name>Ich hab dir nichts mehr zu sagen.</name>
+<name>Ich habe dir nichts zu sagen, du bist nicht vertrauenswürdig.</name>
 </text>
 <text>
 <id>132</id>
-<name>Das kann ich nur am Wasser einsetzen.</name>
+<name>Ich muss am Ufer eines Sees oder am Meer sein.</name>
 </text>
 <text>
 <id>133</id>
-<name>Hier scheinen keine Fische zu sein.</name>
+<name>Ich sehe keine Fische in der Nähe schwimmen.</name>
 </text>
 <text>
 <id>135</id>
@@ -406,15 +406,15 @@
 </text>
 <text>
 <id>136</id>
-<name>Nochmal danke für deine Hilfe. Wir ziehen bald weiter.</name>
+<name>Danke nochmals für deine Hilfe. Wir brechen bald auf.</name>
 </text>
 <text>
 <id>137</id>
-<name>Hier ist eine Notiz mit Infos zu Orten auf der Karte.</name>
+<name>Auf der Karte ist eine Notiz mit Informationen zu einigen Orten.</name>
 </text>
 <text>
 <id>138</id>
-<name>Danke! Ich habe deine Belohnung auf der Karte markiert.</name>
+<name>Danke! Deine Belohnung ist auf deiner Karte markiert.</name>
 </text>
 <text>
 <id>140</id>
@@ -422,19 +422,19 @@
 </text>
 <text>
 <id>141</id>
-<name>Verdammt, entwischt!</name>
+<name>Schon wieder nichts gefangen!</name>
 </text>
 <text>
 <id>142</id>
-<name>Dieser Artikel kann nicht angehängt werden.</name>
+<name>Dieser Gegenstand kann nicht angebracht werden.</name>
 </text>
 <text>
 <id>143</id>
-<name>Ich habe keine Waffe zum Wechseln.</name>
+<name>Ich habe keine Waffe, zu der ich wechseln könnte.</name>
 </text>
 <text>
 <id>144</id>
-<name>Ich kann nicht mehr reinpassen.</name>
+<name>Ich habe keinen Platz mehr.</name>
 </text>
 <text>
 <id>145</id>
@@ -442,63 +442,63 @@
 </text>
 <text>
 <id>146</id>
-<name>Kein Treibstoff mehr.</name>
+<name>Kein Kraftstoff mehr.</name>
 </text>
 <text>
 <id>147</id>
-<name>Ich kann es nicht über dem Liner tragen.</name>
+<name>Ich kann es nicht über dem Futter tragen.</name>
 </text>
 <text>
 <id>148</id>
-<name>Der Gasbehälter ist leer.</name>
+<name>Der Gaskanister ist leer.</name>
 </text>
 <text>
 <id>149</id>
-<name>Es gibt nichts zum Auftanken.</name>
+<name>Es gibt nichts aufzutanken.</name>
 </text>
 <text>
 <id>150</id>
-<name>Ich brauche eine Tankstelle, um Kraftstoff zu tanken.</name>
+<name>Ich brauche eine Tankstelle, um Kraftstoff aufzufüllen.</name>
 </text>
 <text>
 <id>151</id>
-<name>Die Tankstelle hat keinen Treibstoff mehr.</name>
+<name>Die Tankstelle hat keinen Kraftstoff mehr.</name>
 </text>
 <text>
 <id>152</id>
-<name>Der Generator hat keinen Treibstoff mehr.</name>
+<name>Dem Generator ist der Kraftstoff ausgegangen.</name>
 </text>
 <text>
 <id>153</id>
-<name>Waffen, Ausrüstung und Fahrzeuge verlieren nicht an Haltbarkeit.</name>
+<name>Waffen, Ausrüstung und Fahrzeuge verlieren keine Haltbarkeit.</name>
 </text>
 <text>
 <id>154</id>
-<name>Ich brauche einen See in der Nähe, um Wasser zu filtern.</name>
+<name>Zum Filtern von Wasser brauche ich einen See in der Nähe.</name>
 </text>
 <text>
 <id>155</id>
-<name>Ich habe etwas Wasser aus dem See gefiltert.</name>
+<name>Ich habe Wasser aus dem See gefiltert.</name>
 </text>
 <text>
 <id>156</id>
-<name>Tippen Sie auf die Stelle, an der Sie den C4 platzieren möchten.</name>
+<name>Tippe auf die Stelle, an der du den C4-Sprengsatz platzieren möchtest.</name>
 </text>
 <text>
 <id>157</id>
-<name>Ich bin bestrahlt und blute ständig!!!</name>
+<name>Ich bin verstrahlt und blute ununterbrochen!!!</name>
 </text>
 <text>
 <id>158</id>
-<name>Ich habe keinen Hund...</name>
+<name>Ich habe keinen Hund ...</name>
 </text>
 <text>
 <id>159</id>
-<name>Nach dem Tod Respawn an der Westküste.</name>
+<name>Nach dem Tod wirst du an der Westküste wiederbelebt.</name>
 </text>
 <text>
 <id>160</id>
-<name>Regenfest: Immunität gegen Nässe und sauren Regen.</name>
+<name>Regenfest: Schutz vor Nässe und saurem Regen.</name>
 </text>
 <text>
 <id>161</id>
@@ -506,55 +506,55 @@
 </text>
 <text>
 <id>162</id>
-<name>Ignorieren Sie Plünderungsstrafen.</name>
+<name>Plünderungsstrafen werden ignoriert.</name>
 </text>
 <text>
 <id>163</id>
-<name>Immunität gegen Pfützen mit biologischer Gefahr.</name>
+<name>Immunität gegen biologische Gefahren in Pfützen.</name>
 </text>
 <text>
 <id>164</id>
-<name>Nichts Cabrio in der Nähe.</name>
+<name>Nichts Umwandelbares in der Nähe.</name>
 </text>
 <text>
 <id>165</id>
-<name>Das hat es schon.</name>
+<name>Das hat es bereits.</name>
 </text>
 <text>
 <id>166</id>
-<name>Nass: Bewegungsgeschwindigkeit -5 %, Hitze -2</name>
+<name>Durchnässt: Bewegungsgeschwindigkeit -5 %, Wärme -2</name>
 </text>
 <text>
 <id>167</id>
-<name>Ich bin durchnässt...</name>
+<name>Ich bin völlig durchnässt ...</name>
 </text>
 <text>
 <id>168</id>
-<name>Krank: Die Gesundheit nimmt kontinuierlich ab, beschleunigter Hunger- und Durstverlust.</name>
+<name>Krank: Die Gesundheit nimmt ständig ab; Hunger und Durst steigen schneller.</name>
 </text>
 <text>
 <id>169</id>
-<name>Ich habe meinen Kurs für die nächste Insel berechnet ...</name>
+<name>Ich habe meinen Kurs zur nächsten Insel berechnet ...</name>
 </text>
 <text>
 <id>170</id>
-<name>Strahlenbeständig, berührungssicher und gegen Elektrizität isoliert.</name>
+<name>Strahlungsbeständig, schützt bei Kontakt mit biologischen Gefahren und isoliert gegen Strom.</name>
 </text>
 <text>
 <id>171</id>
-<name>Kontamination mit giftigen Gasen: Die Gesundheit nimmt ständig ab, vergiftet nach 5 Sekunden.</name>
+<name>Giftgasbelastung: Die Gesundheit nimmt ständig ab; nach 5 Sekunden tritt eine Vergiftung ein.</name>
 </text>
 <text>
 <id>172</id>
-<name>Ich kann es nicht in das Fahrzeug einbauen.</name>
+<name>Ich kann es nicht in das Fahrzeug packen.</name>
 </text>
 <text>
 <id>173</id>
-<name>Dies ist eine verstrahlte Zone ... Ich hätte besser einen ABC-Anzug oder andere hochrangige Anzüge!</name>
+<name>Das ist eine verstrahlte Zone ... Ich sollte besser einen ABC-Schutzanzug oder einen anderen hochwertigen Schutzanzug tragen!</name>
 </text>
 <text>
 <id>174</id>
-<name>Ich kann keine Granaten mehr anschnallen.</name>
+<name>Ich kann keine weiteren Granaten befestigen.</name>
 </text>
 <text>
 <id>175</id>
@@ -562,35 +562,35 @@
 </text>
 <text>
 <id>176</id>
-<name>Unendliche Stapelbarkeit für stapelbare Gegenstände.</name>
+<name>Unbegrenztes Stapeln von stapelbaren Gegenständen.</name>
 </text>
 <text>
 <id>177</id>
-<name>Ich sollte dieses Boot hinüberbringen können, aber ich muss es zuerst auftanken.</name>
+<name>Ich sollte mit diesem Boot hinüberfahren können, muss es aber zuerst betanken.</name>
 </text>
 <text>
 <id>178</id>
-<name>Gasmaske ist nicht ausgestattet.</name>
+<name>Die Gasmaske ist nicht angelegt.</name>
 </text>
 <text>
 <id>179</id>
-<name>Das kann ich nicht.</name>
+<name>Das kann ich nicht tun.</name>
 </text>
 <text>
 <id>180</id>
-<name>Sie benötigen mindestens 200 Erfahrungspunkte, um diese Funktion zu aktivieren.</name>
+<name>Du benötigst mindestens 200 Erfahrungspunkte, um diese Funktion zu aktivieren.</name>
 </text>
 <text>
 <id>181</id>
-<name>Die Haltbarkeit liegt bei max.</name>
+<name>Die Haltbarkeit ist bereits maximal.</name>
 </text>
 <text>
 <id>182</id>
-<name>Gesundheitsbalken der Kreaturen ausgeblendet, Anzahl der Infizierten erhöht.</name>
+<name>Lebensleiste der Kreaturen ausgeblendet, Anzahl der Infizierten erhöht.</name>
 </text>
 <text>
 <id>183</id>
-<name>Lasst die Toten ruhen...</name>
+<name>Lasst die Toten ruhen ...</name>
 </text>
 <text>
 <id>184</id>
@@ -598,35 +598,35 @@
 </text>
 <text>
 <id>185</id>
-<name>Ich sterbe gleich!!!</name>
+<name>Ich werde gleich sterben!!!</name>
 </text>
 <text>
 <id>186</id>
-<name>Keine Schusswaffe zum Aufbewahren.</name>
+<name>Keine Schusswaffe zum Verstauen vorhanden.</name>
 </text>
 <text>
 <id>187</id>
-<name>Gesundheitsbalken um 50 % erhöht; Hunger- und Durstriegel um 100 % erhöht</name>
+<name>Gesundheitsleiste um 50 % erhöht; Hunger- und Durstleisten um 100 % erhöht.</name>
 </text>
 <text>
 <id>188</id>
-<name>Ich kann es nicht mehr tragen.</name>
+<name>Ich kann es nicht länger tragen.</name>
 </text>
 <text>
 <id>189</id>
-<name>Ich bin vergiftet, ich fühle mich schrecklich und mein Körper verschlechtert sich!</name>
+<name>Ich bin vergiftet, mir geht es furchtbar und mein Körper baut ab!</name>
 </text>
 <text>
 <id>190</id>
-<name>Ich habe die Kopfbedeckung außen geschichtet.</name>
+<name>Ich habe die Kopfbedeckung außen darübergezogen.</name>
 </text>
 <text>
 <id>191</id>
-<name>Ich habe die Kopfbedeckung innen geschichtet.</name>
+<name>Ich habe die Kopfbedeckung daruntergezogen.</name>
 </text>
 <text>
 <id>192</id>
-<name>Aktueller Multiplikator für infizierte Gesundheit und Schaden:</name>
+<name>Aktuelle Multiplikatoren für Gesundheit und Schaden der Infizierten: </name>
 </text>
 <text>
 <id>193</id>
@@ -634,19 +634,19 @@
 </text>
 <text>
 <id>194</id>
-<name>Dazu brauche ich eine menschliche Leiche.</name>
+<name>Dafür brauche ich eine menschliche Leiche.</name>
 </text>
 <text>
 <id>195</id>
-<name>Diese Gasflasche ist voll.</name>
+<name>Dieser Gaskanister ist voll.</name>
 </text>
 <text>
 <id>196</id>
-<name>Was macht der Hund?!</name>
+<name>Was macht der Hund da?!</name>
 </text>
 <text>
 <id>197</id>
-<name>Stapelbare Gegenstände können dort nicht platziert werden.</name>
+<name>Stapelbare Gegenstände können hier nicht abgelegt werden.</name>
 </text>
 <text>
 <id>198</id>
@@ -658,15 +658,15 @@
 </text>
 <text>
 <id>200</id>
-<name>Kann im Moment nicht verwendet werden.</name>
+<name>Kann momentan nicht verwendet werden.</name>
 </text>
 <text>
 <id>201</id>
-<name>Zeit bis zum nächsten Blutmond:</name>
+<name>Zeit bis zum nächsten Blutmond: </name>
 </text>
 <text>
 <id>202</id>
-<name>NPCs mit automatischen Waffen sprühen kontinuierlich, ohne dass sie nachgeladen werden müssen.</name>
+<name>NPCs mit automatischen Waffen feuern ohne Nachladen ununterbrochen Salven ab.</name>
 </text>
 <text>
 <id>203</id>
@@ -674,7 +674,7 @@
 </text>
 <text>
 <id>204</id>
-<name>Ahh Scheiße... es geht wieder los.</name>
+<name>Ach, verdammt ... Da wären wir wieder.</name>
 </text>
 <text>
 <id>205</id>
@@ -682,35 +682,35 @@
 </text>
 <text>
 <id>206</id>
-<name>Ich brauche ein Blech</name>
+<name>Ich brauche ein Metallblech.</name>
 </text>
 <text>
 <id>207</id>
-<name>Ich brauche meinen Kumpel in meiner Nähe.</name>
+<name>Mein Kumpel muss in meiner Nähe sein.</name>
 </text>
 <text>
 <id>208</id>
-<name>Die Vergangenheit ist Vergangenheit, das ist Jetzt!</name>
+<name>Die Vergangenheit ist vorbei, das hier ist jetzt! </name>
 </text>
 <text>
 <id>209</id>
-<name>Wer bist du, Kumpel?! Ein streunender Hund...</name>
+<name>Wer bist du, Kumpel?! Ein streunender Hund ...</name>
 </text>
 <text>
 <id>210</id>
-<name>Vollautomatisch aktiviert.</name>
+<name>Dauerfeuer aktiviert.</name>
 </text>
 <text>
 <id>211</id>
-<name>Halbautomatisch aktiviert.</name>
+<name>Einzelfeuer aktiviert.</name>
 </text>
 <text>
 <id>212</id>
-<name>In der Nähe ist nichts im Einsatz.</name>
+<name>In der Nähe ist nichts aufgestellt.</name>
 </text>
 <text>
 <id>213</id>
-<name>Akku vollständig geladen.</name>
+<name>Batterie vollständig aufgeladen.</name>
 </text>
 <text>
 <id>214</id>
@@ -718,7 +718,7 @@
 </text>
 <text>
 <id>215</id>
-<name>In der Nähe gibt es nichts zu demontieren.</name>
+<name>In der Nähe gibt es nichts abzubauen.</name>
 </text>
 <text>
 <id>216</id>
@@ -726,11 +726,11 @@
 </text>
 <text>
 <id>217</id>
-<name>Das Boot hat keinen Treibstoff mehr.</name>
+<name> Das Boot hat keinen Kraftstoff mehr.</name>
 </text>
 <text>
 <id>218</id>
-<name>Der Kraftstofftank des Bootes ist voll.</name>
+<name> Der Kraftstofftank des Bootes ist voll.</name>
 </text>
 <text>
 <id>219</id>
@@ -742,39 +742,39 @@
 </text>
 <text>
 <id>221</id>
-<name>Tage, bis es ankommt.</name>
+<name> Tage bis zum Eintreffen.</name>
 </text>
 <text>
 <id>222</id>
-<name>Ein Blutmond ist aufgetreten! ... Die Infizierten riechen das Blut jetzt aus einer Meile Entfernung!!!</name>
+<name>Ein Blutmond ist aufgetreten! ... Die Infizierten können das Blut jetzt kilometerweit riechen!!!</name>
 </text>
 <text>
 <id>223</id>
-<name>Zweibein ausgefahren, Rückstoß stark reduziert.</name>
+<name>Zweibein ausgeklappt, Rückstoß stark verringert.</name>
 </text>
 <text>
 <id>224</id>
-<name>Ich schleppe etwas Schweres, das kann ich nicht!</name>
+<name>Ich trage etwas Schweres, das kann ich nicht tun!</name>
 </text>
 <text>
 <id>225</id>
-<name>Ich habe diese Ausrüstung nicht bei mir.</name>
+<name>Diese Ausrüstung habe ich nicht dabei.</name>
 </text>
 <text>
 <id>226</id>
-<name>Hier können nur Messer, Feueranzünder, Fackeln und Wasserbehälter aufbewahrt werden.</name>
+<name>Hier können nur Messer, Feuerstarter, Signalraketen und Wasserbehälter verstaut werden.</name>
 </text>
 <text>
 <id>227</id>
-<name>Hier dürfen nur Medikamente, Sanitätsbedarf und Verbandsmaterial gelagert werden.</name>
+<name>Hier können nur Medikamente, medizinische Vorräte und Verbände verstaut werden.</name>
 </text>
 <text>
 <id>228</id>
-<name>Hier können nur Klebeband, Epoxidkleber und Nähzeug aufbewahrt werden.</name>
+<name>Hier können nur Klebebänder, Epoxidkleber und Nähsets verstaut werden.</name>
 </text>
 <text>
 <id>229</id>
-<name>Der Akku ist nicht ausreichend geladen.</name>
+<name>Der Akku hat nicht genügend Ladung.</name>
 </text>
 <text>
 <id>230</id>
@@ -782,7 +782,7 @@
 </text>
 <text>
 <id>231</id>
-<name>Diese Brandschutztür scheint keinen Strom mehr zu haben. Sie benötigt Strom, um zu funktionieren.</name>
+<name>Dieses Panzertor scheint keinen Strom zu haben. Es benötigt Strom, um zu funktionieren.</name>
 </text>
 <text>
 <id>232</id>
@@ -790,15 +790,15 @@
 </text>
 <text>
 <id>233</id>
-<name>Dieser Akku ist vollständig aufgeladen.</name>
+<name>Dieser Akku ist vollständig geladen.</name>
 </text>
 <text>
 <id>234</id>
-<name>Ich habe eine mit giftigen Gasen verseuchte Zone betreten!</name>
+<name>Ich habe eine Zone mit giftiger Gasbelastung betreten!</name>
 </text>
 <text>
 <id>235</id>
-<name>Ich habe eine Strahlungszone betreten!</name>
+<name>Ich habe eine radioaktive Zone betreten!</name>
 </text>
 <text>
 <id>236</id>
@@ -810,35 +810,35 @@
 </text>
 <text>
 <id>238</id>
-<name>Ich habe Pfeffersteak gekocht.</name>
+<name>Ich habe ein Pfeffersteak zubereitet.</name>
 </text>
 <text>
 <id>239</id>
-<name>Ich habe Shakshuka gekocht.</name>
+<name>Ich habe Shakshuka zubereitet.</name>
 </text>
 <text>
 <id>240</id>
-<name>Tippen Sie zum Wechseln, halten Sie zum Werfen und halten Sie zum Entfernen gedrückt, wenn der Rucksack geöffnet ist.</name>
+<name>Tippe zum Wechseln, halte zum Werfen gedrückt und halte zum Entfernen gedrückt, wenn der Rucksack geöffnet ist.</name>
 </text>
 <text>
 <id>241</id>
-<name>Ich fühle mich heute Abend grimmig! Ich kann nicht schlafen...</name>
+<name>Heute Abend ist mir unheimlich ... Ich kann nicht schlafen ...</name>
 </text>
 <text>
 <id>242</id>
-<name>Restbetrag:</name>
+<name>Verbleibende Menge: </name>
 </text>
 <text>
 <id>243</id>
-<name>Ermüdet: Blockchance -20 %, Bewegungsgeschwindigkeit -10 %</name>
+<name>Erschöpft: Blockchance -20 %, Bewegungsgeschwindigkeit -10 %</name>
 </text>
 <text>
 <id>244</id>
-<name>Für diesen Slot fehlen ABC-Handschuhe.</name>
+<name>ABC-Handschuhe fehlen für diesen Platz.</name>
 </text>
 <text>
 <id>245</id>
-<name>Für diesen Slot fehlen NBC-Stiefel.</name>
+<name>ABC-Stiefel fehlen für diesen Platz.</name>
 </text>
 <text>
 <id>246</id>
@@ -846,11 +846,11 @@
 </text>
 <text>
 <id>247</id>
-<name>Ich brauche</name>
+<name>Ich brauche </name>
 </text>
 <text>
 <id>248</id>
-<name>XP</name>
+<name>EP</name>
 </text>
 <text>
 <id>249</id>
@@ -858,7 +858,7 @@
 </text>
 <text>
 <id>250</id>
-<name>Es wird im Build-Modus gespeichert.</name>
+<name>Es ist im Baumodus eingelagert.</name>
 </text>
 <text>
 <id>251</id>
@@ -866,18 +866,38 @@
 </text>
 <text>
 <id>252</id>
-<name>Der Kraftstofftank ist voll.</name>
+<name>Das Treibstoffpaket ist voll.</name>
 </text>
 <text>
 <id>253</id>
-<name>Ich muss neben einem Zelt sein.</name>
+<name>Ich muss neben einem Zelt stehen.</name>
 </text>
 <text>
 <id>254</id>
-<name>Ich sollte wahrscheinlich nachts hierher kommen!</name>
+<name>Ich sollte wahrscheinlich nachts hierherkommen!</name>
 </text>
 <text>
 <id>255</id>
 <name>Die Waffe hat keinen Strom mehr.</name>
+</text>
+<text>
+	<id>256</id>
+	<name>Im Wasser kann ich nicht aussteigen.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Es regnet Säure; ich sollte Regenschutz haben.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Ich brauche den Schlüssel zur Kapitänskajüte.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Dieses Motorrad scheint kaputt zu sein; vielleicht kann ich es reparieren.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Ich habe eine Zone starker Strahlung betreten.</name>
 </text>
 </list>

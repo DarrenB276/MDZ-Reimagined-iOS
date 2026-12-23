@@ -1,8 +1,295 @@
-MiniDayZ+ Reimagined 2.3.9 - What's new
+MiniDayZ+ Expansion Edition 3.0.0 - What's new
 
-MiniDayZ+ Reimagined by Civert0. This list covers versions 2.3.4 to 2.3.9-mp27.
+MDZ+ Expansion Edition by Civert0 and NeonHamster (formerly MDZ+ Reimagined). This list covers versions 2.3.4 to 3.0.0-mp29b.
 Everything marked (MP) is for multiplayer only, (SP) for single player only.
 
+
+=== UPDATE 3.0.0-mp29b (MDZ+ Expansion Edition) ===
+
+Plays with 3.0.0-mp29b players and servers only.
+
+--- Rivers ---
+
+- Rivers run across the islands from sea to sea and blend into the ocean at their mouths.
+- Bridges cross them. You can swim or ride a boat under a bridge deck, and you can fish in the rivers.
+- The island 4 bridge now reaches the western border; you can swim or sail under it.
+
+--- New places and items ---
+
+- New towns with new buildings (with interiors), a statue and low walls, each with its own loot spots.
+- Potato and carrot: eat them, or plant them in soil with a shovel.
+- AK-101 and AK-101 with a drum, found with the AK-74.
+- Yellow King helmet: keep it in your slots, wear it, or use it as a melee weapon.
+- The Yellow King castle has new ruins, towers, walls and a grave cross. Trees no longer grow inside the castle.
+- Roads have street signs, traffic lights at crossings and lamps on both sides. There is a new north-south bus wreck.
+- New swimming sounds.
+
+--- Oil rig ---
+
+- Mercenaries have their own map marker (Spotter perk).
+- Swimming under an oil rig makes you harder for the mercenaries to see.
+- Bullets now hit mercenaries and Killa on the east rig's bridge.
+- The white and black dropboxes can only be opened from their own deck, not from a roof or a second floor.
+- Small islands on the Map page are drawn in the map's own style. Boats sit lower in the water.
+
+--- UN ---
+
+- To win back the UN's trust, you must kill bandits (normal, ghillie or hazmat). Killing UN soldiers or the armed scientists does not count.
+- Bob (bandit role) is no longer hated by the UN for his role alone.
+- "Clear the area" missions only point at towns and cities.
+- UN squads and convoys show up less often.
+- Many new missions: 24 more for the UN and 25 for the survivor camps.
+- Survivor camp missions are now the camp's own: the survivors thank you and give their own reward, not the UN.
+
+--- Multiplayer server settings ---
+
+- Show or hide vehicles on the map.
+- Set how long a flag pole takes to capture.
+- Allow only C-4 to damage fences and gates.
+- Control loot per item: allow or ban it, and raise or lower its chance.
+
+--- Fixes ---
+
+- Continue no longer switches back to the language the save was made in.
+- Profiles and worlds load from .zip saves on phones.
+- The white cross (vitality) bar fills again.
+- The NVG switch can no longer be pressed behind the inventory or a menu.
+- The PC key settings window no longer freezes.
+- The screen no longer stays blurry after dying in the game menu (multiplayer).
+- A generator in the RV trunk can be taken out.
+- The ghost mask dye stays on.
+- Detaching a suppressor or the AA-12 drum no longer duplicates it.
+- A companion's Longhorn no longer fires like a machine gun; companions get out of houses they are stuck in.
+- Gun-butt melee only wears the gun when it hits something.
+- A companion's kills while you were away are kept.
+- The railway bridge no longer shows under the sea.
+- No more floating car part under the helicopter or boat.
+- The island bridge scene no longer overlaps the multiplayer bunker.
+- The German translation was updated (thanks to a player).
+- The hidden bunker and invisible cars in the top-left corner of the map are gone.
+- The bayonet stab only works with a real bayonet, and bayonets wear down.
+- Ammo and keys on the ground no longer show a percentage or "Ruined".
+- The Ural motorbike can be repaired with the car toolkit or the blowtorch.
+- The new suppressors show on the ground list while the inventory is open.
+- Leaving the game inside the island B or C bunker no longer loads an empty world, and the map shows the right island there.
+- Island C has normal (orange) radiation again; the heavy (red) radiation is only at the far east shore, the sea and the submarine. The hazmat suit and the radiation pills now protect against it.
+- The new foods have the "eat" button when you stand near them.
+- Gun ranges in the wiki and the item info now match the real range in game.
+- Rubber boats go under the river bridges both ways (north-south and west-east).
+- You can no longer swim under a river bridge and walk up onto it through the fence.
+- Hidden ambusher zombies no longer come up on the bridges.
+- Road lamps and signs no longer throw flickering dark shadows across the view.
+- Ground loot gives one item per spot again (the new ammo and attachments no longer pile up on other items).
+- The Yellow King helmet sits right on the character.
+- The Yellow King starts with his 3 rebel companions again.
+- The SA58 takes the M4 rail grips and lasers.
+- Companions in a rubber boat sit in it instead of swimming.
+- The oil rig generator, power panel and crates no longer swap places after you leave and come back.
+- Oil rig crate timers and merc waves carry on after Continue; the merc helicopter no longer comes again.
+- Companions follow you up onto the oil rig, and no longer stay stuck in the sea after a reload.
+- Loading a game on the west oil rig no longer puts you in the sea.
+- Loot on the sea islands, oil rigs and the cargo ship no longer piles up; it refreshes like loot on land.
+- Cargo ship zombies below deck no longer die by themselves, and the red square is gone.
+- Rubber boats on the east coast of islands 5+ start in the water on every map size.
+- The Bell 47G, UH-1Y and RV are set out once per island; finding new places no longer brings another one.
+- Rubber boats are no longer set out a second time after Continue or a reload.
+- Merc helicopters landing on a taken pad drop their squad from a hover and fly off instead of piling up.
+- The BRDM-2 no longer looks sunk on the small sea islands; it drives on their land and swims off their beaches.
+- Combining two Gasoline Cans no longer makes fuel: the source can is emptied while you hold a can in your hands.
+- Single player: the game is also saved the moment the app goes to the background, so Continue stays after Android closes it.
+- Better FPS near street lights at night and in bad weather (the shader no longer redraws every lit frame).
+- Shader mod: the grass no longer flickers on phones or blinks when walking past lamps and signs.
+- Yellow King: bandits no longer shoot at him with rounds that do nothing (he is a bandit like Bob); on Nightmare they fight.
+- Grenade launchers: the button turns to reload when empty and reloads on every launcher gun (MK18, MK47, SA58, M4 MAX, AK-101).
+- The cargo ship and oil rig are there when you Continue or rejoin while standing on them.
+- Oil rigs, islands, the cargo ship, rivers, road signs and street lights are placed during the loading screen, not after it.
+- Companions wear their clothes again (they were left far away when the companion was moved).
+- No more wrecked cars drawn under river bridge decks.
+- Incoming mercenary and bandit helicopters no longer zoom the view out by themselves; zoom out manually to see them.
+- Helicopter engine sound (Bell 47G, UH-1Y Venom) stops on the main menu and loading screens.
+- Oil rig mercenary garrisons come back when the rig's crates reset (Black / Medic box, East chain, Green box).
+- With the inventory open, the touch buttons and sticks behind it no longer react (no shooting, moving or zooming through the inventory).
+- A New Game starts clean: UN trust and missions, the bandit counter, oil rig garrisons, crate timers and heli events no longer carry over from the last run.
+- River bridges: the street lamps beside them no longer flicker; a boat or swimmer under a bridge is hidden by the deck, which fades for your own survivor like a roof.
+- A companion in the UH-1Y Venom door gun now shoots back at bandit Bell helicopters.
+- Yellow King portrait helmet sits level like the other motorcycle helmets; the worn helmet no longer drops lower in some poses.
+- Companions' clothes move with their body again (pants and coats were stuck on idle while they walked) - the Yellow King's buddies and every companion slot.
+- UN troops judge the Yellow King the same way as Bob the bandit.
+- Bob the bandit starts with his bandit companion again (it joins at once).
+
+=== UPDATE 3.0.0-mp29a (MDZ+ Expansion Edition) ===
+
+Plays with 3.0.0-mp29a players and servers only.
+
+--- The OilRig key chain (round 78) ---
+
+- New keys and cards: Black, Orange, Red and Blue OilRig keys; Red, Blue and Green access cards. They come in the loot of military places, wrecks, bosses, bandits, mercenaries and the UN.
+- East OilRig: start the main generator in the blue maintenance room (Orange key), restore the power at the control room's panel (Red key), then open the sealed quarters with the Red access card. Its alarm sounds for a minute.
+- Cargo dropboxes: the High-Tier and Medical dropboxes in the East quarters, the Green dropbox in the West rig's building. Each counts down with a timer and a bar over it; the encrypted ones then need their key. Looted through a chest window with a search.
+- The High-Tier and Green dropboxes call in mercenary waves by helicopter: they land or rope down until the timer ends.
+- More of the game's own crates to loot around both rigs.
+- Bunker C: an airlock behind a blast door opened with the Green Access Keycard. Its encrypted dropbox calls zombies out of the vents while it counts down.
+
+--- The cargo ship (round 78) ---
+
+- A 150 m cargo ship sails the east ocean (islands 3 and up). Board it by its ladder from a boat or by swimming.
+- Top deck: a container maze with walk-in container rooms and three cranes, toxic gas leaks and a radioactive container (wear a hazmat suit), the bridge house with the bridge deck and the wheelhouse on its roof, and the raised bow.
+- Below decks: crew cabins, the long hold, the bow store, and the engine room with its workshop. Zombies and military crates on every floor.
+- Start the engine room generator with the Blue Cargo Ship Key to power the secured room. Its Biohazard crate opens with the Blue Access Keycard.
+- Raid again: dropboxes, generators, the sealed doors and the ship's secured room reset after a while, once nobody is near.
+
+--- The King in Yellow (round 78) ---
+
+- A new character, the King in Yellow: his helmet, a Kevlar vest, an M4A1 and three rebel buddies at the start; bandits are friendly to him.
+- Unlock him with every other character unlocked, his helmet found, 50 kills and a Nightmare run, or with the main menu's unlock all.
+- His helmet lies in a crate by a grave at a ruined castle, one of the secret places, now walled in by a ruined curtain wall.
+
+--- Mercenaries, Killa and bigger maps (rounds 76-78) ---
+
+- The OilRigs are held by mercenaries: patrols, snipers, roof guards, and Killa with his escort on the East rig. They walk into the rooms, take cover behind walls and no longer shoot through buildings.
+- Fallen mercenaries leave their gear in one pile, with random durability and some extra food or items, like bandits.
+- Islands B and C on every map size, and the car gate.
+
+--- Vehicles and the seas (round 78) ---
+
+- New vehicle: the UH-1Y Venom helicopter - pilot, door gunner and 3 passengers, 900 durability, a trunk of 126 items. Its door gun (one side) is the M134 minigun or a PKM, swapped on the ground. USMC grey or olive green.
+- Get a Venom: take it from the mercenaries who fly in when an OilRig dropbox counts down, or find a damaged one (20 %) on an airfield helipad from island 5, half the time - repair it with the Blowtorch first.
+- Some heli crash sites are old crashed UH-1Y wrecks: the same loot and a few military zombies.
+- New vehicle: the rubber boat (4 seats; olive, black or grey), 1-2 off each coast. Park it to stand on its deck, shoot or fish at sea.
+- Small islands in the west and east seas: a village, a lighthouse with a warehouse, or a military post.
+
+--- New weapons (round 78, art by CivertZero) ---
+
+- Barrett M82 and AX-50 (.50 BMG), AWM, R700 and C14 Timberwolf (.338 Lapua): in the High-Tier dropbox only.
+- SPAZ-12 (military HQ, training grounds, gun shops, heli crash, humvee wrecks), MK18, MK47 (with a drum magazine) and SA58 Para in the usual gun loot.
+- PSB-1 suppressor (7.62x39) and the AI .338 suppressor. Every new gun has its wiki card and weapon stats panel.
+
+--- Fixes (round 78) ---
+
+- New helmets, .338 and 5.8x42 ammo show their pictures and counts on the ground.
+- No more strange houses seen from the west sea.
+- Rejoining on an OilRig: no white flash, and its crates can be looted.
+- Helicopter riders are aimed at in their seat; the Bell's blinking lights stay on the hull, and its lamp comes on at night.
+- Companions find their way around the OilRigs; companions and other characters swim.
+- The mission plate goes under the vehicle bars; mission givers' portraits in the plate and the Missions tab.
+- Admin item spawns at sea land on dry ground (or go to the inventory).
+- New main menu logo.
+- The title screen no longer stays stuck on some devices.
+- Bunker C: the airlock's blast door sits in its doorway like the others and opens with the Green card; no red squares; its green crate shows.
+- OilRigs: no more jittering or slipping through the walls and fences of the new buildings, and shooting from the roofs works again.
+- Dropbox loot checked at every place: keycards come as keycards, and no admin powers in the loot.
+- Crate timers and resets follow the game clock: sleeping and skipped time count.
+- OilRigs: the kitchen building and the power rooms are warm.
+- Wiki: even spaces between cards and categories, and the list scrolls to its last card.
+- Inventory: a guard keeps the shirt, pants, vest and backpack slots from vanishing (any attempt is refused and logged).
+- The MK18 with the 5.56 drum stays an MK18 (MK18 w/Drum, 100 rounds) instead of turning into an M4A1.
+- MK47: takes the M4A1's rail scopes, sitting on the rail; no PSO scope or bayonet.
+- Shotguns: tapping Reload fast no longer eats the other 12-gauge shells.
+- Dropboxes: loot left inside is cleared when a box resets (no more stacking).
+- Cargo ship: the deck's gas is the town's Toxic Gas; its zombies no longer die by themselves and they walk and chase on the decks.
+- Cargo ship: the engine room generator has its own picture, against the secured room's wall; the second generator is gone.
+- The XP number under the portrait comes back if it was left hidden.
+- Multiplayer: you join with the character you chose (Bandit Bob, the Yellow King...) and its starting gear.
+- Bell 47G bandits no longer fight anyone in a bunker, the submarine or below the ship's decks, and they come less often; a second airfield Bell takes another helipad.
+- The Yellow King starts with combat gloves and boots worn and a brown trench coat (358); his helmet's ground picture is whole.
+- Cargo ship: below decks you see only the floor you are on (the others are dark).
+- The forest closes the map's corners at the outer coasts: no more walking down the beach into the white past the map's top or bottom.
+- Wiki and gun panel: each new gun's Compatible Attachments list only what really fits it (no foregrips on the R700 / AWM / C14 / SV-98, no bayonet on the MK47), and every attachment's card names the new guns it fits.
+- Wiki: items and creatures in their own groups (no items between the zombie cards), and the gun row evenly spaced.
+- Leaving the game while in the sea or any water no longer removes your character or locks your inventory.
+- The Yellow King wears a brown trench coat (358).
+- The OilRig and cargo ship map icons show only after Map Notes, a map reveal or a visit, like the submarine.
+- Legend difficulty: the minimap stays a Legend map after a respawn.
+- NPC camp missions show the camp's own yellow star (the blue star is the UN's).
+- Killing a UN soldier counts once: one loot roll, the karma penalty, and it leaves its squad.
+- Barrett M82: new in-hand pictures.
+
+
+=== UPDATE 3.0.0-mp28b2 (MDZ+ Expansion Edition) ===
+
+Plays with 3.0.0-mp28b2 players and servers only.
+
+--- OilRigs, the Bell 47G and the UN (rounds 73-74) ---
+
+- The sea goes on much further west and east. Swim, drive the BRDM-2 or fly out there: the abandoned OilRigs stand in it (the west one on every island, the east one from island 5), with ladders, stairs, rooms, roofs and loot. On 16x16, 32x32 and 64x64 maps, also in multiplayer. The Map shows both.
+- New vehicle: the Bell 47G helicopter (400 durability, 100 fuel, 2 seats). Found at the large airfield from island 5, not always; a destroyed one comes back after a day. The pilot flies, the passenger (a player or your companion) shoots. Low over a town it hits roofs, poles and trees. Repaired with the blowtorch.
+- Bandits fly a Bell too, rarely, around islands B and C; with bad karma more of them come. Indoors you are covered.
+- The UN: squads of three walk the roads, offer supplies, fight the infected and bandits, and ask for help with missions of several kinds. Bad karma makes them shoot; 3 killed bandits or +120 karma win their trust back.
+- Missions have their own list in the Map book, and the mission plate folds into a small button.
+- New rifles: QBZ-95 and QBZ-191 (5.8x42), with attachments and the weapon stats panel. From the UN, rarely in one OilRig or bunker crate.
+- New gear: the LShZ-2DTM Vulkan helmet with a glass or a steel face shield, flashlight and every NVG; the UN Army Helmet.
+- Dye Bucket: now also jackets, pants, vests, suits, berets, balaclavas (three styles), gloves and boots. Some loot already comes coloured.
+- Controller support (the pause menu shows its buttons), zoom keys and more zoom steps.
+- The boats to the radiation island work on islands made of three parts (there was none before), with a boat on each river.
+- Companions find their way around fences, no longer run on the spot or freeze when an enemy is out of range, and everything they drop or bring can be taken.
+- Fixed: weapon colours, attachments and suppressors that were lost or reset when switching guns or using the weapon case; the rifle on a sling that vanished; the SR-25 bipod made the aim worse; the MCX Spear's 50-round magazine.
+- Fixed: no infected on half of a fresh map; a torch that never broke; the trader's menu freezing the game; the ALICE pack can store headwear; a worn out large backpack drops everything.
+- Fixed: the aim line and the crosshair agree when you aim close to yourself; the Humvee turret follows the mouse.
+- Fixed (MP): auto aim after switching from manual aim or with the stick held, generators running on empty, the screamer dying in a loop.
+- Fixed: northern lights, snow sparkle and frost are back on the winter islands.
+- Fixed: the Options menu on short, wide windows.
+- Wiki and Inspect: cards for all of the above, and many descriptions that were still English are now translated.
+- Extract Mode: all 392 valuables (junk, tools, medical, lab, electrical, solar and the keys) have their names and descriptions in every language.
+- Item cards: a long item name now shrinks to fit the title instead of being cut off (every language).
+
+--- The Camper RV, swimming and dyes (round 72) ---
+
+- New vehicle: the Camper RV - a drivable motorhome (1200 durability, 200 fuel, 2 seats). Stop it and park it to open the cabin: a door with a codelock, room for barrels, a bed and a lamp, and its own trunk. Armour it with metal sheets and a Blowtorch. Found on island 5 and up, at the airfield car park or by the mall.
+- Dye Bucket: colour the Ops-Core FAST MT helmet shell and the M Heavy vest - plain colours, camouflage or your own colour (hue, saturation, lightness). The rails take a darker shade; night vision and flashlights keep their colours. Other players see your colours, and they stay through island travel and saving.
+- Swimming makes you cold the longer you stay in the water (perks and heat packs help) and leaves you wet, as rain does.
+- You can leave the BRDM-2 in the water; it stays where you left it.
+- The submarine is solid for swimmers: swim up to it to get in, and you are put back in the water when you leave.
+- The airfield's road: no more holes or grass patches in the road.
+- The airfield control tower's door fits its doorway.
+- Wiki: vehicles get the highlight box, and a vehicle page no longer shows the last weapon's stats.
+- Multiplayer: other players now see the new helmets, the M14 and the Skorpion vz.61 on you.
+- Multiplayer: answering No at the submarine moves only your own BRDM-2.
+- Metal sheet armour on cars sits right from every side, and an explosion only removes the plates of the car it hits.
+
+
+=== UPDATE 3.0.0-mp28b (MDZ+ Expansion Edition) ===
+
+Plays with 3.0.0-mp28b players and servers only.
+
+- Yamato Katana: the Judgement is now part of the game itself (its own effects, sounds and screen shaders) - it looks and sounds the same, and costs nothing while it is not running.
+- The Judgement's sonic boom now bends the picture around it (a ripple), with or without the shader.
+- The Yamato's card honours StealthPro59, the modder whose work inspired this mod.
+- The Judgement's blue cooldown bar shows again.
+- Islands 6 and up have their ground again on 32x32 and 64x64 maps, and get their look back: normal, winter (snow) or acid.
+- Zagorky Peanuts and Pájka work like in DayZ: single items, a chocolate bar (food +20) and a small can of meat spread (food +20, water +5, Hamster's canned bonus), with their own descriptions.
+- A whetstone now repairs a broken Katana or Yamato Katana.
+- The weapon stats panel speaks your language and fits small screens; the in-game options menu and Video Settings fit phones.
+
+=== UPDATE 3.0.0-mp28a (MDZ+ Expansion Edition) ===
+
+Plays with 3.0.0-mp28a players and servers only. MDZ+ Reimagined is now MDZ+ Expansion Edition: the MiniDayZ+ 2.4.1 update by NeonHamster is merged into it.
+
+- Yamato Katana: Judgement. Lock onto an enemy with auto aim and HOLD the attack: time stops, "You shall die.", you flash through the target in a storm of blue slashes and lightning, and a sonic boom finishes it - always a headshot. Single player only, every 12 seconds (a blue bar shows the wait); it wears the blade. With the Puncher perk at level 2 it takes every enemy within 100 px - and much more of the blade.
+- Bushes and tall grass: you go behind them or in front of them by where your feet are (no more floating bush).
+- The Yamato wears with every hit, as the Katana does.
+- The camper place is one of the island's secret places now (each island has one secret place, as before).
+- Islands without the radiation island or islands B and C: the BRDM-2 can no longer swim away past the east coast (a limit as in the west).
+- New achievement "You Shall Die": kill with the Yamato's Judgement while the Puncher perk is at level 2.
+- New secret place: an abandoned camper (RV) hidden in the wild on some islands, with two crates in front of it.
+- AA-12: a fully automatic 12 gauge shotgun - faster and harder hitting than the Saiga (20-round drum). Found only in the camper's crate, with two stacks of 12 Cal.
+- Yamato Katana: a stronger katana. Found only in the camper's second crate... open it and listen.
+- Stab Vest: a police stab-proof vest - halves the damage of melee attacks, zombies and wolves. Found in police stations.
+- DayZ food: Zagorky Peanuts and Pajka, in houses, shops and kitchens; Zagorky also in hunting towers.
+- The DryBag Backpack is rarer in the shore boat wrecks.
+- Updated pictures: firearm cards, helmet icons and portraits, item slots.
+- The ground list shows the M14's condition and rounds.
+- From 2.4.0 / 2.4.1: island 5 and up is three islands (A, B, C) joined by a railway with railway bridges; island B is military with a large airfield; island C has the radiation bunker (with its power room and generator) and the abandoned nuclear submarine (Project 955 - enter it from a BRDM-2; Ravagers inside; the Captain's Cabin Key opens its secured door).
+- New vehicles: the BRDM-2 armoured car (turret gun, it swims) and the Ural M62 motorcycle.
+- New weapons and gear from 2.4.x: Skorpion vz.61, M14, 1P21 scope, 7.62x54 / .308 suppressors, 6x4 and M9 bayonets, long range scopes, ten gloves and boots, cans, keycards (incl. Advanced Access), the Captain's Cabin Key; the Infected Grenadier and the Ravager; crash sites (medical vehicle, irradiated yacht, military convoy).
+- Bayonets: a bayonet toggle button and a gun-bash button.
+- DryBag Backpack (five colours, 16 slots).
+- Boat wrecks along both coasts with loot (fishing gear, tools, sometimes a DryBag); boat wrecks in lakes, marked on the Map when you find them.
+- Leupold scope: own stats; PC keys for the bayonet, gun bash and launcher.
+- Pause menu: the PC key guide is drawn by the game.
+- Options > Stick position: every button can be placed (bayonet, gun bash, launcher, sprint, fire, manual-aim toggle, eat ...), with a two-thumb default layout; Reset gives it. The bayonet, gun bash and launcher buttons can be resized and faded too.
+- Languages: the mod's own texts are in their own language files now (a smaller c2runtime.js). Switching languages translates everything at once; English no longer draws the Options page twice.
+- The Map page shows the 2.4.1 airfield on island B.
+- Fixes: the ATC building's door, the island C generator drawn over the building, the submarine's Map icon, grass and bushes inside the new buildings and train cars, buildings covering you at their walls, the water at island C's west coast, new items invisible in the ground list, the toolkit's item spawner (amounts, condition, attachments), FIND & TELEPORT repairs a vehicle so it starts (BRDM-2), the BRDM-2 can be entered from its front and back.
 
 === UPDATE 2.3.9-mp27c4 ===
 

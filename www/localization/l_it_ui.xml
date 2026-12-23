@@ -2625,4 +2625,108 @@ Difficoltà richiesta: "Leggendario".</name>
 Sbloccato
 Dove trovarlo: bunker sotterranei (la grande cassa d'armi)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Vuoi entrare nel sottomarino irradiato?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Vuoi uscire dal sottomarino irradiato?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Isola B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Isola C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Fuoristrada leggero UAZ
+Si può rinforzare (rinforzato, gli urti non consumano durabilità)
+Durabilità: 800
+Serbatoio: 150
+Velocità: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Berlina Volga
+Si può rinforzare (rinforzata, gli urti non consumano durabilità)
+Durabilità: 550
+Serbatoio: 100
+Velocità: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militare
+Si può rinforzare (rinforzato, gli urti non consumano durabilità)
+Durabilità: 800
+Serbatoio: 150
+Velocità: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Camion V3S
+Si può rinforzare (rinforzato, gli urti non consumano durabilità), danni da speronamento +50%
+Durabilità: 800
+Serbatoio: 300
+Velocità: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindato anfibio BRDM-2
+Non si può rinforzare; gli urti non consumano durabilità; danni da proiettile ridotti
+Durabilità: 800
+Serbatoio: 200
+Velocità: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto pesante Ural M62
+Durabilità: 100
+Serbatoio: 100
+Velocità: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Granatiere infetto
+Questo infetto porta ancora diverse granate inutilizzate; attaccalo nel modo giusto e mantieni le distanze.
+Salute: 100 / 200 (zona radioattiva)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Distruttore
+Uno degli arti di questo terribile infetto si è atrofizzato ed è stato sostituito da un enorme, possente artiglio.
+Salute: nessuna / 1500 (zona radioattiva)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Ribelle in armatura pesante
+Una delle unità più forti della fazione ostile, con armi eccellenti e l'armatura più resistente.
+Salute: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ribelle in tuta ghillie
+Una delle unità più forti della fazione ostile, molto furtiva e aggressiva.
+Salute: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Monta visiera</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Rimuovi visiera</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Casco blu dell'ONU]
+Pattuglia le strade in squadre di tre, guidate da un soldato col basco blu. Combattono banditi e infetti, offrono provviste ai sopravvissuti e chiedono aiuto nelle missioni.
+Sparano a vista a chi ha un cattivo karma.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Salute: 260</name>
+</text>
 </list>

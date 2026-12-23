@@ -2640,4 +2640,152 @@ Požadovaná obtížnost: "Legendární".</name>
 Odemčeno
 Kde ji najdeš: podzemní bunkry (velká bedna se zbraněmi)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Chceš vstoupit do ozářené ponorky?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Chceš opustit ozářenou ponorku?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Ostrov B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Ostrov C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Lehký terénní vůz UAZ
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 800
+Nádrž: 150
+Rychlost: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedan Volha
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 550
+Nádrž: 100
+Rychlost: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Vojenský Humvee
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 800
+Nádrž: 150
+Rychlost: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Nákladní vůz V3S
+Lze zpevnit (po zpevnění srážky neubírají odolnost), poškození nárazem +50 %
+Odolnost: 800
+Nádrž: 300
+Rychlost: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Obojživelný obrněný vůz BRDM-2
+Nelze zpevnit; srážky neubírají odolnost; snížené poškození kulkami
+Odolnost: 800
+Nádrž: 200
+Rychlost: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Těžký motocykl Ural M62
+Odolnost: 100
+Nádrž: 100
+Rychlost: 300</name>
+</text>
+<text>
+	<id>707</id>
+	<name>Obytný vůz
+Pojízdný domov z doby před nákazou. Zaparkuj ho a kabina se otevře: dveře se zámkem, kuchyň s kufrem na 9 věcí, místo na sudy a postel.
+Sbal to a všechno uvnitř jede s tebou.
+Míst: 2. Lze 3× opancéřovat plechy, pokaždé menší poškození.
+Najdeš ho na letišti nebo u velkého obchodního domu, od 5. ostrova
+Odolnost: 1200
+Nádrž: 200
+Rychlost: 164</name>
+</text>
+<text>
+	<id>708</id>
+	<name>Bell 47G
+Ošoupaný dvoumístný vrtulník. Nastartuj, nech roztočit rotor a stoupej. Čím výš letíš, tím hůř tě zasáhnou.
+Nízko nad městem naráží do střech, sloupů, věží a stromů. Přistávej jen na volném prostranství.
+Míst: 2. Pilot střílet nemůže, spolujezdec ano.
+Opravuje se letovací lampou. Tankuj z kanystru nebo na heliportu.
+Najdeš ho na velkém letišti, od 5. ostrova, ale ne vždy. Zničený se vrátí za den.
+Odolnost: 400
+Nádrž: 100</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Nakažený granátník
+Tento nakažený má na sobě ještě několik nepoužitých granátů; zaútoč na něj správně a drž si odstup.
+Zdraví: 100 / 200 (radiační zóna)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Ničitel
+Jedna končetina tohoto děsivého nakaženého zakrněla a místo ní má obrovský silný spár.
+Zdraví: žádné / 1500 (radiační zóna)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebel v těžké zbroji
+Jedna z nejsilnějších jednotek nepřátelské frakce s vynikajícími zbraněmi a nejodolnější zbrojí.
+Zdraví: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebel v hejkalu
+Jedna z nejsilnějších jednotek nepřátelské frakce, velmi nenápadná a agresivní.
+Zdraví: 300</name>
+</text>
+
+<!-- round 65 c: the Vergil achievement (id 34) -->
+<text>
+	<id>134</id>
+	<name>Zemřeš</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Zabijte nepřítele Soudem katany Yamato s perkem Rváč na úrovni 2</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Gumový člun
+Malý nafukovací člun s přívěsným motorem. Spotřebuje palivo jako auto a jezdí jen po vodě: k vystoupení s ním dojeď na pláž.
+Zastav ho na moři a vystup: stojíš v něm, můžeš chodit, rybařit a střílet. Krok přes okraj znamená plavat.
+Míst: 4. Úložný prostor: 3 políčka. Opravuje se sadou nářadí na auto.
+Najdeš ho na vodě u pobřeží.</name>
+</text>
+<text>
+	<id>710</id>
+	<name>UH-1Y Venom
+Dvoumotorový vojenský vrtulník: pilot, dveřní střelec a tři pasažéři. Rychlejší a odolnější než Bell 47G.
+Dveřní střelec pálí z minigunu M134 nebo z PKM z pravých dveří. Zbraň se mění na zemi (X). Tankování doplní pás.
+Míst: 5. Úložný prostor: 18 políček. Opravuje se letovací lampou.
+Stojí na letišti druhé části ostrova (často poškozený), nebo ho získáš od žoldáků po jejich přistání na ropné plošině.</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Voják OSN]
+Hlídkuje na silnicích v trojicích pod vedením vojáka v modrém baretu. Bojují s bandity i nakaženými, nabízejí přeživším zásoby a žádají o pomoc s misemi.
+Některé oddíly doprovází ozbrojený laborant v modrém protichemickém obleku: krátké dávky plamenometu, pak Glock 17 s tlumičem. Může mít modrou kartu.
+Některé hlídky jedou v konvoji: šest vojáků a bílý Humvee za nimi, jeho věž střílí na to, s čím bojují. Dokud jeden z nich žije, nikdo ho nesmí řídit.
+Na ty se špatnou karmou střílejí bez varování.
+ - 
+Zdraví: 260</name>
+</text>
+
 </list>

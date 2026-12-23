@@ -2640,4 +2640,108 @@ Požadovaná obtížnost: "Legendární".</name>
 Odemčeno
 Kde ji najdeš: podzemní bunkry (velká bedna se zbraněmi)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Chceš vstoupit do ozářené ponorky?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Chceš opustit ozářenou ponorku?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Ostrov B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Ostrov C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Lehký terénní vůz UAZ
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 800
+Nádrž: 150
+Rychlost: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedan Volha
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 550
+Nádrž: 100
+Rychlost: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Vojenský Humvee
+Lze zpevnit (po zpevnění srážky neubírají odolnost)
+Odolnost: 800
+Nádrž: 150
+Rychlost: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Nákladní vůz V3S
+Lze zpevnit (po zpevnění srážky neubírají odolnost), poškození nárazem +50 %
+Odolnost: 800
+Nádrž: 300
+Rychlost: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Obojživelný obrněný vůz BRDM-2
+Nelze zpevnit; srážky neubírají odolnost; snížené poškození kulkami
+Odolnost: 800
+Nádrž: 200
+Rychlost: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Těžký motocykl Ural M62
+Odolnost: 100
+Nádrž: 100
+Rychlost: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Nakažený granátník
+Tento nakažený má na sobě ještě několik nepoužitých granátů; zaútoč na něj správně a drž si odstup.
+Zdraví: 100 / 200 (radiační zóna)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Ničitel
+Jedna končetina tohoto děsivého nakaženého zakrněla a místo ní má obrovský silný spár.
+Zdraví: žádné / 1500 (radiační zóna)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebel v těžké zbroji
+Jedna z nejsilnějších jednotek nepřátelské frakce s vynikajícími zbraněmi a nejodolnější zbrojí.
+Zdraví: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebel v hejkalu
+Jedna z nejsilnějších jednotek nepřátelské frakce, velmi nenápadná a agresivní.
+Zdraví: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Nasadit obličejový štít</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Sundat obličejový štít</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Voják OSN]
+Hlídkuje na silnicích v trojicích pod vedením vojáka v modrém baretu. Bojují s bandity i nakaženými, nabízejí přeživším zásoby a žádají o pomoc s misemi.
+Na ty se špatnou karmou střílejí bez varování.
+ - 
+Zdraví: 260</name>
+</text>
 </list>

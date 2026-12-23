@@ -1,6 +1,6 @@
 # MDZ+ Reimagined for iPhone / iPad
 
-The iOS app of **MDZ+ Reimagined** (2.3.9-mp27c4). It is the same game as the Android APK and the PC build, so it plays on the same multiplayer servers.
+The iOS app of **MDZ+ Expansion Edition** (3.0.0-mp29a). It is the same game as the Android APK and the PC build, so it plays on the same multiplayer servers. Two builds: the full game, and a no-shader build for older iPhones and iPads. Sound: every .ogg has an .m4a twin that iOS plays (`mdz_ios_audio.js`, loaded first).
 
 **Download:** get the `.ipa` from [Releases](../../releases). It is unsigned: your sideloading tool signs it during the install.
 
@@ -55,8 +55,9 @@ This repository guards against that in three ways:
 
 Only change Cordova or plugin versions together with a game build that knows their hashes. Regenerate the files with `ios/tools/platform-www.cjs`, then put the new `ios/ac-platform.json` into the game's anti-cheat.
 
+Sound: iOS can't play `.ogg`, so every sound and music file also ships as `.m4a` (AAC) and the game picks the format the device plays (`mdz_ios_audio.js`).
+
 What the iOS app cannot do:
 
 - **Host a LAN game.** Android's built-in server (MDZHost) is Java-only. Joining LAN games, servers and P2P games works.
 - **Save a world export to a file.** That uses Android's file access; worlds and survivors are still saved inside the app as usual.
-- **Play some sounds, on some iPhones.** About a hundred of the game's newer sounds exist only as `.ogg`, which some iOS versions can't play; those sounds are then silent.

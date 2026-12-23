@@ -181,8 +181,8 @@
 <name>Faca de Açougueiro</name>
 </item>
 <item>
-<id>45</id>
-<name>Morfina</name>
+	<id>45</id>
+	<name>Morfina</name>
 </item>
 <item>
 <id>46</id>
@@ -600,7 +600,7 @@
 
 <item>
 	<id>149</id>
-	<name>Supressor 7.62/.308</name>
+	<name>Silenciador 7.62</name>
 </item>
 
 <item>
@@ -648,16 +648,16 @@
 <name>Caixa de Transporte para Cão</name>
 </item>
 <item>
-<id>710</id>
-<name>Adrenalina</name>
+	<id>710</id>
+	<name>Adrenalina</name>
 </item>
 <item>
 <id>711</id>
 <name>Traje Militar de Proteção Classe A</name>
 </item>
 <item>
-<id>712</id>
-<name>Mapa Avançado</name>
+	<id>712</id>
+	<name>Mapa avançado</name>
 </item>
 <item>
 <id>713</id>
@@ -1654,6 +1654,13 @@
 <id>790</id>
 <name>NVG P45</name>
 </item>
+
+<!--GPNVG-18 device (round 70)-->
+<item>
+	<id>823</id>
+	<name>GPNVG-18</name>
+</item>
+
 <item>
 <id>791</id>
 <name>Capacete de Assalto P45</name>
@@ -1683,1962 +1690,1962 @@
 <!-- round 40, Tarkov mode: the new items 1001-1384 (English for now) -->
 <item>
 	<id>1001</id>
-	<name>Rusty Bolts</name>
+	<name>Parafusos enferrujados</name>
 </item>
 
 <item>
 	<id>1002</id>
-	<name>Hex Nuts</name>
+	<name>Porcas sextavadas</name>
 </item>
 
 <item>
 	<id>1003</id>
-	<name>Metal Washers</name>
+	<name>Arruelas</name>
 </item>
 
 <item>
 	<id>1004</id>
-	<name>Nails</name>
+	<name>Pregos</name>
 </item>
 
 <item>
 	<id>1005</id>
-	<name>Screws</name>
+	<name>Parafusos de rosca</name>
 </item>
 
 <item>
 	<id>1006</id>
-	<name>Ball Bearing</name>
+	<name>Rolamento</name>
 </item>
 
 <item>
 	<id>1007</id>
-	<name>Steel Spring</name>
+	<name>Mola de aço</name>
 </item>
 
 <item>
 	<id>1008</id>
-	<name>Scrap Metal</name>
+	<name>Sucata de metal</name>
 </item>
 
 <item>
 	<id>1009</id>
-	<name>Copper Wire</name>
+	<name>Fio de cobre</name>
 </item>
 
 <item>
 	<id>1010</id>
-	<name>Insulated Wires</name>
+	<name>Fios isolados</name>
 </item>
 
 <item>
 	<id>1011</id>
-	<name>Electrical Tape</name>
+	<name>Fita isolante</name>
 </item>
 
 <item>
 	<id>1012</id>
-	<name>Duct Tape</name>
+	<name>Silver tape</name>
 </item>
 
 <item>
 	<id>1013</id>
-	<name>Cable Ties</name>
+	<name>Abraçadeiras</name>
 </item>
 
 <item>
 	<id>1014</id>
-	<name>Electrical Fuse</name>
+	<name>Fusível</name>
 </item>
 
 <item>
 	<id>1015</id>
-	<name>Light Bulb</name>
+	<name>Lâmpada</name>
 </item>
 
 <item>
 	<id>1016</id>
-	<name>Spark Plug</name>
+	<name>Vela de ignição</name>
 </item>
 
 <item>
 	<id>1017</id>
-	<name>AA Battery</name>
+	<name>Pilha AA</name>
 </item>
 
 <item>
 	<id>1018</id>
-	<name>D Battery</name>
+	<name>Pilha D</name>
 </item>
 
 <item>
 	<id>1019</id>
-	<name>Ceramic Insulator</name>
+	<name>Isolador de cerâmica</name>
 </item>
 
 <item>
 	<id>1020</id>
-	<name>Rechargeable Battery Pack</name>
+	<name>Pacote de baterias</name>
 </item>
 
 <item>
 	<id>1021</id>
-	<name>Circuit Board</name>
+	<name>Placa de circuito</name>
 </item>
 
 <item>
 	<id>1022</id>
-	<name>RAM Module</name>
+	<name>Pente de memória</name>
 </item>
 
 <item>
 	<id>1023</id>
-	<name>Processor</name>
+	<name>Processador</name>
 </item>
 
 <item>
 	<id>1024</id>
-	<name>Broken Smartphone</name>
+	<name>Celular quebrado</name>
 </item>
 
 <item>
 	<id>1025</id>
-	<name>Cracked LCD Panel</name>
+	<name>Tela LCD trincada</name>
 </item>
 
 <item>
 	<id>1026</id>
-	<name>Computer Fan</name>
+	<name>Ventoinha de PC</name>
 </item>
 
 <item>
 	<id>1027</id>
-	<name>Hard Drive</name>
+	<name>Disco rígido</name>
 </item>
 
 <item>
 	<id>1028</id>
-	<name>Power Supply Unit</name>
+	<name>Fonte de alimentação</name>
 </item>
 
 <item>
 	<id>1029</id>
-	<name>Electric Motor</name>
+	<name>Motor elétrico</name>
 </item>
 
 <item>
 	<id>1030</id>
-	<name>Electrical Relay</name>
+	<name>Relé elétrico</name>
 </item>
 
 <item>
 	<id>1031</id>
-	<name>Capacitors</name>
+	<name>Capacitores</name>
 </item>
 
 <item>
 	<id>1032</id>
-	<name>Transformer</name>
+	<name>Transformador</name>
 </item>
 
 <item>
 	<id>1033</id>
-	<name>Wrench</name>
+	<name>Chave de boca</name>
 </item>
 
 <item>
 	<id>1034</id>
-	<name>Pliers</name>
+	<name>Alicate</name>
 </item>
 
 <item>
 	<id>1035</id>
-	<name>Screwdriver</name>
+	<name>Chave de fenda</name>
 </item>
 
 <item>
 	<id>1036</id>
-	<name>Hammer</name>
+	<name>Martelo</name>
 </item>
 
 <item>
 	<id>1037</id>
-	<name>Hacksaw</name>
+	<name>Serra de arco</name>
 </item>
 
 <item>
 	<id>1038</id>
-	<name>Measuring Tape</name>
+	<name>Trena</name>
 </item>
 
 <item>
 	<id>1039</id>
-	<name>Metal File</name>
+	<name>Lima de metal</name>
 </item>
 
 <item>
 	<id>1040</id>
-	<name>Hand Drill</name>
+	<name>Furadeira manual</name>
 </item>
 
 <item>
 	<id>1041</id>
-	<name>Empty Tin Can</name>
+	<name>Lata vazia</name>
 </item>
 
 <item>
 	<id>1042</id>
-	<name>Crushed Aluminium Can</name>
+	<name>Lata amassada</name>
 </item>
 
 <item>
 	<id>1043</id>
-	<name>Empty Glass Bottle</name>
+	<name>Garrafa de vidro vazia</name>
 </item>
 
 <item>
 	<id>1044</id>
-	<name>Broken Glass</name>
+	<name>Vidro quebrado</name>
 </item>
 
 <item>
 	<id>1045</id>
-	<name>Silica Gel Packet</name>
+	<name>Sachê de sílica gel</name>
 </item>
 
 <item>
 	<id>1046</id>
-	<name>Rubber Hose</name>
+	<name>Mangueira de borracha</name>
 </item>
 
 <item>
 	<id>1047</id>
-	<name>Rubber Scraps</name>
+	<name>Restos de borracha</name>
 </item>
 
 <item>
 	<id>1048</id>
-	<name>Worn Tyre Chunk</name>
+	<name>Pedaço de pneu</name>
 </item>
 
 <item>
 	<id>1049</id>
-	<name>Pressure Gauge</name>
+	<name>Manômetro</name>
 </item>
 
 <item>
 	<id>1050</id>
-	<name>Valve Wheel</name>
+	<name>Volante de válvula</name>
 </item>
 
 <item>
 	<id>1051</id>
-	<name>Pipe Elbow</name>
+	<name>Cotovelo de cano</name>
 </item>
 
 <item>
 	<id>1052</id>
-	<name>Rusty Pipe</name>
+	<name>Cano enferrujado</name>
 </item>
 
 <item>
 	<id>1053</id>
-	<name>Bicycle Chain</name>
+	<name>Corrente de bicicleta</name>
 </item>
 
 <item>
 	<id>1054</id>
-	<name>Gear Cog</name>
+	<name>Engrenagem</name>
 </item>
 
 <item>
 	<id>1055</id>
-	<name>Padlock</name>
+	<name>Cadeado</name>
 </item>
 
 <item>
 	<id>1056</id>
-	<name>Key Ring</name>
+	<name>Molho de chaves</name>
 </item>
 
 <item>
 	<id>1057</id>
-	<name>Sewing Thread</name>
+	<name>Linha de costura</name>
 </item>
 
 <item>
 	<id>1058</id>
-	<name>Fabric Scraps</name>
+	<name>Retalhos de tecido</name>
 </item>
 
 <item>
 	<id>1059</id>
-	<name>Leather Scraps</name>
+	<name>Retalhos de couro</name>
 </item>
 
 <item>
 	<id>1060</id>
-	<name>Rope</name>
+	<name>Corda</name>
 </item>
 
 <item>
 	<id>1061</id>
-	<name>Soap</name>
+	<name>Sabonete</name>
 </item>
 
 <item>
 	<id>1062</id>
-	<name>Toothpaste</name>
+	<name>Pasta de dente</name>
 </item>
 
 <item>
 	<id>1063</id>
-	<name>Empty Oil Tin</name>
+	<name>Lata de óleo vazia</name>
 </item>
 
 <item>
 	<id>1064</id>
-	<name>Air Filter</name>
+	<name>Filtro de ar</name>
 </item>
 
 <item>
 	<id>1065</id>
-	<name>Gold Wristwatch</name>
+	<name>Relógio de ouro</name>
 </item>
 
 <item>
 	<id>1066</id>
-	<name>Silver Pocket Watch</name>
+	<name>Relógio de bolso de prata</name>
 </item>
 
 <item>
 	<id>1067</id>
-	<name>Gold Chain</name>
+	<name>Corrente de ouro</name>
 </item>
 
 <item>
 	<id>1068</id>
-	<name>Ruby Ring</name>
+	<name>Anel de rubi</name>
 </item>
 
 <item>
 	<id>1069</id>
-	<name>Pearl Necklace</name>
+	<name>Colar de pérolas</name>
 </item>
 
 <item>
 	<id>1070</id>
-	<name>Golden Brooch</name>
+	<name>Broche dourado</name>
 </item>
 
 <item>
 	<id>1071</id>
-	<name>Silver Bracelet</name>
+	<name>Pulseira de prata</name>
 </item>
 
 <item>
 	<id>1072</id>
-	<name>Gold Ingot</name>
+	<name>Barra de ouro</name>
 </item>
 
 <item>
 	<id>1073</id>
-	<name>Silver Ingot</name>
+	<name>Barra de prata</name>
 </item>
 
 <item>
 	<id>1074</id>
-	<name>Old Coins</name>
+	<name>Moedas antigas</name>
 </item>
 
 <item>
 	<id>1075</id>
-	<name>Banknote Roll</name>
+	<name>Rolo de notas</name>
 </item>
 
 <item>
 	<id>1076</id>
-	<name>Leather Wallet</name>
+	<name>Carteira de couro</name>
 </item>
 
 <item>
 	<id>1077</id>
-	<name>Passport</name>
+	<name>Passaporte</name>
 </item>
 
 <item>
 	<id>1078</id>
-	<name>Classified Documents</name>
+	<name>Documentos sigilosos</name>
 </item>
 
 <item>
 	<id>1079</id>
-	<name>Red Access Keycard</name>
+	<name>Crachá vermelho</name>
 </item>
 
 <item>
 	<id>1080</id>
-	<name>Blue Access Keycard</name>
+	<name>Cartão de acesso azul</name>
 </item>
 
 <item>
 	<id>1081</id>
-	<name>USB Flash Drive</name>
+	<name>Pen drive</name>
 </item>
 
 <item>
 	<id>1082</id>
-	<name>SD Memory Card</name>
+	<name>Cartão SD</name>
 </item>
 
 <item>
 	<id>1083</id>
-	<name>Solid-State Drive</name>
+	<name>SSD</name>
 </item>
 
 <item>
 	<id>1084</id>
-	<name>Graphics Card</name>
+	<name>Placa de vídeo</name>
 </item>
 
 <item>
 	<id>1085</id>
-	<name>Handheld Radio</name>
+	<name>Rádio portátil</name>
 </item>
 
 <item>
 	<id>1086</id>
-	<name>Digital Camera</name>
+	<name>Câmera digital</name>
 </item>
 
 <item>
 	<id>1087</id>
-	<name>Camera Lens</name>
+	<name>Lente de câmera</name>
 </item>
 
 <item>
 	<id>1088</id>
-	<name>Handheld Game Console</name>
+	<name>Videogame portátil</name>
 </item>
 
 <item>
 	<id>1089</id>
-	<name>Radiation Dosimeter</name>
+	<name>Dosímetro</name>
 </item>
 
 <item>
 	<id>1090</id>
-	<name>Digital Multimeter</name>
+	<name>Multímetro</name>
 </item>
 
 <item>
 	<id>1091</id>
-	<name>Compass</name>
+	<name>Bússola</name>
 </item>
 
 <item>
 	<id>1092</id>
-	<name>Binoculars (broken)</name>
+	<name>Binóculo (quebrado)</name>
 </item>
 
 <item>
 	<id>1093</id>
-	<name>Brass Telescope</name>
+	<name>Luneta de latão</name>
 </item>
 
 <item>
 	<id>1094</id>
-	<name>Stopwatch</name>
+	<name>Cronômetro</name>
 </item>
 
 <item>
 	<id>1095</id>
-	<name>Security Key Fob</name>
+	<name>Chaveiro de segurança</name>
 </item>
 
 <item>
 	<id>1096</id>
-	<name>GPS Receiver</name>
+	<name>Receptor GPS</name>
 </item>
 
 <item>
 	<id>1097</id>
-	<name>Golden Cat Figurine</name>
+	<name>Gato dourado</name>
 </item>
 
 <item>
 	<id>1098</id>
-	<name>Bronze Horse Figurine</name>
+	<name>Cavalo de bronze</name>
 </item>
 
 <item>
 	<id>1099</id>
-	<name>Wooden Bear Figurine</name>
+	<name>Urso de madeira</name>
 </item>
 
 <item>
 	<id>1100</id>
-	<name>Porcelain Teacup</name>
+	<name>Xícara de porcelana</name>
 </item>
 
 <item>
 	<id>1101</id>
-	<name>Silver Spoon</name>
+	<name>Colher de prata</name>
 </item>
 
 <item>
 	<id>1102</id>
-	<name>Brass Candlestick</name>
+	<name>Castiçal de latão</name>
 </item>
 
 <item>
 	<id>1103</id>
-	<name>Jade Pendant</name>
+	<name>Pingente de jade</name>
 </item>
 
 <item>
 	<id>1104</id>
-	<name>Purple Gemstone</name>
+	<name>Pedra roxa</name>
 </item>
 
 <item>
 	<id>1105</id>
-	<name>Coffee Bag</name>
+	<name>Pacote de café</name>
 </item>
 
 <item>
 	<id>1106</id>
-	<name>Tea Box</name>
+	<name>Caixa de chá</name>
 </item>
 
 <item>
 	<id>1107</id>
-	<name>Chocolate Bar</name>
+	<name>Barra de chocolate</name>
 </item>
 
 <item>
 	<id>1108</id>
-	<name>Sugar Packet</name>
+	<name>Pacote de açúcar</name>
 </item>
 
 <item>
 	<id>1109</id>
-	<name>Chewing Gum</name>
+	<name>Chiclete</name>
 </item>
 
 <item>
 	<id>1110</id>
-	<name>Cigarette Carton</name>
+	<name>Pacote de cigarros</name>
 </item>
 
 <item>
 	<id>1111</id>
-	<name>Cigar Case</name>
+	<name>Estojo de charutos</name>
 </item>
 
 <item>
 	<id>1112</id>
-	<name>Matchbox</name>
+	<name>Caixa de fósforos</name>
 </item>
 
 <item>
 	<id>1113</id>
-	<name>Fuel Conditioner</name>
+	<name>Aditivo de combustível</name>
 </item>
 
 <item>
 	<id>1114</id>
-	<name>Gun Oil</name>
+	<name>Óleo para armas</name>
 </item>
 
 <item>
 	<id>1115</id>
-	<name>Sewing Kit</name>
+	<name>Kit de costura</name>
 </item>
 
 <item>
 	<id>1116</id>
-	<name>Copper Foil</name>
+	<name>Folha de cobre</name>
 </item>
 
 <item>
 	<id>1117</id>
-	<name>Silicone Sealant</name>
+	<name>Silicone vedante</name>
 </item>
 
 <item>
 	<id>1118</id>
-	<name>Instant Glue</name>
+	<name>Cola instantânea</name>
 </item>
 
 <item>
 	<id>1119</id>
-	<name>Polishing Paste</name>
+	<name>Pasta de polir</name>
 </item>
 
 <item>
 	<id>1120</id>
-	<name>Metal Rivets</name>
+	<name>Rebites</name>
 </item>
 
 <item>
 	<id>1121</id>
-	<name>Document Pouch</name>
+	<name>Bolsa de documentos</name>
 </item>
 
 <item>
 	<id>1122</id>
-	<name>Technical Blueprint</name>
+	<name>Planta técnica</name>
 </item>
 
 <item>
 	<id>1123</id>
-	<name>Microfilm Reel</name>
+	<name>Rolo de microfilme</name>
 </item>
 
 <item>
 	<id>1124</id>
-	<name>Cassette Tape</name>
+	<name>Fita cassete</name>
 </item>
 
 <item>
 	<id>1125</id>
-	<name>VHS Tape</name>
+	<name>Fita VHS</name>
 </item>
 
 <item>
 	<id>1126</id>
-	<name>Floppy Disk</name>
+	<name>Disquete</name>
 </item>
 
 <item>
 	<id>1127</id>
-	<name>Military Dog Tags</name>
+	<name>Placas militares</name>
 </item>
 
 <item>
 	<id>1128</id>
-	<name>Stamp Album</name>
+	<name>Álbum de selos</name>
 </item>
 
 <item>
 	<id>1129</id>
-	<name>Sterile Swab Tube</name>
+	<name>Tubo com swab estéril</name>
 </item>
 
 <item>
 	<id>1130</id>
-	<name>Specimen Jar</name>
+	<name>Pote de amostras</name>
 </item>
 
 <item>
 	<id>1131</id>
-	<name>Petri Dish</name>
+	<name>Placa de Petri</name>
 </item>
 
 <item>
 	<id>1132</id>
-	<name>Test Tube Rack</name>
+	<name>Estante de tubos</name>
 </item>
 
 <item>
 	<id>1133</id>
-	<name>Microscope Slide Box</name>
+	<name>Caixa de lâminas</name>
 </item>
 
 <item>
 	<id>1134</id>
-	<name>Glass Pipette</name>
+	<name>Pipeta de vidro</name>
 </item>
 
 <item>
 	<id>1135</id>
-	<name>Graduated Cylinder</name>
+	<name>Proveta graduada</name>
 </item>
 
 <item>
 	<id>1136</id>
-	<name>Conical Flask</name>
+	<name>Erlenmeyer</name>
 </item>
 
 <item>
 	<id>1137</id>
-	<name>Amber Reagent Vial</name>
+	<name>Reagente âmbar</name>
 </item>
 
 <item>
 	<id>1138</id>
-	<name>Litmus Paper Booklet</name>
+	<name>Papel de tornassol</name>
 </item>
 
 <item>
 	<id>1139</id>
-	<name>Chromatography Strip Tin</name>
+	<name>Lata de tiras de teste</name>
 </item>
 
 <item>
 	<id>1140</id>
-	<name>Glass Stirring Rod</name>
+	<name>Bastão de vidro</name>
 </item>
 
 <item>
 	<id>1141</id>
-	<name>Porcelain Crucible</name>
+	<name>Cadinho de porcelana</name>
 </item>
 
 <item>
 	<id>1142</id>
-	<name>Mortar and Pestle</name>
+	<name>Pilão e almofariz</name>
 </item>
 
 <item>
 	<id>1143</id>
-	<name>Glass Funnel</name>
+	<name>Funil de vidro</name>
 </item>
 
 <item>
 	<id>1144</id>
-	<name>Laboratory Powder Scoop</name>
+	<name>Espátula de laboratório</name>
 </item>
 
 <item>
 	<id>1145</id>
-	<name>Surgical Scissors</name>
+	<name>Tesoura cirúrgica</name>
 </item>
 
 <item>
 	<id>1146</id>
-	<name>Hemostat Forceps</name>
+	<name>Pinça hemostática</name>
 </item>
 
 <item>
 	<id>1147</id>
-	<name>Precision Tweezers</name>
+	<name>Pinça de precisão</name>
 </item>
 
 <item>
 	<id>1148</id>
-	<name>Scalpel</name>
+	<name>Bisturi</name>
 </item>
 
 <item>
 	<id>1149</id>
-	<name>Dental Mirror</name>
+	<name>Espelho dental</name>
 </item>
 
 <item>
 	<id>1150</id>
-	<name>Dental Probe</name>
+	<name>Sonda dental</name>
 </item>
 
 <item>
 	<id>1151</id>
-	<name>Stethoscope</name>
+	<name>Estetoscópio</name>
 </item>
 
 <item>
 	<id>1152</id>
-	<name>Otoscope</name>
+	<name>Otoscópio</name>
 </item>
 
 <item>
 	<id>1153</id>
-	<name>Pulse Oximeter</name>
+	<name>Oxímetro de pulso</name>
 </item>
 
 <item>
 	<id>1154</id>
-	<name>Digital Thermometer</name>
+	<name>Termômetro digital</name>
 </item>
 
 <item>
 	<id>1155</id>
-	<name>Blood Pressure Cuff</name>
+	<name>Braçadeira de pressão</name>
 </item>
 
 <item>
 	<id>1156</id>
-	<name>Ophthalmoscope</name>
+	<name>Oftalmoscópio</name>
 </item>
 
 <item>
 	<id>1157</id>
-	<name>Reflex Hammer</name>
+	<name>Martelo de reflexo</name>
 </item>
 
 <item>
 	<id>1158</id>
-	<name>Tongue Depressor Pack</name>
+	<name>Abaixadores de língua</name>
 </item>
 
 <item>
 	<id>1159</id>
-	<name>Dental Crown</name>
+	<name>Coroa dentária</name>
 </item>
 
 <item>
 	<id>1160</id>
-	<name>Denture Case</name>
+	<name>Estojo de dentadura</name>
 </item>
 
 <item>
 	<id>1161</id>
-	<name>Saline IV Bag</name>
+	<name>Bolsa de soro</name>
 </item>
 
 <item>
 	<id>1162</id>
-	<name>Blood Bag</name>
+	<name>Bolsa de sangue</name>
 </item>
 
 <item>
 	<id>1163</id>
-	<name>IV Drip Tubing</name>
+	<name>Equipo de soro</name>
 </item>
 
 <item>
 	<id>1164</id>
-	<name>Sterile Syringe</name>
+	<name>Seringa estéril</name>
 </item>
 
 <item>
 	<id>1165</id>
-	<name>Sterile Needle Packet</name>
+	<name>Agulha estéril</name>
 </item>
 
 <item>
 	<id>1166</id>
-	<name>Suture Kit</name>
+	<name>Kit de sutura</name>
 </item>
 
 <item>
 	<id>1167</id>
-	<name>Tourniquet</name>
+	<name>Torniquete</name>
 </item>
 
 <item>
 	<id>1168</id>
-	<name>Medical Splint</name>
+	<name>Tala médica</name>
 </item>
 
 <item>
 	<id>1169</id>
-	<name>Instant Cold Pack</name>
+	<name>Bolsa de gelo instantâneo</name>
 </item>
 
 <item>
 	<id>1170</id>
-	<name>Heat Patch</name>
+	<name>Adesivo térmico</name>
 </item>
 
 <item>
 	<id>1171</id>
-	<name>Burn Gel Sachet</name>
+	<name>Gel para queimaduras</name>
 </item>
 
 <item>
 	<id>1172</id>
-	<name>Alcohol Wipe Sachet</name>
+	<name>Lenço com álcool</name>
 </item>
 
 <item>
 	<id>1173</id>
-	<name>Inhaler</name>
+	<name>Inalador</name>
 </item>
 
 <item>
 	<id>1174</id>
-	<name>Nasal Spray</name>
+	<name>Spray nasal</name>
 </item>
 
 <item>
 	<id>1175</id>
-	<name>Eye Drops</name>
+	<name>Colírio</name>
 </item>
 
 <item>
 	<id>1176</id>
-	<name>Dental Cement Pot</name>
+	<name>Cimento dental</name>
 </item>
 
 <item>
 	<id>1177</id>
-	<name>Protective Goggles</name>
+	<name>Óculos de proteção</name>
 </item>
 
 <item>
 	<id>1178</id>
-	<name>Surgical Glove Pack</name>
+	<name>Luvas cirúrgicas</name>
 </item>
 
 <item>
 	<id>1179</id>
-	<name>Bouffant Cap</name>
+	<name>Touca descartável</name>
 </item>
 
 <item>
 	<id>1180</id>
-	<name>Shoe Cover Pack</name>
+	<name>Propés</name>
 </item>
 
 <item>
 	<id>1181</id>
-	<name>Folded Sterile Drape</name>
+	<name>Campo estéril</name>
 </item>
 
 <item>
 	<id>1182</id>
-	<name>Folded Laboratory Apron</name>
+	<name>Avental de laboratório</name>
 </item>
 
 <item>
 	<id>1183</id>
-	<name>Biohazard Sample Case</name>
+	<name>Maleta de risco biológico</name>
 </item>
 
 <item>
 	<id>1184</id>
-	<name>Film Radiation Badge</name>
+	<name>Dosímetro de filme</name>
 </item>
 
 <item>
 	<id>1185</id>
-	<name>Microscope Objective</name>
+	<name>Objetiva de microscópio</name>
 </item>
 
 <item>
 	<id>1186</id>
-	<name>Centrifuge Rotor</name>
+	<name>Rotor de centrífuga</name>
 </item>
 
 <item>
 	<id>1187</id>
-	<name>Microscope Eyepiece</name>
+	<name>Ocular de microscópio</name>
 </item>
 
 <item>
 	<id>1188</id>
-	<name>Vacuum Flask Stopper</name>
+	<name>Rolha de frasco a vácuo</name>
 </item>
 
 <item>
 	<id>1189</id>
-	<name>Rubber Lab Stopper</name>
+	<name>Rolha de borracha</name>
 </item>
 
 <item>
 	<id>1190</id>
-	<name>Test Tube Brush</name>
+	<name>Escova de tubos</name>
 </item>
 
 <item>
 	<id>1191</id>
-	<name>Reagent Bottle Caps</name>
+	<name>Tampas de frascos</name>
 </item>
 
 <item>
 	<id>1192</id>
-	<name>Specimen Transport Envelope</name>
+	<name>Envelope de amostras</name>
 </item>
 
 <item>
 	<id>1193</id>
-	<name>Ratchet Driver</name>
+	<name>Catraca</name>
 </item>
 
 <item>
 	<id>1194</id>
-	<name>Socket Set Case</name>
+	<name>Jogo de soquetes</name>
 </item>
 
 <item>
 	<id>1195</id>
-	<name>Hex Key Set</name>
+	<name>Jogo de chaves Allen</name>
 </item>
 
 <item>
 	<id>1196</id>
-	<name>Bolt Cutters</name>
+	<name>Corta-vergalhão</name>
 </item>
 
 <item>
 	<id>1197</id>
-	<name>Crowbar</name>
+	<name>Pé de cabra</name>
 </item>
 
 <item>
 	<id>1198</id>
-	<name>Pipe Wrench</name>
+	<name>Chave de grifo</name>
 </item>
 
 <item>
 	<id>1199</id>
-	<name>Wire Strippers</name>
+	<name>Desencapador de fios</name>
 </item>
 
 <item>
 	<id>1200</id>
-	<name>Tin Snips</name>
+	<name>Tesoura de chapa</name>
 </item>
 
 <item>
 	<id>1201</id>
-	<name>Chisel</name>
+	<name>Talhadeira</name>
 </item>
 
 <item>
 	<id>1202</id>
-	<name>Centre Punch</name>
+	<name>Punção de centro</name>
 </item>
 
 <item>
 	<id>1203</id>
-	<name>Bench Vise</name>
+	<name>Morsa de bancada</name>
 </item>
 
 <item>
 	<id>1204</id>
-	<name>G Clamp</name>
+	<name>Grampo sargento</name>
 </item>
 
 <item>
 	<id>1205</id>
-	<name>Spirit Level</name>
+	<name>Nível de bolha</name>
 </item>
 
 <item>
 	<id>1206</id>
-	<name>Vernier Calipers</name>
+	<name>Paquímetro</name>
 </item>
 
 <item>
 	<id>1207</id>
-	<name>Soldering Iron</name>
+	<name>Ferro de solda</name>
 </item>
 
 <item>
 	<id>1208</id>
-	<name>Solder Spool</name>
+	<name>Carretel de solda</name>
 </item>
 
 <item>
 	<id>1209</id>
-	<name>Drill Bit Set</name>
+	<name>Jogo de brocas</name>
 </item>
 
 <item>
 	<id>1210</id>
-	<name>Grinding Disc</name>
+	<name>Disco de desbaste</name>
 </item>
 
 <item>
 	<id>1211</id>
-	<name>Cutting Disc</name>
+	<name>Disco de corte</name>
 </item>
 
 <item>
 	<id>1212</id>
-	<name>Sandpaper Sheets</name>
+	<name>Lixa</name>
 </item>
 
 <item>
 	<id>1213</id>
-	<name>Wire Brush</name>
+	<name>Escova de aço</name>
 </item>
 
 <item>
 	<id>1214</id>
-	<name>Welding Electrode Bundle</name>
+	<name>Eletrodos de solda</name>
 </item>
 
 <item>
 	<id>1215</id>
-	<name>Propane Cylinder</name>
+	<name>Botijão de propano</name>
 </item>
 
 <item>
 	<id>1216</id>
-	<name>Blowtorch Head</name>
+	<name>Bico de maçarico</name>
 </item>
 
 <item>
 	<id>1217</id>
-	<name>Hydraulic Jack</name>
+	<name>Macaco hidráulico</name>
 </item>
 
 <item>
 	<id>1218</id>
-	<name>Pulley Block</name>
+	<name>Polia</name>
 </item>
 
 <item>
 	<id>1219</id>
-	<name>Turnbuckle</name>
+	<name>Esticador</name>
 </item>
 
 <item>
 	<id>1220</id>
-	<name>Carabiner</name>
+	<name>Mosquetão</name>
 </item>
 
 <item>
 	<id>1221</id>
-	<name>Steel Cable Reel</name>
+	<name>Carretel de cabo de aço</name>
 </item>
 
 <item>
 	<id>1222</id>
-	<name>Chain Hook</name>
+	<name>Gancho de corrente</name>
 </item>
 
 <item>
 	<id>1223</id>
-	<name>Lifting Shackle</name>
+	<name>Manilha</name>
 </item>
 
 <item>
 	<id>1224</id>
-	<name>Lifting Strap</name>
+	<name>Cinta de içamento</name>
 </item>
 
 <item>
 	<id>1225</id>
-	<name>Plumbing Tee</name>
+	<name>Tê hidráulico</name>
 </item>
 
 <item>
 	<id>1226</id>
-	<name>Pipe Flange</name>
+	<name>Flange de cano</name>
 </item>
 
 <item>
 	<id>1227</id>
-	<name>Water Tap</name>
+	<name>Torneira</name>
 </item>
 
 <item>
 	<id>1228</id>
-	<name>Brass Coupler</name>
+	<name>Luva de latão</name>
 </item>
 
 <item>
 	<id>1229</id>
-	<name>Radiator Cap</name>
+	<name>Tampa do radiador</name>
 </item>
 
 <item>
 	<id>1230</id>
-	<name>Thermostat Housing</name>
+	<name>Carcaça do termostato</name>
 </item>
 
 <item>
 	<id>1231</id>
-	<name>Engine Piston</name>
+	<name>Pistão</name>
 </item>
 
 <item>
 	<id>1232</id>
-	<name>Connecting Rod</name>
+	<name>Biela</name>
 </item>
 
 <item>
 	<id>1233</id>
-	<name>Camshaft</name>
+	<name>Comando de válvulas</name>
 </item>
 
 <item>
 	<id>1234</id>
-	<name>Crankshaft</name>
+	<name>Virabrequim</name>
 </item>
 
 <item>
 	<id>1235</id>
-	<name>Alternator</name>
+	<name>Alternador</name>
 </item>
 
 <item>
 	<id>1236</id>
-	<name>Starter Motor</name>
+	<name>Motor de arranque</name>
 </item>
 
 <item>
 	<id>1237</id>
-	<name>Clutch Plate</name>
+	<name>Disco de embreagem</name>
 </item>
 
 <item>
 	<id>1238</id>
-	<name>Brake Pads</name>
+	<name>Pastilhas de freio</name>
 </item>
 
 <item>
 	<id>1239</id>
-	<name>Brake Disc</name>
+	<name>Disco de freio</name>
 </item>
 
 <item>
 	<id>1240</id>
-	<name>Fuel Filter</name>
+	<name>Filtro de combustível</name>
 </item>
 
 <item>
 	<id>1241</id>
-	<name>Ceramic Tile</name>
+	<name>Azulejo</name>
 </item>
 
 <item>
 	<id>1242</id>
-	<name>Clay Brick</name>
+	<name>Tijolo</name>
 </item>
 
 <item>
 	<id>1243</id>
-	<name>Cement Bag</name>
+	<name>Saco de cimento</name>
 </item>
 
 <item>
 	<id>1244</id>
-	<name>Plaster Bag</name>
+	<name>Saco de gesso</name>
 </item>
 
 <item>
 	<id>1245</id>
-	<name>Roofing Shingles</name>
+	<name>Telhas</name>
 </item>
 
 <item>
 	<id>1246</id>
-	<name>Insulation Foam</name>
+	<name>Espuma isolante</name>
 </item>
 
 <item>
 	<id>1247</id>
-	<name>Plywood Boards</name>
+	<name>Chapas de compensado</name>
 </item>
 
 <item>
 	<id>1248</id>
-	<name>Fibreglass Roll</name>
+	<name>Rolo de lã de vidro</name>
 </item>
 
 <item>
 	<id>1249</id>
-	<name>Gunpowder Jar</name>
+	<name>Pote de pólvora</name>
 </item>
 
 <item>
 	<id>1250</id>
-	<name>Sulphur Bag</name>
+	<name>Saco de enxofre</name>
 </item>
 
 <item>
 	<id>1251</id>
-	<name>Coal Lump</name>
+	<name>Pedra de carvão</name>
 </item>
 
 <item>
 	<id>1252</id>
-	<name>Charcoal Lump</name>
+	<name>Carvão vegetal</name>
 </item>
 
 <item>
 	<id>1253</id>
-	<name>Lead Scrap</name>
+	<name>Sucata de chumbo</name>
 </item>
 
 <item>
 	<id>1254</id>
-	<name>Zinc Scrap</name>
+	<name>Sucata de zinco</name>
 </item>
 
 <item>
 	<id>1255</id>
-	<name>Steel Rebar Bundle</name>
+	<name>Feixe de vergalhões</name>
 </item>
 
 <item>
 	<id>1256</id>
-	<name>Aluminium Extrusion</name>
+	<name>Perfil de alumínio</name>
 </item>
 
 <item>
 	<id>1257</id>
-	<name>Wedding Photograph</name>
+	<name>Foto de casamento</name>
 </item>
 
 <item>
 	<id>1258</id>
-	<name>Portrait Frame</name>
+	<name>Retrato emoldurado</name>
 </item>
 
 <item>
 	<id>1259</id>
-	<name>Military Medal</name>
+	<name>Medalha militar</name>
 </item>
 
 <item>
 	<id>1260</id>
-	<name>Award Ribbon</name>
+	<name>Barreta de fita</name>
 </item>
 
 <item>
 	<id>1261</id>
-	<name>Enamel Pin</name>
+	<name>Pin esmaltado</name>
 </item>
 
 <item>
 	<id>1262</id>
-	<name>Sheriff Badge</name>
+	<name>Distintivo de xerife</name>
 </item>
 
 <item>
 	<id>1263</id>
-	<name>Hockey Mask</name>
+	<name>Máscara de hóquei</name>
 </item>
 
 <item>
 	<id>1264</id>
-	<name>Ceramic Vase</name>
+	<name>Vaso de cerâmica</name>
 </item>
 
 <item>
 	<id>1265</id>
-	<name>Harmonica</name>
+	<name>Gaita</name>
 </item>
 
 <item>
 	<id>1266</id>
-	<name>Music Box</name>
+	<name>Caixinha de música</name>
 </item>
 
 <item>
 	<id>1267</id>
-	<name>Chess Knight</name>
+	<name>Cavalo de xadrez</name>
 </item>
 
 <item>
 	<id>1268</id>
-	<name>Domino Tiles</name>
+	<name>Peças de dominó</name>
 </item>
 
 <item>
 	<id>1269</id>
-	<name>Playing Cards</name>
+	<name>Baralho</name>
 </item>
 
 <item>
 	<id>1270</id>
-	<name>Dice Pair</name>
+	<name>Par de dados</name>
 </item>
 
 <item>
 	<id>1271</id>
-	<name>Puzzle Cube</name>
+	<name>Cubo mágico</name>
 </item>
 
 <item>
 	<id>1272</id>
-	<name>Yo-Yo</name>
+	<name>Ioiô</name>
 </item>
 
 <item>
 	<id>1273</id>
-	<name>Toothbrush</name>
+	<name>Escova de dente</name>
 </item>
 
 <item>
 	<id>1274</id>
-	<name>Comb</name>
+	<name>Pente</name>
 </item>
 
 <item>
 	<id>1275</id>
-	<name>Folding Razor</name>
+	<name>Navalha</name>
 </item>
 
 <item>
 	<id>1276</id>
-	<name>Shaving Brush</name>
+	<name>Pincel de barba</name>
 </item>
 
 <item>
 	<id>1277</id>
-	<name>Razor Blade Pack</name>
+	<name>Lâminas de barbear</name>
 </item>
 
 <item>
 	<id>1278</id>
-	<name>Nail Clippers</name>
+	<name>Cortador de unhas</name>
 </item>
 
 <item>
 	<id>1279</id>
-	<name>Hand Mirror</name>
+	<name>Espelho de mão</name>
 </item>
 
 <item>
 	<id>1280</id>
-	<name>Hair Clip</name>
+	<name>Presilha de cabelo</name>
 </item>
 
 <item>
 	<id>1281</id>
-	<name>Dishcloth</name>
+	<name>Pano de prato</name>
 </item>
 
 <item>
 	<id>1282</id>
-	<name>Cleaning Sponge</name>
+	<name>Esponja de limpeza</name>
 </item>
 
 <item>
 	<id>1283</id>
-	<name>Steel Wool</name>
+	<name>Palha de aço</name>
 </item>
 
 <item>
 	<id>1284</id>
-	<name>Scouring Powder Tin</name>
+	<name>Saponáceo em pó</name>
 </item>
 
 <item>
 	<id>1285</id>
-	<name>Detergent Packet</name>
+	<name>Sachê de detergente</name>
 </item>
 
 <item>
 	<id>1286</id>
-	<name>Laundry Powder Box</name>
+	<name>Sabão em pó</name>
 </item>
 
 <item>
 	<id>1287</id>
-	<name>Beeswax Block</name>
+	<name>Cera de abelha</name>
 </item>
 
 <item>
 	<id>1288</id>
-	<name>Shoe Polish Tin</name>
+	<name>Graxa de sapato</name>
 </item>
 
 <item>
 	<id>1289</id>
-	<name>Empty Food Jar</name>
+	<name>Pote vazio</name>
 </item>
 
 <item>
 	<id>1290</id>
-	<name>Can Opener</name>
+	<name>Abridor de latas</name>
 </item>
 
 <item>
 	<id>1291</id>
-	<name>Corkscrew</name>
+	<name>Saca-rolhas</name>
 </item>
 
 <item>
 	<id>1292</id>
-	<name>Tea Strainer</name>
+	<name>Coador de chá</name>
 </item>
 
 <item>
 	<id>1293</id>
-	<name>Fork</name>
+	<name>Garfo</name>
 </item>
 
 <item>
 	<id>1294</id>
-	<name>Ladle</name>
+	<name>Concha</name>
 </item>
 
 <item>
 	<id>1295</id>
-	<name>Saucepan</name>
+	<name>Panelinha</name>
 </item>
 
 <item>
 	<id>1296</id>
-	<name>Mess Tin</name>
+	<name>Marmita</name>
 </item>
 
 <item>
 	<id>1297</id>
-	<name>Fishing Line Spool</name>
+	<name>Linha de pesca</name>
 </item>
 
 <item>
 	<id>1298</id>
-	<name>Fish Hook Packet</name>
+	<name>Anzóis</name>
 </item>
 
 <item>
 	<id>1299</id>
-	<name>Fishing Sinkers</name>
+	<name>Chumbadas</name>
 </item>
 
 <item>
 	<id>1300</id>
-	<name>Fishing Bobber</name>
+	<name>Boia de pesca</name>
 </item>
 
 <item>
 	<id>1301</id>
-	<name>Metal Fishing Lure</name>
+	<name>Isca metálica</name>
 </item>
 
 <item>
 	<id>1302</id>
-	<name>Foam Fishing Float</name>
+	<name>Boia de espuma</name>
 </item>
 
 <item>
 	<id>1303</id>
-	<name>Folded Gill Net</name>
+	<name>Rede de pesca dobrada</name>
 </item>
 
 <item>
 	<id>1304</id>
-	<name>Folded Crab Trap</name>
+	<name>Armadilha de caranguejo</name>
 </item>
 
 <item>
 	<id>1305</id>
-	<name>Tent Peg Bundle</name>
+	<name>Estacas de barraca</name>
 </item>
 
 <item>
 	<id>1306</id>
-	<name>Folded Tarpaulin</name>
+	<name>Lona dobrada</name>
 </item>
 
 <item>
 	<id>1307</id>
-	<name>Rolled Sleeping Mat</name>
+	<name>Isolante enrolado</name>
 </item>
 
 <item>
 	<id>1308</id>
-	<name>Emergency Foil Blanket</name>
+	<name>Cobertor de emergência</name>
 </item>
 
 <item>
 	<id>1309</id>
-	<name>Mosquito Net</name>
+	<name>Mosquiteiro</name>
 </item>
 
 <item>
 	<id>1310</id>
-	<name>Survival Whistle</name>
+	<name>Apito de sobrevivência</name>
 </item>
 
 <item>
 	<id>1311</id>
-	<name>Signal Mirror</name>
+	<name>Espelho de sinalização</name>
 </item>
 
 <item>
 	<id>1312</id>
-	<name>Hand Warmer Packet</name>
+	<name>Aquecedor de mãos</name>
 </item>
 
 <item>
 	<id>1313</id>
-	<name>Empty Map Case</name>
+	<name>Porta-mapas vazio</name>
 </item>
 
 <item>
 	<id>1314</id>
-	<name>Waterproof Notebook</name>
+	<name>Caderno à prova d'água</name>
 </item>
 
 <item>
 	<id>1315</id>
-	<name>Pencil Bundle</name>
+	<name>Maço de lápis</name>
 </item>
 
 <item>
 	<id>1316</id>
-	<name>Fountain Pen</name>
+	<name>Caneta-tinteiro</name>
 </item>
 
 <item>
 	<id>1317</id>
-	<name>Ink Bottle</name>
+	<name>Vidro de tinta</name>
 </item>
 
 <item>
 	<id>1318</id>
-	<name>Magnifying Glass</name>
+	<name>Lupa</name>
 </item>
 
 <item>
 	<id>1319</id>
-	<name>Old Hardcover Book</name>
+	<name>Livro antigo de capa dura</name>
 </item>
 
 <item>
 	<id>1320</id>
-	<name>Binocular Case</name>
+	<name>Estojo de binóculo</name>
 </item>
 
 <item>
 	<id>1321</id>
-	<name>Rigid Solar Panel</name>
+	<name>Painel solar rígido</name>
 </item>
 
 <item>
 	<id>1322</id>
-	<name>Folding Solar Panel</name>
+	<name>Painel solar dobrável</name>
 </item>
 
 <item>
 	<id>1323</id>
-	<name>Cracked Solar Panel</name>
+	<name>Painel solar trincado</name>
 </item>
 
 <item>
 	<id>1324</id>
-	<name>Loose Photovoltaic Cell</name>
+	<name>Célula fotovoltaica</name>
 </item>
 
 <item>
 	<id>1325</id>
-	<name>Solar Mounting Rail</name>
+	<name>Trilho de montagem solar</name>
 </item>
 
 <item>
 	<id>1326</id>
-	<name>Panel Tilt Bracket</name>
+	<name>Suporte inclinável</name>
 </item>
 
 <item>
 	<id>1327</id>
-	<name>Solar Junction Box</name>
+	<name>Caixa de junção solar</name>
 </item>
 
 <item>
 	<id>1328</id>
-	<name>MC4 Connector Pair</name>
+	<name>Par de conectores MC4</name>
 </item>
 
 <item>
 	<id>1329</id>
-	<name>PWM Charge Controller</name>
+	<name>Controlador PWM</name>
 </item>
 
 <item>
 	<id>1330</id>
-	<name>MPPT Charge Controller</name>
+	<name>Controlador MPPT</name>
 </item>
 
 <item>
 	<id>1331</id>
-	<name>Power Inverter</name>
+	<name>Inversor</name>
 </item>
 
 <item>
 	<id>1332</id>
-	<name>DC-DC Converter</name>
+	<name>Conversor CC-CC</name>
 </item>
 
 <item>
 	<id>1333</id>
-	<name>DC Circuit Breaker</name>
+	<name>Disjuntor CC</name>
 </item>
 
 <item>
 	<id>1334</id>
-	<name>Inline Fuse Holder</name>
+	<name>Porta-fusível de linha</name>
 </item>
 
 <item>
 	<id>1335</id>
-	<name>Busbar Block</name>
+	<name>Barramento</name>
 </item>
 
 <item>
 	<id>1336</id>
-	<name>Grounding Rod</name>
+	<name>Haste de aterramento</name>
 </item>
 
 <item>
 	<id>1337</id>
-	<name>Deep-Cycle Battery</name>
+	<name>Bateria de ciclo profundo</name>
 </item>
 
 <item>
 	<id>1338</id>
-	<name>Lithium Storage Battery</name>
+	<name>Bateria de lítio</name>
 </item>
 
 <item>
 	<id>1339</id>
-	<name>Battery Isolator Switch</name>
+	<name>Chave geral da bateria</name>
 </item>
 
 <item>
 	<id>1340</id>
-	<name>Battery Terminal Clamps</name>
+	<name>Terminais de bateria</name>
 </item>
 
 <item>
 	<id>1341</id>
-	<name>Heavy Battery Leads</name>
+	<name>Cabos de bateria</name>
 </item>
 
 <item>
 	<id>1342</id>
-	<name>Battery Balancer Board</name>
+	<name>Placa balanceadora</name>
 </item>
 
 <item>
 	<id>1343</id>
-	<name>Panel-Mount Voltmeter</name>
+	<name>Voltímetro de painel</name>
 </item>
 
 <item>
 	<id>1344</id>
-	<name>Battery Hydrometer</name>
+	<name>Densímetro de bateria</name>
 </item>
 
 <item>
 	<id>1345</id>
-	<name>Compact Wind Turbine</name>
+	<name>Turbina eólica compacta</name>
 </item>
 
 <item>
 	<id>1346</id>
-	<name>Micro Water Turbine</name>
+	<name>Microturbina hidráulica</name>
 </item>
 
 <item>
 	<id>1347</id>
-	<name>Hand-Crank Dynamo</name>
+	<name>Dínamo de manivela</name>
 </item>
 
 <item>
 	<id>1348</id>
-	<name>Thermoelectric Module</name>
+	<name>Módulo termoelétrico</name>
 </item>
 
 <item>
 	<id>1349</id>
-	<name>Pedal Generator</name>
+	<name>Gerador de pedal</name>
 </item>
 
 <item>
 	<id>1350</id>
-	<name>Generator Pull Starter</name>
+	<name>Partida retrátil</name>
 </item>
 
 <item>
 	<id>1351</id>
-	<name>Generator Regulator Module</name>
+	<name>Regulador do gerador</name>
 </item>
 
 <item>
 	<id>1352</id>
-	<name>Generator Carbon Brushes</name>
+	<name>Escovas de carvão</name>
 </item>
 
 <item>
 	<id>1353</id>
-	<name>Extension Cord Reel</name>
+	<name>Carretel de extensão</name>
 </item>
 
 <item>
 	<id>1354</id>
-	<name>Outdoor Power Strip</name>
+	<name>Régua externa</name>
 </item>
 
 <item>
 	<id>1355</id>
-	<name>Weatherproof Socket</name>
+	<name>Tomada à prova d'água</name>
 </item>
 
 <item>
 	<id>1356</id>
-	<name>Terminal Strip</name>
+	<name>Régua de bornes</name>
 </item>
 
 <item>
 	<id>1357</id>
-	<name>Crimp Terminal Box</name>
+	<name>Caixa de terminais</name>
 </item>
 
 <item>
 	<id>1358</id>
-	<name>Cable Gland Set</name>
+	<name>Prensa-cabos</name>
 </item>
 
 <item>
 	<id>1359</id>
-	<name>Heat-Shrink Tubing</name>
+	<name>Tubo termorretrátil</name>
 </item>
 
 <item>
 	<id>1360</id>
-	<name>Electrical Conduit Bend</name>
+	<name>Curva de eletroduto</name>
 </item>
 
 <item>
 	<id>1361</id>
-	<name>LED Work Light</name>
+	<name>Refletor LED</name>
 </item>
 
 <item>
 	<id>1362</id>
-	<name>Solar Lantern</name>
+	<name>Lanterna solar</name>
 </item>
 
 <item>
 	<id>1363</id>
-	<name>Motion Detector</name>
+	<name>Sensor de presença</name>
 </item>
 
 <item>
 	<id>1364</id>
-	<name>Photocell Sensor</name>
+	<name>Fotocélula</name>
 </item>
 
 <item>
 	<id>1365</id>
-	<name>Timer Switch</name>
+	<name>Timer</name>
 </item>
 
 <item>
 	<id>1366</id>
-	<name>Float Switch</name>
+	<name>Chave boia</name>
 </item>
 
 <item>
 	<id>1367</id>
-	<name>Thermostat Switch</name>
+	<name>Termostato</name>
 </item>
 
 <item>
 	<id>1368</id>
-	<name>Electrical Enclosure</name>
+	<name>Quadro elétrico</name>
 </item>
 
 <item>
 	<id>1369</id>
-	<name>Submersible Water Pump</name>
+	<name>Bomba submersa</name>
 </item>
 
 <item>
 	<id>1370</id>
-	<name>Diaphragm Water Pump</name>
+	<name>Bomba de diafragma</name>
 </item>
 
 <item>
 	<id>1371</id>
-	<name>Inline Water Strainer</name>
+	<name>Filtro de tela</name>
 </item>
 
 <item>
 	<id>1372</id>
-	<name>Sediment Filter Cartridge</name>
+	<name>Refil de sedimentos</name>
 </item>
 
 <item>
 	<id>1373</id>
-	<name>Ceramic Water Filter</name>
+	<name>Filtro de água cerâmico</name>
 </item>
 
 <item>
 	<id>1374</id>
-	<name>Rainwater Diverter</name>
+	<name>Desviador de chuva</name>
 </item>
 
 <item>
 	<id>1375</id>
-	<name>Drip Irrigation Nozzle</name>
+	<name>Gotejador</name>
 </item>
 
 <item>
 	<id>1376</id>
-	<name>Hose Quick Connector</name>
+	<name>Engate de mangueira</name>
 </item>
 
 <item>
 	<id>1377</id>
-	<name>Foldable Antenna</name>
+	<name>Antena dobrável</name>
 </item>
 
 <item>
 	<id>1378</id>
-	<name>Coaxial Cable</name>
+	<name>Cabo coaxial</name>
 </item>
 
 <item>
 	<id>1379</id>
-	<name>PoE Injector</name>
+	<name>Injetor PoE</name>
 </item>
 
 <item>
 	<id>1380</id>
-	<name>Ethernet Switch</name>
+	<name>Switch de rede</name>
 </item>
 
 <item>
 	<id>1381</id>
-	<name>Wireless Access Point</name>
+	<name>Ponto de acesso Wi-Fi</name>
 </item>
 
 <item>
 	<id>1382</id>
-	<name>Ceramic Heating Element</name>
+	<name>Resistência cerâmica</name>
 </item>
 
 <item>
 	<id>1383</id>
-	<name>Power Resistor</name>
+	<name>Resistor de potência</name>
 </item>
 
 <item>
 	<id>1384</id>
-	<name>Copper Heat Sink</name>
+	<name>Dissipador de cobre</name>
 </item>
 
 <item>
 	<id>1385</id>
-	<name>Red Key</name>
+	<name>Chave vermelha</name>
 </item>
 
 <item>
 	<id>1386</id>
-	<name>Blue Key</name>
+	<name>Chave azul</name>
 </item>
 
 <item>
 	<id>1387</id>
-	<name>Green Key</name>
+	<name>Chave verde</name>
 </item>
 
 <item>
 	<id>1388</id>
-	<name>Yellow Key</name>
+	<name>Chave amarela</name>
 </item>
 
 <item>
 	<id>1389</id>
-	<name>Orange Key</name>
+	<name>Chave laranja</name>
 </item>
 
 <item>
 	<id>1390</id>
-	<name>White Key</name>
+	<name>Chave branca</name>
 </item>
 
 <item>
 	<id>1391</id>
-	<name>Purple Key</name>
+	<name>Chave roxa</name>
 </item>
 
 <item>
 	<id>1392</id>
-	<name>Black Key</name>
+	<name>Chave preta</name>
 </item>
 
 <item>
@@ -3654,7 +3661,7 @@
 
 <item>
 	<id>463</id>
-	<name>ALICE Backpack</name>
+	<name>Mochila ALICE</name>
 </item>
 
 <!-- round 44: the weapon attachments 797-815 -->
@@ -3765,6 +3772,68 @@
 	<name>Capacete T65</name>
 </item>
 
+<!--GPNVG-18, Ops-Core FAST MT, Maska-1SCh Killa (round 70)-->
+<item>
+	<id>279</id>
+	<name>GPNVG-18</name>
+</item>
+
+<item>
+	<id>280</id>
+	<name>Capacete de Assalto GPNVG-18</name>
+</item>
+
+<item>
+	<id>281</id>
+	<name>Capacete de Assalto GPNVG-18</name>
+</item>
+
+<item>
+	<id>282</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>283</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>284</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>285</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>286</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>287</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>288</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>289</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>290</id>
+	<name>Maska-1SCh Killa</name>
+</item>
+
+
 <item>
 	<id>816</id>
 	<name>Silenciador Sig Sauer Spear QD</name>
@@ -3795,4 +3864,179 @@
 	<id>820</id>
 	<name>Bipé Harris</name>
 </item>
+<item>
+	<id>1410</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>850</id>
+	<name>M14</name>
+</item>
+<item>
+	<id>1394</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>1395</id>
+	<name>Mira 1P21</name>
+</item>
+<item>
+	<id>1397</id>
+	<name>Silenciador .308</name>
+</item>
+<item>
+	<id>1398</id>
+	<name>Luvas de lã</name>
+</item>
+<item>
+	<id>1399</id>
+	<name>Luvas de combate</name>
+</item>
+<item>
+	<id>1400</id>
+	<name>Botas de combate</name>
+</item>
+<item>
+	<id>1401</id>
+	<name>Botas de chuva</name>
+</item>
+<item>
+	<id>1402</id>
+	<name>Pêssegos em calda</name>
+</item>
+<item>
+	<id>1403</id>
+	<name>Espaguete enlatado</name>
+</item>
+<item>
+	<id>1404</id>
+	<name>Lata desconhecida</name>
+</item>
+<item>
+	<id>1405</id>
+	<name>Carne de caranguejo enlatada</name>
+</item>
+<item>
+	<id>1406</id>
+	<name>Baioneta 6x4</name>
+</item>
+<item>
+	<id>1407</id>
+	<name>Baioneta M9</name>
+</item>
+<item>
+	<id>1408</id>
+	<name>Chave da cabine do capitão</name>
+</item>
+<item>
+	<id>1409</id>
+	<name>Cartão de acesso avançado</name>
+</item>
+<item>
+	<id>1411</id>
+	<name>Luvas cirúrgicas</name>
+</item>
+<item>
+	<id>1412</id>
+	<name>Botas de caminhada</name>
+</item>
+<item>
+	<id>1413</id>
+	<name>Botas de trabalho</name>
+</item>
+<item>
+	<id>1414</id>
+	<name>Botas de inverno</name>
+</item>
+<item>
+	<id>1415</id>
+	<name>Luvas de serviço</name>
+</item>
+<item>
+	<id>1416</id>
+	<name>Luvas acolchoadas</name>
+</item>
+<!--Vulkan helmet, UN Army Helmet (round 73)-->
+<item>
+	<id>291</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>292</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>293</id>
+	<name>LShZ-2DTM Vulkan (viseira)</name>
+</item>
+<item>
+	<id>294</id>
+	<name>LShZ-2DTM Vulkan (viseira)</name>
+</item>
+<item>
+	<id>295</id>
+	<name>LShZ-2DTM Vulkan (viseira blindada)</name>
+</item>
+<item>
+	<id>296</id>
+	<name>LShZ-2DTM Vulkan (viseira blindada)</name>
+</item>
+<item>
+	<id>297</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>298</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>299</id>
+	<name>Capacete Militar da ONU</name>
+</item>
+<item>
+	<id>1422</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1423</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1424</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1425</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1426</id>
+	<name>Viseira Vulkan</name>
+</item>
+<item>
+	<id>1427</id>
+	<name>Viseira Blindada Vulkan</name>
+</item>
+
+
+<!--QGF-03 UN Helmet (round 78)-->
+<item>
+	<id>875</id>
+	<name>Capacete da ONU QGF-03</name>
+</item>
+<!--Yellow King Helmet (round 78)-->
+<item>
+	<id>876</id>
+	<name>Capacete do Rei de Amarelo</name>
+</item>
+<!--Potato / Carrot (round 79)-->
+<item>
+	<id>880</id>
+	<name>Batata</name>
+</item>
+<item>
+	<id>881</id>
+	<name>Cenoura</name>
+</item>
+
 </list>

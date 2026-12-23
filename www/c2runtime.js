@@ -290,7 +290,7 @@ k.prototype.find=function(a,b,c){ka(b)&&ka(c)?a.W(b.search(new RegExp(jb(c),"i")
 b.trim():"")};k.prototype.XF=function(a){this.b.wa?a.xa(this.b.wa.name):a.xa("")};k.prototype.Fv=function(a){var b=ua(Math.random()*(arguments.length-1));a.zh(arguments[b+1])};k.prototype.WG=function(a,b,c,e){a.W(Aa(b,c,e))};k.prototype.or=function(a){a.F(this.b.or/1E3)};k.prototype.yH=function(a,b){var c=this.b.dl(b);a.F(c?c.Ca:0)};k.prototype.AH=function(a,b){var c=this.b.dl(b);a.F(c?c.Da:0)};k.prototype.zH=function(a,b){var c=this.b.dl(b);a.F(c?c.Ha:0)};k.prototype.xH=function(a,b){var c=this.b.dl(b);
 a.F(c?c.Ga:0)};k.prototype.Ml=function(a){a.F(this.b.Ml)};p.A=new k;p.XG=function(){var d,b,c,e,f,n,k=this.b.bb();d=0;for(c=this.nd.length;d<c;d++){e=this.nd[d];if(-1===e.time){if(!e.Dt)continue}else if(e.time>this.b.Db.V)continue;k.gb=e.lj;k.ad=e.ad;k.Mb=0;for(b in e.Wc)e.Wc.hasOwnProperty(b)&&(f=this.b.S[parseInt(b,10)].aa(),n=e.Wc[b],f.ca=n.Mp,Ia(f.q,n.Xf),f=n,z(f.Xf),h.push(f));var mdzW=mdzWaitEnter(e);try{e.lj.VG()}finally{mdzWaitExit(mdzW)}this.b.mr(e.ta);e.ur=!0}b=d=0;for(c=this.nd.length;d<c;d++)e=this.nd[d],this.nd[b]=e,e.ur?(bb(e.Wc),z(e.ta),
 a.push(e)):b++;Ha(this.nd,b)}})();
-(function(){ub=function(f,q){var k=f[1],p=f[3],e=f[4],c=f[5],a=f[6],h=f[7],d=f[8];q.k||(q.k={});q.n||(q.n={});q.A||(q.A={});var b=q.k,g=q.n,r=q.A;p&&(b.nn=function(a,b){return nc(this.x,a,b)},b.iu=function(a,b){return nc(this.y,a,b)},b.pn=function(){var a=this.C;this.la();var b=this.ka;return!(b.right<a.Ca||b.bottom<a.Da||b.left>a.Ha||b.top>a.Ga)},b.uA=function(){this.la();var a=this.ka,b=this.b.wa;return 0>a.right||0>a.bottom||a.left>b.width||a.top>b.height},b.oB=function(a,b,d){var c=this.aa(),
+(function(){ub=function(f,q){var k=f[1],p=f[3],e=f[4],c=f[5],a=f[6],h=f[7],d=f[8];q.k||(q.k={});q.n||(q.n={});q.A||(q.A={});var b=q.k,g=q.n,r=q.A;p&&(b.nn=function(a,b){return nc(this.x,a,b)},b.iu=function(a,b){return nc(this.y,a,b)},b.pn=function(){var a=this.C;this.la();var b=this.ka;return!(b.right<a.Ca||b.bottom<a.Da||b.left>a.Ha||b.top>a.Ga)},b.uA=function(){this.la();var a=this.ka,b=this.b.wa;return -3E4>a.right||-3E4>a.bottom||a.left>b.width+3E4||a.top>b.height+3E4/*r79pad*/},b.oB=function(a,b,d){var c=this.aa(),
 e=c.$b();if(!e.length)return!1;var g=e[0],h=g,f=Ya(g.x,g.y,b,d),k,p,r;k=1;for(p=e.length;k<p;k++)if(g=e[k],r=Ya(g.x,g.y,b,d),0===a&&r<f||1===a&&r>f)f=r,h=g;c.$j(h);return!0},g.$i=function(a){this.x!==a&&(this.x=a,this.P())},g.xn=function(a){this.y!==a&&(this.y=a,this.P())},g.Ek=function(a,b){if(this.x!==a||this.y!==b)this.x=a,this.y=b,this.P()},g.$u=function(a,b){var d=a.jF(this);if(d){var c;d.ai?(c=d.ai(b,!0),d=d.ai(b,!1)):(c=d.x,d=d.y);if(this.x!==c||this.y!==d)this.x=c,this.y=d,this.P()}},g.LH=
 function(a){0!==a&&(this.x+=Math.cos(this.u)*a,this.y+=Math.sin(this.u)*a,this.P())},g.KA=function(a,b){0!==b&&(this.x+=Math.cos(E(a))*b,this.y+=Math.sin(E(a))*b,this.P())},r.bf=function(a){a.F(this.x)},r.cf=function(a){a.F(this.y)},r.Rh=function(a){a.F(this.b.Id(this))});e&&(b.Jz=function(a,b){return nc(this.width,a,b)},b.Bz=function(a,b){return nc(this.height,a,b)},g.Hk=function(a){this.width!==a&&(this.width=a,this.P())},g.wn=function(a){this.height!==a&&(this.height=a,this.P())},g.Gh=function(a,
 b){if(this.width!==a||this.height!==b)this.width=a,this.height=b,this.P()},r.Ih=function(a){a.F(this.width)},r.Wi=function(a){a.F(this.height)},r.GH=function(a){this.la();a.F(this.ka.left)},r.IH=function(a){this.la();a.F(this.ka.top)},r.HH=function(a){this.la();a.F(this.ka.right)},r.FH=function(a){this.la();a.F(this.ka.bottom)});c&&(b.wq=function(a,b){return Ua(this.u,E(b))<=E(a)},b.nA=function(a){return Wa(this.u,E(a))},b.nu=function(a,b){var d=Sa(a),c=Sa(b),e=Pa(this.u);return Wa(c,d)?Wa(e,d)&&
@@ -309,7 +309,7 @@ return q.length?q[f.fl()%q.length]:null};wb=function(){if(this.kk&&!this.R){var 
 (this.yg[this.ff].ca=!0,z(this.yg[this.ff].ra))};Bb=function(){this.ff++;this.ff===this.yg.length&&this.yg.push(new vb(this));var f=this.yg[this.ff],q=this.yg[this.ff-1];q.ca?f.ca=!0:(f.ca=!1,Ia(f.q,q.q));z(f.ra)};Eb=function(){this.ff--};Fb=function(f){var q,k,p,e,c,a=0;if(!this.R)for(q=0,k=this.pb.length;q<k;q++)for(c=this.pb[q],p=0,e=c.qb.length;p<e;p++){if(f===c.qb[p].name)return this.Z.lastBehIndex=a,c.qb[p];a++}q=0;for(k=this.qb.length;q<k;q++){if(f===this.qb[q].name)return this.Z.lastBehIndex=
 a,this.qb[q];a++}return null};Gb=function(f){return this.zo(f)?this.Z.lastBehIndex:-1};Hb=function(f){var q,k;q=0;for(k=this.qa.length;q<k;q++)if(this.qa[q].name===f)return q;return-1};Ib=function(){if(this.oc&&!this.R){var f,q,k,p,e,c,a;this.lq();c=this.aa();var h=c.ca,d=(f=this.b.bb())&&f.gb&&f.gb.Sd;f=0;for(q=this.sd.length;f<q;f++)if(e=this.sd[f],e!==this&&(e.lq(),a=e.aa(),a.ca=h,!h)){z(a.q);k=0;for(p=c.q.length;k<p;++k)a.q[k]=e.Wr(c.q[k].hi);if(d)for(z(a.ra),k=0,p=c.ra.length;k<p;++k)a.ra[k]=
 e.Wr(c.ra[k].hi)}}};Kb=function(){return"Type"+this.Ba};nc=function(f,q,k){if("undefined"===typeof f||"undefined"===typeof k)return!1;switch(q){case 0:return f===k;case 1:return f!==k;case 2:return f<k;case 3:return f<=k;case 4:return f>k;case 5:return f>=k;default:return!1}}})();
-var vc={grayscale:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp float intensity;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\nlowp float gray = front.r * 0.299 + front.g * 0.587 + front.b * 0.114;\ngl_FragColor = mix(front, vec4(gray, gray, gray, front.a), intensity);\n}",Tf:0,Uf:0,Tg:!1,Pc:!0,Lg:!1,ea:[["intensity",0,1]]},hsladjust:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nprecision mediump float;\nuniform float huerotate;\nuniform float satadjust;\nuniform float lumadjust;\nvec3 rgb_to_hsl(vec3 color)\n{\nvec3 hsl = vec3(0.0, 0.0, 0.0);\nfloat fmin = min(min(color.r, color.g), color.b);\nfloat fmax = max(max(color.r, color.g), color.b);\nfloat delta = fmax - fmin;\nhsl.z = (fmax + fmin) / 2.0;\nif (delta == 0.0)\n{\nhsl.x = 0.0;\nhsl.y = 0.0;\n}\nelse\n{\nif (hsl.z < 0.5)\nhsl.y = delta / (fmax + fmin);\nelse\nhsl.y = delta / (2.0 - fmax - fmin);\nfloat dR = (((fmax - color.r) / 6.0) + (delta / 2.0)) / delta;\nfloat dG = (((fmax - color.g) / 6.0) + (delta / 2.0)) / delta;\nfloat dB = (((fmax - color.b) / 6.0) + (delta / 2.0)) / delta;\nif (color.r == fmax)\nhsl.x = dB - dG;\nelse if (color.g == fmax)\nhsl.x = (1.0 / 3.0) + dR - dB;\nelse if (color.b == fmax)\nhsl.x = (2.0 / 3.0) + dG - dR;\nif (hsl.x < 0.0)\nhsl.x += 1.0;\nelse if (hsl.x > 1.0)\nhsl.x -= 1.0;\n}\nreturn hsl;\n}\nfloat hue_to_rgb(float f1, float f2, float hue)\n{\nif (hue < 0.0)\nhue += 1.0;\nelse if (hue > 1.0)\nhue -= 1.0;\nfloat ret;\nif ((6.0 * hue) < 1.0)\nret = f1 + (f2 - f1) * 6.0 * hue;\nelse if ((2.0 * hue) < 1.0)\nret = f2;\nelse if ((3.0 * hue) < 2.0)\nret = f1 + (f2 - f1) * ((2.0 / 3.0) - hue) * 6.0;\nelse\nret = f1;\nreturn ret;\n}\nvec3 hsl_to_rgb(vec3 hsl)\n{\nvec3 rgb = vec3(hsl.z);\nif (hsl.y != 0.0)\n{\nfloat f2;\nif (hsl.z < 0.5)\nf2 = hsl.z * (1.0 + hsl.y);\nelse\nf2 = (hsl.z + hsl.y) - (hsl.y * hsl.z);\nfloat f1 = 2.0 * hsl.z - f2;\nrgb.r = hue_to_rgb(f1, f2, hsl.x + (1.0 / 3.0));\nrgb.g = hue_to_rgb(f1, f2, hsl.x);\nrgb.b = hue_to_rgb(f1, f2, hsl.x - (1.0 / 3.0));\n}\nreturn rgb;\n}\nvoid main(void)\n{\nvec4 front = texture2D(samplerFront, vTex);\nvec3 rgb = rgb_to_hsl(front.rgb) + vec3(huerotate, 0, (lumadjust - 1.0) * front.a);\nrgb.y *= satadjust;\nrgb = hsl_to_rgb(rgb);\ngl_FragColor = vec4(rgb, front.a);\n}",
+var vc={ym_grade:{src:"precision mediump float;\nvarying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp sampler2D samplerBack;\nuniform mediump vec2 destStart;\nuniform mediump vec2 destEnd;\nuniform mediump float amount;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\nmediump vec4 back = texture2D(samplerBack, mix(destStart, destEnd, vTex));\nmediump float a = clamp(amount, 0.0, 1.0);\nmediump vec3 c = back.a > 0.0 ? back.rgb / back.a : back.rgb;\nc = mix(c, vec3(dot(c, vec3(0.2126, 0.7152, 0.0722))), a);\nc = c * (1.0 - 0.2 * a);\nc = clamp((c - 0.5) * (1.0 + 0.2 * a) + 0.5, 0.0, 1.0);\nmediump vec3 tint = vec3(0.25098, 0.58824, 1.0);\nmediump float L = dot(c, vec3(0.3, 0.59, 0.11));\nmediump vec3 col = tint + (L - dot(tint, vec3(0.3, 0.59, 0.11)));\nmediump float lo = min(min(col.r, col.g), col.b);\nmediump float hi = max(max(col.r, col.g), col.b);\nif (lo < 0.0) col = L + (col - L) * L / max(L - lo, 0.0001);\nif (hi > 1.0) col = L + (col - L) * (1.0 - L) / max(hi - L, 0.0001);\nc = mix(c, col, 0.3 * a);\ngl_FragColor = vec4(c * back.a, back.a) * front.a;\n}",Tf:0,Uf:0,Tg:!0,Pc:!1,Lg:!1,ea:[["amount",0,0]]},ym_ripple:{src:"precision mediump float;\nvarying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp sampler2D samplerBack;\nuniform mediump vec2 destStart;\nuniform mediump vec2 destEnd;\nuniform mediump float radius;\nuniform mediump float width;\nuniform mediump float amp;\nuniform mediump float rim;\nuniform mediump float cx;\nuniform mediump float cy;\nuniform mediump float hx;\nuniform mediump float hy;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\nmediump vec2 h = vec2(max(hx, 0.0001), max(hy, 0.0001));\nmediump vec2 p = vec2(vTex.x - cx, (1.0 - vTex.y) - cy) / h;\nmediump float r = length(p);\nif (r >= 1.0) { gl_FragColor = vec4(0.0); return; }\nmediump float d = (r - radius) / max(width, 0.001);\nmediump float w = exp(-d * d) * smoothstep(1.0, 0.85, r);\nmediump vec2 dir = r > 0.0001 ? p / r : vec2(0.0);\nmediump vec2 q = (p - dir * amp * w) * h;\nmediump vec2 uv = clamp(vec2(cx + q.x, 1.0 - (cy + q.y)), 0.0, 1.0);\nmediump vec4 back = texture2D(samplerBack, mix(destStart, destEnd, uv));\nback.rgb += vec3(0.25, 0.62, 1.0) * rim * w * back.a;\ngl_FragColor = clamp(back, 0.0, 1.0) * front.a;\n}",Tf:0,Uf:0,Tg:!0,Pc:!1,Lg:!1,ea:[["radius",0,0],["width",0,0],["amp",0,0],["rim",0,0],["cx",0,0],["cy",0,0],["hx",0,0],["hy",0,0]]},grayscale:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp float intensity;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\nlowp float gray = front.r * 0.299 + front.g * 0.587 + front.b * 0.114;\ngl_FragColor = mix(front, vec4(gray, gray, gray, front.a), intensity);\n}",Tf:0,Uf:0,Tg:!1,Pc:!0,Lg:!1,ea:[["intensity",0,1]]},hsladjust:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nprecision mediump float;\nuniform float huerotate;\nuniform float satadjust;\nuniform float lumadjust;\nvec3 rgb_to_hsl(vec3 color)\n{\nvec3 hsl = vec3(0.0, 0.0, 0.0);\nfloat fmin = min(min(color.r, color.g), color.b);\nfloat fmax = max(max(color.r, color.g), color.b);\nfloat delta = fmax - fmin;\nhsl.z = (fmax + fmin) / 2.0;\nif (delta == 0.0)\n{\nhsl.x = 0.0;\nhsl.y = 0.0;\n}\nelse\n{\nif (hsl.z < 0.5)\nhsl.y = delta / (fmax + fmin);\nelse\nhsl.y = delta / (2.0 - fmax - fmin);\nfloat dR = (((fmax - color.r) / 6.0) + (delta / 2.0)) / delta;\nfloat dG = (((fmax - color.g) / 6.0) + (delta / 2.0)) / delta;\nfloat dB = (((fmax - color.b) / 6.0) + (delta / 2.0)) / delta;\nif (color.r == fmax)\nhsl.x = dB - dG;\nelse if (color.g == fmax)\nhsl.x = (1.0 / 3.0) + dR - dB;\nelse if (color.b == fmax)\nhsl.x = (2.0 / 3.0) + dG - dR;\nif (hsl.x < 0.0)\nhsl.x += 1.0;\nelse if (hsl.x > 1.0)\nhsl.x -= 1.0;\n}\nreturn hsl;\n}\nfloat hue_to_rgb(float f1, float f2, float hue)\n{\nif (hue < 0.0)\nhue += 1.0;\nelse if (hue > 1.0)\nhue -= 1.0;\nfloat ret;\nif ((6.0 * hue) < 1.0)\nret = f1 + (f2 - f1) * 6.0 * hue;\nelse if ((2.0 * hue) < 1.0)\nret = f2;\nelse if ((3.0 * hue) < 2.0)\nret = f1 + (f2 - f1) * ((2.0 / 3.0) - hue) * 6.0;\nelse\nret = f1;\nreturn ret;\n}\nvec3 hsl_to_rgb(vec3 hsl)\n{\nvec3 rgb = vec3(hsl.z);\nif (hsl.y != 0.0)\n{\nfloat f2;\nif (hsl.z < 0.5)\nf2 = hsl.z * (1.0 + hsl.y);\nelse\nf2 = (hsl.z + hsl.y) - (hsl.y * hsl.z);\nfloat f1 = 2.0 * hsl.z - f2;\nrgb.r = hue_to_rgb(f1, f2, hsl.x + (1.0 / 3.0));\nrgb.g = hue_to_rgb(f1, f2, hsl.x);\nrgb.b = hue_to_rgb(f1, f2, hsl.x - (1.0 / 3.0));\n}\nreturn rgb;\n}\nvoid main(void)\n{\nvec4 front = texture2D(samplerFront, vTex);\nvec3 rgb = rgb_to_hsl(front.rgb) + vec3(huerotate, 0, (lumadjust - 1.0) * front.a);\nrgb.y *= satadjust;\nrgb = hsl_to_rgb(rgb);\ngl_FragColor = vec4(rgb, front.a);\n}",
 Tf:0,Uf:0,Tg:!1,Pc:!0,Lg:!1,ea:[["huerotate",0,1],["satadjust",0,1],["lumadjust",0,1]]},outline:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nprecision highp float;\nuniform highp float pixelWidth;\nuniform highp float pixelHeight;\nuniform highp float red;\nuniform highp float green;\nuniform highp float blue;\nuniform highp float width;\nuniform highp float justoutline;\nvoid main(void)\n{\nvec4 front = texture2D(samplerFront, vTex);\nfloat dx = pixelWidth*width;\nfloat dy = pixelHeight*width;\nfloat diag = 0.7071;\nfloat a0 = texture2D(samplerFront, vTex + vec2(-dx*diag, dy*diag)).a;\nfloat a1 = texture2D(samplerFront, vTex + vec2(dx*diag, -dy*diag)).a;\nfloat a2 = texture2D(samplerFront, vTex + vec2(-dx*diag, -dy*diag)).a;\nfloat a3 = texture2D(samplerFront, vTex + vec2(dx*diag, dy*diag)).a;\nfloat a4 = texture2D(samplerFront, vTex + vec2(-dx, 0.0)).a;\nfloat a5 = texture2D(samplerFront, vTex + vec2(dx, 0.0)).a;\nfloat a6 = texture2D(samplerFront, vTex + vec2(0.0, dy)).a;\nfloat a7 = texture2D(samplerFront, vTex + vec2(0.0, -dy)).a;\nfloat ina=max(max(max(max(max(max(max(a0,a1),a2),a3),a4),a5),a6),a7)-front.a;\nif(justoutline!=1.0)\n{\nfloat outa = ina + front.a*(1.0-ina);\nvec3 outrgb = (vec3(red/255.0, green/255.0, blue/255.0)*ina + front.rgb*front.a*(1.0-ina));\ngl_FragColor = vec4(outrgb, outa);\n}\nelse if(ina>0.0)\n{\ngl_FragColor = vec4(vec3(red/255.0, green/255.0, blue/255.0)*ina, ina);\n}\n}",
 Tf:0,Uf:0,Tg:!1,Pc:!1,Lg:!1,ea:[["red",0,0],["green",0,0],["blue",0,0],["width",0,0],["justoutline",0,0]]},overlay:{src:"precision mediump float;\nvarying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp sampler2D samplerBack;\nuniform mediump vec2 destStart;\nuniform mediump vec2 destEnd;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\nlowp vec4 back = texture2D(samplerBack, mix(destStart, destEnd, vTex));\nfront.r = back.r < 0.5 ? 2.0 * back.r * front.r : 2.0 * (front.r + back.r * front.a - back.r * front.r) - front.a;\nfront.g = back.g < 0.5 ? 2.0 * back.g * front.g : 2.0 * (front.g + back.g * front.a - back.g * front.g) - front.a;\nfront.b = back.b < 0.5 ? 2.0 * back.b * front.b : 2.0 * (front.b + back.b * front.a - back.b * front.b) - front.a;\nfront *= back.a;\ngl_FragColor = front;\n}",
 Tf:0,Uf:0,Tg:!0,Pc:!1,Lg:!1,ea:[]},setcolor:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp float red;\nuniform lowp float green;\nuniform lowp float blue;\nvoid main(void)\n{\nlowp float a = texture2D(samplerFront, vTex).a;\ngl_FragColor = vec4(red * a, green * a, blue * a, a);\n}",Tf:0,Uf:0,Tg:!1,Pc:!0,Lg:!1,ea:[["red",0,1],["green",0,1],["blue",0,1]]},tint:{src:"varying mediump vec2 vTex;\nuniform lowp sampler2D samplerFront;\nuniform lowp float red;\nuniform lowp float green;\nuniform lowp float blue;\nvoid main(void)\n{\nlowp vec4 front = texture2D(samplerFront, vTex);\ngl_FragColor = front * vec4(red, green, blue, 1.0);\n}",
@@ -377,7 +377,7 @@ function(a){var b,d,c;b=0;for(d=G.length;b<d;b++)c=G[b],c.Cc&&c.Cc.Pa===a&&(c.Cc
 looping:e.rf,muted:e.Ej,playbackRate:e.playbackRate,paused:e.wd,resume_position:e.kd},e.uf&&(g.pan={},f=g.pan,e.Cc&&e.Cc.Io()?f.objUid=e.Cc.Pa.uid:(f.x=e.Kx,f.y=e.Lx,f.a=e.Gx),f.ia=e.Hx,f.oa=e.Ix,f.og=e.Jx),b.push(g));b=a.effects;for(h in ta)if(ta.hasOwnProperty(h)){e=[];d=0;for(c=ta[h].length;d<c;d++)e.push({type:ta[h][d].type,params:ta[h][d].Fb});b[h]=e}return a};var Cb=[];Ra.La=function(a){var b=a.silent;ha=a.masterVolume;this.Jl=a.listenerZ;this.ed.xh(null);var d=a.listenerUid;-1!==d&&(this.ed.bp=
 d,Cb.push(this.ed));var d=a.playing,c,e,g,h,f,k,p,q,l,w,C;if(3!==this.pg)for(c=0,e=G.length;c<e;c++)l=G[c],l.pf&&1===this.pg||(l.pf||2!==this.pg)&&l.stop();for(f in ta)if(ta.hasOwnProperty(f))for(c=0,e=ta[f].length;c<e;c++)ta[f][c].remove();bb(ta);for(f in a.effects)if(a.effects.hasOwnProperty(f))for(k=a.effects[f],c=0,e=k.length;c<e;c++)switch(g=k[c].type,w=k[c].params,g){case "filter":Q(f,new r(w[0],w[1],w[2],w[3],w[4],w[5]));break;case "delay":Q(f,new t(w[0],w[1],w[2]));break;case "convolve":g=
 w[2];l=this.Zg(g,!1);l.Ma?g=new n(l.Ma,w[0],w[1],g):(g=new n(null,w[0],w[1],g),l.wx=w[0],l.Xn=g);Q(f,g);break;case "flanger":Q(f,new J(w[0],w[1],w[2],w[3],w[4]));break;case "phaser":Q(f,new B(w[0],w[1],w[2],w[3],w[4],w[5]));break;case "gain":Q(f,new m(w[0]));break;case "tremolo":Q(f,new v(w[0],w[1]));break;case "ringmod":Q(f,new F(w[0],w[1]));break;case "distortion":Q(f,new x(w[0],w[1],w[2],w[3],w[4]));break;case "compressor":Q(f,new u(w[0],w[1],w[2],w[3],w[4]));break;case "analyser":Q(f,new T(w[0],
-w[1]))}c=0;for(e=d.length;c<e;c++)3===this.pg||(a=d[c],g=a.buffersrc,h=a.is_music,f=a.tag,k=a.playbackTime,p=a.looping,q=a.volume,C=(w=a.pan)&&w.hasOwnProperty("objUid")?w.objUid:-1,h&&1===this.pg)||!h&&2===this.pg||((l=this.$h(g,f,h,p,q))?(l.kd=a.resume_position,l.yh(!!w),l.play(p,q,k),l.Tm(),l.Vy(),l.lo(l.Ej||l.tl),a.paused&&l.pause(),a.muted&&l.iy(!0),l.lo(l.Ej||l.tl),w&&(-1!==C?(l.Cc=l.Cc||new O,l.Cc.bp=C,Cb.push(l.Cc)):l.Ii(w.x,w.y,w.a,w.ia,w.oa,w.og))):(l=this.Zg(g,h),l.Op=k,l.up=a.paused,w&&
+w[1]))}c=0;for(e=d.length;c<e;c++)3===this.pg||(a=d[c],g=a.buffersrc,g="string"===typeof g?g.replace(/\.(ogg|m4a)$/i,R?".ogg":".m4a"):g/*r78iosaudio*/,h=a.is_music,f=a.tag,k=a.playbackTime,p=a.looping,q=a.volume,C=(w=a.pan)&&w.hasOwnProperty("objUid")?w.objUid:-1,h&&1===this.pg)||!h&&2===this.pg||((l=this.$h(g,f,h,p,q))?(l.kd=a.resume_position,l.yh(!!w),l.play(p,q,k),l.Tm(),l.Vy(),l.lo(l.Ej||l.tl),a.paused&&l.pause(),a.muted&&l.iy(!0),l.lo(l.Ej||l.tl),w&&(-1!==C?(l.Cc=l.Cc||new O,l.Cc.bp=C,Cb.push(l.Cc)):l.Ii(w.x,w.y,w.a,w.ia,w.oa,w.og))):(l=this.Zg(g,h),l.Op=k,l.up=a.paused,w&&
 (-1!==C?l.tf.push({yx:C,fi:w.ia,wi:w.oa,yi:w.og,nk:f}):l.tf.push({x:w.x,y:w.y,kc:w.a,fi:w.ia,wi:w.oa,yi:w.og,nk:f}))));if(b&&!X){c=0;for(e=G.length;c<e;c++)G[c].Sp(!0);X=!0}else if(!b&&X){c=0;for(e=G.length;c<e;c++)G[c].Sp(!1);X=!1}};Ra.ue=function(){var a,b,d,c;a=0;for(b=Cb.length;a<b;a++)d=Cb[a],c=this.b.tj(d.bp),d.xh(c),d.bp=-1,c&&(Z=c.x,Ba=c.y);z(Cb)};Ra.uG=function(a){if(!this.AG){!a&&A&&A.resume&&(A.resume(),gb=!1);var b,d;b=0;for(d=G.length;b<d;b++)G[b].iH(a);a&&A&&A.suspend&&(A.suspend(),
 gb=!0)}};Ra.ya=function(){var a=this.b.Rh,b,d,c;b=0;for(d=G.length;b<d;b++)c=G[b],c.ya(a),0!==oa&&c.Tm();var e,g;for(e in ta)if(ta.hasOwnProperty(e))for(c=ta[e],b=0,d=c.length;b<d;b++)g=c[b],g.ya&&g.ya();1===N&&this.ed.Io()&&(this.ed.ya(a),Z=this.ed.Pa.x,Ba=this.ed.Pa.y,A.listener.setPosition(this.ed.Pa.x,this.ed.Pa.y,this.Jl))};var Db=[];Ra.hH=function(a){var b,d,c,e,g,h=0;b=0;for(d=a.length;b<d;++b)if(c=a[b],e=c[0],c=2*c[1],(g=4<e.length&&".ogg"===e.substr(e.length-4))&&R||!g&&!R)Db.push({filename:e,
 size:c,Pa:null}),h+=c;return h};Ra.mH=function(){var a,b,d,c;a=0;for(b=Db.length;a<b;++a)d=Db[a],c=this.b.Xg+d.filename,d.Pa=this.Zg(c,!1)};Ra.kF=function(){var a=0,b,d,c;b=0;for(d=Db.length;b<d;++b)c=Db[b],c.Pa.NF()||c.Pa.FF()||this.b.U||this.b.Mo?a+=c.size:c.Pa.Dw()&&(a+=Math.floor(c.size/2));return a};Ra.SG=function(){var a,b,d,c;d=a=0;for(b=L.length;a<b;++a)c=L[a],L[d]=c,c.pf?c.RG():++d;L.length=d};Ra.Zg=function(a,b){var d,c,e,g=null;d=0;for(c=L.length;d<c;d++)if(e=L[d],e.src===a){g=e;break}g||
@@ -689,7 +689,7 @@ this.b.trigger(kd.prototype.k.Lq,this.j))));this.Ee+=a;if(this.currentTarget){c=
 c[d],e.R&&-1!==e.fg.indexOf(a))return;c.push(a)}};l.prototype.vz=function(){z(this.type.oe)};l.prototype.od=function(a){this.enabled=0!==a};l.prototype.Qq=function(a){this.gc=a};l.prototype.vC=function(a){this.rm=0!==a};l.prototype.wC=function(a){this.Cp=a};k.n=new l;q.prototype.ZC=function(a){a.W(this.currentTarget?this.currentTarget.uid:0)};k.A=new q})();function ld(f){this.b=f}
 (function(){var f=ld.prototype;f.K=function(f){this.behavior=f;this.b=f.b};f.K.prototype.G=function(){};f.J=function(f,q){this.type=f;this.behavior=f.behavior;this.j=q;this.b=f.b;this.mode=0};f=f.J.prototype;f.G=function(){this.mode=this.B[0]};f.ya=function(){};f.Oi=function(){this.j.la();var f=this.j.ka,q=this.j.C.Eb,k=!1;0===this.mode?(0>this.j.x&&(this.j.x=0,k=!0),0>this.j.y&&(this.j.y=0,k=!0),this.j.x>q.width&&(this.j.x=q.width,k=!0),this.j.y>q.height&&(this.j.y=q.height,k=!0)):(0>f.left&&(this.j.x-=
 f.left,k=!0),0>f.top&&(this.j.y-=f.top,k=!0),f.right>q.width&&(this.j.x-=f.right-q.width,k=!0),f.bottom>q.height&&(this.j.y-=f.bottom-q.height,k=!0));k&&this.j.P()}})();function md(f){this.b=f}
-(function(){var f=md.prototype;f.K=function(f){this.behavior=f;this.b=f.b};f.K.prototype.G=function(){};f.J=function(f,q){this.type=f;this.behavior=f.behavior;this.j=q;this.b=f.b};f=f.J.prototype;f.G=function(){};f.ya=function(){this.j.la();var f=this.j.ka,q=this.j.C.Eb;(0>f.right||0>f.bottom||f.left>q.width||f.top>q.height)&&this.b.$e(this.j)}})();function od(f){this.b=f;this.Vp=this.Hm=this.Ki=this.Up=0}
+(function(){var f=md.prototype;f.K=function(f){this.behavior=f;this.b=f.b};f.K.prototype.G=function(){};f.J=function(f,q){this.type=f;this.behavior=f.behavior;this.j=q;this.b=f.b};f=f.J.prototype;f.G=function(){};f.ya=function(){this.j.la();var f=this.j.ka,q=this.j.C.Eb;(-3E4>f.right||-3E4>f.bottom||f.left>q.width+3E4||f.top>q.height+3E4)&&this.b.$e(this.j)/*r79pad*/}})();function od(f){this.b=f;this.Vp=this.Hm=this.Ki=this.Up=0}
 (function(){function f(){}var l=od.prototype;l.K=function(f){this.behavior=f;this.b=f.b};l.K.prototype.G=function(){};l.J=function(f,l){this.type=f;this.behavior=f.behavior;this.j=l;this.b=f.b};var q=l.J.prototype;q.G=function(){this.enabled=0!==this.B[0]};q.Fa=function(){return{smg:this.behavior.Up,ss:this.behavior.Ki,se:this.behavior.Hm,smd:this.behavior.Vp}};q.La=function(f){this.behavior.Up=f.smg;this.behavior.Ki=f.ss;this.behavior.Hm=f.se;this.behavior.Vp=f.smd};q.ya=function(){};q.Oi=function(){if(this.enabled){var f=
 this.behavior.oh.md(),l=0,e=0,c,a,h,d=0;c=0;for(a=f.length;c<a;c++){a:{h=f[c];for(var b=void 0,g=void 0,q=void 0,b=0,g=h.da.length;b<g;++b)if(q=h.da[b],q.behavior instanceof od){h=q;break a}h=null}h&&h.enabled&&(l+=f[c].x,e+=f[c].y,++d)}f=this.j.C.Eb;a=this.b.Db.V;h=c=0;a>=this.behavior.Ki&&a<this.behavior.Hm&&(c=this.behavior.Up*Math.min(this.b.Ch,1),0===this.behavior.Vp&&(c*=1-(a-this.behavior.Ki)/(this.behavior.Hm-this.behavior.Ki)),a=Math.random()*Math.PI*2,h=Math.random()*c,c=Math.cos(a)*h,h*=
 Math.sin(a));f.At(l/d+c);f.Bt(e/d+h)}};f.prototype.LC=function(f,l,e){this.behavior.Up=f;this.behavior.Ki=this.b.Db.V;this.behavior.Hm=this.behavior.Ki+l;this.behavior.Vp=e};f.prototype.od=function(f){this.enabled=0!==f};l.n=new f})();function xc(f){this.b=f}
@@ -4190,6 +4190,30 @@ var MDZ_LANG={
     "Ông trùm quân đội",
     "军人首领",
     "Bos tentara"
+  ],
+  "Ravager": [
+    "Опустошитель",
+    "Verwüster",
+    "Devastador",
+    "Ravageur",
+    "Devastatore",
+    "Pustošitel",
+    "Devastador",
+    "Kẻ tàn phá",
+    "破坏者",
+    "Perusak"
+  ],
+  "Infected Grenadier": [
+    "Заражённый гренадер",
+    "Infizierter Grenadier",
+    "Granadero infectado",
+    "Grenadier infecté",
+    "Granatiere infetto",
+    "Nakažený granátník",
+    "Granadeiro infectado",
+    "Lính ném lựu đạn nhiễm bệnh",
+    "感染者掷弹兵",
+    "Granadir Terinfeksi"
   ],
   "Fast boss": [
     "Быстрый босс",
@@ -12028,7 +12052,551 @@ var MDZ_LANG={
       "Adrenaline: chờ {0} giây trước lần tiếp theo.",
       "肾上腺素：请等待 {0} 秒后再使用。",
       "Adrenalin: tunggu {0} detik sebelum berikutnya."
-  ]
+  ],
+  "Morphine is still working.": [
+      "Морфин ещё действует.",
+      "Das Morphin wirkt noch.",
+      "La morfina aún hace efecto.",
+      "La morphine agit encore.",
+      "La morfina fa ancora effetto.",
+      "Morfium ještě působí.",
+      "A morfina ainda está fazendo efeito.",
+      "Morphin vẫn còn tác dụng.",
+      "吗啡仍在生效。",
+      "Morfin masih bekerja."
+  ],
+  "Morphine: wait {0} s before the next one.": [
+      "Морфин: подождите {0} с до следующего.",
+      "Morphin: warte {0} s bis zum nächsten.",
+      "Morfina: espera {0} s para la siguiente.",
+      "Morphine : attendez {0} s avant la suivante.",
+      "Morfina: attendi {0} s prima della prossima.",
+      "Morfium: počkejte {0} s před dalším.",
+      "Morfina: espere {0} s antes da próxima.",
+      "Morphin: chờ {0} giây trước lần tiếp theo.",
+      "吗啡：请等待 {0} 秒后再使用。",
+      "Morfin: tunggu {0} detik sebelum berikutnya."
+  ],
+  "Bayonet stab": ["Удар штыком", "Bajonettstich", "Estocada de bayoneta", "Coup de baïonnette", "Colpo di baionetta", "Bodnutí bajonetem", "Golpe de baioneta", "Đâm lưỡi lê", "刺刀突刺", "Tusukan bayonet"],
+  "Gun bash": ["Удар прикладом", "Kolbenschlag", "Culatazo", "Coup de crosse", "Colpo col calcio", "Úder pažbou", "Coronhada", "Đập báng súng", "枪托猛击", "Hantaman popor"],
+  "Grenade launcher": ["Подствольный гранатомёт", "Granatwerfer", "Lanzagranadas", "Lance-grenades", "Lanciagranate", "Granátomet", "Lança-granadas", "Súng phóng lựu", "榴弹发射器", "Pelontar granat"],
+  "Mouse": ["Мышь", "Maus", "Ratón", "Souris", "Mouse", "Myš", "Mouse", "Chuột", "鼠标", "Mouse"],
+  "Aim / left click fires": ["Прицел / левый клик — выстрел", "Zielen / Linksklick feuert", "Apuntar / clic izquierdo dispara", "Viser / clic gauche tire", "Mira / clic sinistro spara", "Míření / levé tlačítko střílí", "Mirar / clique esquerdo dispara", "Ngắm / chuột trái bắn", "瞄准 / 左键射击", "Bidik / klik kiri menembak"],
+  "No bayonet on the rifle in your hands": ["На винтовке в руках нет штыка", "Kein Bajonett am Gewehr in der Hand", "El rifle en tus manos no tiene bayoneta", "Pas de baïonnette sur le fusil en main", "Nessuna baionetta sul fucile in mano", "Puška v rukou nemá bajonet", "O rifle em suas mãos não tem baioneta", "Súng trên tay không có lưỡi lê", "手中的步枪没有刺刀", "Senapan di tanganmu tidak punya bayonet"],
+  "You shall die.": [
+    "Ты умрёшь.",
+    "Du wirst sterben.",
+    "Morirás.",
+    "Tu vas mourir.",
+    "Morirai.",
+    "Zemřeš.",
+    "Você vai morrer.",
+    "Ngươi sẽ phải chết.",
+    "受死吧。",
+    "Kau akan mati."
+  ],
+  // (round 67) the gun pack's weapon panel / wiki gun page (patch 97zzs B)
+  "Condition": ["Состояние", "Zustand", "Estado", "État", "Condizione", "Stav", "Condição", "Độ bền", "耐久", "Kondisi"],
+  "Damage": ["Урон", "Schaden", "Daño", "Dégâts", "Danno", "Poškození", "Dano", "Sát thương", "伤害", "Kerusakan"],
+  "Crit": ["Крит", "Krit", "Crít.", "Crit.", "Crit.", "Krit", "Crít.", "Chí mạng", "暴击", "Krit"],
+  "Range": ["Дальность", "Reichweite", "Distancia", "Portée", "Gittata", "Dostřel", "Distância", "Tầm bắn", "射程", "Jarak"],
+  "Accuracy": ["Точность", "Präzision", "Precisión", "Précision", "Precisione", "Přesnost", "Precisão", "Chính xác", "精准", "Akurasi"],
+  "Control": ["Контроль", "Kontrolle", "Control", "Contrôle", "Controllo", "Kontrola", "Controle", "Kiểm soát", "控制", "Kontrol"],
+  "Recoil": ["Отдача", "Rückstoß", "Retroceso", "Recul", "Rinculo", "Zpětný ráz", "Recuo", "Độ giật", "后坐力", "Rekoil"],
+  "Aim speed": ["Наведение", "Zielen", "Apuntado", "Visée", "Mira", "Míření", "Mira", "Tốc ngắm", "瞄准速度", "Bidik"],
+  "Handling": ["Манёвр", "Handling", "Manejo", "Maniement", "Maneggio", "Ovládání", "Manuseio", "Cầm nắm", "操控", "Kendali"],
+  "Melee stats": ["Ближний бой", "Nahkampf", "Cuerpo a cuerpo", "Corps à corps", "Corpo a corpo", "Boj zblízka", "Corpo a corpo", "Cận chiến", "近战属性", "Jarak dekat"],
+  "Reach": ["Длина", "Länge", "Alcance", "Allonge", "Portata", "Dosah", "Alcance", "Tầm với", "攻击距离", "Jangkauan"],
+  "Speed": ["Скорость", "Tempo", "Velocidad", "Vitesse", "Velocità", "Rychlost", "Velocidade", "Tốc độ", "速度", "Kecepatan"],
+  "Wear/shot": ["Износ/выстр.", "Verschl./Schuss", "Desgaste/disp.", "Usure/tir", "Usura/colpo", "Opotř./výstř.", "Desgaste/tiro", "Hao mòn/phát", "每发磨损", "Aus/tembakan"],
+  "Spray": ["Разброс", "Streuung", "Dispersión", "Dispersion", "Dispersione", "Rozptyl", "Dispersão", "Độ tản", "散布", "Sebaran"],
+  "Pack": ["Баллон", "Tank", "Depósito", "Réservoir", "Serbatoio", "Nádrž", "Tanque", "Bình", "燃料罐", "Tangki"],
+  "No pack": ["Нет баллона", "Kein Tank", "Sin depósito", "Pas de réservoir", "Nessun serbatoio", "Bez nádrže", "Sem tanque", "Không có bình", "无燃料罐", "Tanpa tangki"],
+  "Scope": ["Прицел", "Zielfernrohr", "Mira telescópica", "Lunette", "Ottica", "Puškohled", "Luneta", "Ống ngắm", "瞄准镜", "Teropong"],
+  "Muzzle": ["Дульное", "Mündung", "Bocacha", "Bouche", "Volata", "Ústí", "Boca", "Đầu nòng", "枪口", "Moncong"],
+  "Magazine": ["Магазин", "Magazin", "Cargador", "Chargeur", "Caricatore", "Zásobník", "Carregador", "Băng đạn", "弹匣", "Magasin"],
+  "Underbarrel": ["Подствольное", "Unterlauf", "Bajo cañón", "Sous le canon", "Sottocanna", "Pod hlavní", "Sob o cano", "Dưới nòng", "下挂", "Bawah laras"],
+  "Laser": ["Лазер", "Laser", "Láser", "Laser", "Laser", "Laser", "Laser", "Laser", "激光", "Laser"],
+  "Light": ["Фонарь", "Lampe", "Linterna", "Lampe", "Torcia", "Svítilna", "Lanterna", "Đèn", "战术灯", "Senter"],
+  "Sight": ["Коллиматор", "Visier", "Mira", "Viseur", "Mirino", "Mířidla", "Mira", "Thước ngắm", "瞄具", "Pembidik"],
+  "Suppressor": ["Глушитель", "Schalldämpfer", "Supresor", "Silencieux", "Silenziatore", "Tlumič", "Supressor", "Giảm thanh", "消音器", "Peredam"],
+  "Bipod": ["Сошки", "Zweibein", "Bípode", "Bipied", "Bipiede", "Dvojnožka", "Bipé", "Chân chống", "两脚架", "Bipod"],
+  "Ammo rig": ["Подсумок", "Munitionsgurt", "Portamunición", "Porte-munitions", "Portamunizioni", "Nosič munice", "Porta-munição", "Đai đạn", "弹药挂具", "Rig amunisi"],
+  "Scope slot": ["Слот прицела", "Platz: Zielfernrohr", "Ranura: mira", "Empl. lunette", "Slot ottica", "Slot puškohledu", "Encaixe: luneta", "Khe ống ngắm", "瞄准镜槽", "Slot teropong"],
+  "Muzzle slot": ["Слот дульного", "Platz: Mündung", "Ranura: bocacha", "Empl. bouche", "Slot volata", "Slot ústí", "Encaixe: boca", "Khe đầu nòng", "枪口槽", "Slot moncong"],
+  "Magazine slot": ["Слот магазина", "Platz: Magazin", "Ranura: cargador", "Empl. chargeur", "Slot caricatore", "Slot zásobníku", "Encaixe: carregador", "Khe băng đạn", "弹匣槽", "Slot magasin"],
+  "Underbarrel slot": ["Слот подствольного", "Platz: Unterlauf", "Ranura: bajo cañón", "Empl. sous canon", "Slot sottocanna", "Slot pod hlavní", "Encaixe: sob o cano", "Khe dưới nòng", "下挂槽", "Slot bawah laras"],
+  "Laser slot": ["Слот лазера", "Platz: Laser", "Ranura: láser", "Empl. laser", "Slot laser", "Slot laseru", "Encaixe: laser", "Khe laser", "激光槽", "Slot laser"],
+  "Light slot": ["Слот фонаря", "Platz: Lampe", "Ranura: linterna", "Empl. lampe", "Slot torcia", "Slot svítilny", "Encaixe: lanterna", "Khe đèn", "战术灯槽", "Slot senter"],
+  "Sight slot": ["Слот коллиматора", "Platz: Visier", "Ranura: mira", "Empl. viseur", "Slot mirino", "Slot mířidel", "Encaixe: mira", "Khe thước ngắm", "瞄具槽", "Slot pembidik"],
+  "Suppressor slot": ["Слот глушителя", "Platz: Schalldämpfer", "Ranura: supresor", "Empl. silencieux", "Slot silenziatore", "Slot tlumiče", "Encaixe: supressor", "Khe giảm thanh", "消音器槽", "Slot peredam"],
+  "Bipod slot": ["Слот сошек", "Platz: Zweibein", "Ranura: bípode", "Empl. bipied", "Slot bipiede", "Slot dvojnožky", "Encaixe: bipé", "Khe chân chống", "两脚架槽", "Slot bipod"],
+  "Ammo rig slot": ["Слот подсумка", "Platz: Munitionsgurt", "Ranura: portamunición", "Empl. porte-munitions", "Slot portamunizioni", "Slot nosiče munice", "Encaixe: porta-munição", "Khe đai đạn", "弹药挂具槽", "Slot rig amunisi"],
+  "Empty": ["Пусто", "Leer", "Vacío", "Vide", "Vuoto", "Prázdné", "Vazio", "Trống", "空", "Kosong"],
+  "Standard": ["Стандарт", "Standard", "Estándar", "Standard", "Standard", "Standardní", "Padrão", "Tiêu chuẩn", "标准", "Standar"],
+  "standard": ["стандарт", "Standard", "estándar", "standard", "standard", "standardní", "padrão", "tiêu chuẩn", "标准", "standar"],
+  "Blocked": ["Занято", "Blockiert", "Bloqueado", "Bloqué", "Bloccato", "Blokováno", "Bloqueado", "Bị chặn", "被占用", "Terblokir"],
+  "not available": ["недоступно", "nicht verfügbar", "no disponible", "indisponible", "non disponibile", "nedostupné", "indisponível", "không có", "不可用", "tidak tersedia"],
+  "built-in": ["встроенный", "integriert", "integrado", "intégré", "integrato", "vestavěný", "embutido", "tích hợp", "内置", "bawaan"],
+  "Ammo": ["Патроны", "Munition", "Munición", "Munitions", "Munizioni", "Munice", "Munição", "Đạn", "弹药", "Amunisi"],
+  "Sling": ["Ремень", "Riemen", "Correa", "Sangle", "Cinghia", "Popruh", "Bandoleira", "Dây đeo", "枪带", "Tali"],
+  "Gun info": ["Об оружии", "Waffeninfo", "Info del arma", "Infos de l'arme", "Info arma", "O zbrani", "Info da arma", "Thông tin súng", "枪械信息", "Info senjata"],
+  "Stats (no parts)": ["Характеристики (без модулей)", "Werte (ohne Teile)", "Estadísticas (sin piezas)", "Stats (sans pièces)", "Statistiche (senza parti)", "Vlastnosti (bez dílů)", "Atributos (sem peças)", "Chỉ số (không phụ kiện)", "属性（无配件）", "Statistik (tanpa part)"],
+  "Compatible Attachments": ["Совместимые модули", "Passende Anbauteile", "Accesorios compatibles", "Accessoires compatibles", "Accessori compatibili", "Kompatibilní doplňky", "Acessórios compatíveis", "Phụ kiện tương thích", "兼容配件", "Aksesori yang cocok"],
+  "No attachments.": ["Без модулей.", "Keine Anbauteile.", "Sin accesorios.", "Aucun accessoire.", "Nessun accessorio.", "Žádné doplňky.", "Sem acessórios.", "Không có phụ kiện.", "无配件。", "Tanpa aksesori."],
+  "Jam cleared.": ["Задержка устранена.", "Ladehemmung behoben.", "Encasquillamiento resuelto.", "Enrayage résolu.", "Inceppamento risolto.", "Závada odstraněna.", "Pane resolvida.", "Đã gỡ kẹt đạn.", "卡壳已排除。", "Macet sudah diatasi."],
+  "Your weapon jammed! Tap the rack button.": ["Оружие заклинило! Нажмите кнопку затвора.", "Ladehemmung! Tippe auf den Repetier-Knopf.", "¡Tu arma se encasquilló! Pulsa el botón de recarga.", "Ton arme s'est enrayée ! Touche le bouton d'armement.", "L'arma si è inceppata! Tocca il pulsante dell'otturatore.", "Zbraň se zasekla! Klepni na tlačítko závěru.", "Sua arma travou! Toque no botão do ferrolho.", "Súng bị kẹt! Chạm nút kéo khóa nòng.", "武器卡壳了！点击拉栓按钮。", "Senjatamu macet! Ketuk tombol kokang."],
+  "Needs the": ["Нужен", "Braucht", "Necesita", "Il faut", "Serve", "Potřebuje", "Precisa de", "Cần", "需要", "Butuh"],
+  "for a second ammo type.": ["для второго типа патронов.", "für eine zweite Munitionsart.", "para un segundo tipo de munición.", "pour un second type de munitions.", "per un secondo tipo di munizioni.", "pro druhý typ munice.", "para um segundo tipo de munição.", "cho loại đạn thứ hai.", "才能用第二种弹药。", "untuk jenis amunisi kedua."],
+  "The": ["Модуль", "Das Teil", "El", "Le", "Il", "Díl", "O", "Phụ kiện", "部件", "Part"],
+  "takes the laser's place. Take it off to fit a laser.": ["занимает место лазера. Снимите его, чтобы поставить лазер.", "belegt den Platz des Lasers. Nimm es ab, um einen Laser anzubringen.", "ocupa el lugar del láser. Quítalo para poner un láser.", "prend la place du laser. Retire-le pour monter un laser.", "occupa il posto del laser. Toglilo per montare un laser.", "zabírá místo laseru. Sundej ho, abys mohl nasadit laser.", "ocupa o lugar do laser. Retire-o para colocar um laser.", "chiếm chỗ của laser. Tháo nó ra để lắp laser.", "占用了激光的位置。卸下它才能装激光。", "memakai tempat laser. Lepas dulu untuk memasang laser."],
+  // (round 69) MDZNet E211
+  "The session ended: the game went back to the main menu.": ["Сеанс завершён: игра вернулась в главное меню.", "Die Sitzung wurde beendet: Das Spiel ist zum Hauptmenü zurückgekehrt.", "La sesión terminó: el juego volvió al menú principal.", "La session est terminée : le jeu est revenu au menu principal.", "La sessione è terminata: il gioco è tornato al menu principale.", "Relace skončila: hra se vrátila do hlavní nabídky.", "A sessão terminou: o jogo voltou ao menu principal.", "Phiên đã kết thúc: trò chơi đã quay về menu chính.", "会话已结束：游戏回到了主菜单。", "Sesi berakhir: permainan kembali ke menu utama."],
+  // (round 69) MDZNet E211
+  "Kills": ["Убийства", "Kills", "Bajas", "Éliminations", "Uccisioni", "Zabití", "Abates", "Hạ gục", "击杀", "Kill"],
+  "Deaths": ["Смерти", "Tode", "Muertes", "Morts", "Morti", "Úmrtí", "Mortes", "Chết", "死亡", "Mati"],
+  "you": ["вы", "du", "tú", "vous", "tu", "ty", "você", "bạn", "你", "kamu"],
+  "Set up camp": [
+      "Разбить лагерь",
+      "Lager aufschlagen",
+      "Acampar",
+      "Camper",
+      "Accampati",
+      "Utábořit se",
+      "Acampar",
+      "Dựng trại",
+      "扎营",
+      "Dirikan kemah"
+  ],
+  "Pack up": [
+      "Свернуть лагерь",
+      "Abbauen",
+      "Recoger",
+      "Plier bagage",
+      "Smonta",
+      "Sbalit",
+      "Desmontar",
+      "Thu dọn",
+      "收营",
+      "Kemasi"
+  ],
+  "RV - parked": [
+      "Автодом - стоянка",
+      "Wohnmobil - geparkt",
+      "Autocaravana - aparcada",
+      "Camping-car - garé",
+      "Camper - parcheggiato",
+      "Obytný vůz - zaparkovaný",
+      "Motorhome - estacionado",
+      "Xe nhà - đang đỗ",
+      "房车 - 已停车",
+      "Karavan - diparkir"
+  ],
+  "RV - camp": [
+      "Автодом - лагерь",
+      "Wohnmobil - Lager",
+      "Autocaravana - campamento",
+      "Camping-car - camp",
+      "Camper - campo",
+      "Obytný vůz - tábor",
+      "Motorhome - acampamento",
+      "Xe nhà - trại",
+      "房车 - 营地",
+      "Karavan - kemah"
+  ],
+  "RV - inside": [
+      "Автодом - внутри",
+      "Wohnmobil - drinnen",
+      "Autocaravana - dentro",
+      "Camping-car - dedans",
+      "Camper - dentro",
+      "Obytný vůz - uvnitř",
+      "Motorhome - dentro",
+      "Xe nhà - bên trong",
+      "房车 - 车内",
+      "Karavan - di dalam"
+  ],
+  "Stop the RV first": [
+      "Сначала остановите автодом",
+      "Erst das Wohnmobil anhalten",
+      "Primero detén la autocaravana",
+      "Arrêtez d'abord le camping-car",
+      "Prima ferma il camper",
+      "Nejdřív zastav obytný vůz",
+      "Pare o motorhome primeiro",
+      "Hãy dừng xe nhà trước",
+      "请先停下房车",
+      "Hentikan karavan dulu"
+  ],
+  "Cannot pack up now": [
+      "Сейчас нельзя свернуть лагерь",
+      "Abbauen geht gerade nicht",
+      "Ahora no se puede recoger",
+      "Impossible de plier bagage maintenant",
+      "Ora non puoi smontare",
+      "Teď nejde sbalit",
+      "Não dá para desmontar agora",
+      "Chưa thể thu dọn lúc này",
+      "现在无法收营",
+      "Belum bisa dikemasi sekarang"
+  ],
+  "RV armour {0}/3": [
+      "Броня автодома {0}/3",
+      "Wohnmobil-Panzerung {0}/3",
+      "Blindaje de autocaravana {0}/3",
+      "Blindage du camping-car {0}/3",
+      "Corazza del camper {0}/3",
+      "Pancíř obytného vozu {0}/3",
+      "Blindagem do motorhome {0}/3",
+      "Giáp xe nhà {0}/3",
+      "房车装甲 {0}/3",
+      "Lapis baja karavan {0}/3"
+  ],
+  "Dye": ["Покрасить","Färben","Teñir","Teindre","Tingi","Obarvit","Tingir","Nhuộm","染色","Warnai"],
+  "Dye Bucket": ["Ведро краски","Farbeimer","Cubo de tinte","Seau de teinture","Secchio di tinta","Kbelík barvy","Balde de tinta","Xô thuốc nhuộm","染料桶","Ember pewarna"],
+  "M Heavy Armor Vest": ["Тяжёлый бронежилет M","Schwere M-Schutzweste","Chaleco blindado pesado M","Gilet blindé lourd M","Giubbotto corazzato pesante M","Těžká neprůstřelná vesta M","Colete blindado pesado M","Áo giáp hạng nặng M","M型重型防弹衣","Rompi lapis baja berat M"],
+  "As found": ["Исходный цвет","Originalfarbe","Color original","Couleur d'origine","Colore originale","Původní barva","Cor original","Màu gốc","原色","Warna asli"],
+  "Own colour": ["Свой цвет","Eigene Farbe","Color propio","Couleur perso","Colore proprio","Vlastní barva","Cor própria","Màu tự chọn","自定义颜色","Warna sendiri"],
+  "Hue": ["Оттенок","Farbton","Tono","Teinte","Tonalità","Odstín","Matiz","Sắc độ","色相","Rona"],
+  "Saturation": ["Насыщен.","Sättigung","Saturación","Saturation","Saturazione","Sytost","Saturação","Độ đậm","饱和度","Saturasi"],
+  "Lightness": ["Яркость","Helligkeit","Luminosidad","Luminosité","Luminosità","Světlost","Brilho","Độ sáng","亮度","Kecerahan"],
+  "Remove dye": ["Смыть краску","Farbe entfernen","Quitar tinte","Enlever la teinture","Rimuovi tinta","Odstranit barvu","Remover tinta","Tẩy màu","去除染色","Hapus warna"],
+  "Done": ["Готово","Fertig","Listo","Terminé","Fatto","Hotovo","Pronto","Xong","完成","Selesai"],
+  "Olive Drab": ["Оливковый","Oliv","Verde oliva","Vert olive","Verde oliva","Olivová","Verde-oliva","Xanh ô liu","橄榄绿","Hijau zaitun"],
+  "Ranger Green": ["Рейнджер","Ranger-Grün","Verde ranger","Vert ranger","Verde ranger","Rangerská zelená","Verde ranger","Xanh biệt kích","游骑兵绿","Hijau ranger"],
+  "Forest Green": ["Лесной зелёный","Waldgrün","Verde bosque","Vert forêt","Verde foresta","Lesní zelená","Verde-floresta","Xanh rừng","森林绿","Hijau hutan"],
+  "Tan": ["Песочно-бежевый","Hellbraun","Canela","Beige","Beige","Béžová","Bege","Nâu vàng","棕褐色","Cokelat muda"],
+  "Coyote Brown": ["Койот","Coyote-Braun","Marrón coyote","Brun coyote","Marrone coyote","Kojotí hnědá","Marrom coiote","Nâu sói","狼棕","Cokelat koyote"],
+  "Desert Sand": ["Пустынный песок","Wüstensand","Arena del desierto","Sable du désert","Sabbia del deserto","Pouštní písek","Areia do deserto","Cát sa mạc","沙漠沙","Pasir gurun"],
+  "Brown": ["Коричневый","Braun","Marrón","Marron","Marrone","Hnědá","Marrom","Nâu","棕色","Cokelat"],
+  "Wolf Grey": ["Волчий серый","Wolfsgrau","Gris lobo","Gris loup","Grigio lupo","Vlčí šedá","Cinza-lobo","Xám sói","狼灰","Abu serigala"],
+  "Navy Blue": ["Тёмно-синий","Marineblau","Azul marino","Bleu marine","Blu navy","Námořnická modrá","Azul-marinho","Xanh hải quân","海军蓝","Biru dongker"],
+  "UN Blue": ["Голубой ООН","UN-Blau","Azul ONU","Bleu ONU","Blu ONU","Modrá OSN","Azul ONU","Xanh LHQ","联合国蓝","Biru PBB"],
+  "Black": ["Чёрный","Schwarz","Negro","Noir","Nero","Černá","Preto","Đen","黑色","Hitam"],
+  "Woodland": ["Лес","Waldtarn","Bosque","Forêt","Boschivo","Lesní","Selva","Rừng","丛林迷彩","Loreng hutan"],
+  "Multi-Terrain": ["Мультиландшафт","Mehrgelände","Multiterreno","Multi-terrain","Multiterreno","Víceterénní","Multiterreno","Đa địa hình","多地形迷彩","Multi-medan"],
+  "Desert": ["Пустыня","Wüstentarn","Desierto","Désert","Deserto","Pouštní","Deserto","Sa mạc","沙漠迷彩","Gurun"],
+  "Winter": ["Зима","Wintertarn","Invierno","Hiver","Invernale","Zimní","Inverno","Mùa đông","雪地迷彩","Musim dingin"],
+  "Flecktarn": ["Флектарн","Flecktarn","Flecktarn","Flecktarn","Flecktarn","Flecktarn","Flecktarn","Flecktarn","斑点迷彩","Flecktarn"],
+  "Digital Green": ["Цифра зелёная","Digital Grün","Digital verde","Numérique vert","Digitale verde","Digitální zelená","Digital verde","Kỹ thuật số xanh","数码绿","Digital hijau"],
+  "Urban": ["Город","Stadttarn","Urbano","Urbain","Urbano","Městská","Urbano","Đô thị","城市迷彩","Perkotaan"],
+  "Black Camo": ["Чёрный камуфляж","Schwarztarn","Camuflaje negro","Camo noir","Mimetico nero","Černá kamufláž","Camuflagem preta","Rằn ri đen","黑色迷彩","Kamuflase hitam"],
+  "Colours": ["Цвета","Farben","Colores","Couleurs","Colori","Barvy","Cores","Màu sắc","颜色","Warna"],
+  "Camouflage": ["Камуфляж","Tarnmuster","Camuflaje","Camouflage","Mimetico","Maskování","Camuflagem","Ngụy trang","迷彩","Kamuflase"],
+  "Hunter Jacket": ["Охотничья куртка","Jägerjacke","Chaqueta de cazador","Veste de chasse","Giacca da caccia","Lovecká bunda","Jaqueta de caçador","Áo khoác thợ săn","猎人夹克","Jaket pemburu"],
+  "Gorka Jacket": ["Куртка Горка","Gorka-Jacke","Chaqueta Gorka","Veste Gorka","Giacca Gorka","Bunda Gorka","Jaqueta Gorka","Áo khoác Gorka","戈尔卡夹克","Jaket Gorka"],
+  "Shirt": ["Рубашка","Hemd","Camisa","Chemise","Camicia","Košile","Camisa","Áo sơ mi","衬衫","Kemeja"],
+  "T-Shirt": ["Футболка","T-Shirt","Camiseta","T-shirt","Maglietta","Tričko","Camiseta","Áo phông","T恤","Kaus"],
+  "Hunter Pants": ["Охотничьи штаны","Jägerhose","Pantalón de cazador","Pantalon de chasse","Pantaloni da caccia","Lovecké kalhoty","Calça de caçador","Quần thợ săn","猎人裤","Celana pemburu"],
+  "Gorka Pants": ["Штаны Горка","Gorka-Hose","Pantalón Gorka","Pantalon Gorka","Pantaloni Gorka","Kalhoty Gorka","Calça Gorka","Quần Gorka","戈尔卡裤","Celana Gorka"],
+  "Balaclava": ["Балаклава","Sturmhaube","Pasamontañas","Cagoule","Passamontagna","Kukla","Balaclava","Mũ trùm đầu","巴拉克拉法帽","Balaclava"],
+  "Style": ["Фасон","Stil","Estilo","Style","Stile","Styl","Estilo","Kiểu","样式","Gaya"],
+  "Eye slit": ["Прорезь для глаз","Augenschlitz","Ranura de ojos","Fente pour les yeux","Fessura per gli occhi","Průzor","Fenda nos olhos","Khe mắt","眼缝","Celah mata"],
+  "3 holes": ["3 отверстия","3 Löcher","3 agujeros","3 trous","3 fori","3 otvory","3 furos","3 lỗ","三孔","3 lubang"],
+  "Skull print": ["Принт черепа","Totenkopf-Druck","Estampado de calavera","Imprimé tête de mort","Stampa teschio","Potisk lebky","Estampa de caveira","In hình đầu lâu","骷髅印花","Cetak tengkorak"],
+  "Candy Stripes": ["Карамельные полосы","Zuckerstreifen","Rayas de caramelo","Rayures bonbon","Strisce caramella","Cukrové proužky","Listras doces","Sọc kẹo","糖果条纹","Garis permen"],
+  "Navy Knit": ["Синяя вязка","Marine-Strick","Punto marino","Tricot marine","Maglia blu navy","Námořnický úplet","Tricô marinho","Len xanh navy","海军蓝针织","Rajut biru dongker"],
+  "Light Grey": ["Светло-серый","Hellgrau","Gris claro","Gris clair","Grigio chiaro","Světle šedá","Cinza-claro","Xám nhạt","浅灰色","Abu-abu muda"],
+  "Ghost": ["Призрак","Geist","Fantasma","Fantôme","Fantasma","Duch","Fantasma","Bóng ma","幽灵","Hantu"],
+  "I can't crouch or sneak on a ladder": ["Я не могу пригнуться или красться на лестнице","Auf einer Leiter kann ich mich nicht ducken oder schleichen","No puedo agacharme ni sigilar en una escalera","Je ne peux pas m'accroupir ni me faufiler sur une échelle","Non posso accovacciarmi o muovermi furtivo su una scala","Na žebříku se nemůžu skrčit ani plížit","Não consigo agachar nem me esgueirar numa escada","Tôi không thể cúi hay lén lút trên thang","在梯子上我无法蹲下或潜行","Aku tidak bisa jongkok atau mengendap di tangga"],
+  "Height": ["Высота","Höhe","Altura","Altitude","Quota","Výška","Altura","Độ cao","高度","Tinggi"],
+  "Climb": ["Подъём","Steigen","Ascenso","Montée","Salita","Stoupání","Subida","Lên","爬升","Naik"],
+  "Rotor": ["Винт","Rotor","Rotor","Rotor","Rotore","Rotor","Rotor","Cánh quạt","旋翼","Rotor"],
+  "Fuel": ["Топливо","Sprit","Combustible","Carburant","Carburante","Palivo","Combustível","Xăng","燃油","Bensin"],
+  "Hull": ["Корпус","Rumpf","Casco","Coque","Scafo","Trup","Casco","Thân","机体","Bodi"],
+  "Engine": ["Мотор","Motor","Motor","Moteur","Motore","Motor","Motor","Động cơ","引擎","Mesin"],
+  "Ground": ["Земля","Boden","Suelo","Sol","Suolo","Zem","Solo","Mặt đất","着地","Darat"],
+  "Start": ["Пуск","Start","Arrancar","Démarrer","Avvia","Start","Ligar","Khởi động","启动","Nyalakan"],
+  "Stop": ["Стоп","Stopp","Parar","Arrêter","Ferma","Stop","Parar","Dừng","停止","Matikan"],
+  "Refuel": ["Заправить","Tanken","Repostar","Ravitailler","Rifornire","Tankovat","Abastecer","Đổ xăng","加油","Isi bensin"],
+  "Get in": ["Сесть","Einsteigen","Subir","Monter","Sali","Nastoupit","Entrar","Lên","登机","Naik"],
+  "Get out": ["Выйти","Aussteigen","Bajar","Descendre","Scendi","Vystoupit","Sair","Xuống","下机","Turun"],
+  "Fly": ["Полёт","Fliegen","Volar","Voler","Vola","Let","Voar","Bay","飞行","Terbang"],
+  "Forward / back": ["Вперёд / назад","Vor / zurück","Adelante / atrás","Avant / arrière","Avanti / indietro","Vpřed / vzad","Frente / trás","Tiến / lùi","前进 / 后退","Maju / mundur"],
+  "Turn": ["Поворот","Drehen","Girar","Tourner","Gira","Otočit","Virar","Xoay","转向","Belok"],
+  "Up / down": ["Вверх / вниз","Hoch / runter","Subir / bajar","Monter / descendre","Su / giù","Nahoru / dolů","Subir / descer","Lên / xuống","上升 / 下降","Naik / turun"],
+  "Space / C": ["Пробел / C","Leertaste / C","Espacio / C","Espace / C","Spazio / C","Mezerník / C","Espaço / C","Space / C","空格 / C","Spasi / C"],
+  "Get out (landed)": ["Выйти (на земле)","Aussteigen (gelandet)","Bajar (en tierra)","Descendre (au sol)","Scendi (a terra)","Vystoupit (na zemi)","Sair (no solo)","Xuống (đã đáp)","下机（着陆后）","Turun (mendarat)"],
+  "Aboard the Bell 47G": ["На борту Bell 47G","An Bord der Bell 47G","A bordo del Bell 47G","À bord du Bell 47G","A bordo del Bell 47G","Na palubě Bellu 47G","A bordo do Bell 47G","Đã lên Bell 47G","已登上贝尔47G","Di dalam Bell 47G"],
+  "Land first": ["Сначала приземлитесь","Erst landen","Aterriza primero","Atterris d'abord","Prima atterra","Nejdřív přistaň","Pouse primeiro","Hãy đáp xuống trước","请先着陆","Mendarat dulu"],
+  "No fuel": ["Нет топлива","Kein Sprit","Sin combustible","Plus de carburant","Senza carburante","Žádné palivo","Sem combustível","Hết xăng","没有燃油","Bensin habis"],
+  "Refuel on a helipad": ["Заправка на вертолётной площадке","Tanken auf einem Hubschrauberlandeplatz","Reposta en un helipuerto","Ravitaille sur une hélistation","Rifornisci su un eliporto","Tankuj na heliportu","Abasteça num heliponto","Đổ xăng ở bãi đáp trực thăng","请在停机坪加油","Isi bensin di helipad"],
+  "Engine off first": ["Сначала заглушите мотор","Erst Motor aus","Apaga primero el motor","Coupe d'abord le moteur","Prima spegni il motore","Nejdřív vypni motor","Desligue o motor primeiro","Tắt động cơ trước","请先关闭引擎","Matikan mesin dulu"],
+  "Tanks full": ["Баки полны","Tanks voll","Depósitos llenos","Réservoirs pleins","Serbatoi pieni","Nádrže plné","Tanques cheios","Bình đầy","油箱已满","Tangki penuh"],
+  "Out of fuel": ["Топливо кончилось","Sprit alle","Sin combustible","Panne de carburant","Carburante finito","Došlo palivo","Acabou o combustível","Đã hết xăng","燃油耗尽","Kehabisan bensin"],
+  "Water below": ["Внизу вода","Unten ist Wasser","Agua debajo","De l'eau dessous","Acqua sotto","Dole je voda","Água embaixo","Bên dưới là nước","下方是水面","Di bawah ada air"],
+  "No room to land": ["Нет места для посадки","Kein Platz zum Landen","Sin sitio para aterrizar","Pas de place pour atterrir","Niente spazio per atterrare","Není kde přistát","Sem espaço para pousar","Không có chỗ đáp","没有着陆空间","Tak ada tempat mendarat"],
+  "Engine dead": ["Мотор заглох","Motor tot","Motor muerto","Moteur mort","Motore morto","Motor je mrtvý","Motor morto","Động cơ hỏng","引擎失效","Mesin mati"],
+  "Hard landing": ["Жёсткая посадка","Harte Landung","Aterrizaje brusco","Atterrissage brutal","Atterraggio duro","Tvrdé přistání","Pouso brusco","Đáp mạnh","硬着陆","Mendarat keras"],
+  "It sank": ["Он утонул","Er ist versunken","Se hundió","Il a coulé","È affondato","Potopil se","Afundou","Nó đã chìm","它沉没了","Sudah tenggelam"],
+  "Helicopter down": ["Вертолёт сбит","Hubschrauber abgeschossen","Helicóptero derribado","Hélicoptère abattu","Elicottero abbattuto","Vrtulník sestřelen","Helicóptero abatido","Trực thăng đã rơi","直升机被击落","Helikopter jatuh"],
+  "Bandit helicopter": ["Вертолёт бандитов","Banditen-Hubschrauber","Helicóptero de bandidos","Hélicoptère de bandits","Elicottero dei banditi","Vrtulník banditů","Helicóptero de bandidos","Trực thăng của cướp","匪徒直升机","Helikopter bandit"],
+  "Bring Bell": ["Вызвать Bell","Bell holen","Traer Bell","Amener Bell","Porta Bell","Přivolat Bell","Trazer Bell","Gọi Bell","召来贝尔","Panggil Bell"],
+  "Bandit Bell": ["Bell бандитов","Banditen-Bell","Bell bandido","Bell bandit","Bell banditi","Bell banditů","Bell bandido","Bell cướp","匪徒贝尔","Bell bandit"],
+  "Touch controls": ["Сенсор","Touch","Táctil","Tactile","Touch","Dotyk","Toque","Cảm ứng","触控","Sentuh"],
+  "Keyboard": ["Клавиатура","Tastatur","Teclado","Clavier","Tastiera","Klávesnice","Teclado","Bàn phím","键盘","Papan ketik"],
+  "Sound on": ["Звук вкл.","Ton an","Sonido sí","Son activé","Audio on","Zvuk zap.","Som ligado","Bật tiếng","声音开","Suara nyala"],
+  "Sound off": ["Звук выкл.","Ton aus","Sonido no","Son coupé","Audio off","Zvuk vyp.","Som desligado","Tắt tiếng","声音关","Suara mati"],
+  "knots": ["узл.","kn","nudos","nœuds","nodi","uzlů","nós","hải lý","节","knot"],
+  "ft": ["фт","ft","pies","ft","ft","ft","pés","ft","英尺","kaki"],
+  "Start the engine": ["Запустить двигатель","Motor starten","Arrancar el motor","Démarrer le moteur","Avvia il motore","Nastartovat motor","Ligar o motor","Nổ máy","启动引擎","Nyalakan mesin"],
+  "Stop the engine": ["Заглушить двигатель","Motor abstellen","Apagar el motor","Couper le moteur","Spegni il motore","Vypnout motor","Desligar o motor","Tắt máy","关闭引擎","Matikan mesin"],
+  "Ground light": ["Нижний свет","Bodenlicht","Luz de suelo","Phare au sol","Luce a terra","Spodní světlo","Luz de solo","Đèn chiếu đất","对地灯","Lampu bawah"],
+  "Space": ["Пробел","Leertaste","Espacio","Espace","Spazio","Mezerník","Espaço","Space","空格","Spasi"],
+  "Needs a Blowtorch": ["Нужна паяльная лампа","Ein Schweißbrenner wird benötigt","Hace falta un soplete","Il faut un chalumeau","Serve una fiamma ossidrica","Potřebuješ letovací lampu","Precisa de um maçarico","Cần đèn khò","需要喷灯","Butuh obor las"],
+  "No gun in hand": ["Нет оружия в руках","Keine Waffe in der Hand","Sin arma en la mano","Pas d'arme en main","Nessuna arma in mano","Žádná zbraň v ruce","Sem arma na mão","Không cầm súng","手中没有枪","Tidak memegang senjata"],
+  "Touch the ground to fire": ["Коснитесь земли, чтобы стрелять","Auf den Boden tippen zum Feuern","Toca el suelo para disparar","Touchez le sol pour tirer","Tocca il terreno per sparare","Klepnutím na zem střílíš","Toque no chão para atirar","Chạm vào mặt đất để bắn","点触地面开火","Sentuh tanah untuk menembak"],
+  "Suit": ["Костюм","Anzug","Traje","Combinaison","Tuta","Oblek","Traje","Bộ đồ","防护服","Setelan"],
+  "Assault Vest": ["Штурмовой жилет","Angriffsweste","Chaleco de asalto","Gilet d'assaut","Giubbotto d'assalto","Útočná vesta","Colete de Assalto","Áo khoác tấn công","突击背心","Rompi Serbu"],
+  "High Capacity Vest": ["Жилет повышенной вместимости","Geräumige Weste","Chaleco de alta capacidad","Gilet multipoches","Giubbotto ad alta capacità","Vysokokapacitní vesta","Colete de Alta Capacidade","Vest công suất cao","大容量背心","Rompi Kapasitas Tinggi"],
+  "Kevlar Vest": ["Кевларовый жилет","Kevlar-Weste","Chaleco de Kevlar","Gilet en kevlar","Giubb. antiproiettile","Kevlarová vesta","Colete de Kevlar","Áo khoác Kevlar","凯夫拉背心","Rompi Kevlar"],
+  "M Kevlar CBRN Suit": ["Кевларовый костюм РХБЗ \"М\"","M Kevlar CBRN-Anzug","Traje militar de Kevlar NBQR","Combinaison M Kevlar CBRN","Tuta M Kevlar CBRN","M Kevlar CBRN oblek","Traje Militar de Kevlar","Bộ đồ M Kevlar CBRN","M 凯夫拉 CBRN 服","Pakaian CBRN Kevlar M"],
+  "M Heavy CBRN Suit": ["Тяжелый костюм РХБЗ \"М\"","M Schwerer CBRN-Anzug","Traje militar NBQR pesado","Combinaison CBRN lourde M","M Tuta CBRN pesante","M Heavy CBRN Suit","Traje Militar de Armadura Pesada","Bộ đồ CBRN hạng nặng M","M 重型 CBRN 服","Pakaian CBRN Berat M"],
+  "CBRN Suit": ["Костюм РХБЗ (CBRN)","CBRN-Anzug","Traje NBQR","Costume CBRN","Tuta CBRN","CBRN oblek","Traje Militar de Proteção Classe A","Bộ đồ CBRN","CBRN 防护服","Pakaian CBRN"],
+  "Beret": ["Берет","Barett","Boina","Béret","Berretto","Baret","Boina","Mũ nồi","贝雷帽","Baret"],
+  "UN patrol. Stay calm, we are not here to fight you.": ["Патруль ООН. Спокойно, мы не воюем с тобой.","UN-Patrouille. Ganz ruhig, wir wollen keinen Kampf.","Patrulla de la ONU. Tranquilo, no venimos a pelear.","Patrouille de l'ONU. Du calme, on ne vient pas se battre.","Pattuglia ONU. Calma, non siamo qui per combattere.","Hlídka OSN. Klid, nejdeme s tebou bojovat.","Patrulha da ONU. Calma, não viemos lutar.","Tuần tra Liên Hợp Quốc. Bình tĩnh, chúng tôi không đến để đánh nhau.","联合国巡逻队。别紧张，我们不是来打仗的。","Patroli PBB. Tenang, kami tidak datang untuk bertempur."],
+  "Good to see a living face. Keep your weapon down and we will get along.": ["Рад видеть живое лицо. Опусти оружие, и мы поладим.","Schön, ein lebendes Gesicht zu sehen. Waffe runter, dann verstehen wir uns.","Qué bueno ver una cara viva. Baja el arma y nos llevaremos bien.","Content de voir un visage vivant. Baisse ton arme et tout ira bien.","Che bello vedere un volto vivo. Abbassa l'arma e andremo d'accordo.","Rád vidím živou tvář. Skloň zbraň a budeme spolu vycházet.","Bom ver um rosto vivo. Abaixe a arma e vamos nos dar bem.","Mừng là còn gặp người sống. Hạ súng xuống thì ta sẽ hòa thuận.","能见到活人真好。放下武器，大家相安无事。","Senang melihat wajah yang masih hidup. Turunkan senjatamu dan kita akan akur."],
+  "The roads are not safe. Travel by daylight if you can.": ["На дорогах опасно. Если можешь, ходи днём.","Die Straßen sind nicht sicher. Reise bei Tag, wenn du kannst.","Los caminos no son seguros. Viaja de día si puedes.","Les routes ne sont pas sûres. Voyage de jour si tu peux.","Le strade non sono sicure. Viaggia di giorno se puoi.","Cesty nejsou bezpečné. Choď ve dne, když to jde.","As estradas não são seguras. Viaje de dia se puder.","Đường xá không an toàn. Nếu được thì hãy đi ban ngày.","路上不安全。能白天走就白天走。","Jalanan tidak aman. Bepergianlah siang hari kalau bisa."],
+  "Radio is dead again. We keep moving.": ["Рация опять молчит. Идём дальше.","Das Funkgerät ist wieder tot. Wir ziehen weiter.","La radio murió otra vez. Seguimos.","La radio est encore morte. On continue.","La radio è di nuovo morta. Andiamo avanti.","Vysílačka je zase mrtvá. Jdeme dál.","O rádio morreu de novo. Vamos em frente.","Bộ đàm lại chết rồi. Đi tiếp thôi.","电台又没信号了。继续前进。","Radio mati lagi. Kita terus bergerak."],
+  "Check the next town, then back on the road.": ["Проверим следующий город и снова на дорогу.","Den nächsten Ort prüfen, dann zurück auf die Straße.","Revisamos el próximo pueblo y de vuelta al camino.","On vérifie la prochaine ville, puis on reprend la route.","Controlliamo il prossimo paese, poi di nuovo in strada.","Prověříme další město a pak zpátky na cestu.","Vamos checar a próxima cidade e voltar à estrada.","Kiểm tra thị trấn tiếp theo rồi quay lại đường.","检查下一个镇子，然后继续上路。","Periksa kota berikutnya, lalu kembali ke jalan."],
+  "You look hungry. Take these rations.": ["Ты выглядишь голодным. Возьми паёк.","Du siehst hungrig aus. Nimm diese Rationen.","Pareces tener hambre. Toma estas raciones.","Tu as l'air affamé. Prends ces rations.","Sembri affamato. Prendi queste razioni.","Vypadáš hladově. Vezmi si příděl.","Você parece com fome. Leve estas rações.","Trông bạn đói rồi. Cầm lấy khẩu phần này.","你看起来饿了。拿着这些口粮。","Kamu terlihat lapar. Ambil ransum ini."],
+  "Smoke? It helps the nerves.": ["Закуришь? Успокаивает нервы.","Zigarette? Hilft den Nerven.","¿Un cigarro? Calma los nervios.","Une cigarette ? Ça calme les nerfs.","Una sigaretta? Aiuta i nervi.","Cigaretu? Uklidní nervy.","Um cigarro? Acalma os nervos.","Hút thuốc không? Đỡ căng thẳng.","来根烟？能稳住神经。","Rokok? Bisa menenangkan saraf."],
+  "We can spare some rounds. Make them count.": ["Поделимся патронами. Не трать зря.","Wir können Munition entbehren. Nutze sie gut.","Podemos darte munición. Aprovéchala.","On peut te laisser des munitions. Fais-en bon usage.","Possiamo cedere dei colpi. Usali bene.","Pár nábojů ti dáme. Važ si jich.","Podemos ceder munição. Faça valer.","Chúng tôi chia bạn ít đạn. Dùng cho đáng.","我们可以分你些子弹。省着点用。","Kami bisa berbagi peluru. Gunakan baik-baik."],
+  "Good. Stay alive out there.": ["Хорошо. Береги себя там.","Gut. Bleib am Leben da draußen.","Bien. Sigue con vida ahí fuera.","Bien. Reste en vie dehors.","Bene. Resta vivo là fuori.","Dobře. Zůstaň tam venku naživu.","Certo. Fique vivo lá fora.","Tốt. Hãy sống sót ngoài đó.","好。在外面活下去。","Bagus. Tetaplah hidup di luar sana."],
+  "Suit yourself. The offer was honest.": ["Как знаешь. Предлагали от души.","Wie du willst. Es war ehrlich gemeint.","Como quieras. Era una oferta honesta.","Comme tu veux. L'offre était honnête.","Come vuoi. L'offerta era onesta.","Jak chceš. Mysleli jsme to upřímně.","Como quiser. A oferta era honesta.","Tùy bạn. Chúng tôi thật lòng.","随你便。我们是诚心的。","Terserah. Tawaran itu tulus."],
+  "We know what you have done. Open fire!": ["Мы знаем, что ты натворил. Огонь!","Wir wissen, was du getan hast. Feuer frei!","Sabemos lo que has hecho. ¡Abran fuego!","On sait ce que tu as fait. Ouvrez le feu !","Sappiamo cosa hai fatto. Aprite il fuoco!","Víme, co jsi udělal. Palte!","Sabemos o que você fez. Abram fogo!","Chúng tôi biết bạn đã làm gì. Khai hỏa!","我们知道你干了什么。开火！","Kami tahu apa yang kamu lakukan. Tembak!"],
+  "Contact! We are under attack!": ["Контакт! Нас атакуют!","Feindkontakt! Wir werden angegriffen!","¡Contacto! ¡Nos atacan!","Contact ! On nous attaque !","Contatto! Ci attaccano!","Kontakt! Útočí na nás!","Contato! Estamos sob ataque!","Chạm địch! Chúng ta bị tấn công!","接敌！我们遭到攻击！","Kontak! Kita diserang!"],
+  "Infected ahead! Grenade out!": ["Впереди заражённые! Граната!","Infizierte voraus! Granate!","¡Infectados al frente! ¡Granada!","Infectés droit devant ! Grenade !","Infetti davanti! Granata!","Nakažení před námi! Granát!","Infectados à frente! Granada!","Kẻ nhiễm bệnh phía trước! Lựu đạn!","前方有感染者！扔手雷！","Terinfeksi di depan! Granat!"],
+  "Smoke out! Move, move!": ["Дым пошёл! Вперёд, вперёд!","Rauch ist raus! Bewegung, los!","¡Humo fuera! ¡Muévanse!","Fumigène ! On bouge, on bouge !","Fumogeno! Muoversi, muoversi!","Dým venku! Pohyb, pohyb!","Fumaça! Vamos, vamos!","Ném khói! Di chuyển, di chuyển!","烟雾弹！快走，快走！","Asap keluar! Gerak, gerak!"],
+  "Man down! Man down!": ["Наш убит! Наш убит!","Mann am Boden! Mann am Boden!","¡Hombre caído! ¡Hombre caído!","Homme à terre ! Homme à terre !","Uomo a terra! Uomo a terra!","Muž padl! Muž padl!","Homem abatido! Homem abatido!","Có người ngã xuống! Có người ngã xuống!","有人倒下了！有人倒下了！","Rekan gugur! Rekan gugur!"],
+  "UN supplies": ["Припасы ООН","UN-Vorräte","Suministros de la ONU","Vivres de l'ONU","Rifornimenti ONU","Zásoby OSN","Suprimentos da ONU","Hàng tiếp tế LHQ","联合国物资","Perbekalan PBB"],
+  "No thanks": ["Нет, спасибо","Nein danke","No, gracias","Non merci","No, grazie","Ne, díky","Não, obrigado","Không, cảm ơn","不用了","Tidak, terima kasih"],
+  "The UN will remember this": ["ООН это запомнит","Die UN wird sich daran erinnern","La ONU lo recordará","L'ONU s'en souviendra","L'ONU se ne ricorderà","OSN si to zapamatuje","A ONU vai se lembrar disso","Liên Hợp Quốc sẽ nhớ điều này","联合国会记住的","PBB akan mengingat ini"],
+  "Karma": ["Карма","Karma","Karma","Karma","Karma","Karma","Carma","Nghiệp","善恶值","Karma"],
+  "UN Blue Camo": ["Синий камуфляж ООН","UN-Blautarn","Camuflaje azul ONU","Camo bleu ONU","Mimetico blu ONU","Modrá kamufláž OSN","Camuflagem azul ONU","Rằn ri xanh LHQ","联合国蓝迷彩","Kamuflase biru PBB"],
+  "MRE": ["Сухой паёк","Notfallration","Ración militar","Ration militaire","Razione MRE","Porce BDP","MRE","MRE","军用口粮","MRE"],
+  "Soviet Cigarettes": ["Сигареты","Sowjetische Zigaretten","Cigarrillos","Cigarettes soviétiques","Sigarette sovietiche","Sovětské cigarety","Cigarros","Thuốc lá Liên Xô","苏联香烟","Rokok Soviet"],
+  "5.56x45 Ammo": ["Патрон 5.56x45","5.56x45-Munition","Munición 5,56x45","45 cartouches 5.56","Munizioni 5.56x45","Náboje 5.56x45 mm","Munição 5,56x45","Đạn 5,56x45","5.56x45 弹药","Amunisi 5.56x45"],
+  "One of our soldiers is missing. Will you help us bring them back?": ["Пропал один из наших солдат. Поможешь вернуть его?","Einer unserer Soldaten wird vermisst. Hilfst du uns, ihn zurückzuholen?","Falta uno de nuestros soldados. ¿Nos ayudas a traerlo de vuelta?","Un de nos soldats a disparu. Tu nous aides à le ramener ?","Un nostro soldato è disperso. Ci aiuti a riportarlo indietro?","Jeden z našich vojáků se pohřešuje. Pomůžeš nám ho dostat zpět?","Um dos nossos soldados sumiu. Você nos ajuda a trazê-lo de volta?","Một người lính của chúng tôi mất tích. Bạn giúp đưa về được không?","我们有一名士兵失踪了。你能帮我们把人带回来吗？","Salah satu prajurit kami hilang. Mau bantu membawanya pulang?"],
+  "Stay with us. We know where to look.": ["Держись рядом. Мы знаем, где искать.","Bleib bei uns. Wir wissen, wo wir suchen müssen.","Quédate con nosotros. Sabemos dónde buscar.","Reste avec nous. On sait où chercher.","Resta con noi. Sappiamo dove cercare.","Drž se s námi. Víme, kde hledat.","Fique conosco. Sabemos onde procurar.","Đi cùng chúng tôi. Chúng tôi biết phải tìm ở đâu.","跟着我们。我们知道去哪里找。","Tetap bersama kami. Kami tahu harus mencari di mana."],
+  "This is the place. Clear the area!": ["Это здесь. Зачистить район!","Hier ist es. Säubert das Gebiet!","Es aquí. ¡Despejen la zona!","C'est ici. Nettoyez la zone !","È qui. Ripulite la zona!","Tady to je. Vyčistit oblast!","É aqui. Limpem a área!","Đây rồi. Dọn sạch khu vực!","就是这里。清理区域！","Ini tempatnya. Bersihkan area!"],
+  "Area clear. Get to our soldier.": ["Район чист. Иди к нашему солдату.","Gebiet gesichert. Geh zu unserem Soldaten.","Zona despejada. Ve con nuestro soldado.","Zone dégagée. Rejoins notre soldat.","Zona libera. Raggiungi il nostro soldato.","Oblast je čistá. Jdi k našemu vojákovi.","Área limpa. Vá até o nosso soldado.","Khu vực đã sạch. Đến chỗ người lính của chúng tôi.","区域已清空。去找我们的士兵。","Area aman. Datangi prajurit kami."],
+  "I thought nobody would come. Thank you.": ["Я уже не ждал никого. Спасибо.","Ich dachte, es kommt niemand mehr. Danke.","Creí que nadie vendría. Gracias.","Je croyais que personne ne viendrait. Merci.","Pensavo che non venisse nessuno. Grazie.","Myslel jsem, že nikdo nepřijde. Díky.","Achei que ninguém viria. Obrigado.","Tôi tưởng không ai đến. Cảm ơn.","我还以为没人会来。谢谢。","Kukira tak ada yang datang. Terima kasih."],
+  "Now out of here. Follow the smoke.": ["Теперь уходим. Идите на дым.","Jetzt raus hier. Folgt dem Rauch.","Ahora vámonos. Sigan el humo.","On sort d'ici. Suivez la fumée.","Ora via di qui. Seguite il fumo.","Teď pryč odsud. Jděte za kouřem.","Agora vamos sair daqui. Sigam a fumaça.","Giờ rời khỏi đây. Đi theo làn khói.","现在离开这里。跟着烟雾走。","Sekarang keluar dari sini. Ikuti asapnya."],
+  "You brought our soldier home. Take these supplies.": ["Ты вернул нашего солдата. Возьми припасы.","Du hast unseren Soldaten heimgebracht. Nimm diese Vorräte.","Trajiste a nuestro soldado. Toma estos suministros.","Tu as ramené notre soldat. Prends ces vivres.","Hai riportato il nostro soldato. Prendi questi rifornimenti.","Přivedl jsi našeho vojáka zpět. Vezmi si zásoby.","Você trouxe nosso soldado de volta. Leve estes suprimentos.","Bạn đã đưa người lính của chúng tôi về. Nhận đồ tiếp tế này.","你把我们的士兵带回来了。收下这些物资。","Kamu membawa prajurit kami pulang. Ambil perbekalan ini."],
+  "We lost our soldier. The mission is over.": ["Мы потеряли солдата. Задание окончено.","Wir haben unseren Soldaten verloren. Der Einsatz ist vorbei.","Perdimos a nuestro soldado. La misión terminó.","On a perdu notre soldat. La mission est finie.","Abbiamo perso il nostro soldato. La missione è finita.","Ztratili jsme vojáka. Mise skončila.","Perdemos nosso soldado. A missão acabou.","Chúng tôi đã mất người lính. Nhiệm vụ kết thúc.","我们失去了那名士兵。任务结束。","Kami kehilangan prajurit kami. Misi berakhir."],
+  "UN mission": ["Задание ООН","UN-Einsatz","Misión de la ONU","Mission de l'ONU","Missione ONU","Mise OSN","Missão da ONU","Nhiệm vụ LHQ","联合国任务","Misi PBB"],
+  "Find the missing soldier": ["Найти пропавшего солдата","Den vermissten Soldaten finden","Encontrar al soldado desaparecido","Retrouver le soldat disparu","Trova il soldato disperso","Najít pohřešovaného vojáka","Encontrar o soldado desaparecido","Tìm người lính mất tích","找到失踪的士兵","Temukan prajurit yang hilang"],
+  "Reach the missing soldier": ["Доберись до пропавшего солдата","Erreiche den vermissten Soldaten","Llega hasta el soldado desaparecido","Rejoins le soldat disparu","Raggiungi il soldato disperso","Dostaň se k pohřešovanému vojákovi","Chegue até o soldado desaparecido","Đến chỗ người lính mất tích","前往失踪士兵的位置","Capai prajurit yang hilang"],
+  "Clear the area": ["Зачисти район","Säubere das Gebiet","Despeja la zona","Nettoie la zone","Ripulisci la zona","Vyčisti oblast","Limpe a área","Dọn sạch khu vực","清理区域","Bersihkan area"],
+  "Infected left": ["Осталось заражённых","Infizierte übrig","Infectados restantes","Infectés restants","Infetti rimasti","Zbývá nakažených","Infectados restantes","Kẻ nhiễm còn lại","剩余感染者","Sisa terinfeksi"],
+  "Get to the soldier": ["Подойди к солдату","Geh zu dem Soldaten","Acércate al soldado","Va jusqu'au soldat","Raggiungi il soldato","Dojdi k vojákovi","Vá até o soldado","Đến chỗ người lính","走到士兵身边","Datangi prajurit itu"],
+  "Bring the soldier to the extraction point": ["Доведи солдата до точки эвакуации","Bring den Soldaten zum Abholpunkt","Lleva al soldado al punto de extracción","Amène le soldat au point d'extraction","Porta il soldato al punto di estrazione","Doveď vojáka k místu vyzvednutí","Leve o soldado ao ponto de extração","Đưa người lính đến điểm rút","把士兵带到撤离点","Bawa prajurit ke titik penjemputan"],
+  "Mission complete": ["Задание выполнено","Einsatz erfüllt","Misión cumplida","Mission accomplie","Missione compiuta","Mise splněna","Missão cumprida","Hoàn thành nhiệm vụ","任务完成","Misi selesai"],
+  "Mission failed": ["Задание провалено","Einsatz gescheitert","Misión fallida","Mission échouée","Missione fallita","Mise selhala","Missão fracassada","Nhiệm vụ thất bại","任务失败","Misi gagal"],
+  "A place near here is overrun. Can you clear it?": ["Место неподалёку захвачено заражёнными. Сможешь зачистить?","Ein Ort in der Nähe ist überrannt. Kannst du ihn säubern?","Un lugar cercano está invadido. ¿Puedes despejarlo?","Un endroit près d'ici est envahi. Tu peux le nettoyer ?","Un posto qui vicino è invaso. Puoi ripulirlo?","Místo poblízku je zamořené. Vyčistíš ho?","Um lugar perto daqui foi tomado. Pode limpá-lo?","Một nơi gần đây đã bị tràn ngập. Bạn dọn sạch được không?","附近有个地方被占领了。你能清理吗？","Ada tempat dekat sini yang dikuasai. Bisa kau bersihkan?"],
+  "A bandit group is camped near here. Can you deal with them?": ["Рядом лагерь бандитов. Разберёшься с ними?","Eine Banditengruppe lagert in der Nähe. Kannst du dich darum kümmern?","Un grupo de bandidos acampa cerca. ¿Puedes encargarte?","Un groupe de bandits campe près d'ici. Tu t'en charges ?","Un gruppo di banditi è accampato qui vicino. Ci pensi tu?","Poblízku táboří banditi. Postaráš se o ně?","Um grupo de bandidos está acampado perto. Pode cuidar deles?","Một nhóm cướp đang đóng trại gần đây. Bạn xử lý được không?","附近有一伙强盗扎营。你能解决他们吗？","Ada kelompok bandit berkemah dekat sini. Bisa kau bereskan?"],
+  "We lost a supply crate out there. Find it and it is yours.": ["Мы потеряли ящик с припасами. Найдёшь - он твой.","Wir haben da draußen eine Vorratskiste verloren. Finde sie und sie gehört dir.","Perdimos una caja de suministros. Encuéntrala y es tuya.","On a perdu une caisse de vivres. Trouve-la et elle est à toi.","Abbiamo perso una cassa di rifornimenti. Trovala ed è tua.","Ztratili jsme bednu se zásobami. Najdi ji a je tvoje.","Perdemos uma caixa de suprimentos. Encontre-a e é sua.","Chúng tôi mất một thùng tiếp tế. Tìm được thì nó là của bạn.","我们丢了一箱物资。找到就归你。","Kami kehilangan peti perbekalan. Temukan dan itu milikmu."],
+  "We need someone to hold a position. Are you in?": ["Нужно удержать позицию. Ты с нами?","Jemand muss eine Stellung halten. Bist du dabei?","Necesitamos que alguien defienda una posición. ¿Te apuntas?","Il faut tenir une position. Tu en es ?","Serve qualcuno che tenga una posizione. Ci stai?","Potřebujeme někoho, kdo udrží pozici. Jdeš do toho?","Precisamos de alguém para segurar uma posição. Topa?","Chúng tôi cần người giữ vị trí. Bạn tham gia chứ?","我们需要人守住一个阵地。你加入吗？","Kami butuh orang untuk menjaga posisi. Kau ikut?"],
+  "A bandit helicopter hunts on these roads. Bring it down.": ["На этих дорогах охотится вертолёт бандитов. Сбей его.","Ein Banditenhubschrauber jagt auf diesen Straßen. Hol ihn runter.","Un helicóptero bandido caza en estos caminos. Derríbalo.","Un hélico de bandits chasse sur ces routes. Abats-le.","Un elicottero dei banditi caccia su queste strade. Abbattilo.","Na těchto cestách loví vrtulník banditů. Sestřel ho.","Um helicóptero de bandidos caça nestas estradas. Derrube-o.","Trực thăng của bọn cướp săn lùng trên các con đường này. Bắn hạ nó.","强盗的直升机在这些路上猎杀。把它打下来。","Helikopter bandit berburu di jalan ini. Tembak jatuh."],
+  "Good. We marked it in your map book.": ["Хорошо. Мы отметили это в твоей карте.","Gut. Wir haben es in deinem Kartenbuch markiert.","Bien. Lo marcamos en tu libro de mapas.","Bien. On l'a marqué dans ton carnet de cartes.","Bene. L'abbiamo segnato nel tuo libro mappe.","Dobře. Označili jsme ti to v mapě.","Certo. Marcamos no seu livro de mapas.","Tốt. Chúng tôi đã đánh dấu trong sổ bản đồ của bạn.","好。我们在你的地图册上标好了。","Bagus. Sudah kami tandai di buku petamu."],
+  "Frag out! Heads down!": ["Граната! Ложись!","Granate! Köpfe runter!","¡Granada! ¡Al suelo!","Grenade ! À terre !","Granata! Giù la testa!","Granát! K zemi!","Granada! Abaixem-se!","Lựu đạn! Cúi xuống!","扔手雷！趴下！","Granat! Tiarap!"],
+  "Helicopter! Shoot it down!": ["Вертолёт! Сбейте его!","Hubschrauber! Schießt ihn ab!","¡Helicóptero! ¡Derríbenlo!","Hélico ! Abattez-le !","Elicottero! Abbattetelo!","Vrtulník! Sestřelte ho!","Helicóptero! Derrubem!","Trực thăng! Bắn hạ nó!","直升机！打下来！","Helikopter! Tembak jatuh!"],
+  "You made it right. We trust you again.": ["Ты всё исправил. Мы снова тебе доверяем.","Du hast es wiedergutgemacht. Wir vertrauen dir wieder.","Lo has compensado. Volvemos a confiar en ti.","Tu t'es racheté. On te fait de nouveau confiance.","Hai rimediato. Ci fidiamo di nuovo di te.","Napravil jsi to. Zase ti věříme.","Você consertou as coisas. Confiamos em você de novo.","Bạn đã sửa sai. Chúng tôi lại tin bạn.","你已经弥补了。我们又信任你了。","Kau sudah menebusnya. Kami percaya lagi padamu."],
+  "The UN trusts you again": ["ООН снова тебе доверяет","Die UN vertraut dir wieder","La ONU vuelve a confiar en ti","L'ONU te fait de nouveau confiance","L'ONU si fida di nuovo di te","OSN ti zase věří","A ONU confia em você de novo","LHQ lại tin tưởng bạn","联合国又信任你了","PBB percaya lagi padamu"],
+  "Clear an overrun place": ["Зачистить захваченное место","Überrannten Ort säubern","Despejar un lugar invadido","Nettoyer un lieu envahi","Ripulire un luogo invaso","Vyčistit zamořené místo","Limpar um lugar tomado","Dọn sạch nơi bị tràn ngập","清理被占领的地点","Bersihkan tempat yang dikuasai"],
+  "Take out a bandit camp": ["Уничтожить лагерь бандитов","Banditenlager ausschalten","Eliminar un campamento bandido","Éliminer un camp de bandits","Eliminare un campo di banditi","Zlikvidovat tábor banditů","Eliminar um acampamento bandido","Tiêu diệt trại cướp","消灭强盗营地","Habisi kamp bandit"],
+  "Recover the lost supply crate": ["Найти потерянный ящик","Verlorene Kiste bergen","Recuperar la caja perdida","Récupérer la caisse perdue","Recuperare la cassa perduta","Najít ztracenou bednu","Recuperar a caixa perdida","Tìm lại thùng tiếp tế","找回丢失的物资箱","Temukan peti yang hilang"],
+  "Hold a position": ["Удержать позицию","Eine Stellung halten","Defender una posición","Tenir une position","Tenere una posizione","Udržet pozici","Segurar uma posição","Giữ vị trí","守住阵地","Jaga posisi"],
+  "Shoot down a bandit helicopter": ["Сбить вертолёт бандитов","Banditenhubschrauber abschießen","Derribar un helicóptero bandido","Abattre un hélico de bandits","Abbattere un elicottero dei banditi","Sestřelit vrtulník banditů","Derrubar um helicóptero bandido","Bắn hạ trực thăng cướp","击落强盗直升机","Tembak jatuh helikopter bandit"],
+  "Win back the UN's trust": ["Вернуть доверие ООН","Vertrauen der UN zurückgewinnen","Recuperar la confianza de la ONU","Regagner la confiance de l'ONU","Riconquistare la fiducia dell'ONU","Získat zpět důvěru OSN","Reconquistar a confiança da ONU","Lấy lại lòng tin của LHQ","重新赢得联合国的信任","Raih kembali kepercayaan PBB"],
+  "Take out the bandits": ["Убей бандитов","Schalte die Banditen aus","Elimina a los bandidos","Élimine les bandits","Elimina i banditi","Zlikviduj bandity","Elimine os bandidos","Tiêu diệt bọn cướp","消灭强盗","Habisi para bandit"],
+  "Open the supply crate": ["Открой ящик с припасами","Öffne die Vorratskiste","Abre la caja de suministros","Ouvre la caisse de vivres","Apri la cassa di rifornimenti","Otevři bednu se zásobami","Abra a caixa de suprimentos","Mở thùng tiếp tế","打开物资箱","Buka peti perbekalan"],
+  "Hold the position": ["Удерживай позицию","Halte die Stellung","Defiende la posición","Tiens la position","Tieni la posizione","Udrž pozici","Segure a posição","Giữ vững vị trí","守住阵地","Pertahankan posisi"],
+  "Shoot down the helicopter": ["Сбей вертолёт","Schieß den Hubschrauber ab","Derriba el helicóptero","Abats l'hélicoptère","Abbatti l'elicottero","Sestřel vrtulník","Derrube o helicóptero","Bắn hạ trực thăng","击落直升机","Tembak jatuh helikopternya"],
+  "Kill 3 bandits or earn 120 karma": ["Убей 3 бандитов или набери 120 кармы","Töte 3 Banditen oder verdiene 120 Karma","Mata a 3 bandidos o gana 120 de karma","Tue 3 bandits ou gagne 120 de karma","Uccidi 3 banditi o ottieni 120 karma","Zabij 3 bandity nebo získej 120 karmy","Mate 3 bandidos ou ganhe 120 de carma","Giết 3 tên cướp hoặc kiếm 120 nghiệp","杀死3名强盗或获得120善恶值","Bunuh 3 bandit atau raih 120 karma"],
+  "Go to the marked place": ["Иди к отмеченному месту","Geh zum markierten Ort","Ve al lugar marcado","Va à l'endroit marqué","Vai al punto segnato","Jdi na označené místo","Vá ao local marcado","Đến nơi được đánh dấu","前往标记地点","Pergi ke tempat yang ditandai"],
+  "Bandits": ["Бандиты","Banditen","Bandidos","Bandits","Banditi","Banditi","Bandidos","Cướp","强盗","Bandit"],
+  "Time left": ["Осталось времени","Restzeit","Tiempo restante","Temps restant","Tempo rimasto","Zbývá času","Tempo restante","Thời gian còn lại","剩余时间","Sisa waktu"],
+  "Bandits left": ["Осталось бандитов","Banditen übrig","Bandidos restantes","Bandits restants","Banditi rimasti","Zbývá banditů","Bandidos restantes","Số cướp còn lại","剩余强盗","Sisa bandit"],
+  "Missions": ["Задания","Einsätze","Misiones","Missions","Missioni","Mise","Missões","Nhiệm vụ","任务","Misi"],
+  "Hide": ["Скрыть","Ausblenden","Ocultar","Masquer","Nascondi","Skrýt","Ocultar","Ẩn","隐藏","Sembunyikan"],
+  "No active missions. UN patrols on the roads offer them.": ["Нет активных заданий. Их дают патрули ООН на дорогах.","Keine aktiven Einsätze. UN-Patrouillen auf den Straßen bieten sie an.","No hay misiones activas. Las patrullas de la ONU las ofrecen en los caminos.","Aucune mission active. Les patrouilles de l'ONU en proposent sur les routes.","Nessuna missione attiva. Le pattuglie ONU sulle strade le offrono.","Žádné aktivní mise. Nabízejí je hlídky OSN na cestách.","Nenhuma missão ativa. As patrulhas da ONU nas estradas oferecem.","Không có nhiệm vụ. Đội tuần tra LHQ trên đường sẽ giao.","没有进行中的任务。路上的联合国巡逻队会提供。","Tidak ada misi aktif. Patroli PBB di jalan menawarkannya."],
+  "On screen": ["На экране","Wird angezeigt","En pantalla","À l'écran","A schermo","Na obrazovce","Na tela","Trên màn hình","正在显示","Di layar"],
+  "Show on screen": ["Показать на экране","Anzeigen","Mostrar en pantalla","Afficher à l'écran","Mostra a schermo","Zobrazit na obrazovce","Mostrar na tela","Hiện trên màn hình","显示在屏幕上","Tampilkan di layar"],
+  "Give up": ["Отказаться","Aufgeben","Abandonar","Abandonner","Abbandona","Vzdát","Desistir","Từ bỏ","放弃","Menyerah"],
+  "Gunner aboard": ["Стрелок на борту","Schütze an Bord","Artillero a bordo","Tireur à bord","Mitragliere a bordo","Střelec na palubě","Atirador a bordo","Xạ thủ đã lên","射手已登机","Penembak naik"],
+  "The torch burned out.": ["Факел догорел.","Die Fackel ist abgebrannt.","La antorcha se consumió.","La torche s'est consumée.","La torcia si è consumata.","Pochodeň dohořela.","A tocha se apagou.","Đuốc đã cháy hết.","火把烧完了。","Obor sudah habis terbakar."],
+  "The dog picked up:": ["Собака подобрала:","Der Hund hat aufgehoben:","El perro recogió:","Le chien a ramassé :","Il cane ha raccolto:","Pes sebral:","O cão pegou:","Chó đã nhặt:","狗捡到了：","Anjing mengambil:"],
+  "Take the 50-round magazine off first.": ["Сначала сними магазин на 50 патронов.","Nimm zuerst das 50-Schuss-Magazin ab.","Quita primero el cargador de 50.","Retire d'abord le chargeur de 50.","Togli prima il caricatore da 50.","Nejdřív sundej zásobník na 50 ran.","Tire primeiro o carregador de 50.","Tháo băng đạn 50 viên trước.","先取下50发弹匣。","Lepas dulu magasin 50 peluru."],
+  "Eat / drink": ["Есть / пить","Essen / Trinken","Comer / beber","Manger / boire","Mangiare / bere","Jíst / pít","Comer / beber","Ăn / uống","吃 / 喝","Makan / minum"],
+  "Zoom in": ["Приблизить","Hineinzoomen","Acercar","Zoom avant","Ingrandisci","Přiblížit","Aproximar","Phóng to","放大","Perbesar"],
+  "Zoom out": ["Отдалить","Herauszoomen","Alejar","Zoom arrière","Riduci","Oddálit","Afastar","Thu nhỏ","缩小","Perkecil"],
+  "Move": ["Движение","Bewegen","Moverse","Se déplacer","Movimento","Pohyb","Mover","Di chuyển","移动","Bergerak"],
+  "Sprint on / off": ["Бег вкл / выкл","Sprint an / aus","Correr sí / no","Sprint oui / non","Scatto sì / no","Sprint zap / vyp","Correr liga / desliga","Chạy bật / tắt","冲刺 开 / 关","Lari nyala / mati"],
+  "Dark Desert": ["Тёмная пустыня","Dunkles Wüstentarn","Desierto oscuro","Désert sombre","Deserto scuro","Tmavá pouštní","Deserto escuro","Sa mạc sẫm","深色沙漠迷彩","Gurun gelap"],
+  "Dark Tan Camo": ["Тёмный песочный камуфляж","Dunkles Sandtarn","Camuflaje canela oscuro","Camo beige foncé","Mimetico beige scuro","Tmavá béžová kamufláž","Camuflagem bege escura","Rằn ri nâu vàng sẫm","深棕褐迷彩","Kamuflase cokelat muda gelap"],
+  "Fire at will": ["Огонь по готовности","Feuer frei","Fuego a discreción","Feu à volonté","Fuoco a volontà","Volná palba","Fogo à vontade","Tự do khai hỏa","自由开火","Tembak bebas"],
+  "Zombies only": ["Только зомби","Nur Zombies","Solo zombis","Zombies seulement","Solo zombi","Jen zombie","Só zumbis","Chỉ zombie","只打丧尸","Zombi saja"],
+  "Bandits only": ["Только бандиты","Nur Banditen","Solo bandidos","Bandits seulement","Solo banditi","Jen bandité","Só bandidos","Chỉ cướp","只打土匪","Bandit saja"],
+  "Close threats only": ["Только вблизи","Nur nahe Gefahr","Solo amenazas cerca","Menaces proches","Solo minacce vicine","Jen blízké hrozby","Só ameaças perto","Chỉ mối đe dọa gần","只打近处威胁","Ancaman dekat saja"],
+  "Hold fire": ["Не стрелять","Feuer einstellen","Alto el fuego","Cessez le feu","Cessate il fuoco","Nestřílet","Cessar fogo","Ngừng bắn","停火","Tahan tembakan"],
+  "Use his own gun": ["Своё оружие","Eigene Waffe","Su propia arma","Sa propre arme","La sua arma","Vlastní zbraň","A própria arma","Dùng súng riêng","用自己的枪","Senjata sendiri"],
+  "Man the turret": ["За турель","An die Waffe","A la torreta","Prendre la tourelle","Alla torretta","K věži","Assumir a torre","Vào tháp pháo","操作炮塔","Pegang turet"],
+  "Companion order:": ["Приказ спутнику:","Befehl an Begleiter:","Orden al compañero:","Ordre au compagnon :","Ordine al compagno:","Rozkaz společníkovi:","Ordem ao companheiro:","Lệnh cho đồng đội:","同伴命令：","Perintah rekan:"],
+  "Oil rig cleared": ["Нефтяная вышка зачищена","Bohrinsel gesäubert","Plataforma petrolífera despejada","Plateforme pétrolière nettoyée","Piattaforma petrolifera ripulita","Ropná plošina vyčištěna","Plataforma de petróleo limpa","Giàn khoan dầu đã được dọn sạch","石油钻井平台已肃清","Anjungan minyak dibersihkan"],
+  "Killa is down": ["Килла убит","Killa ist erledigt","Killa ha caído","Killa est à terre","Killa è a terra","Killa je mrtvý","Killa caiu","Killa đã gục","Killa 已被击倒","Killa tumbang"],
+  "Mercenaries inbound!": ["Наёмники на подходе!","Söldner im Anflug!","¡Mercenarios en camino!","Des mercenaires arrivent !","Mercenari in arrivo!","Žoldáci se blíží!","Mercenários a caminho!","Lính đánh thuê đang tới!","雇佣兵来袭！","Tentara bayaran datang!"],
+  "Mercenaries roping down!": ["Наёмники спускаются по тросам!","Söldner seilen sich ab!","¡Mercenarios descendiendo en cuerda!","Des mercenaires descendent en rappel !","Mercenari si calano con le corde!","Žoldáci slaňují dolů!","Mercenários descendo de rapel!","Lính đánh thuê đang đu dây xuống!","雇佣兵正在索降！","Tentara bayaran turun dengan tali!"],
+  "Access denied. Needs the Red Oil Rig Access Card.": ["Доступ запрещён. Нужна красная карта доступа нефтяной вышки.","Zugriff verweigert. Benötigt die rote Bohrinsel-Zugangskarte.","Acceso denegado. Necesita la tarjeta de acceso roja de la plataforma.","Accès refusé. Il faut la carte d'accès rouge de la plateforme.","Accesso negato. Serve la tessera d'accesso rossa della piattaforma.","Přístup odepřen. Je potřeba červená přístupová karta ropné plošiny.","Acesso negado. Precisa do cartão de acesso vermelho da plataforma.","Từ chối truy cập. Cần Thẻ truy cập Đỏ của giàn khoan.","拒绝访问。需要红色钻井平台门禁卡。","Akses ditolak. Butuh Kartu Akses Merah Anjungan Minyak."],
+  "Access granted.": ["Доступ разрешён.","Zugriff gewährt.","Acceso concedido.","Accès autorisé.","Accesso consentito.","Přístup povolen.","Acesso liberado.","Đã cho phép truy cập.","已允许访问。","Akses diberikan."],
+  "Decrypted. Needs the Black Oil Rig Key to open.": ["Расшифровано. Чтобы открыть, нужен чёрный ключ нефтяной вышки.","Entschlüsselt. Zum Öffnen wird der schwarze Bohrinsel-Schlüssel benötigt.","Descifrado. Necesita la llave negra de la plataforma para abrir.","Déchiffré. Il faut la clé noire de la plateforme pour l'ouvrir.","Decifrato. Serve la chiave nera della piattaforma per aprirlo.","Dešifrováno. K otevření je potřeba černý klíč ropné plošiny.","Descriptografado. Precisa da chave preta da plataforma para abrir.","Đã giải mã. Cần Chìa khóa Đen của giàn khoan để mở.","已解密。需要黑色钻井平台钥匙才能打开。","Terdekripsi. Butuh Kunci Hitam Anjungan Minyak untuk membuka."],
+  "Decrypted. Needs the Green Access Keycard to open.": ["Расшифровано. Чтобы открыть, нужна зелёная ключ-карта.","Entschlüsselt. Zum Öffnen wird die grüne Schlüsselkarte benötigt.","Descifrado. Necesita la tarjeta llave verde para abrir.","Déchiffré. Il faut la carte-clé verte pour l'ouvrir.","Decifrato. Serve la tessera verde per aprirlo.","Dešifrováno. K otevření je potřeba zelená přístupová karta.","Descriptografado. Precisa do cartão-chave verde para abrir.","Đã giải mã. Cần Thẻ khóa Xanh lá để mở.","已解密。需要绿色门禁钥匙卡才能打开。","Terdekripsi. Butuh Kartu Kunci Hijau untuk membuka."],
+  "Decrypting... ": ["Расшифровка... ","Entschlüsselung... ","Descifrando... ","Déchiffrement... ","Decifratura... ","Dešifrování... ","Descriptografando... ","Đang giải mã... ","正在解密…… ","Mendekripsi... "],
+  "Decryption started: ": ["Расшифровка начата: ","Entschlüsselung gestartet: ","Descifrado iniciado: ","Déchiffrement lancé : ","Decifratura avviata: ","Dešifrování zahájeno: ","Descriptografia iniciada: ","Bắt đầu giải mã: ","开始解密：","Dekripsi dimulai: "],
+  "Unlocking: ": ["Открытие: ","Entriegelung: ","Desbloqueando: ","Déverrouillage : ","Sblocco: ","Odemykání: ","Destrancando: ","Đang mở khóa: ","正在解锁：","Membuka kunci: "],
+  "It's empty.": ["Здесь пусто.","Es ist leer.","Está vacío.","C'est vide.","È vuoto.","Je to prázdné.","Está vazio.","Trống rỗng.","里面是空的。","Kosong."],
+  "LOCKED": ["ЗАПЕРТО","GESPERRT","BLOQUEADO","VERROUILLÉ","BLOCCATO","ZAMČENO","TRANCADO","ĐÃ KHÓA","已锁定","TERKUNCI"],
+  "OPEN": ["ОТКРЫТО","OFFEN","ABIERTO","OUVERT","APERTO","OTEVŘENO","ABERTO","ĐÃ MỞ","已打开","TERBUKA"],
+  "Locked shut. There is no power.": ["Заперто наглухо. Нет питания.","Fest verschlossen. Es gibt keinen Strom.","Cerrado a cal y canto. No hay energía.","Verrouillé. Il n'y a pas de courant.","Chiuso ermeticamente. Non c'è corrente.","Pevně zamčeno. Není proud.","Trancado. Não há energia.","Khóa chặt. Không có điện.","锁死了。没有电。","Terkunci rapat. Tidak ada listrik."],
+  "Locked. Needs the Orange Oil Rig Key.": ["Заперто. Нужен оранжевый ключ нефтяной вышки.","Verschlossen. Benötigt den orangen Bohrinsel-Schlüssel.","Cerrado. Necesita la llave naranja de la plataforma.","Verrouillé. Il faut la clé orange de la plateforme.","Chiuso. Serve la chiave arancione della piattaforma.","Zamčeno. Je potřeba oranžový klíč ropné plošiny.","Trancado. Precisa da chave laranja da plataforma.","Đã khóa. Cần Chìa khóa Cam của giàn khoan.","已上锁。需要橙色钻井平台钥匙。","Terkunci. Butuh Kunci Oranye Anjungan Minyak."],
+  "Main generator started.": ["Главный генератор запущен.","Hauptgenerator gestartet.","Generador principal encendido.","Générateur principal démarré.","Generatore principale avviato.","Hlavní generátor spuštěn.","Gerador principal ligado.","Máy phát điện chính đã khởi động.","主发电机已启动。","Generator utama menyala."],
+  "No power. Start the main generator first.": ["Нет питания. Сначала запустите главный генератор.","Kein Strom. Zuerst den Hauptgenerator starten.","Sin energía. Enciende primero el generador principal.","Pas de courant. Démarrez d'abord le générateur principal.","Niente corrente. Avvia prima il generatore principale.","Není proud. Nejdřív spusťte hlavní generátor.","Sem energia. Ligue primeiro o gerador principal.","Không có điện. Hãy khởi động máy phát chính trước.","没有电。请先启动主发电机。","Tidak ada listrik. Nyalakan generator utama dulu."],
+  "Power restored. The sealed building's door has power.": ["Питание восстановлено. Дверь запечатанного здания под напряжением.","Strom wiederhergestellt. Die Tür des versiegelten Gebäudes hat Strom.","Energía restaurada. La puerta del edificio sellado tiene energía.","Courant rétabli. La porte du bâtiment scellé est alimentée.","Corrente ripristinata. La porta dell'edificio sigillato è alimentata.","Proud obnoven. Dveře zapečetěné budovy mají proud.","Energia restaurada. A porta do prédio lacrado tem energia.","Đã khôi phục điện. Cửa tòa nhà bị niêm phong đã có điện.","电力已恢复。密封建筑的门已通电。","Listrik pulih. Pintu gedung tersegel sudah berlistrik."],
+  "Search interrupted.": ["Поиск прерван.","Durchsuchen unterbrochen.","Búsqueda interrumpida.","Fouille interrompue.","Ricerca interrotta.","Prohledávání přerušeno.","Busca interrompida.","Đã ngắt tìm kiếm.","搜索被打断。","Pencarian terhenti."],
+  "Secured. Needs the Red Oil Rig Key.": ["Защищено. Нужен красный ключ нефтяной вышки.","Gesichert. Benötigt den roten Bohrinsel-Schlüssel.","Asegurado. Necesita la llave roja de la plataforma.","Sécurisé. Il faut la clé rouge de la plateforme.","Protetto. Serve la chiave rossa della piattaforma.","Zabezpečeno. Je potřeba červený klíč ropné plošiny.","Protegido. Precisa da chave vermelha da plataforma.","Đã bảo vệ. Cần Chìa khóa Đỏ của giàn khoan.","已加固。需要红色钻井平台钥匙。","Diamankan. Butuh Kunci Merah Anjungan Minyak."],
+  "The door is inactive. No power: start the main generator in the blue maintenance room.": ["Дверь не работает. Нет питания: запустите главный генератор в синей техкомнате.","Die Tür ist inaktiv. Kein Strom: Starte den Hauptgenerator im blauen Wartungsraum.","La puerta está inactiva. Sin energía: enciende el generador principal en la sala de mantenimiento azul.","La porte est inactive. Pas de courant : démarrez le générateur principal dans la salle de maintenance bleue.","La porta è inattiva. Niente corrente: avvia il generatore principale nella stanza di manutenzione blu.","Dveře jsou neaktivní. Není proud: spusťte hlavní generátor v modré údržbové místnosti.","A porta está inativa. Sem energia: ligue o gerador principal na sala de manutenção azul.","Cửa không hoạt động. Không có điện: khởi động máy phát chính trong phòng bảo trì màu xanh.","门未启用。没有电：请启动蓝色维修室里的主发电机。","Pintu tidak aktif. Tidak ada listrik: nyalakan generator utama di ruang perawatan biru."],
+  "The door is inactive. Restore the power at the control room's power panel.": ["Дверь не работает. Восстановите питание на щите в диспетчерской.","Die Tür ist inaktiv. Stelle den Strom am Schaltpult im Kontrollraum wieder her.","La puerta está inactiva. Restaura la energía en el panel de la sala de control.","La porte est inactive. Rétablissez le courant au tableau électrique de la salle de contrôle.","La porta è inattiva. Ripristina la corrente al quadro della sala di controllo.","Dveře jsou neaktivní. Obnovte proud na panelu v řídicí místnosti.","A porta está inativa. Restaure a energia no painel da sala de controle.","Cửa không hoạt động. Hãy khôi phục điện ở bảng điện phòng điều khiển.","门未启用。请在控制室的电源面板恢复供电。","Pintu tidak aktif. Pulihkan listrik di panel daya ruang kontrol."],
+  "The door is powered. Use the Red Oil Rig Access Card.": ["Дверь под напряжением. Используйте красную карту доступа нефтяной вышки.","Die Tür hat Strom. Benutze die rote Bohrinsel-Zugangskarte.","La puerta tiene energía. Usa la tarjeta de acceso roja de la plataforma.","La porte est alimentée. Utilisez la carte d'accès rouge de la plateforme.","La porta è alimentata. Usa la tessera d'accesso rossa della piattaforma.","Dveře mají proud. Použijte červenou přístupovou kartu ropné plošiny.","A porta tem energia. Use o cartão de acesso vermelho da plataforma.","Cửa đã có điện. Hãy dùng Thẻ truy cập Đỏ của giàn khoan.","门已通电。请使用红色钻井平台门禁卡。","Pintu sudah berlistrik. Gunakan Kartu Akses Merah Anjungan Minyak."],
+  "The generator is running.": ["Генератор работает.","Der Generator läuft.","El generador está funcionando.","Le générateur tourne.","Il generatore è in funzione.","Generátor běží.","O gerador está funcionando.","Máy phát điện đang chạy.","发电机正在运行。","Generator sedang menyala."],
+  "The power is on.": ["Питание включено.","Der Strom ist an.","La energía está activada.","Le courant est rétabli.","La corrente è attiva.","Proud je zapnutý.","A energia está ligada.","Đã có điện.","电力已开启。","Listrik menyala."],
+  "There is nothing here to use it on.": ["Здесь не к чему это применить.","Hier gibt es nichts, wofür man es benutzen kann.","Aquí no hay nada en qué usarlo.","Il n'y a rien ici sur quoi l'utiliser.","Qui non c'è niente su cui usarlo.","Tady to není na co použít.","Não há nada aqui para usar isso.","Không có gì ở đây để dùng nó.","这里没有可以使用它的东西。","Tidak ada yang bisa digunakan di sini."],
+  "High-Tier Dropbox": ["Контейнер высокого уровня","High-Tier-Abwurfkiste","Caja de suministros de alto nivel","Caisse haut de gamme","Cassa di alto livello","Schránka vysoké třídy","Caixa de alto nível","Thùng hàng cao cấp","高级空投箱","Kotak Kargo Tingkat Tinggi"],
+  "Medical Dropbox": ["Медицинский контейнер","Medizinische Abwurfkiste","Caja médica","Caisse médicale","Cassa medica","Zdravotnická schránka","Caixa médica","Thùng hàng y tế","医疗空投箱","Kotak Kargo Medis"],
+  "Green Dropbox": ["Зелёный контейнер","Grüne Abwurfkiste","Caja verde","Caisse verte","Cassa verde","Zelená schránka","Caixa verde","Thùng hàng xanh lá","绿色空投箱","Kotak Kargo Hijau"],
+  "Cargo Dropbox": ["Грузовой контейнер","Frachtkiste","Caja de carga","Caisse de fret","Cassa di carico","Nákladní schránka","Caixa de carga","Thùng hàng","货运空投箱","Kotak Kargo"],
+  "The door is inactive.": ["Дверь не работает.","Die Tür ist inaktiv.","La puerta está inactiva.","La porte est inactive.","La porta è inattiva.","Dveře jsou neaktivní.","A porta está inativa.","Cửa không hoạt động.","门未启用。","Pintu tidak aktif."],
+  "No power: start the main generator in the blue maintenance room.": ["Нет питания: запустите главный генератор в синей техкомнате.","Kein Strom: Starte den Hauptgenerator im blauen Wartungsraum.","Sin energía: enciende el generador del cuarto azul.","Pas de courant : lancez le générateur de la salle bleue.","Niente corrente: avvia il generatore nella stanza blu.","Není proud: spusťte generátor v modré údržbové místnosti.","Sem energia: ligue o gerador da sala azul.","Không có điện: hãy bật máy phát ở phòng bảo trì xanh.","没有电：请启动蓝色维修室里的主发电机。","Tidak ada listrik: nyalakan generator di ruang biru."],
+  "Restore the power at the control room's power panel.": ["Восстановите питание на щите в диспетчерской.","Stelle den Strom am Schaltpult im Kontrollraum her.","Restaura la energía en el panel de la sala de control.","Rétablissez le courant au tableau de la salle de contrôle.","Ripristina la corrente al quadro della sala controllo.","Obnovte proud na panelu v řídicí místnosti.","Restaure a energia no painel da sala de controle.","Hãy khôi phục điện ở bảng điện phòng điều khiển.","请在控制室的电源面板恢复供电。","Pulihkan listrik di panel daya ruang kontrol."],
+  "The door is powered.": ["Дверь под напряжением.","Die Tür hat Strom.","La puerta tiene energía.","La porte est alimentée.","La porta è alimentata.","Dveře mají proud.","A porta tem energia.","Cửa đã có điện.","门已通电。","Pintu sudah berlistrik."],
+  "Use the Red Oil Rig Access Card.": ["Используйте красную карту доступа вышки.","Benutze die rote Bohrinsel-Zugangskarte.","Usa la tarjeta de acceso roja de la plataforma.","Utilisez la carte d'accès rouge de la plateforme.","Usa la tessera d'accesso rossa della piattaforma.","Použijte červenou přístupovou kartu plošiny.","Use o cartão de acesso vermelho da plataforma.","Hãy dùng Thẻ truy cập Đỏ của giàn khoan.","请使用红色钻井平台门禁卡。","Gunakan Kartu Akses Merah Anjungan Minyak."],
+  "only .zip saves can be imported": ["можно импортировать только сохранения .zip","nur .zip-Spielstände können importiert werden","solo se pueden importar partidas .zip","seules les sauvegardes .zip peuvent être importées","si possono importare solo salvataggi .zip","lze importovat jen uložené hry .zip","só é possível importar saves .zip","chỉ có thể nhập bản lưu .zip","只能导入 .zip 存档","hanya simpanan .zip yang bisa diimpor"],
+  "Debug on: world .json files can be imported": ["Отладка вкл.: можно импортировать файлы мира .json","Debug an: Welt-.json-Dateien können importiert werden","Depuración activada: se pueden importar archivos .json del mundo","Débogage activé : les fichiers .json de monde peuvent être importés","Debug attivo: si possono importare i file .json del mondo","Ladění zapnuto: lze importovat soubory světa .json","Depuração ligada: arquivos .json de mundo podem ser importados","Bật gỡ lỗi: có thể nhập tệp thế giới .json","调试已开启：可以导入世界 .json 文件","Debug aktif: berkas dunia .json bisa diimpor"],
+  "Debug off": ["Отладка выкл.","Debug aus","Depuración desactivada","Débogage désactivé","Debug disattivo","Ladění vypnuto","Depuração desligada","Tắt gỡ lỗi","调试已关闭","Debug mati"],
+  "Debug: {0} more taps": ["Отладка: ещё нажатий: {0}","Debug: noch {0} Tipps","Depuración: {0} toques más","Débogage : encore {0} appuis","Debug: ancora {0} tocchi","Ladění: ještě {0} klepnutí","Depuração: mais {0} toques","Gỡ lỗi: thêm {0} lần chạm","调试：再点 {0} 次","Debug: {0} ketukan lagi"],
+  "Online play and privacy": ["Сетевая игра и конфиденциальность","Online-Spiel und Datenschutz","Juego en línea y privacidad","Jeu en ligne et confidentialité","Gioco online e privacy","Hra online a soukromí","Jogo online e privacidade","Chơi trực tuyến và quyền riêng tư","联机游戏与隐私","Main online dan privasi"],
+  "When you host or join a server, the server and the players on it see your survivor's name, what your survivor does in the world and your chat messages.": ["Когда вы создаёте сервер или заходите на него, сервер и игроки на нём видят имя вашего выжившего, его действия в мире и ваши сообщения в чате.","Wenn du einen Server hostest oder beitrittst, sehen der Server und seine Spieler den Namen deines Überlebenden, was er in der Welt tut, und deine Chatnachrichten.","Cuando creas un servidor o te unes a uno, el servidor y sus jugadores ven el nombre de tu superviviente, lo que hace en el mundo y tus mensajes de chat.","Quand tu héberges ou rejoins un serveur, le serveur et ses joueurs voient le nom de ton survivant, ce qu'il fait dans le monde et tes messages de chat.","Quando ospiti o entri in un server, il server e i suoi giocatori vedono il nome del tuo sopravvissuto, cosa fa nel mondo e i tuoi messaggi in chat.","Když hostuješ server nebo se k němu připojíš, server a hráči na něm vidí jméno tvého přeživšího, co dělá ve světě, a tvé zprávy v chatu.","Quando você hospeda ou entra em um servidor, o servidor e os jogadores nele veem o nome do seu sobrevivente, o que ele faz no mundo e suas mensagens de chat.","Khi bạn tạo hoặc vào một máy chủ, máy chủ và người chơi trên đó thấy tên người sống sót của bạn, những gì họ làm trong thế giới và tin nhắn trò chuyện của bạn.","当你创建或加入服务器时，服务器和其中的玩家会看到你的幸存者名字、幸存者在世界中的行动以及你的聊天消息。","Saat kamu membuat atau masuk ke server, server dan para pemain di dalamnya melihat nama penyintasmu, apa yang dilakukannya di dunia, dan pesan obrolanmu."],
+  "The server keeps your survivor and progress for its world, linked to a random player ID made on this device. There is no account, e-mail or phone number.": ["Сервер хранит вашего выжившего и прогресс в своём мире, привязанные к случайному ID игрока, созданному на этом устройстве. Нет аккаунта, e-mail или номера телефона.","Der Server speichert deinen Überlebenden und Fortschritt für seine Welt, verknüpft mit einer zufälligen Spieler-ID, die auf diesem Gerät erstellt wurde. Kein Konto, keine E-Mail, keine Telefonnummer.","El servidor guarda tu superviviente y tu progreso en su mundo, vinculados a un ID de jugador aleatorio creado en este dispositivo. No hay cuenta, correo ni teléfono.","Le serveur garde ton survivant et ta progression pour son monde, liés à un identifiant de joueur aléatoire créé sur cet appareil. Pas de compte, d'e-mail ni de numéro de téléphone.","Il server conserva il tuo sopravvissuto e i progressi del suo mondo, legati a un ID giocatore casuale creato su questo dispositivo. Nessun account, e-mail o numero di telefono.","Server uchovává tvého přeživšího a postup ve svém světě, spojené s náhodným ID hráče vytvořeným v tomto zařízení. Žádný účet, e-mail ani telefonní číslo.","O servidor guarda seu sobrevivente e progresso no mundo dele, ligados a um ID de jogador aleatório criado neste aparelho. Não há conta, e-mail nem telefone.","Máy chủ lưu người sống sót và tiến trình của bạn trong thế giới của nó, gắn với một ID người chơi ngẫu nhiên tạo trên thiết bị này. Không có tài khoản, e-mail hay số điện thoại.","服务器会为其世界保存你的幸存者和进度，并关联到本设备生成的随机玩家 ID。没有账号、电子邮件或电话号码。","Server menyimpan penyintas dan kemajuanmu untuk dunianya, terhubung ke ID pemain acak yang dibuat di perangkat ini. Tanpa akun, e-mail, atau nomor telepon."],
+  "The server you connect to sees your IP address, as any website does. Public servers appear in the server list with their name and player count.": ["Сервер, к которому вы подключаетесь, видит ваш IP-адрес, как любой сайт. Публичные серверы видны в списке серверов с названием и числом игроков.","Der Server, mit dem du dich verbindest, sieht deine IP-Adresse, wie jede Website. Öffentliche Server erscheinen mit Name und Spielerzahl in der Serverliste.","El servidor al que te conectas ve tu dirección IP, como cualquier web. Los servidores públicos aparecen en la lista con su nombre y número de jugadores.","Le serveur auquel tu te connectes voit ton adresse IP, comme tout site web. Les serveurs publics apparaissent dans la liste avec leur nom et leur nombre de joueurs.","Il server a cui ti colleghi vede il tuo indirizzo IP, come qualsiasi sito. I server pubblici compaiono nell'elenco con nome e numero di giocatori.","Server, ke kterému se připojíš, vidí tvou IP adresu jako každý web. Veřejné servery jsou v seznamu serverů se jménem a počtem hráčů.","O servidor ao qual você se conecta vê seu endereço IP, como qualquer site. Servidores públicos aparecem na lista com nome e número de jogadores.","Máy chủ bạn kết nối thấy địa chỉ IP của bạn, như mọi trang web. Máy chủ công khai hiện trong danh sách với tên và số người chơi.","你连接的服务器会看到你的 IP 地址，和任何网站一样。公共服务器会以名称和玩家人数显示在服务器列表中。","Server yang kamu sambungi melihat alamat IP-mu, seperti situs web mana pun. Server publik muncul di daftar server dengan nama dan jumlah pemainnya."],
+  "The game sends anti-cheat checks to the server you play on. Community servers are run by their owners.": ["Игра отправляет проверки античита на сервер, где вы играете. Серверы сообщества управляются их владельцами.","Das Spiel sendet Anti-Cheat-Prüfungen an den Server, auf dem du spielst. Community-Server werden von ihren Besitzern betrieben.","El juego envía comprobaciones antitrampas al servidor donde juegas. Los servidores de la comunidad los gestionan sus dueños.","Le jeu envoie des contrôles anti-triche au serveur où tu joues. Les serveurs communautaires sont gérés par leurs propriétaires.","Il gioco invia controlli anti-cheat al server su cui giochi. I server della comunità sono gestiti dai loro proprietari.","Hra posílá kontroly proti podvádění na server, kde hraješ. Komunitní servery provozují jejich majitelé.","O jogo envia verificações antitrapaça ao servidor onde você joga. Servidores da comunidade são mantidos por seus donos.","Trò chơi gửi kiểm tra chống gian lận tới máy chủ bạn đang chơi. Máy chủ cộng đồng do chủ của chúng vận hành.","游戏会向你所在的服务器发送反作弊检查。社区服务器由其所有者运营。","Game mengirim pemeriksaan anti-cheat ke server tempat kamu bermain. Server komunitas dijalankan oleh pemiliknya."],
+  "Playing offline sends nothing. You can change your mind at any time: Multiplayer stays in the main menu.": ["Игра офлайн ничего не отправляет. Вы можете передумать в любой момент: «Мультиплеер» остаётся в главном меню.","Offline-Spielen sendet nichts. Du kannst es dir jederzeit anders überlegen: Mehrspieler bleibt im Hauptmenü.","Jugar sin conexión no envía nada. Puedes cambiar de idea cuando quieras: Multijugador sigue en el menú principal.","Jouer hors ligne n'envoie rien. Tu peux changer d'avis à tout moment : Multijoueur reste dans le menu principal.","Giocare offline non invia nulla. Puoi cambiare idea in qualsiasi momento: Multigiocatore resta nel menu principale.","Hra offline nic neposílá. Kdykoli si to můžeš rozmyslet: Multiplayer zůstává v hlavním menu.","Jogar offline não envia nada. Você pode mudar de ideia a qualquer momento: Multijogador continua no menu principal.","Chơi ngoại tuyến không gửi gì cả. Bạn có thể đổi ý bất cứ lúc nào: Nhiều người chơi vẫn ở menu chính.","离线游戏不会发送任何内容。你随时可以改变主意：多人游戏一直在主菜单中。","Bermain offline tidak mengirim apa pun. Kamu bisa berubah pikiran kapan saja: Multipemain tetap ada di menu utama."],
+  "I agree": ["Я согласен","Ich stimme zu","Acepto","J'accepte","Accetto","Souhlasím","Eu concordo","Tôi đồng ý","我同意","Saya setuju"],
+  "Offline only": ["Только офлайн","Nur offline","Solo sin conexión","Hors ligne seulement","Solo offline","Jen offline","Só offline","Chỉ ngoại tuyến","仅离线","Hanya offline"],
+  "Choose how the buttons look on your screen. You can change it later: Options > Vanilla controls.": ["Выберите вид кнопок на экране. Можно изменить позже: Настройки > Классическое управление.","Wähle, wie die Tasten auf deinem Bildschirm aussehen. Später änderbar: Optionen > Vanilla-Steuerung.","Elige cómo se ven los botones en pantalla. Puedes cambiarlo luego: Opciones > Controles clásicos.","Choisis l'apparence des boutons à l'écran. Modifiable plus tard : Options > Commandes classiques.","Scegli come appaiono i pulsanti sullo schermo. Puoi cambiarlo dopo: Opzioni > Comandi classici.","Vyber vzhled tlačítek na obrazovce. Později lze změnit: Možnosti > Klasické ovládání.","Escolha como os botões aparecem na tela. Pode mudar depois: Opções > Controles clássicos.","Chọn kiểu nút trên màn hình. Có thể đổi sau: Tùy chọn > Điều khiển cổ điển.","选择屏幕按钮的样式。之后可在 选项 > 原版操作 中更改。","Pilih tampilan tombol di layarmu. Bisa diubah nanti: Opsi > Kontrol klasik."],
+  "Modern": ["Современное","Modern","Moderno","Moderne","Moderno","Moderní","Moderno","Hiện đại","现代","Modern"],
+  "aim stick, sprint and the mod's buttons": ["стик прицела, бег и кнопки мода","Zielstick, Sprint und die Tasten der Mod","stick de apuntado, correr y los botones del mod","stick de visée, sprint et les boutons du mod","stick di mira, scatto e i pulsanti della mod","páčka míření, sprint a tlačítka modu","analógico de mira, corrida e os botões do mod","cần ngắm, chạy nhanh và các nút của mod","瞄准摇杆、冲刺和模组按钮","stik bidik, lari cepat, dan tombol mod"],
+  "Classic": ["Классическое","Klassisch","Clásico","Classique","Classico","Klasické","Clássico","Cổ điển","经典","Klasik"],
+  "the original MiniDayZ buttons": ["оригинальные кнопки MiniDayZ","die originalen MiniDayZ-Tasten","los botones originales de MiniDayZ","les boutons d'origine de MiniDayZ","i pulsanti originali di MiniDayZ","původní tlačítka MiniDayZ","os botões originais do MiniDayZ","các nút gốc của MiniDayZ","原版 MiniDayZ 按钮","tombol asli MiniDayZ"],
+  "The mouse aims; the main keys:": ["Мышь — прицел; основные клавиши:","Die Maus zielt; die wichtigsten Tasten:","El ratón apunta; las teclas principales:","La souris vise ; les touches principales :","Il mouse mira; i tasti principali:","Myš míří; hlavní klávesy:","O mouse mira; as teclas principais:","Chuột để ngắm; các phím chính:","鼠标瞄准；主要按键：","Mouse untuk membidik; tombol utama:"],
+  "Every key can be changed: Options > PC keybindings (also in the pause menu).": ["Любую клавишу можно сменить: Настройки > Клавиши ПК (и в меню паузы).","Jede Taste ist änderbar: Optionen > PC-Tastenbelegung (auch im Pausenmenü).","Puedes cambiar cualquier tecla: Opciones > Teclas de PC (también en el menú de pausa).","Chaque touche peut être changée : Options > Touches PC (aussi dans le menu pause).","Ogni tasto si può cambiare: Opzioni > Tasti PC (anche nel menu di pausa).","Každou klávesu lze změnit: Možnosti > Klávesy PC (i v menu pauzy).","Qualquer tecla pode ser trocada: Opções > Teclas do PC (também no menu de pausa).","Có thể đổi mọi phím: Tùy chọn > Phím PC (cả trong menu tạm dừng).","每个按键都可更改：选项 > 电脑按键（暂停菜单中也可）。","Setiap tombol bisa diubah: Opsi > Tombol PC (juga di menu jeda)."],
+  "Play": ["Играть","Spielen","Jugar","Jouer","Gioca","Hrát","Jogar","Chơi","开始","Main"],
+  "RV: set up / pack up camp": ["Дом на колёсах: разбить / свернуть лагерь","Wohnmobil: Lager auf- / abbauen","Autocaravana: montar / recoger campamento","Camping-car : monter / plier le camp","Camper: monta / smonta il campo","Obytňák: postavit / sbalit tábor","Motorhome: montar / desmontar acampamento","Xe nhà: dựng / thu trại","房车：扎营 / 收营","RV: pasang / bongkar kemah"],
+  "Helicopter: up": ["Вертолёт: вверх","Hubschrauber: hoch","Helicóptero: subir","Hélicoptère : monter","Elicottero: su","Vrtulník: nahoru","Helicóptero: subir","Trực thăng: lên","直升机：上升","Helikopter: naik"],
+  "Helicopter: down": ["Вертолёт: вниз","Hubschrauber: runter","Helicóptero: bajar","Hélicoptère : descendre","Elicottero: giù","Vrtulník: dolů","Helicóptero: descer","Trực thăng: xuống","直升机：下降","Helikopter: turun"],
+  "Helicopter: engine": ["Вертолёт: двигатель","Hubschrauber: Motor","Helicóptero: motor","Hélicoptère : moteur","Elicottero: motore","Vrtulník: motor","Helicóptero: motor","Trực thăng: động cơ","直升机：引擎","Helikopter: mesin"],
+  "Helicopter: refuel": ["Вертолёт: заправка","Hubschrauber: tanken","Helicóptero: repostar","Hélicoptère : faire le plein","Elicottero: rifornimento","Vrtulník: natankovat","Helicóptero: reabastecer","Trực thăng: tiếp nhiên liệu","直升机：加油","Helikopter: isi bahan bakar"],
+  "Helicopter: ground light": ["Вертолёт: прожектор","Hubschrauber: Bodenlicht","Helicóptero: luz al suelo","Hélicoptère : projecteur","Elicottero: faro a terra","Vrtulník: světlo na zem","Helicóptero: luz no chão","Trực thăng: đèn rọi đất","直升机：地面照明","Helikopter: lampu tanah"],
+  "Helicopter: get out": ["Вертолёт: выйти","Hubschrauber: aussteigen","Helicóptero: bajarse","Hélicoptère : sortir","Elicottero: scendi","Vrtulník: vystoupit","Helicóptero: sair","Trực thăng: ra khỏi","直升机：下机","Helikopter: keluar"],
+  "Ghillie Suit": ["Костюм \"Гилли\"","Ghillie-Anzug","Traje Ghillie","Costume Ghillie","Abito Ghillie","Ghillie oblek","Traje Ghillie","Bộ đồ ghillie","吉利服","Pakaian Ghillie"],
+  "M Ghillie CBRN Suit": ["Костюм \"Гилли\" РХБЗ \"М\"","M Ghillie CBRN-Anzug","Traje Ghillie NBQR","Costume CBRN M Ghillie","Tuta M Ghillie CBRN","M Ghillie CBRN oblek","Traje Ghillie Militar","Bộ đồ ghillie CBRN","M 吉利 CBRN 服","Pakaian CBRN Ghillie M"],
+  "Woodland Ghillie": ["Лесной гилли","Wald-Ghillie","Ghillie boscoso","Ghillie forêt","Ghillie bosco","Lesní ghillie","Ghillie floresta","Ghillie rừng","林地吉利","Ghillie Hutan"],
+  "Arid Ghillie": ["Пустынный гилли","Trocken-Ghillie","Ghillie árido","Ghillie aride","Ghillie arido","Pouštní ghillie","Ghillie árido","Ghillie khô cằn","干旱吉利","Ghillie Gersang"],
+  "Snow Ghillie": ["Снежный гилли","Schnee-Ghillie","Ghillie nieve","Ghillie neige","Ghillie neve","Sněžná ghillie","Ghillie neve","Ghillie tuyết","雪地吉利","Ghillie Salju"],
+  "Autumn Ghillie": ["Осенний гилли","Herbst-Ghillie","Ghillie otoño","Ghillie automne","Ghillie autunno","Podzimní ghillie","Ghillie outono","Ghillie mùa thu","秋季吉利","Ghillie Musim Gugur"],
+  "Swamp Ghillie": ["Болотный гилли","Sumpf-Ghillie","Ghillie pantano","Ghillie marais","Ghillie palude","Bažinná ghillie","Ghillie pântano","Ghillie đầm lầy","沼泽吉利","Ghillie Rawa"],
+  "Green Keycard Access.": ["Доступ по зелёной ключ-карте.","Zugang mit grüner Schlüsselkarte.","Acceso con tarjeta verde.","Accès par carte verte.","Accesso con tessera verde.","Přístup zelenou kartou.","Acesso com cartão verde.","Truy cập bằng thẻ khóa Xanh lá.","绿色钥匙卡门禁。","Akses Kartu Kunci Hijau."],
+  "Use the Green Access Keycard.": ["Используйте зелёную ключ-карту доступа.","Benutze die grüne Zugangs-Schlüsselkarte.","Usa la tarjeta de acceso verde.","Utilisez la carte d'accès verte.","Usa la tessera d'accesso verde.","Použijte zelenou přístupovou kartu.","Use o cartão de acesso verde.","Hãy dùng Thẻ khóa truy cập Xanh lá.","请使用绿色门禁钥匙卡。","Gunakan Kartu Kunci Akses Hijau."],
+  "Access denied. Needs the Green Access Keycard.": ["Доступ запрещён. Нужна зелёная ключ-карта доступа.","Zugriff verweigert. Benötigt die grüne Zugangs-Schlüsselkarte.","Acceso denegado. Necesitas la tarjeta de acceso verde.","Accès refusé. Il faut la carte d'accès verte.","Accesso negato. Serve la tessera d'accesso verde.","Přístup odepřen. Potřebujete zelenou přístupovou kartu.","Acesso negado. Precisa do cartão de acesso verde.","Từ chối truy cập. Cần Thẻ khóa truy cập Xanh lá.","拒绝访问。需要绿色门禁钥匙卡。","Akses ditolak. Butuh Kartu Kunci Akses Hijau."],
+  "Encrypted Cargo Dropbox": ["Зашифрованный грузовой контейнер","Verschlüsselte Frachtkiste","Caja de carga cifrada","Caisse de fret chiffrée","Cassa di carico criptata","Šifrovaná nákladní bedna","Caixa de carga criptografada","Thùng hàng mã hóa","加密货运箱","Kotak Kargo Terenkripsi"],
+  "Locked. Needs the Blue Cargo Ship Key.": ["Заперто. Нужен синий ключ грузового судна.","Verschlossen. Benötigt den blauen Frachtschiff-Schlüssel.","Cerrado. Necesitas la llave azul del carguero.","Verrouillé. Il faut la clé bleue du cargo.","Bloccato. Serve la chiave blu della nave cargo.","Zamčeno. Potřebujete modrý klíč nákladní lodi.","Trancado. Precisa da chave azul do cargueiro.","Đã khóa. Cần Chìa khóa Tàu hàng Xanh.","已上锁。需要蓝色货船钥匙。","Terkunci. Butuh Kunci Kapal Kargo Biru."],
+  "The ship's generator is running. The secured room has power.": ["Генератор судна работает. В закрытом отсеке есть питание.","Der Schiffsgenerator läuft. Der gesicherte Raum hat Strom.","El generador del barco funciona. La sala segura tiene energía.","Le générateur du navire tourne. La salle sécurisée est alimentée.","Il generatore della nave è acceso. La stanza blindata ha corrente.","Generátor lodi běží. Zabezpečená místnost má proud.","O gerador do navio está ligado. A sala segura tem energia.","Máy phát của tàu đang chạy. Phòng bảo mật đã có điện.","船上发电机已启动。安全舱已通电。","Generator kapal menyala. Ruang aman sudah berlistrik."],
+  "Decrypted. Needs the Blue Access Keycard to open.": ["Расшифровано. Чтобы открыть, нужна синяя ключ-карта доступа.","Entschlüsselt. Zum Öffnen wird die blaue Zugangs-Schlüsselkarte benötigt.","Descifrado. Necesitas la tarjeta de acceso azul para abrirlo.","Déchiffré. Il faut la carte d'accès bleue pour l'ouvrir.","Decrittato. Serve la tessera d'accesso blu per aprirlo.","Dešifrováno. K otevření potřebujete modrou přístupovou kartu.","Descriptografado. Precisa do cartão de acesso azul para abrir.","Đã giải mã. Cần Thẻ khóa truy cập Xanh dương để mở.","已解密。需要蓝色门禁钥匙卡才能打开。","Terdekripsi. Butuh Kartu Kunci Akses Biru untuk membuka."],
+  "Biohazard Crate": ["Ящик биологической опасности","Biogefahren-Kiste","Caja de riesgo biológico","Caisse biologique dangereuse","Cassa a rischio biologico","Bedna s biologickým rizikem","Caixa de risco biológico","Thùng nguy hại sinh học","生化危险箱","Peti Bahaya Biologis"],
+  "Radiation! The cargo is contaminated.": ["Радиация! Груз заражён.","Strahlung! Die Fracht ist verseucht.","¡Radiación! La carga está contaminada.","Radiations ! La cargaison est contaminée.","Radiazioni! Il carico è contaminato.","Radiace! Náklad je zamořený.","Radiação! A carga está contaminada.","Phóng xạ! Hàng hóa đã bị nhiễm.","辐射！货物已被污染。","Radiasi! Muatannya terkontaminasi."],
+  "Camp mission": ["Задание лагеря","Lagerauftrag","Misión del campamento","Mission du camp","Missione del campo","Mise tábora","Missão do acampamento","Nhiệm vụ của trại","营地任务","Misi kamp"],
+  "or keep their task for later": ["или оставить их поручение на потом","oder ihre Aufgabe für später behalten","o guardar su tarea para después","ou garder leur tâche pour plus tard","o tenere il loro compito per dopo","nebo si nechat jejich úkol na později","ou guardar a tarefa deles para depois","hoặc giữ nhiệm vụ của họ để sau","或者把他们的任务留到以后","atau simpan tugas mereka untuk nanti"],
+  "Take the mission": ["Взять задание","Auftrag annehmen","Aceptar la misión","Prendre la mission","Accetta la missione","Vzít misi","Aceitar a missão","Nhận nhiệm vụ","接受任务","Ambil misi"],
+  "Keep the task": ["Оставить поручение","Aufgabe behalten","Mantener la tarea","Garder la tâche","Tieni il compito","Ponechat úkol","Manter a tarefa","Giữ nhiệm vụ","保留任务","Simpan tugas"],
+  "No mission right now": ["Сейчас заданий нет","Gerade kein Auftrag","Ninguna misión ahora","Pas de mission pour l'instant","Nessuna missione ora","Teď žádná mise","Nenhuma missão agora","Hiện không có nhiệm vụ","暂时没有任务","Tidak ada misi sekarang"],
+  "The UN convoy's Humvee is not yours": ["Хамви конвоя ООН не ваш","Der Humvee des UN-Konvois gehört dir nicht","El Humvee del convoy de la ONU no es tuyo","Le Humvee du convoi de l'ONU n'est pas à toi","L'Humvee del convoglio ONU non è tuo","Humvee konvoje OSN není tvůj","O Humvee do comboio da ONU não é seu","Xe Humvee của đoàn LHQ không phải của bạn","联合国车队的悍马不是你的","Humvee konvoi PBB bukan milikmu"],
+  "Swap gun": ["Сменить пулемёт","Waffe wechseln","Cambiar arma","Changer d'arme","Cambia arma","Vyměnit zbraň","Trocar arma","Đổi súng","换枪","Ganti senjata"],
+  "Belt empty": ["Лента пуста","Gurt leer","Cinta vacía","Bande vide","Nastro vuoto","Pás prázdný","Fita vazia","Hết băng đạn","弹链已空","Sabuk peluru kosong"],
+  "Gun too hot": ["Ствол перегрет","Waffe zu heiß","Arma demasiado caliente","Arme trop chaude","Arma troppo calda","Zbraň je přehřátá","Arma quente demais","Súng quá nóng","枪管过热","Senjata terlalu panas"],
+  "Out of the door's arc": ["Вне сектора двери","Außerhalb des Türwinkels","Fuera del arco de la puerta","Hors de l'angle de la porte","Fuori dall'arco della porta","Mimo výseč dveří","Fora do arco da porta","Ngoài góc bắn của cửa","超出舱门射界","Di luar sudut pintu"],
+  "Needs repair": ["Нужен ремонт","Muss repariert werden","Necesita reparación","Doit être réparé","Va riparato","Potřebuje opravu","Precisa de reparo","Cần sửa chữa","需要修理","Perlu diperbaiki"],
+  "Wear": ["Надеть","Aufsetzen","Ponerse","Porter","Indossa","Nasadit","Colocar","Đội","佩戴","Pakai"],
+  "Stay seated": ["Сидеть на месте","Sitzen bleiben","Quedarse sentado","Rester assis","Restare seduto","Zůstat sedět","Ficar sentado","Ngồi yên","留在座位","Tetap duduk"],
+  "Clear out the runners": ["Зачистить бегунов","Die Läufer ausschalten","Eliminar a los corredores","Éliminer les coureurs","Elimina i corridori","Vyčistit běžce","Eliminar os corredores","Dọn sạch lũ chạy nhanh","清除奔跑者","Bersihkan para pelari"],
+  "Purge infected soldiers": ["Уничтожить заражённых солдат","Infizierte Soldaten vernichten","Purgar soldados infectados","Purger les soldats infectés","Elimina i soldati infetti","Zlikvidovat nakažené vojáky","Eliminar soldados infectados","Diệt lính bị nhiễm","清除感染士兵","Basmi tentara terinfeksi"],
+  "Clear the riot infected": ["Зачистить заражённых омоновцев","Infizierte Polizisten säubern","Despejar antidisturbios infectados","Nettoyer les CRS infectés","Ripulisci gli antisommossa infetti","Vyčistit nakažené těžkooděnce","Limpar a tropa de choque infectada","Dọn sạch cảnh sát nhiễm","清除感染防暴警察","Bersihkan polisi terinfeksi"],
+  "Clear the hazmat infected": ["Зачистить заражённых в химзащите","Infizierte in Schutzanzügen säubern","Despejar infectados con trajes NBQ","Nettoyer les infectés en combinaison","Ripulisci gli infetti in tuta NBC","Vyčistit nakažené v ochranných oblecích","Limpar os infectados de traje químico","Dọn sạch kẻ nhiễm mặc đồ bảo hộ","清除防化服感染者","Bersihkan terinfeksi berbaju hazmat"],
+  "Silence the screamers": ["Заставить замолчать крикунов","Die Schreier zum Schweigen bringen","Silenciar a los chillones","Faire taire les hurleurs","Zittisci gli urlatori","Umlčet křiklouny","Silenciar os gritadores","Bịt miệng lũ gào thét","让尖叫者闭嘴","Bungkam para penjerit"],
+  "Kill the tank": ["Убить танка","Den Tank töten","Matar al tanque","Tuer le tank","Uccidi il tank","Zabít tanka","Matar o tanque","Giết con quái khổng lồ","击杀坦克","Bunuh si tank"],
+  "Hunt the jumpers": ["Выследить прыгунов","Die Springer jagen","Cazar a los saltadores","Traquer les sauteurs","Caccia ai saltatori","Ulovit skokany","Caçar os saltadores","Săn lũ nhảy vọt","猎杀跳跃者","Buru para pelompat"],
+  "Kill the spitters": ["Убить плевунов","Die Spucker töten","Matar a los escupidores","Tuer les cracheurs","Uccidi gli sputatori","Zabít plivače","Matar os cuspidores","Giết lũ khạc độc","击杀喷吐者","Bunuh para peludah"],
+  "Stop the horde": ["Остановить орду","Die Horde aufhalten","Detener la horda","Arrêter la horde","Ferma l'orda","Zastavit hordu","Deter a horda","Chặn đứng bầy xác sống","阻止尸潮","Hentikan gerombolan"],
+  "Ambush a bandit patrol": ["Устроить засаду на патруль бандитов","Eine Banditenpatrouille überfallen","Emboscar una patrulla bandida","Tendre une embuscade aux bandits","Tendi un agguato ai banditi","Přepadnout hlídku banditů","Emboscar uma patrulha bandida","Phục kích toán cướp tuần tra","伏击土匪巡逻队","Sergap patroli bandit"],
+  "Raid a bandit stronghold": ["Штурмовать оплот бандитов","Eine Banditenfestung stürmen","Asaltar un bastión bandido","Attaquer un repaire de bandits","Assalta una roccaforte dei banditi","Zaútočit na baštu banditů","Atacar um reduto bandido","Đột kích sào huyệt cướp","突袭土匪据点","Serbu markas bandit"],
+  "Eliminate a bandit leader": ["Ликвидировать главаря бандитов","Einen Banditenanführer ausschalten","Eliminar a un líder bandido","Éliminer un chef de bandits","Elimina un capo dei banditi","Zlikvidovat vůdce banditů","Eliminar um líder bandido","Tiêu diệt thủ lĩnh cướp","消灭土匪头目","Habisi pemimpin bandit"],
+  "Recover lost medical supplies": ["Вернуть потерянные медикаменты","Verlorene Sanitätsvorräte bergen","Recuperar suministros médicos","Récupérer des fournitures médicales","Recupera i medicinali perduti","Najít ztracené léky","Recuperar suprimentos médicos","Thu hồi đồ y tế bị mất","找回丢失的医疗物资","Ambil kembali obat-obatan"],
+  "Seize a bandit ammo cache": ["Захватить склад патронов бандитов","Banditen-Munitionslager erobern","Tomar un alijo de munición bandido","Saisir une cache de munitions","Conquista un deposito di munizioni","Zabavit muniční skrýš banditů","Tomar um esconderijo de munição","Chiếm kho đạn của bọn cướp","夺取土匪弹药库","Rebut gudang amunisi bandit"],
+  "Defend a checkpoint": ["Оборонять блокпост","Einen Kontrollpunkt verteidigen","Defender un puesto de control","Défendre un poste de contrôle","Difendi un posto di blocco","Bránit kontrolní stanoviště","Defender um posto de controle","Bảo vệ trạm kiểm soát","守卫检查站","Pertahankan pos pemeriksaan"],
+  "Guard the radio mast": ["Охранять радиомачту","Den Funkmast bewachen","Proteger la antena de radio","Garder l'antenne radio","Sorveglia l'antenna radio","Hlídat rádiový stožár","Guardar a antena de rádio","Canh giữ cột ăng-ten","守护无线电塔","Jaga menara radio"],
+  "Secure a landing zone": ["Обезопасить зону высадки","Eine Landezone sichern","Asegurar una zona de aterrizaje","Sécuriser une zone d'atterrissage","Proteggi una zona di atterraggio","Zajistit přistávací zónu","Proteger uma zona de pouso","Giữ an toàn bãi đáp","确保着陆区安全","Amankan zona pendaratan"],
+  "Scout a town": ["Разведать город","Einen Ort auskundschaften","Explorar un pueblo","Reconnaître une ville","Esplora un paese","Prozkoumat město","Explorar uma cidade","Trinh sát một thị trấn","侦察城镇","Intai sebuah kota"],
+  "Recon a distant town": ["Разведать дальний город","Einen fernen Ort erkunden","Reconocer un pueblo lejano","Reconnaître une ville lointaine","Esplora un paese lontano","Průzkum vzdáleného města","Reconhecer uma cidade distante","Trinh sát thị trấn xa","侦察远方城镇","Intai kota yang jauh"],
+  "Kill 25 infected": ["Убить 25 заражённых","25 Infizierte töten","Matar a 25 infectados","Tuer 25 infectés","Uccidi 25 infetti","Zabít 25 nakažených","Matar 25 infectados","Giết 25 kẻ nhiễm","击杀25个感染者","Bunuh 25 terinfeksi"],
+  "Kill 5 bandits": ["Убить 5 бандитов","5 Banditen töten","Matar a 5 bandidos","Tuer 5 bandits","Uccidi 5 banditi","Zabít 5 banditů","Matar 5 bandidos","Giết 5 tên cướp","击杀5个土匪","Bunuh 5 bandit"],
+  "Drop off 3 bandages": ["Оставить 3 бинта","3 Verbände abliefern","Entregar 3 vendas","Déposer 3 bandages","Consegna 3 bende","Odevzdat 3 obvazy","Entregar 3 bandagens","Giao 3 cuộn băng","送去3个绷带","Antar 3 perban"],
+  "Drop off 3 canned foods": ["Оставить 3 консервы","3 Konserven abliefern","Entregar 3 latas de comida","Déposer 3 conserves","Consegna 3 scatolette","Odevzdat 3 konzervy","Entregar 3 enlatados","Giao 3 hộp đồ ăn","送去3个罐头","Antar 3 makanan kaleng"],
+  "Drop off 2 batteries": ["Оставить 2 батарейки","2 Batterien abliefern","Entregar 2 pilas","Déposer 2 piles","Consegna 2 batterie","Odevzdat 2 baterie","Entregar 2 pilhas","Giao 2 cục pin","送去2节电池","Antar 2 baterai"],
+  "Clear the infected near camp": ["Зачистить заражённых у лагеря","Infizierte beim Lager säubern","Limpiar infectados del campamento","Nettoyer les infectés près du camp","Ripulisci gli infetti vicino al campo","Vyčistit nakažené u tábora","Limpar infectados perto do acampamento","Dọn kẻ nhiễm gần trại","清除营地附近的感染者","Bersihkan terinfeksi dekat kamp"],
+  "Kill the runners stalking us": ["Убить бегунов, что преследуют нас","Die Läufer töten, die uns verfolgen","Matar a los corredores que nos acechan","Tuer les coureurs qui nous traquent","Uccidi i corridori che ci braccano","Zabít běžce, co nás pronásledují","Matar os corredores que nos perseguem","Giết lũ chạy nhanh rình trại","击杀跟踪我们的奔跑者","Bunuh pelari yang menguntit kami"],
+  "Silence a screamer nest": ["Уничтожить гнездо крикунов","Ein Schreiernest ausräuchern","Silenciar un nido de chillones","Faire taire un nid de hurleurs","Zittisci un nido di urlatori","Umlčet hnízdo křiklounů","Silenciar um ninho de gritadores","Dẹp ổ lũ gào thét","清除尖叫者巢穴","Bungkam sarang penjerit"],
+  "Cull the wolf pack": ["Перебить волчью стаю","Das Wolfsrudel dezimieren","Abatir la manada de lobos","Abattre la meute de loups","Abbatti il branco di lupi","Vybít vlčí smečku","Abater a matilha de lobos","Diệt bầy sói","猎杀狼群","Basmi kawanan serigala"],
+  "Kill the tank near our camp": ["Убить танка у нашего лагеря","Den Tank bei unserem Lager töten","Matar al tanque junto al campamento","Tuer le tank près de notre camp","Uccidi il tank vicino al campo","Zabít tanka u našeho tábora","Matar o tanque perto do acampamento","Giết quái khổng lồ gần trại","击杀营地附近的坦克","Bunuh tank dekat kamp kami"],
+  "Clear the toxic infected": ["Зачистить ядовитых заражённых","Giftige Infizierte säubern","Despejar a los infectados tóxicos","Nettoyer les infectés toxiques","Ripulisci gli infetti tossici","Vyčistit toxické nakažené","Limpar os infectados tóxicos","Dọn kẻ nhiễm độc","清除有毒感染者","Bersihkan terinfeksi beracun"],
+  "Stop the jumpers": ["Остановить прыгунов","Die Springer aufhalten","Detener a los saltadores","Arrêter les sauteurs","Ferma i saltatori","Zastavit skokany","Deter os saltadores","Chặn lũ nhảy vọt","阻止跳跃者","Hentikan para pelompat"],
+  "Drive off the raiders": ["Прогнать налётчиков","Die Plünderer vertreiben","Ahuyentar a los saqueadores","Repousser les pillards","Respingi i predoni","Odehnat nájezdníky","Expulsar os saqueadores","Đánh đuổi bọn đột kích","赶走袭击者","Usir para perampok"],
+  "Avenge our dead": ["Отомстить за наших павших","Unsere Toten rächen","Vengar a nuestros muertos","Venger nos morts","Vendica i nostri morti","Pomstít naše mrtvé","Vingar os nossos mortos","Trả thù cho người đã khuất","为死去的同伴报仇","Balaskan kematian kawan kami"],
+  "Take back our stolen food": ["Вернуть украденную еду","Unser gestohlenes Essen zurückholen","Recuperar nuestra comida robada","Reprendre notre nourriture volée","Riprendi il cibo rubato","Získat zpět ukradené jídlo","Recuperar a comida roubada","Lấy lại thức ăn bị cướp","夺回被抢的食物","Rebut kembali makanan curian"],
+  "Find medicine in town": ["Найти лекарства в городе","Medizin im Ort finden","Buscar medicinas en el pueblo","Trouver des médicaments en ville","Trova medicine in paese","Najít léky ve městě","Achar remédios na cidade","Tìm thuốc trong thị trấn","去镇上找药品","Cari obat di kota"],
+  "Scavenge tools for us": ["Добыть нам инструменты","Werkzeug für uns besorgen","Conseguirnos herramientas","Récupérer des outils pour nous","Recupera attrezzi per noi","Sehnat nám nářadí","Buscar ferramentas para nós","Tìm dụng cụ cho chúng tôi","为我们搜集工具","Carikan kami peralatan"],
+  "Defend the camp": ["Защитить лагерь","Das Lager verteidigen","Defender el campamento","Défendre le camp","Difendi il campo","Bránit tábor","Defender o acampamento","Bảo vệ khu trại","保卫营地","Pertahankan kamp"],
+  "Stand watch at the camp": ["Нести дозор в лагере","Im Lager Wache halten","Hacer guardia en el campamento","Monter la garde au camp","Fai la guardia al campo","Držet hlídku v táboře","Montar guarda no acampamento","Canh gác tại trại","在营地站岗","Berjaga di kamp"],
+  "Scout a safe route": ["Разведать безопасный путь","Einen sicheren Weg erkunden","Explorar una ruta segura","Repérer un itinéraire sûr","Esplora una via sicura","Prozkoumat bezpečnou cestu","Explorar uma rota segura","Dò một tuyến đường an toàn","侦察安全路线","Intai rute yang aman"],
+  "Look for our missing friend": ["Найти нашего пропавшего друга","Unseren vermissten Freund suchen","Buscar a nuestro amigo perdido","Chercher notre ami disparu","Cerca il nostro amico disperso","Hledat našeho ztraceného přítele","Procurar nosso amigo sumido","Tìm người bạn mất tích","寻找失踪的朋友","Cari teman kami yang hilang"],
+  "Kill 20 infected": ["Убить 20 заражённых","20 Infizierte töten","Matar a 20 infectados","Tuer 20 infectés","Uccidi 20 infetti","Zabít 20 nakažených","Matar 20 infectados","Giết 20 kẻ nhiễm","击杀20个感染者","Bunuh 20 terinfeksi"],
+  "Kill 3 bandits": ["Убить 3 бандитов","3 Banditen töten","Matar a 3 bandidos","Tuer 3 bandits","Uccidi 3 banditi","Zabít 3 bandity","Matar 3 bandidos","Giết 3 tên cướp","击杀3个土匪","Bunuh 3 bandit"],
+  "Bring us 3 canned foods": ["Принести нам 3 консервы","Bring uns 3 Konserven","Tráenos 3 latas de comida","Apporte-nous 3 conserves","Portaci 3 scatolette","Přines nám 3 konzervy","Traga-nos 3 enlatados","Mang về 3 hộp đồ ăn","给我们带3个罐头","Bawakan kami 3 makanan kaleng"],
+  "Bring us 2 water bottles": ["Принести нам 2 бутылки воды","Bring uns 2 Wasserflaschen","Tráenos 2 botellas de agua","Apporte-nous 2 bouteilles d'eau","Portaci 2 bottiglie d'acqua","Přines nám 2 lahve s vodou","Traga-nos 2 garrafas de água","Mang về 2 chai nước","给我们带2瓶水","Bawakan kami 2 botol air"],
+  "Bring us 3 bandages": ["Принести нам 3 бинта","Bring uns 3 Verbände","Tráenos 3 vendas","Apporte-nous 3 bandages","Portaci 3 bende","Přines nám 3 obvazy","Traga-nos 3 bandagens","Mang về 3 cuộn băng","给我们带3个绷带","Bawakan kami 3 perban"],
+  "Bring us antibiotics": ["Принести нам антибиотики","Bring uns Antibiotika","Tráenos antibióticos","Apporte-nous des antibiotiques","Portaci degli antibiotici","Přines nám antibiotika","Traga-nos antibióticos","Mang về thuốc kháng sinh","给我们带抗生素","Bawakan kami antibiotik"],
+  "Bring us 3 woodpiles": ["Принести нам 3 вязанки дров","Bring uns 3 Holzstapel","Tráenos 3 montones de leña","Apporte-nous 3 tas de bois","Portaci 3 cataste di legna","Přines nám 3 hromádky dřeva","Traga-nos 3 pilhas de lenha","Mang về 3 bó củi","给我们带3堆木柴","Bawakan kami 3 tumpukan kayu"],
+  "Bring us 3 raw meat": ["Принести нам 3 куска сырого мяса","Bring uns 3 Stück rohes Fleisch","Tráenos 3 trozos de carne cruda","Apporte-nous 3 viandes crues","Portaci 3 pezzi di carne cruda","Přines nám 3 kusy syrového masa","Traga-nos 3 carnes cruas","Mang về 3 miếng thịt sống","给我们带3块生肉","Bawakan kami 3 daging mentah"],
+  "Bring us cigarettes": ["Принести нам сигареты","Bring uns Zigaretten","Tráenos cigarrillos","Apporte-nous des cigarettes","Portaci delle sigarette","Přines nám cigarety","Traga-nos cigarros","Mang về thuốc lá","给我们带香烟","Bawakan kami rokok"],
+  "Kill infected anywhere": ["Убивай заражённых где угодно","Töte Infizierte, egal wo","Mata infectados en cualquier lugar","Tue des infectés n'importe où","Uccidi infetti ovunque","Zabíjej nakažené kdekoli","Mate infectados em qualquer lugar","Giết kẻ nhiễm ở bất cứ đâu","在任何地方击杀感染者","Bunuh terinfeksi di mana saja"],
+  "Kill bandits anywhere": ["Убивай бандитов где угодно","Töte Banditen, egal wo","Mata bandidos en cualquier lugar","Tue des bandits n'importe où","Uccidi banditi ovunque","Zabíjej bandity kdekoli","Mate bandidos em qualquer lugar","Giết bọn cướp ở bất cứ đâu","在任何地方击杀土匪","Bunuh bandit di mana saja"],
+  "Drop the items at the marker": ["Положи вещи у отметки","Lege die Sachen an der Markierung ab","Deja los objetos en la marca","Dépose les objets au repère","Lascia gli oggetti al segnale","Polož věci u značky","Deixe os itens na marca","Đặt đồ tại điểm đánh dấu","把物品放在标记处","Taruh barang di penanda"],
+  "Search the area": ["Осмотри местность","Durchsuche die Gegend","Registra la zona","Fouille la zone","Perlustra la zona","Prohledej oblast","Vasculhe a área","Lục soát khu vực","搜索该区域","Periksa area ini"],
+  "Pick up the stash": ["Забери тайник","Nimm das Versteck mit","Recoge el alijo","Récupère la cache","Raccogli la scorta","Seber skrýš","Pegue o esconderijo","Nhặt kho đồ","拾取藏匿物资","Ambil simpanan itu"],
+  "Items left": ["Осталось вещей","Gegenstände übrig","Objetos restantes","Objets restants","Oggetti rimasti","Zbývá věcí","Itens restantes","Số đồ còn thiếu","剩余物品","Sisa barang"],
+  "The survivors will remember this": ["Выжившие это запомнят","Die Überlebenden werden sich daran erinnern","Los supervivientes lo recordarán","Les survivants s'en souviendront","I sopravvissuti se ne ricorderanno","Přeživší si to zapamatují","Os sobreviventes vão se lembrar disso","Những người sống sót sẽ nhớ điều này","幸存者们会记住的","Para penyintas akan mengingat ini"],
+  "No active missions. UN patrols and survivor camps offer them.": ["Нет активных заданий. Их дают патрули ООН и лагеря выживших.","Keine aktiven Einsätze. UN-Patrouillen und Überlebendenlager bieten sie an.","No hay misiones activas. Las ofrecen las patrullas de la ONU y los campamentos de supervivientes.","Aucune mission active. Les patrouilles de l'ONU et les camps de survivants en proposent.","Nessuna missione attiva. Le offrono le pattuglie ONU e i campi dei sopravvissuti.","Žádné aktivní mise. Nabízejí je hlídky OSN a tábory přeživších.","Nenhuma missão ativa. Patrulhas da ONU e acampamentos de sobreviventes as oferecem.","Không có nhiệm vụ nào. Đội tuần tra LHQ và các trại người sống sót sẽ giao.","没有进行中的任务。联合国巡逻队和幸存者营地会提供任务。","Tidak ada misi aktif. Patroli PBB dan kamp penyintas menawarkannya."],
+  "The infected are everywhere. Thin them out for us.": ["Заражённые повсюду. Перебей их побольше.","Die Infizierten sind überall. Dünn sie für uns aus.","Los infectados están por todas partes. Redúcelos por nosotros.","Les infectés sont partout. Fais-en le ménage pour nous.","Gli infetti sono ovunque. Sfoltiscili per noi.","Nakažení jsou všude. Prořeď je pro nás.","Os infectados estão por toda parte. Diminua o número deles.","Kẻ nhiễm ở khắp nơi. Hãy giảm bớt chúng giúp chúng tôi.","感染者到处都是。帮我们清理一些。","Terinfeksi ada di mana-mana. Kurangi jumlah mereka untuk kami."],
+  "Bandits keep hitting our patrols. Hunt some down.": ["Бандиты нападают на наши патрули. Выследи нескольких.","Banditen greifen ständig unsere Patrouillen an. Jag ein paar von ihnen.","Los bandidos atacan nuestras patrullas. Caza a algunos.","Les bandits attaquent nos patrouilles. Traque-en quelques-uns.","I banditi attaccano le nostre pattuglie. Dai la caccia a qualcuno.","Bandité pořád napadají naše hlídky. Ulov pár z nich.","Bandidos atacam nossas patrulhas. Cace alguns.","Bọn cướp liên tục tấn công đội tuần tra. Hãy săn vài tên.","土匪不断袭击我们的巡逻队。去猎杀几个。","Bandit terus menyerang patroli kami. Buru beberapa dari mereka."],
+  "We are short on supplies. Can you drop some off?": ["У нас мало припасов. Сможешь принести?","Uns gehen die Vorräte aus. Kannst du etwas vorbeibringen?","Andamos cortos de suministros. ¿Puedes traer algunos?","On manque de vivres. Tu peux en déposer ?","Siamo a corto di rifornimenti. Puoi portarcene un po'?","Dochází nám zásoby. Můžeš nějaké přinést?","Estamos com poucos suprimentos. Pode trazer alguns?","Chúng tôi thiếu đồ tiếp tế. Bạn mang giúp được không?","我们的补给不够了。你能送一些过来吗？","Persediaan kami menipis. Bisa antarkan sebagian?"],
+  "We need eyes on a town ahead. Can you scout it?": ["Нужно разведать город впереди. Сможешь?","Wir brauchen Augen auf dem Ort vor uns. Kannst du ihn erkunden?","Necesitamos vigilar un pueblo más adelante. ¿Puedes explorarlo?","Il nous faut des yeux sur la ville plus loin. Tu peux la reconnaître ?","Ci serve qualcuno su un paese più avanti. Puoi esplorarlo?","Potřebujeme oči na městě před námi. Prozkoumáš ho?","Precisamos de olhos numa cidade à frente. Pode explorá-la?","Chúng tôi cần người quan sát thị trấn phía trước. Bạn trinh sát được không?","我们需要有人去前方城镇看看。你能去侦察吗？","Kami butuh pengintai di kota depan. Bisa kamu intai?"]
 };
 function mdzTr(lang,en){var i=MDZ_LANG_ORDER.indexOf(String(lang||"EN").toUpperCase()),row=MDZ_LANG[en];return i>=0&&row&&row[i]?row[i]:en;}
 
@@ -12089,7 +12657,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // keep the UID it got at startup - a number an object in that save may already use. So the
     // instance moves itself to a reserved UID that the game's counter never reaches.
     var RESERVED_UID = 900000001;
-    var GAME_VERSION = "2.3.9-mp27c4"; // round 20 (built on the mp21 line: no sneak sprites): the island travel vote ("vt" / "vy"), no-build zones ("nb", admin "nobuild"), world backups with the host world and survivors, fixed SIDs for every patch-made global (patch 99) - mp21/mp23 and mp24 differ. round 19 (second fix: the pants / backpacks refitted - their sheets' sizes are in data.js) - mp22 and mp23 differ. Round 19: the sneak sprites (patch 98: new animations in data.js - the anti-cheat compares the files) - mp21 and mp22 differ. Round 18: version 2.3.8 (boats, raiding, islands) - mp20 and mp21 differ. Round 17 after the second test: barrel layouts ("bm"), the flag pole panel (GateAsk fy / fn / fr, the pole v5-v7), stable save SIDs - mp19 and mp20 differ. Round 17: barrels (2 new replicated types, "bq" 20 / 21), flag poles (a replicated type, "bq" 22, territories), the tent door gate, house door locks ("dk" / "dl"), GateAsk ops bo / bc / fh / ft / fd / fa / fo / lp - mp18 and mp19 differ. Round 16: gates (new replicated type t1527, "bq" 16 / 17), the codelock ("gk" / "gr", a host-only secret variable), item 84 - mp17 and mp18 differ. Round 15: leaderboard ("lb"), team roles ("tc"), fresh newcomers, the large map's place count in the world settings, anti-cheat v2 - mp16 and mp17 differ. Round 14: item hand-overs carry a page id ("tx") and trees are asked of the host - mp15 and mp16 must not share a server
+    var GAME_VERSION = "3.0.0-mp29b"; // round 20 (built on the mp21 line: no sneak sprites): the island travel vote ("vt" / "vy"), no-build zones ("nb", admin "nobuild"), world backups with the host world and survivors, fixed SIDs for every patch-made global (patch 99) - mp21/mp23 and mp24 differ. round 19 (second fix: the pants / backpacks refitted - their sheets' sizes are in data.js) - mp22 and mp23 differ. Round 19: the sneak sprites (patch 98: new animations in data.js - the anti-cheat compares the files) - mp21 and mp22 differ. Round 18: version 2.3.8 (boats, raiding, islands) - mp20 and mp21 differ. Round 17 after the second test: barrel layouts ("bm"), the flag pole panel (GateAsk fy / fn / fr, the pole v5-v7), stable save SIDs - mp19 and mp20 differ. Round 17: barrels (2 new replicated types, "bq" 20 / 21), flag poles (a replicated type, "bq" 22, territories), the tent door gate, house door locks ("dk" / "dl"), GateAsk ops bo / bc / fh / ft / fd / fa / fo / lp - mp18 and mp19 differ. Round 16: gates (new replicated type t1527, "bq" 16 / 17), the codelock ("gk" / "gr", a host-only secret variable), item 84 - mp17 and mp18 differ. Round 15: leaderboard ("lb"), team roles ("tc"), fresh newcomers, the large map's place count in the world settings, anti-cheat v2 - mp16 and mp17 differ. Round 14: item hand-overs carry a page id ("tx") and trees are asked of the host - mp15 and mp16 must not share a server
                                     // game is not the host's (raise it with every release that changes the game or the protocol)
     var VERSION = "np1";            // protocol version; a hub refuses other versions
     // round 15 (anti-cheat): the plugin's own reference to window.MDZNet - the global is guarded by mdzac.js (each read
@@ -12147,6 +12715,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         208: "Disconnected: this game sent the server too much data (flood protection).",
         209: "Multiplayer is turned off in Options (Multiplayer: Disabled).",   // (round 26: no end date any more)
         210: "This server runs an old version that has stopped multiplayer. Ask its host to update the server.",   // (an old hub's "mp_ended")
+        211: "The session ended: the game went back to the main menu.",   // (round 69: a session left without the player's own Save & Exit)
         300: "The host ended the game.",
         301: "The host stopped responding.",
         400: "The host's world could not be downloaded.",
@@ -12211,6 +12780,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var api = MDZN = window.MDZNet = window.MDZNet || {};
         api.version = "stage2"; api.protocol = VERSION; api.port = HUB_PORT; api.gameVersion = GAME_VERSION;   // (round 55: MDZBackup's files name it)
         api.inst = this; api.sent = []; api.received = 0;
+        // (round 78 G2) the PC key of an action (the player's binding, else the default) and a key's name - for the mod's own scripts (mdz_bell.js, mdz_rv.js)
+        api.keyCode = function (action) { return self.keyCode(action); };
+        api.keyName = function (code) { code = Number(code); return KEY_NAMES[code] || (code >= 65 && code <= 90 || code >= 48 && code <= 57 ? String.fromCharCode(code) : "Key " + code); };
         api.receive = function (tag, msg, from) { self.deliver(String(tag), msg, from || ""); };      // JS -> events
         api.state = function () { return { role: self.role, connected: self.connected, myId: self.myId, status: self.status, lastError: self.lastError, players: self.players.slice(), servers: self.servers.slice(), ping: self.ping, native: self.native, hubRunning: self.hubRunning }; };
         api.host = function (name, pw, max, pvp, lan) { self.host(name, pw, max, pvp, lan); };
@@ -12501,6 +13073,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         // answers "gr" = {o, r} (GateAsk / OnGateResult)
         if (tag === "gk" && this.role === "host") { this.gateReq(String(from), String(data)); return; }
         if (tag === "gr" && this.role === "client") { this.gateRes(String(data)); return; }
+        // (12-13, the RV: net/mdz_rv.js) "rv" = the RV's own asks (camp / pack / armour) - to window.MDZNet.onRv, never the event sheet
+        if (tag === "un") { if (typeof MDZN.onUn === "function") { try { MDZN.onUn(String(data), String(from), this.role); } catch (e) { console.error("MDZNet onUn", e); } } return; }   // (round 73) the UN squad (net/mdz_un.js)
+        if (tag === "vlt") { if (typeof MDZN.onVault === "function") { try { MDZN.onVault(String(data), String(from), this.role); } catch (e) { console.error("MDZNet onVault", e); } } return; }   // (round 78 C) the oil-rig key chain: net/mdz_vault.js
+        if (tag === "bell") { if (typeof MDZN.onBell === "function") { try { MDZN.onBell(String(data), String(from), this.role); } catch (e) { console.error("MDZNet onBell", e); } } return; }   // (round 73) the Bell 47G (net/mdz_bell.js)
+        if (tag === "rv") { if (typeof MDZN.onRv === "function") { try { MDZN.onRv(String(data), String(from), this.role); } catch (e) { console.error("MDZNet onRv", e); } } return; }
+        // (12-16, gloves & boots: net/mdz_dye.js v3) "gb" = glove kind|boot kind of the sender - to window.MDZNet.onGb, never the event sheet
+        if (tag === "gb") { if (typeof MDZN.onGb === "function") { try { MDZN.onGb(String(data), String(from), this.role); } catch (e) { console.error("MDZNet onGb", e); } } return; }
         // round 17: house doors locked with a lockpick - "dk" = {o, x, y, v} (a client's door request) -> the host; "dl" = the
         // host's whole lock list (DoorAsk / DoorLocked)
         if (tag === "dk" && this.role === "host") { this.doorReq(String(from), String(data)); return; }
@@ -12531,6 +13110,15 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         if (tag === "bds" && from === "h") { try { var bds = JSON.parse(String(data)); if (bds && Array.isArray(bds.d) && Number(bds.n) === (Number(getGlobal(this.b, "mp_bk_n")) || 0)) { var hd = this.bkHostDoors = {}; bds.d.forEach(function (k) { hd[String(k)] = 1; }); } } catch (e) { } return; }
         if (tag === "bv" && from === "h") { this.bkVentFrom(String(data)); return; }
         if (tag === "xp" && from === "h") { var xpa = String(data).split("|"); this.xpGot(Number(xpa[0]), String(xpa[1] || "")); return; }
+        // round 62: the Ural M62 ("mk" a bike a client's game made - a repair, a ride kept over a relog, the toolkit - for the host
+        // to make; "mw" the host's list of repaired wrecks)
+        if (tag === "mk" && this.role === "host") { this.motoFromClient(String(from), String(data)); return; }
+        // (round 69) "md" x|y: the host's bike blew up (patch 97zzv U5 -> motoBoom): the explosion here too, this survivor off it when riding it
+        if (tag === "md" && from === "h" && this.role === "client") { var mdp = String(data).split("|"); if (isFinite(Number(mdp[0])) && isFinite(Number(mdp[1]))) { MDZN.motoBooms = (MDZN.motoBooms || 0) + 1; try { window.c2_callFunction("ural_off_local", [Number(mdp[0]), Number(mdp[1])]); } catch (e) { } } return; }
+        if (tag === "mw" && from === "h") { try { var mwl = JSON.parse(String(data)); if (Array.isArray(mwl)) this.motoFixed = mwl.slice(0, 200); } catch (e) { } return; }
+        // round 62: world switches every machine shares ("ws" the host's values, "wq" a client's game flipped one)
+        if (tag === "ws" && from === "h") { this.switchFromHost(String(data)); return; }
+        if (tag === "wq" && this.role === "host") { this.switchFromClient(String(from), String(data)); return; }
         if (tag === "bt" && from === "h") { try { this.boatHost = JSON.parse(String(data)); } catch (e) { } return; }
         if (tag === "bx" && this.role === "host") { this.boatFromClient(String(from), String(data)); return; }
         // round 18: raiding - "rx" = x|y (a client's C-4 went off) -> the host; "fq" = the host's flag pole takeovers
@@ -12725,6 +13313,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // the session ends with a problem: leave the hub, then the code (OnError: the game goes back to its menu)
     I.endSession = function (code, detail) { var was = this.connected; this.leave(); if (was) fire(this, C.OnDisconnected); this.error(code, detail); };
     I.leave = function () {
+        this.mapSeen = false;
         this.flushSurvivor();
         this.leaving = true; this.hostHeard = 0; this.worldAsked = 0; this.joinStage = 0;
         this.pending = null; this.closeSocket(); this.leaving = false; this.connected = false; this.role = ""; this.players = [];
@@ -12905,10 +13494,15 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         // the game's own clock (scaled: still while paused, slow in the kill-cam) for patch 97zzb's NPC timers ($mp_gtime, was
         // wallclocktime: the armed infected's own clocks fired in a paused game - their rounds froze in the air and hit on resume)
         setGlobal(this.b, "mp_gtime", this.b.Db && typeof this.b.Db.V === "number" ? this.b.Db.V : 0); setGlobal(this.b, "mp_paused", paused ? 1 : 0);
-        this.lbTick(t); this.bridgeTick(t); this.joinCoverTick(t); this.loadRunnerTick(t); this.lootTick(t); this.storeTick(t); this.tkTick(t); this.tkTextTick(t); this.scarTick(t); this.flagTick(t); this.doorTick(t); this.islandFollowTick(t); this.acTick(t); this.folTick(t); this.tileSyncTick(t); this.bedTick(t); this.godTick(t); this.stealthTick(t); this.sneakTick(t); this.bkTick(t); this.ferryTick(t); this.voteTick(t); this.nbTick(t); this.airdropTick(t); this.lootExpireTick(t); this.decayTick(t); this.farmTick(t); this.spawnPtDedupTick(t); this.airSpreadTick(t); this.plugDeepTick(t); this.winGuardTick(); this.buildOwnerTick(t); this.boatTick(t); this.bkSyncTick(t); this.killTick(t); if (!paused) this.raidTick(t); this.rpTick(t); this.roofTick(t); if (!paused) { this.steerTick(t); this.navPassTick(t); this.raidersTick(t); } this.aimSensTick(); this.aimTick(t); if (!paused) { this.matesTick(t); this.mateFightTick(t); } this.navDebugTick(t); if (!paused) this.dogTick(t); this.coverTick(t); this.subFitTick(); this.adrenTick(); this.hostNowTick(t); this.textScrollTick(); this.ctlTick(t); this.padTick(); this.menuSeasonTick(t); this.staticMinimapTick(); this.mmRevealTick(t); this.fxTick(t); this.compassTick(t); this.staticLabelTick(); this.staticSeaTick(t);
+        this.lbTick(t); this.bridgeTick(t); this.joinCoverTick(t); this.loadRunnerTick(t); this.lootTick(t); this.storeTick(t); this.tkTick(t); this.tkTextTick(t); this.titleFitTick(t); this.scarTick(t); this.flagTick(t); this.doorTick(t); this.islandFollowTick(t); this.acTick(t); this.folTick(t); this.ymTick(t); this.coastTick(t); this.tileSyncTick(t); this.bedTick(t); this.godTick(t); this.stealthTick(t); this.sneakTick(t); this.bkTick(t); this.ferryTick(t); this.voteTick(t); this.nbTick(t); this.airdropTick(t); this.lootExpireTick(t); this.decayTick(t); this.farmTick(t); this.spawnPtDedupTick(t); this.airSpreadTick(t); this.plugDeepTick(t); this.winGuardTick(); this.buildOwnerTick(t); this.boatTick(t); this.bkSyncTick(t); this.killTick(t); if (!paused) this.raidTick(t); this.rpTick(t); this.roofTick(t); if (!paused) { this.steerTick(t); this.navPassTick(t); this.raidersTick(t); } this.aimSensTick(); this.aimTick(t); if (!paused) { this.matesTick(t); this.mateFightTick(t); this.mateFollowTick(t); } this.navDebugTick(t); if (!paused) this.dogTick(t); this.coverTick(t); this.menuBarsTick(); this.subFitTick(); this.pauseFitTick(); this.invFitTick(); this.adrenTick(); this.hostNowTick(t); this.menuRedrawTick(t); this.brdmPtsTick(t); this.textScrollTick(); this.ctlTick(t); this.padTick(); this.menuSeasonTick(t); this.staticMinimapTick(); this.mmRevealTick(t); this.fxTick(t); this.compassTick(t); this.staticLabelTick(); this.staticSeaTick(t); this.mapVehTick(t); this.lootItemsTick(t);
         if (this.listOpen && !this.connected && t - (this.publicAt || 0) > 30000) this.refreshPublic();
         if (this.listOpen) this.listSearchTick(t);
         this.hostWorldTick(t);   // (round 26: the host world's autosave, $mp_host_have)
+        // (round 62: the PC key guide on the pause menu - 12-08 third list "make the control guide native": drawn by the game now, patch
+        //  97zzn K; keyGuideTick (the HTML panel) is no longer called - it stays for builds without 97zzn)
+        if (typeof MDZ_KEYGUIDE_NATIVE === "undefined" || !MDZ_KEYGUIDE_NATIVE) this.keyGuideTick(t);
+        this.shoreWreckTick(t);  // (round 62: patch 97zzm's shore boat wrecks, once per world)
+        this.straitTick(t);      // (round 62, 12-08 third list: the straits' doubled water)
         if (this.connected && this.role === "host" && t - (this.hostHistAt || 0) >= 100) { var hp = this.myXY(); this.hostHistAt = t; if (hp) posHist(this.hostHist || (this.hostHist = []), { x: hp.x, y: hp.y, t: t }); }
         // the world's rules on this machine's globals (every 2 s)
         if (this.connected && t - (this.rulesAt || 0) > 2000) { this.rulesAt = t; if (this.role === "host") this.adminInit(); this.rulesApply(); }
@@ -13287,6 +13881,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         if (!this.connected) return;
         this.echoTick();
         this.carSmooth();
+        this.motoTick();                                                 // (round 62: before itemWatch - a client's own bike is the host's to make)
+        this.switchTick();                                               // (round 62: world switches - his bunker generator)
         if (this.role === "client") { this.worldTick(); this.repSmooth(); this.itemWatch(); this.driveTick(); return; }
         var t = now(), rt = this.b, peer, ti, qi;
         if (this.role !== "host" || t < this.nextRep || !inGame(rt) || !this.repTypes.length) return;
@@ -13469,7 +14065,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             if (p.__mdzLead) { p.__mdzOx = e[1]; p.__mdzOy = e[2]; } else { p.__mdzTx = e[1]; p.__mdzTy = e[2]; }
             // (round 14) an item's collisions follow where it is now: on the ground or in a car's trunk it can be picked
             // (the game's pick needs the overlap - a rifle in a trunk could not be taken out), on a bot's gear off
-            if (((p.type.__mdzRepMode | 0) & 16) && !p.__mdzShot) {
+            // (round 69 b, the user: "brdm2, any players riding it cant even submerge on to the ocean") not a drivable car's (mode 32): the
+            // game's own rule switches a BRDM-2's collisions off while its hull t1366 is in water (sid 414635664165668) - this line turned them
+            // back on with every host update (10 a second), so a client driving the host's BRDM hit the sea like a wall (r69brdmwater sea:
+            // B stopped at x 34519, the sea from 34565; the host drove in). A car keeps what its own machine's events set
+            if (((p.type.__mdzRepMode | 0) & 16) && !((p.type.__mdzRepMode | 0) & 32) && !p.__mdzShot) {
                 var ldp = p.__mdzLead ? this.puppets[p.__mdzLead] : null, inTrunk = !!(ldp && alive(rt, ldp) && (vehicleType(rt, ldp.type) || storeType(this, ldp.type)));
                 p.Gd = !p.__mdzLead || inTrunk;
                 // an item new in a trunk, or one put in / taken out (its leader changed): the open trunk view
@@ -13498,7 +14098,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             if (e[16]) applyEffects(rt, p, e[16]);
             if (fresh && p.__mdzShot && e[15]) applyShot(p, e[15]);
             // an item's changed variables (its links to its own contents Arrays kept)
-            if (!fresh && e[15] && e[15].v && ((p.type.__mdzRepMode | 0) & (16|128))) { setVars(p, e[15].v, p.__mdzLinkIdx); if (e[11]) p.__mdzVarLead = e[11]; }
+            if (!fresh && e[15] && e[15].v && ((p.type.__mdzRepMode | 0) & (16|128)) && !(p.__mdzOwned && window.MDZBell && window.MDZBell.mine && window.MDZBell.mine(p))) { setVars(p, e[15].v, p.__mdzLinkIdx); if (e[11]) p.__mdzVarLead = e[11]; }
             if (e[15] && e[15].v && p.type.__mdzUids) mapUids(this, rt, p, e[15].v);
             if ((p.type.__mdzRepMode | 0) & 16) { p.__mdzCcSig = JSON.stringify(p.cc); this.itemPos[e[0]] = [p.__mdzTx, p.__mdzTy]; }
             if ((p.type.__mdzRepMode | 0) & 128) p.__mdzInteractSig = JSON.stringify([p.cc,p.ab ? p.ab.name : '',effectState(p)]);
@@ -13789,7 +14389,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // an item and its contents Arrays
     function destroyItem(rt, inst, self) {
         var ks = linkIdx(inst.type), i, a;
-        for (i = 0; i < ks.length; i++) { a = rt.tj(inst.cc[ks[i]]); if (a && a !== inst) rt.$e(a); }
+        // (round 78, 12-22 "the slots ... disappear ... forever") a link var read back as a uid may name anything (a replicated item carries the
+        // host's uids; an old save's stale number): only its contents Arrays - not world objects (an inventory slot card t6 has an x) - go
+        for (i = 0; i < ks.length; i++) { a = rt.tj(inst.cc[ks[i]]); if (a && a !== inst && typeof a.x !== "number") rt.$e(a); }
         // what is pinned to it among the follower types (a car's headlight and exhaust): its own, not the host's copies
         if (self) for (i = 0; i < self.repTypes.length; i++) {
             var ft = self.repTypes[i], fq = ft.q, fi;
@@ -13883,7 +14485,18 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             muteBehaviours(inst);                                        // its own Vehicle holds while a client drives it
             inst.__mdzDrivenBy = from; inst.__mdzDrivenUntil = now() + 1000;
             motionPush(inst, Number(m.x), Number(m.y), Number(m.a) || 0);         // placed by carSmooth (user report 2026-10-03: jitter)
+            // (round 69) a bike's condition (patch 97zzv U0: v2) is the lower of the rider's and the host's - the rider's game counts the hits on
+            // its rider (Player_get_hit), the host's the shots on the bike; never back up from a rider's older value
+            if (inst.type.name === MOTO && m.v.length > MOTO_HP && isFinite(Number(inst.cc[MOTO_HP])) && Number(m.v[MOTO_HP]) > Number(inst.cc[MOTO_HP])) m.v[MOTO_HP] = inst.cc[MOTO_HP];
             setVars(inst, m.v, linkIdx(inst.type));
+            if (typeof m.gf === "number" && m.gf >= 0) { var hg = carGunPart(rt, inst); if (hg && hg.Y !== m.gf) { try { MDZ_SPRITE_ACTS().QB.call(hg, m.gf); MDZN.gunFrames = (MDZN.gunFrames || 0) + 1; } catch (e) { } } }   // (round 69: the driver's gun frame)
+            if (inst.type.name === MOTO) {                               // (round 62) the rider's look of the bike; got off = free again
+                if (typeof m.f === "number" && m.f >= 0 && inst.Y !== m.f) { try { MDZ_SPRITE_ACTS().QB.call(inst, m.f); } catch (e) { } }
+                // (round 69 b) the bike's part turns with it (the game's riding events set t1892 and t1893 together): the host's part too
+                if (typeof m.f === "number" && m.f >= 0) { var mpart = motoPartOf(rt, inst); if (mpart && mpart.Y !== m.f) { try { MDZ_SPRITE_ACTS().QB.call(mpart, m.f); } catch (e) { } } }
+                if (typeof m.o === "number") inst.opacity = Math.max(0, Math.min(1, m.o));
+                if (m.end) { inst.__mdzDrivenUntil = 0; inst.__mdzDrivenBy = null; inst.x = Number(m.x); inst.y = Number(m.y); inst.__mdzMot = null; }
+            }
             inst.P(); rt.X = true;
             return;
         }
@@ -14004,9 +14617,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         'mdz_compass',    // (round 45: the compass used - patch 97zl H - is the survivor's, saved with it on the host)
         // (round 55 follow-up, the user: "harris bipod still disappears after exiting the game, both when using gunsling and without") the
         // sling's v22 (the Spear's PMAG D-50) and the SR-25's bipod (patch 97zzb B8c) - never in this list: a rejoin lost both
-        'perk_gun8', 'perk_gun9'];
+        'perk_gun8', 'perk_gun9',
+        'dye_helm', 'dye_vest', 'swim_t',
+        'dye_outer', 'dye_pants', 'dye_bala', 'dye_inner', 'dye_bp'];   // (round 76: the backpack's dye memory, a string) (round 72 b: net/mdz_dye.js; the time in cold water) (12-15: the clothing / balaclava dye)
     function isProgressName(name) { return PROGRESS_NAMES.indexOf(name) >= 0 || /^Stats_/.test(name); }
-    function validProgressValue(value) { return typeof value === 'number' && isFinite(value); }
+    function validProgressValue(value) { return typeof value === 'number' && isFinite(value) || typeof value === 'string' && value.length < 4000 && /^[0-9:;.-]*$/.test(value); }   // (round 76: $dye_bp)
     function survivorRecord(text) {
         var value; try { value = JSON.parse(String(text)); } catch (e) { }
         return value && value.v === 2 && typeof value.loot === 'string' ? value : {loot:String(text || ''),progress:null,rev:0};
@@ -14044,6 +14659,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         MDZN.fxRestored = done;
     };
     I.applySurvivorProgress = function (progress) {
+        var rtD = this.b; ['dye_helm', 'dye_vest', 'swim_t', 'dye_outer', 'dye_pants', 'dye_bala', 'dye_inner', 'dye_bp'].forEach(function (k) { if (getGlobal(rtD, k) !== undefined) setGlobal(rtD, k, k === 'dye_bp' ? '' : 0); });   // (round 72 b: never the host's)
         if (!progress || typeof progress!=='object') return;
         (this.b.tD||[]).forEach(function (g) { if(g && isProgressName(g.name) && Object.prototype.hasOwnProperty.call(progress,g.name) && validProgressValue(progress[g.name]))g.data=progress[g.name]; });
         this.fxRestore(progress);
@@ -14061,7 +14677,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         SATCHEL_T.forEach(function (tn) { var T = sndType(rt, tn); if (!T) return; T.q.slice().forEach(function (q) {
             if (isPuppet(q) || q.__mdzRemoteVisual || Number(q.cc[0]) !== 1 || Number(q.cc[5]) > 0) return;      // not worn by this survivor
             if (tn === want && !have) { have = true; return; }
-            [q.cc[23], q.cc[24]].forEach(function (u) { var a = u > 0 ? rt.tj(u) : null; if (a && a !== q) rt.$e(a); });
+            [q.cc[23], q.cc[24]].forEach(function (u) { var a = u > 0 ? rt.tj(u) : null; if (a && a !== q && typeof a.x !== "number") rt.$e(a); });   // (round 78: Arrays only)
             rt.$e(q); gone++;
         }); });
         if (want && !have) { try { window.c2_callFunction("mp_satchel_make", []); } catch (e) { } }
@@ -14318,6 +14934,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.trDom = function (el) {
         var lang = String(getGlobal(this.b, "Language") || "EN").toUpperCase(), self = this;
         if (lang === "EN" || typeof MDZ_LANG === "undefined") return;
+        // (round 62: the table is the CURRENT language's file, loaded on demand - net/mdz-lang-loader.js: { English: text }; the patterns
+        //  made again when another table arrived)
+        if (typeof mdzLangLoad === "function") mdzLangLoad(lang);
+        var ver = typeof MDZ_LANG_VER !== "undefined" ? MDZ_LANG_VER : 0;
+        if (I.trPatVer !== ver) { I.trPatterns = null; I.trPatVer = ver; }
         if (!I.trPatterns) {
             I.trPatterns = Object.keys(MDZ_LANG).filter(function (k) { return k.indexOf("{0}") >= 0; }).map(function (k) {
                 var parts = k.split(/(\{[01]\})/), re = "^", order = [];
@@ -14464,9 +15085,12 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         this.lbSig = sig; this.lbAt = t;
         var self = this, st = this.pvpStatsGet(), online = {}, m = {};
         this.players.concat([{ id: this.myId }]).forEach(function (p) { var u = self.uidOfPeer(p.id); if (!u) return; online[u] = 1; var q = st[u] || {}; m[p.id] = [Number(q.k) || 0, Number(q.d) || 0]; });
-        var top = this.pvpTop(LB_MAX).map(function (q) { return [q.name, q.kills, q.deaths, online[q.uid] ? 1 : 0]; });
+        // (round 69 b) the board's names as the world labels the players now (two "Survivor" rows were "Survivor" / "Survivor(2)" in the
+        // world), each row's device UID last (a machine marks its own row "(you)")
+        var nowName = {}; this.players.concat([{ id: this.myId }]).forEach(function (p) { var u = self.uidOfPeer(p.id); if (u) nowName[u] = self.nameOfPeer(p.id); });
+        var top = this.pvpTop(LB_MAX).map(function (q) { return [nowName[q.uid] || q.name, q.kills, q.deaths, online[q.uid] ? 1 : 0, q.uid]; });
         // the players here without a record yet are on the board too (0 / 0)
-        this.players.concat([{ id: this.myId }]).forEach(function (p) { var u = self.uidOfPeer(p.id); if (!u || DED && p.id === self.myId) return; var q = st[u]; if (!q || (!q.k && !q.d)) top.push([self.nameOfPeer(p.id), 0, 0, 1]); });
+        this.players.concat([{ id: this.myId }]).forEach(function (p) { var u = self.uidOfPeer(p.id); if (!u || DED && p.id === self.myId) return; var q = st[u]; if (!q || (!q.k && !q.d)) top.push([self.nameOfPeer(p.id), 0, 0, 1, u]); });
         this.lbData = { t: top.slice(0, LB_MAX), m: m };
         this.sendMsg("all", "lb", JSON.stringify(this.lbData));
     };
@@ -14658,7 +15282,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     };
     // the item ids' names (the game's l_eng_items.xml), for the panel
     // Native catalogue fallback avoids WebView file-fetch failures and empty-cache render recursion.
-    var ADMIN_ITEM_NAMES = [{"id":1,"name":"Canned Beans"},{"id":2,"name":"Canned Tuna"},{"id":3,"name":"Tactical Bacon"},{"id":4,"name":"Rice"},{"id":5,"name":"Tomato"},{"id":6,"name":"Apple"},{"id":7,"name":"Banana"},{"id":8,"name":"Pipsi"},{"id":9,"name":"Spite"},{"id":10,"name":"Kvas"},{"id":11,"name":"5.56x45 Ammo"},{"id":12,"name":".45 ACP Ammo"},{"id":13,"name":"7.62x54R Ammo"},{"id":14,"name":"7.62x39 Ammo"},{"id":15,"name":"5.45x39 Ammo"},{"id":16,"name":".357 M Ammo"},{"id":17,"name":"12 Cal Ammo"},{"id":18,"name":"Bandage"},{"id":19,"name":"IV Blood Bag"},{"id":20,"name":"Flare"},{"id":21,"name":"F1 Grenade"},{"id":22,"name":"9V Battery"},{"id":23,"name":"Campfire Kit"},{"id":24,"name":"Matches"},{"id":25,"name":"Whiskey"},{"id":26,"name":"Rags"},{"id":27,"name":"Cranberries"},{"id":28,"name":"IV Saline Bag"},{"id":29,"name":"Vitamins"},{"id":30,"name":"Nota-Cola"},{"id":31,"name":"Zucchini"},{"id":32,"name":"Bell Pepper"},{"id":33,"name":"Orange"},{"id":34,"name":"Heatpack"},{"id":35,"name":"Sewing Kit"},{"id":36,"name":"Gun Cleaning Kit"},{"id":37,"name":"Ashwood Stick"},{"id":38,"name":"Wooden Sticks"},{"id":39,"name":"Duct Tape"},{"id":40,"name":"Burlap Sack"},{"id":41,"name":"Rope"},{"id":42,"name":"Hunting Knife"},{"id":43,"name":"Army Knife"},{"id":44,"name":"Butcher Knife"},{"id":45,"name":"Adrenaline"},{"id":46,"name":"Tetracycline"},{"id":47,"name":"Tomato Seeds Pack"},{"id":48,"name":"Bell Pepper Seeds Pack"},{"id":49,"name":"Newspapers"},{"id":50,"name":"Woodpiles"},{"id":51,"name":"Crafted Arrow"},{"id":52,"name":"Composite Arrow"},{"id":53,"name":"Gasoline Can"},{"id":54,"name":"Water Bottle"},{"id":55,"name":"Canteen"},{"id":56,"name":"Landmine"},{"id":57,"name":"Bear Trap"},{"id":58,"name":".22 LR Ammo"},{"id":59,"name":"Car Tool Kit"},{"id":60,"name":"Raw Meat"},{"id":61,"name":"Roasted Meat"},{"id":62,"name":"Nuka-Cola"},{"id":63,"name":"Energy Drink"},{"id":64,"name":"Equivalent Exchange"},{"id":65,"name":"Item Carryover"},{"id":66,"name":"Build Mode"},{"id":67,"name":"Experience Shop"},{"id":68,"name":"Zucchini Seeds Pack"},{"id":69,"name":"9x19 P Ammo"},{"id":70,"name":"Barbed Wire"},{"id":71,"name":"Raw Rabbit"},{"id":72,"name":"Roasted Rabbit"},{"id":73,"name":"Cloudberries"},{"id":74,"name":"Bilberries"},{"id":75,"name":"Radio"},{"id":76,"name":"RDS"},{"id":77,"name":"PU Scope"},{"id":78,"name":"PSO-1 Scope"},{"id":79,"name":"ACOG Scope"},{"id":80,"name":"5.45 Suppressor"},{"id":81,"name":"5.56 Suppressor"},{"id":82,"name":"Hacksaw"},{"id":83,"name":"Bandolier"},{"id":85,"name":"MRE"},{"id":86,"name":"Spinning Fishing Rod"},{"id":87,"name":"Simple Fishing Rod"},{"id":88,"name":"Protective Case"},{"id":89,"name":"Magpul"},{"id":90,"name":"Choke"},{"id":91,"name":"Herring"},{"id":92,"name":"Salmon"},{"id":93,"name":"Ruffe"},{"id":94,"name":"Perch"},{"id":95,"name":"Small Grilled Fillet"},{"id":96,"name":"Large Grilled Fillet"},{"id":97,"name":"Psilocybin🍄"},{"id":98,"name":"Long Range Scope"},{"id":99,"name":"Claymore"},{"id":100,"name":"9x18 M Ammo"},{"id":101,"name":"9x39 Ammo"},{"id":102,"name":"Molotov Cocktail"},{"id":103,"name":"Flare Gun"},{"id":104,"name":"50 BMG Ammo Can"},{"id":105,"name":"40mm Grenade Shot"},{"id":106,"name":"VOG-25 Grenade Shot"},{"id":107,"name":"M203 Grenade Launcher"},{"id":108,"name":"GP-25 Grenade Launcher"},{"id":109,"name":"IV Kit"},{"id":110,"name":"Whetstone"},{"id":111,"name":"AK Grip"},{"id":112,"name":"Rail Grip"},{"id":113,"name":"Map Notes"},{"id":114,"name":"Elderberries"},{"id":115,"name":"Binoculars"},{"id":116,"name":"Scout Handbook"},{"id":117,"name":"Canvas"},{"id":118,"name":"Adhesive Plaster"},{"id":119,"name":"M18 Smoke Grenade"},{"id":120,"name":"Soviet Cigarettes"},{"id":121,"name":"Beer"},{"id":122,"name":"Epoxy Glue"},{"id":123,"name":"Fertilizer"},{"id":124,"name":"Laser Sight"},{"id":125,"name":"Lighter"},{"id":126,"name":"Keycard"},{"id":127,"name":"Makeshift Suppressor"},{"id":128,"name":"AN/PVS-4 Scope"},{"id":129,"name":"1PN51 Scope"},{"id":130,"name":"C-MAG 5.56 Drum"},{"id":131,"name":"7.62x39 Drum Mag"},{"id":132,"name":"Frying Pan"},{"id":133,"name":"Gas Mask"},{"id":134,"name":"Balaclava"},{"id":135,"name":"GP-5 Gas Mask"},{"id":136,"name":"Clown Mask"},{"id":137,"name":"Combat Gloves"},{"id":138,"name":".308 Win Ammo"},{"id":139,"name":"Sneakers"},{"id":140,"name":"Woodland Boots"},{"id":141,"name":"Assault Boots"},{"id":142,"name":"Rifle Sling"},{"id":143,"name":"Charcoal Tablets"},{"id":144,"name":"Blowtorch"},{"id":145,"name":"Ghillie Suit"},{"id":146,"name":"Underbarrel Flashlight"},{"id":147,"name":"Laser AK Grip"},{"id":148,"name":"Laser Rail Grip"},{"id":700,"name":"NBC Boots"},{"id":701,"name":"NBC Gloves"},{"id":702,"name":"Chem Suit"},{"id":703,"name":"Hazmat Suit"},{"id":704,"name":"12 Cal Drum Mag"},{"id":705,"name":"Dye Bucket🎨"},{"id":706,"name":"Headlamp"},{"id":707,"name":"NVG"},{"id":708,"name":"AI-2 Medkit"},{"id":709,"name":"Dog Kennel"},{"id":710,"name":"Stimulants"},{"id":711,"name":"CBRN Suit"},{"id":712,"name":"Nautical Chart"},{"id":713,"name":"NBC Suit"},{"id":714,"name":"Deerskin"},{"id":715,"name":"C-MAG 5.45 Drum"},{"id":716,"name":"Spiked Collar"},{"id":717,"name":"Saddlebag"},{"id":718,"name":"Egg"},{"id":719,"name":"Raw Chicken"},{"id":720,"name":"Cooked Chicken"},{"id":721,"name":"Mini Sights"},{"id":722,"name":"Pistol Suppressor"},{"id":723,"name":"Pistol Flashlight"},{"id":724,"name":"Fried Eggs"},{"id":725,"name":"Pepper Steak"},{"id":726,"name":"Shakshuka"},{"id":727,"name":"Searchlight"},{"id":728,"name":"Earthworm"},{"id":729,"name":"VOG-25 Khatabka"},{"id":730,"name":"FNX 45"},{"id":731,"name":"Colt 1911"},{"id":732,"name":"Magnum Revolver"},{"id":733,"name":"Amphibia S"},{"id":734,"name":"Glock 17"},{"id":735,"name":"Sawn-Off IZh-43"},{"id":736,"name":"Mosin Obrez"},{"id":737,"name":"Engraved Colt"},{"id":738,"name":"Mare's Leg"},{"id":739,"name":"PM"},{"id":740,"name":"PB"},{"id":741,"name":"Desert Eagle"},{"id":742,"name":"M79"},{"id":743,"name":"Obrez Blaze"},{"id":744,"name":"Longhorn"},{"id":745,"name":"MAC-10"},{"id":746,"name":"Mini-UZI"},{"id":747,"name":"C-4"},{"id":748,"name":"Santa Hat"},{"id":749,"name":"Christmas Presents"},{"id":750,"name":"Human Meat"},{"id":751,"name":"Cooked Human Meat"},{"id":752,"name":"Satchel"},{"id":753,"name":"Army Satchel"},{"id":754,"name":"Medical Satchel"},{"id":755,"name":"Weapon Case"},{"id":756,"name":"Pistol Holster"},{"id":757,"name":"Work Gloves"},{"id":758,"name":"12.7x108 Ammo"},{"id":759,"name":"Water Filter (Good)"},{"id":760,"name":"Water Filter (empty)"},{"id":761,"name":"Ammo Box"},{"id":762,"name":"Ammo Box"},{"id":763,"name":"Ammo Box"},{"id":764,"name":"Ammo Box"},{"id":765,"name":"Ammo Box"},{"id":766,"name":"Ammo Box"},{"id":767,"name":"Ammo Box"},{"id":768,"name":"Ammo Box"},{"id":769,"name":"Ammo Box"},{"id":770,"name":"Ammo Box"},{"id":771,"name":"Ammo Box"},{"id":772,"name":"Ammo Box"},{"id":773,"name":"Ammo Box"},{"id":774,"name":"Ammo Box"},{"id":775,"name":"Ammo Box"},{"id":776,"name":"Ammo Box"},{"id":777,"name":"Pear"},{"id":778,"name":"Burlap Sack (Chicken)"},{"id":779,"name":"Burlap Sack (Pig)"},{"id":780,"name":"Raw Wolf Meat"},{"id":781,"name":"Roasted Wolf Meat"},{"id":782,"name":"Raw Bear Meat"},{"id":783,"name":"Roasted Bear Meat"},{"id":784,"name":"Bear Hide"},{"id":785,"name":"Romero 77 Hatchet"},{"id":786,"name":"Jack o' Lantern"},{"id":787,"name":"Witch Hat"},{"id":788,"name":"Christmas Lights"},{"id":151,"name":"FNX 45"},{"id":152,"name":"Colt 1911"},{"id":153,"name":"Magnum Revolver"},{"id":154,"name":"IZh-43"},{"id":155,"name":"Remington 870"},{"id":156,"name":"Mosin-Nagant"},{"id":157,"name":"SKS"},{"id":158,"name":"M4A1"},{"id":159,"name":"AKM"},{"id":160,"name":"AK-74"},{"id":161,"name":"AKs-74u"},{"id":162,"name":"L85A2"},{"id":163,"name":"Improvised Bow"},{"id":164,"name":"Hunting Crossbow"},{"id":165,"name":"Amphibia S"},{"id":166,"name":"Ruger 10/22 Sporter"},{"id":167,"name":"M92 Repeater"},{"id":168,"name":"SVD Dragunov"},{"id":169,"name":"MP5K"},{"id":170,"name":"Glock 17"},{"id":171,"name":"Sawn-Off IZh-43"},{"id":172,"name":"Mosin Obrez"},{"id":173,"name":"UMP-45"},{"id":174,"name":"RPK"},{"id":175,"name":"FN-FAL"},{"id":176,"name":"Engraved Colt"},{"id":177,"name":"AUG A1"},{"id":178,"name":"Saiga-12K"},{"id":179,"name":"MAC-10"},{"id":180,"name":"Mare's Leg"},{"id":181,"name":"PM"},{"id":182,"name":"PB"},{"id":183,"name":"PP-19 Bizon"},{"id":184,"name":"OTs-14 Groza"},{"id":185,"name":"VSS Vintorez"},{"id":186,"name":"SV-98"},{"id":187,"name":"Madsen"},{"id":188,"name":"AN-94"},{"id":189,"name":"Desert Eagle"},{"id":190,"name":"Silenced Remington"},{"id":191,"name":"Colt M16A2"},{"id":192,"name":"KRISS Vector"},{"id":193,"name":"M4A1"},{"id":194,"name":"AKM"},{"id":195,"name":"M70 Tundra"},{"id":196,"name":"Saiga-12K"},{"id":197,"name":"RPK"},{"id":198,"name":"M16A2"},{"id":199,"name":"AUG A1"},{"id":230,"name":"Milkor MGL"},{"id":231,"name":"Blaze"},{"id":232,"name":"FAMAS F1"},{"id":233,"name":"Mini-14"},{"id":234,"name":"M79"},{"id":235,"name":"Obrez Blaze"},{"id":236,"name":"Longhorn"},{"id":237,"name":"AK-74"},{"id":238,"name":"AKs-74u"},{"id":239,"name":"Mini-UZI"},{"id":240,"name":"AS-VAL"},{"id":241,"name":"M249 SAW"},{"id":242,"name":"OSV-96"},{"id":243,"name":"M-40 Flamethrower"},{"id":244,"name":"Romero 77 Hatchet"},{"id":245,"name":"M134 Minigun"},{"id":246,"name":"PKM"},{"id":200,"name":"Pipe Wrench"},{"id":201,"name":"Shovel"},{"id":202,"name":"Hatchet"},{"id":203,"name":"Baseball Bat"},{"id":204,"name":"Fire Axe"},{"id":205,"name":"Crowbar"},{"id":206,"name":"Pickaxe"},{"id":207,"name":"Pitchfork"},{"id":208,"name":"Sledgehammer"},{"id":209,"name":"Crusader Sword"},{"id":210,"name":"Pan"},{"id":211,"name":"Katana"},{"id":212,"name":"Barbed Bat"},{"id":213,"name":"Chainsaw"},{"id":214,"name":"Generator"},{"id":215,"name":"Metal Sheet"},{"id":216,"name":"Torch"},{"id":250,"name":"Gas Mask"},{"id":251,"name":"Army Helmet"},{"id":252,"name":"Moto Helmet"},{"id":253,"name":"Moto Helmet"},{"id":254,"name":"Warm Hat"},{"id":255,"name":"Beret"},{"id":256,"name":"Cap"},{"id":257,"name":"Balaclava"},{"id":258,"name":"Ushanka"},{"id":259,"name":"Hard Hat"},{"id":260,"name":"Headlamp"},{"id":261,"name":"Cowboy Hat"},{"id":262,"name":"Welding Mask"},{"id":263,"name":"Gorka Helmet"},{"id":264,"name":"Police Hat"},{"id":265,"name":"NVG"},{"id":266,"name":"Bandana"},{"id":267,"name":"Crusader Helm"},{"id":268,"name":"Pilot Helmet"},{"id":269,"name":"Altyn Helmet"},{"id":270,"name":"Rys-T Helmet"},{"id":271,"name":"GP-5 Gas Mask"},{"id":272,"name":"Clown Mask"},{"id":273,"name":"Assault Helmet"},{"id":274,"name":"Assault Helmet"},{"id":275,"name":"Assault Helmet"},{"id":276,"name":"Assault Helmet"},{"id":277,"name":"NV Altyn Helmet"},{"id":300,"name":"Jeans"},{"id":301,"name":"Worker Pants"},{"id":302,"name":"Tracksuit Pants"},{"id":303,"name":"Gorka Pants"},{"id":304,"name":"Orel Pants"},{"id":305,"name":"Paramedic Pants"},{"id":306,"name":"Hunter Pants"},{"id":307,"name":"Firefighter Pants"},{"id":350,"name":"T-shirt"},{"id":351,"name":"Shirt"},{"id":352,"name":"Shirt"},{"id":353,"name":"Raincoat"},{"id":354,"name":"Jacket"},{"id":355,"name":"Gorka Jacket"},{"id":356,"name":"Hoodie"},{"id":357,"name":"Hoodie"},{"id":358,"name":"Trench Coat"},{"id":359,"name":"Paramedic Jacket"},{"id":360,"name":"Orel Jacket"},{"id":361,"name":"Tracksuit Jacket"},{"id":362,"name":"Dress"},{"id":363,"name":"Down Jacket"},{"id":364,"name":"Hunter Jacket"},{"id":365,"name":"Sweater"},{"id":366,"name":"Awesome Hoodie"},{"id":367,"name":"Firefighter Jacket"},{"id":368,"name":"Crusader Armor"},{"id":400,"name":"Ballistic Vest"},{"id":401,"name":"Press Vest"},{"id":402,"name":"Assault Vest"},{"id":403,"name":"High Capacity Vest"},{"id":404,"name":"Kevlar Vest"},{"id":405,"name":"Soviet Vest"},{"id":406,"name":"Apron"},{"id":407,"name":"Ghillie Suit"},{"id":408,"name":"M Heavy Armor Vest"},{"id":409,"name":"Chem Suit"},{"id":410,"name":"M Kevlar CBRN Suit"},{"id":411,"name":"M Heavy CBRN Suit"},{"id":412,"name":"M Ghillie CBRN Suit"},{"id":413,"name":"Hazmat Suit"},{"id":414,"name":"NBC Suit"},{"id":415,"name":"CBRN Suit"},{"id":450,"name":"Taloon Backpack"},{"id":451,"name":"Hunting Backpack"},{"id":452,"name":"Mountain Backpack"},{"id":453,"name":"School Backpack"},{"id":454,"name":"Improvised Sling Bag"},{"id":455,"name":"Improvised Backpack"},{"id":456,"name":"Civilian Tent"},{"id":457,"name":"Tortilla Backpack"},{"id":458,"name":"Satchel"},{"id":459,"name":"Army Satchel"},{"id":460,"name":"Medical Satchel"},{"id":461,"name":"Supplies Stash"},{"id":462,"name":"Fuel Pack"},{"id":789,"name":"NVG P45"},{"id":790,"name":"NVG P45"},{"id":791,"name":"Assault Helmet P45"},{"id":792,"name":"Assault Helmet P45"},{"id":793,"name":"Pox Vial"},{"id":794,"name":"40mm Pox Grenade"}];
+    var ADMIN_ITEM_NAMES = [{"id":1,"name":"Canned Beans"},{"id":2,"name":"Canned Tuna"},{"id":3,"name":"Tactical Bacon"},{"id":4,"name":"Rice"},{"id":5,"name":"Tomato"},{"id":6,"name":"Apple"},{"id":7,"name":"Banana"},{"id":8,"name":"Pipsi"},{"id":9,"name":"Spite"},{"id":10,"name":"Kvas"},{"id":11,"name":"5.56x45 Ammo"},{"id":12,"name":".45 ACP Ammo"},{"id":13,"name":"7.62x54R Ammo"},{"id":14,"name":"7.62x39 Ammo"},{"id":15,"name":"5.45x39 Ammo"},{"id":16,"name":".357 M Ammo"},{"id":17,"name":"12 Cal Ammo"},{"id":18,"name":"Bandage"},{"id":19,"name":"IV Blood Bag"},{"id":20,"name":"Flare"},{"id":21,"name":"F1 Grenade"},{"id":22,"name":"9V Battery"},{"id":23,"name":"Campfire Kit"},{"id":24,"name":"Matches"},{"id":25,"name":"Whiskey"},{"id":26,"name":"Rags"},{"id":27,"name":"Cranberries"},{"id":28,"name":"IV Saline Bag"},{"id":29,"name":"Vitamins"},{"id":30,"name":"Nota-Cola"},{"id":31,"name":"Zucchini"},{"id":32,"name":"Bell Pepper"},{"id":33,"name":"Orange"},{"id":34,"name":"Heatpack"},{"id":35,"name":"Sewing Kit"},{"id":36,"name":"Gun Cleaning Kit"},{"id":37,"name":"Ashwood Stick"},{"id":38,"name":"Wooden Sticks"},{"id":39,"name":"Duct Tape"},{"id":40,"name":"Burlap Sack"},{"id":41,"name":"Rope"},{"id":42,"name":"Hunting Knife"},{"id":43,"name":"Army Knife"},{"id":44,"name":"Butcher Knife"},{"id":45,"name":"Adrenaline"},{"id":46,"name":"Tetracycline"},{"id":47,"name":"Tomato Seeds Pack"},{"id":48,"name":"Bell Pepper Seeds Pack"},{"id":49,"name":"Newspapers"},{"id":50,"name":"Woodpiles"},{"id":51,"name":"Crafted Arrow"},{"id":52,"name":"Composite Arrow"},{"id":53,"name":"Gasoline Can"},{"id":54,"name":"Water Bottle"},{"id":55,"name":"Canteen"},{"id":56,"name":"Landmine"},{"id":57,"name":"Bear Trap"},{"id":58,"name":".22 LR Ammo"},{"id":59,"name":"Car Tool Kit"},{"id":60,"name":"Raw Meat"},{"id":61,"name":"Roasted Meat"},{"id":62,"name":"Nuka-Cola"},{"id":63,"name":"Energy Drink"},{"id":64,"name":"Equivalent Exchange"},{"id":65,"name":"Item Carryover"},{"id":66,"name":"Build Mode"},{"id":67,"name":"Experience Shop"},{"id":68,"name":"Zucchini Seeds Pack"},{"id":69,"name":"9x19 P Ammo"},{"id":70,"name":"Barbed Wire"},{"id":71,"name":"Raw Rabbit"},{"id":72,"name":"Roasted Rabbit"},{"id":73,"name":"Cloudberries"},{"id":74,"name":"Bilberries"},{"id":75,"name":"Radio"},{"id":76,"name":"RDS"},{"id":77,"name":"PU Scope"},{"id":78,"name":"PSO-1 Scope"},{"id":79,"name":"ACOG Scope"},{"id":80,"name":"5.45 Suppressor"},{"id":81,"name":"5.56 Suppressor"},{"id":82,"name":"Hacksaw"},{"id":83,"name":"Bandolier"},{"id":85,"name":"MRE"},{"id":86,"name":"Spinning Fishing Rod"},{"id":87,"name":"Simple Fishing Rod"},{"id":88,"name":"Protective Case"},{"id":89,"name":"Magpul"},{"id":90,"name":"Choke"},{"id":91,"name":"Herring"},{"id":92,"name":"Salmon"},{"id":93,"name":"Ruffe"},{"id":94,"name":"Perch"},{"id":95,"name":"Small Grilled Fillet"},{"id":96,"name":"Large Grilled Fillet"},{"id":97,"name":"Psilocybin🍄"},{"id":98,"name":"Long Range Scope"},{"id":99,"name":"Claymore"},{"id":100,"name":"9x18 M Ammo"},{"id":101,"name":"9x39 Ammo"},{"id":102,"name":"Molotov Cocktail"},{"id":103,"name":"Flare Gun"},{"id":104,"name":"50 BMG Ammo Can"},{"id":105,"name":"40mm Grenade Shot"},{"id":106,"name":"VOG-25 Grenade Shot"},{"id":107,"name":"M203 Grenade Launcher"},{"id":108,"name":"GP-25 Grenade Launcher"},{"id":109,"name":"IV Kit"},{"id":110,"name":"Whetstone"},{"id":111,"name":"AK Grip"},{"id":112,"name":"Rail Grip"},{"id":113,"name":"Map Notes"},{"id":114,"name":"Elderberries"},{"id":115,"name":"Binoculars"},{"id":116,"name":"Scout Handbook"},{"id":117,"name":"Canvas"},{"id":118,"name":"Adhesive Plaster"},{"id":119,"name":"M18 Smoke Grenade"},{"id":120,"name":"Soviet Cigarettes"},{"id":121,"name":"Beer"},{"id":122,"name":"Epoxy Glue"},{"id":123,"name":"Fertilizer"},{"id":124,"name":"Laser Sight"},{"id":125,"name":"Lighter"},{"id":126,"name":"Keycard"},{"id":127,"name":"Makeshift Suppressor"},{"id":128,"name":"AN/PVS-4 Scope"},{"id":129,"name":"1PN51 Scope"},{"id":130,"name":"C-MAG 5.56 Drum"},{"id":131,"name":"7.62x39 Drum Mag"},{"id":132,"name":"Frying Pan"},{"id":133,"name":"Gas Mask"},{"id":134,"name":"Balaclava"},{"id":135,"name":"GP-5 Gas Mask"},{"id":136,"name":"Clown Mask"},{"id":137,"name":"Combat Gloves"},{"id":138,"name":".308 Win Ammo"},{"id":139,"name":"Sneakers"},{"id":140,"name":"Woodland Boots"},{"id":141,"name":"Assault Boots"},{"id":142,"name":"Rifle Sling"},{"id":143,"name":"Charcoal Tablets"},{"id":144,"name":"Blowtorch"},{"id":145,"name":"Ghillie Suit"},{"id":146,"name":"Underbarrel Flashlight"},{"id":147,"name":"Laser AK Grip"},{"id":148,"name":"Laser Rail Grip"},{"id":700,"name":"NBC Boots"},{"id":701,"name":"NBC Gloves"},{"id":702,"name":"Chem Suit"},{"id":703,"name":"Hazmat Suit"},{"id":704,"name":"12 Cal Drum Mag"},{"id":705,"name":"Dye Bucket🎨"},{"id":706,"name":"Headlamp"},{"id":707,"name":"NVG"},{"id":708,"name":"AI-2 Medkit"},{"id":709,"name":"Dog Kennel"},{"id":710,"name":"Stimulants"},{"id":711,"name":"CBRN Suit"},{"id":712,"name":"Nautical Chart"},{"id":713,"name":"NBC Suit"},{"id":714,"name":"Deerskin"},{"id":715,"name":"C-MAG 5.45 Drum"},{"id":716,"name":"Spiked Collar"},{"id":717,"name":"Saddlebag"},{"id":718,"name":"Egg"},{"id":719,"name":"Raw Chicken"},{"id":720,"name":"Cooked Chicken"},{"id":721,"name":"Mini Sights"},{"id":722,"name":"Pistol Suppressor"},{"id":723,"name":"Pistol Flashlight"},{"id":724,"name":"Fried Eggs"},{"id":725,"name":"Pepper Steak"},{"id":726,"name":"Shakshuka"},{"id":727,"name":"Searchlight"},{"id":728,"name":"Earthworm"},{"id":729,"name":"VOG-25 Khatabka"},{"id":730,"name":"FNX 45"},{"id":731,"name":"Colt 1911"},{"id":732,"name":"Magnum Revolver"},{"id":733,"name":"Amphibia S"},{"id":734,"name":"Glock 17"},{"id":735,"name":"Sawn-Off IZh-43"},{"id":736,"name":"Mosin Obrez"},{"id":737,"name":"Engraved Colt"},{"id":738,"name":"Mare's Leg"},{"id":739,"name":"PM"},{"id":740,"name":"PB"},{"id":741,"name":"Desert Eagle"},{"id":742,"name":"M79"},{"id":743,"name":"Obrez Blaze"},{"id":744,"name":"Longhorn"},{"id":745,"name":"MAC-10"},{"id":746,"name":"Mini-UZI"},{"id":747,"name":"C-4"},{"id":748,"name":"Santa Hat"},{"id":749,"name":"Christmas Presents"},{"id":750,"name":"Human Meat"},{"id":751,"name":"Cooked Human Meat"},{"id":752,"name":"Satchel"},{"id":753,"name":"Army Satchel"},{"id":754,"name":"Medical Satchel"},{"id":755,"name":"Weapon Case"},{"id":756,"name":"Pistol Holster"},{"id":757,"name":"Work Gloves"},{"id":758,"name":"12.7x108 Ammo"},{"id":759,"name":"Water Filter (Good)"},{"id":760,"name":"Water Filter (empty)"},{"id":761,"name":"Ammo Box"},{"id":762,"name":"Ammo Box"},{"id":763,"name":"Ammo Box"},{"id":764,"name":"Ammo Box"},{"id":765,"name":"Ammo Box"},{"id":766,"name":"Ammo Box"},{"id":767,"name":"Ammo Box"},{"id":768,"name":"Ammo Box"},{"id":769,"name":"Ammo Box"},{"id":770,"name":"Ammo Box"},{"id":771,"name":"Ammo Box"},{"id":772,"name":"Ammo Box"},{"id":773,"name":"Ammo Box"},{"id":774,"name":"Ammo Box"},{"id":775,"name":"Ammo Box"},{"id":776,"name":"Ammo Box"},{"id":777,"name":"Pear"},{"id":778,"name":"Burlap Sack (Chicken)"},{"id":779,"name":"Burlap Sack (Pig)"},{"id":780,"name":"Raw Wolf Meat"},{"id":781,"name":"Roasted Wolf Meat"},{"id":782,"name":"Raw Bear Meat"},{"id":783,"name":"Roasted Bear Meat"},{"id":784,"name":"Bear Hide"},{"id":785,"name":"Romero 77 Hatchet"},{"id":786,"name":"Jack o' Lantern"},{"id":787,"name":"Witch Hat"},{"id":788,"name":"Christmas Lights"},{"id":151,"name":"FNX 45"},{"id":152,"name":"Colt 1911"},{"id":153,"name":"Magnum Revolver"},{"id":154,"name":"IZh-43"},{"id":155,"name":"Remington 870"},{"id":156,"name":"Mosin-Nagant"},{"id":157,"name":"SKS"},{"id":158,"name":"M4A1"},{"id":159,"name":"AKM"},{"id":160,"name":"AK-74"},{"id":161,"name":"AKs-74u"},{"id":162,"name":"L85A2"},{"id":163,"name":"Improvised Bow"},{"id":164,"name":"Hunting Crossbow"},{"id":165,"name":"Amphibia S"},{"id":166,"name":"Ruger 10/22 Sporter"},{"id":167,"name":"M92 Repeater"},{"id":168,"name":"SVD Dragunov"},{"id":169,"name":"MP5K"},{"id":170,"name":"Glock 17"},{"id":171,"name":"Sawn-Off IZh-43"},{"id":172,"name":"Mosin Obrez"},{"id":173,"name":"UMP-45"},{"id":174,"name":"RPK"},{"id":175,"name":"FN-FAL"},{"id":176,"name":"Engraved Colt"},{"id":177,"name":"AUG A1"},{"id":178,"name":"Saiga-12K"},{"id":179,"name":"MAC-10"},{"id":180,"name":"Mare's Leg"},{"id":181,"name":"PM"},{"id":182,"name":"PB"},{"id":183,"name":"PP-19 Bizon"},{"id":184,"name":"OTs-14 Groza"},{"id":185,"name":"VSS Vintorez"},{"id":186,"name":"SV-98"},{"id":187,"name":"Madsen"},{"id":188,"name":"AN-94"},{"id":189,"name":"Desert Eagle"},{"id":190,"name":"Silenced Remington"},{"id":191,"name":"Colt M16A2"},{"id":192,"name":"KRISS Vector"},{"id":193,"name":"M4A1"},{"id":194,"name":"AKM"},{"id":195,"name":"M70 Tundra"},{"id":196,"name":"Saiga-12K"},{"id":197,"name":"RPK"},{"id":198,"name":"M16A2"},{"id":199,"name":"AUG A1"},{"id":230,"name":"Milkor MGL"},{"id":231,"name":"Blaze"},{"id":232,"name":"FAMAS F1"},{"id":233,"name":"Mini-14"},{"id":234,"name":"M79"},{"id":235,"name":"Obrez Blaze"},{"id":236,"name":"Longhorn"},{"id":237,"name":"AK-74"},{"id":238,"name":"AKs-74u"},{"id":239,"name":"Mini-UZI"},{"id":240,"name":"AS-VAL"},{"id":241,"name":"M249 SAW"},{"id":242,"name":"OSV-96"},{"id":243,"name":"M-40 Flamethrower"},{"id":244,"name":"Romero 77 Hatchet"},{"id":245,"name":"M134 Minigun"},{"id":246,"name":"PKM"},{"id":200,"name":"Pipe Wrench"},{"id":201,"name":"Shovel"},{"id":202,"name":"Hatchet"},{"id":203,"name":"Baseball Bat"},{"id":204,"name":"Fire Axe"},{"id":205,"name":"Crowbar"},{"id":206,"name":"Pickaxe"},{"id":207,"name":"Pitchfork"},{"id":208,"name":"Sledgehammer"},{"id":209,"name":"Crusader Sword"},{"id":210,"name":"Pan"},{"id":211,"name":"Katana"},{"id":212,"name":"Barbed Bat"},{"id":213,"name":"Chainsaw"},{"id":214,"name":"Generator"},{"id":215,"name":"Metal Sheet"},{"id":216,"name":"Torch"},{"id":250,"name":"Gas Mask"},{"id":251,"name":"Army Helmet"},{"id":252,"name":"Moto Helmet"},{"id":253,"name":"Moto Helmet"},{"id":254,"name":"Warm Hat"},{"id":255,"name":"Beret"},{"id":256,"name":"Cap"},{"id":257,"name":"Balaclava"},{"id":258,"name":"Ushanka"},{"id":259,"name":"Hard Hat"},{"id":260,"name":"Headlamp"},{"id":261,"name":"Cowboy Hat"},{"id":262,"name":"Welding Mask"},{"id":263,"name":"Gorka Helmet"},{"id":264,"name":"Police Hat"},{"id":265,"name":"NVG"},{"id":266,"name":"Bandana"},{"id":267,"name":"Crusader Helm"},{"id":268,"name":"Pilot Helmet"},{"id":269,"name":"Altyn Helmet"},{"id":270,"name":"Rys-T Helmet"},{"id":271,"name":"GP-5 Gas Mask"},{"id":272,"name":"Clown Mask"},{"id":273,"name":"Assault Helmet"},{"id":274,"name":"Assault Helmet"},{"id":275,"name":"Assault Helmet"},{"id":276,"name":"Assault Helmet"},{"id":277,"name":"NV Altyn Helmet"},{"id":300,"name":"Jeans"},{"id":301,"name":"Worker Pants"},{"id":302,"name":"Tracksuit Pants"},{"id":303,"name":"Gorka Pants"},{"id":304,"name":"Orel Pants"},{"id":305,"name":"Paramedic Pants"},{"id":306,"name":"Hunter Pants"},{"id":307,"name":"Firefighter Pants"},{"id":350,"name":"T-shirt"},{"id":351,"name":"Shirt"},{"id":352,"name":"Shirt"},{"id":353,"name":"Raincoat"},{"id":354,"name":"Jacket"},{"id":355,"name":"Gorka Jacket"},{"id":356,"name":"Hoodie"},{"id":357,"name":"Hoodie"},{"id":358,"name":"Trench Coat"},{"id":359,"name":"Paramedic Jacket"},{"id":360,"name":"Orel Jacket"},{"id":361,"name":"Tracksuit Jacket"},{"id":362,"name":"Dress"},{"id":363,"name":"Down Jacket"},{"id":364,"name":"Hunter Jacket"},{"id":365,"name":"Sweater"},{"id":366,"name":"Awesome Hoodie"},{"id":367,"name":"Firefighter Jacket"},{"id":368,"name":"Crusader Armor"},{"id":400,"name":"Ballistic Vest"},{"id":401,"name":"Press Vest"},{"id":402,"name":"Assault Vest"},{"id":403,"name":"High Capacity Vest"},{"id":404,"name":"Kevlar Vest"},{"id":405,"name":"Soviet Vest"},{"id":406,"name":"Apron"},{"id":407,"name":"Ghillie Suit"},{"id":408,"name":"M Heavy Armor Vest"},{"id":409,"name":"Chem Suit"},{"id":410,"name":"M Kevlar CBRN Suit"},{"id":411,"name":"M Heavy CBRN Suit"},{"id":412,"name":"M Ghillie CBRN Suit"},{"id":413,"name":"Hazmat Suit"},{"id":414,"name":"NBC Suit"},{"id":415,"name":"CBRN Suit"},{"id":450,"name":"Taloon Backpack"},{"id":451,"name":"Hunting Backpack"},{"id":452,"name":"Mountain Backpack"},{"id":453,"name":"School Backpack"},{"id":454,"name":"Improvised Sling Bag"},{"id":455,"name":"Improvised Backpack"},{"id":456,"name":"Civilian Tent"},{"id":457,"name":"Tortilla Backpack"},{"id":458,"name":"Satchel"},{"id":459,"name":"Army Satchel"},{"id":460,"name":"Medical Satchel"},{"id":461,"name":"Supplies Stash"},{"id":462,"name":"Fuel Pack"},{"id":789,"name":"NVG P45"},{"id":790,"name":"NVG P45"},{"id":791,"name":"Assault Helmet P45"},{"id":792,"name":"Assault Helmet P45"},{"id":793,"name":"Pox Vial"},{"id":794,"name":"40mm Pox Grenade"},{"id":852,"name":"QBZ-95"},{"id":853,"name":"QBZ-191"},{"id":854,"name":"5.8x42 Ammo"},{"id":855,"name":".338 Ammo"},{"id":856,"name":"Barrett M82"},{"id":857,"name":"AX-50"},{"id":858,"name":"AWM L114A1"},{"id":859,"name":"R700"},{"id":860,"name":"C14 Timberwolf"},{"id":861,"name":"SPAZ-12"},{"id":862,"name":"MK18"},{"id":863,"name":"MK47"},{"id":864,"name":"SA58 Para"},{"id":865,"name":"MK47 w/Drum"},{"id":866,"name":"PSB-1 Suppressor"},{"id":867,"name":"AI .338 LM Suppressor"},{"id":868,"name":"Black Oil Rig Key"},{"id":869,"name":"Orange Oil Rig Key"},{"id":870,"name":"Red Oil Rig Key"},{"id":871,"name":"Blue Cargo Ship Key"},{"id":872,"name":"Red Oil Rig Access Card"},{"id":873,"name":"Blue Cargo Ship Keycard"},{"id":874,"name":"Green Access Keycard"},{"id":875,"name":"QGF-03 UN Helmet"},{"id":876,"name":"Yellow King Helmet"},{"id":877,"name":"MK18 w/Drum"},{"id":878,"name":"AK-101"},{"id":879,"name":"AK-101 w/Drum"},{"id":880,"name":"Potato"},{"id":881,"name":"Carrot"}];
     I.itemNames = function (cb) {
         if (MDZN.items && MDZN.items.length) { cb(MDZN.items); return; }
         // (round 20) every item of the game (the build's table, patch 97b C: l_eng_items.xml) with its category ("c"), how the
@@ -14767,6 +15391,12 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var rt = this.b, fam = sndType(rt, "t1030"), simple = sndType(rt, "t1033"), made = 0, i, k, n;
         if (typeof window.c2_callFunction !== "function" || !fam) return 0;
         o = o || {};
+        function admDryAt(qx, qy) { try { var O = window.MDZOilRig; if (O && O.rigs && typeof O.dry === "function" && O.rigs.some(function (g) { return g.box && qx > g.box[0] - 60 && qx < g.box[2] + 60 && qy > g.box[1] - 60 && qy < g.box[3] + 60; })) return !!O.dry(qx, qy);
+            var S = window.MDZSwim; if (S && typeof S.waterPt === "function") return !S.waterPt(qx, qy); } catch (e) { } return true; }
+        var admUsed = [];
+        function admDrySpot(cx, cy, wx, wy, used) { var free = function (qx, qy) { return admDryAt(qx, qy) && !(used || []).some(function (u) { return Math.abs(u[0] - qx) < 10 && Math.abs(u[1] - qy) < 10; }); }; if (free(wx, wy)) return [wx, wy]; for (var rr = 12; rr <= 192; rr += 12) { var nn = Math.max(8, Math.round(rr / 3));
+                for (var ii = 0; ii < nn; ii++) { var aa = ii / nn * 6.2832, ax = Math.round(wx + Math.cos(aa) * rr), ay = Math.round(wy + Math.sin(aa) * rr); if (free(ax, ay)) return [ax, ay]; ax = Math.round(cx + Math.cos(aa) * rr); ay = Math.round(cy + Math.sin(aa) * rr); if (free(ax, ay)) return [ax, ay]; } }
+            return [Math.round(cx), Math.round(cy)]; }
         cond = Math.max(1, Math.min(100, Math.round(Number(cond) || 100)));
         qty = Math.max(1, Math.min(50, Math.round(Number(qty) || 1)));
         var ammo = Number(o.ammo) >= 0 ? Math.round(Number(o.ammo)) : -1, amount = Math.max(0, Math.round(Number(o.amount) || 0));
@@ -14777,6 +15407,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             var before = {};
             fams.forEach(function (f) { for (i = 0; i < f.fg.length; i++) for (k = 0; k < f.fg[i].q.length; k++) before[f.fg[i].q[k].uid] = 1; });
             var px = o.at ? Math.round(x) : Math.round(x + 40 + (n % 5) * 12), py = o.at ? Math.round(y) : Math.round(y + Math.floor(n / 5) * 12);
+            // (round 78 P3, the user: "make me able to spawn items properly in the ocean area aka oil rig ,islands ,boat etc.") not into the sea:
+            // the nearest dry spot (a rig's deck: MDZOilRig.dry; else !MDZSwim.waterPt), rings of 12 px to 192 px; none - at the survivor's feet
+            if (!o.at) { var dsp = admDrySpot(x, y, px, py, admUsed); px = dsp[0]; py = dsp[1]; admUsed.push(dsp); }
             if (o.via === "p") window.c2_callFunction("Spawn_drop_from_player", [Number(id), px, py, amount > 0 ? amount : 1]);
             else window.c2_callFunction("Spawn_drop", [Number(id), px, py, cond, ammo]);
             for (i = 0; i < fam.fg.length; i++) for (k = 0; k < fam.fg[i].q.length; k++) {
@@ -14867,7 +15500,17 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         // using the voting system. by default its disabled ... unless server admin or admin of the world allows travelling")
         ["mp_evac_travel", "Bunker evac elevator: vote to travel to the next island (also past island 6)"],
         // round 55 (S3): seconds a player who left must wait before joining again (0 = no wait; admins never wait)
-        ["mp_rejoin_wait", "Seconds a player who left must wait before joining again (0 = none)"]], RULES_KEY = "mdz_native_rules";
+        ["mp_rejoin_wait", "Seconds a player who left must wait before joining again (0 = none)"],
+        // round 79 (players' MP suggestions through the user, 2026-12-22: "toggle the visibility of vehicles on the minimap", "increase the time
+        // required to capture the flag", "restricting damage so that it can only be caused by C4", "decide whether a certain loot item can be
+        // refreshed or prohibited from being refreshed ... adjust the refresh probability of a certain loot to be high or low"):
+        // mp_map_vehicles 0 = the map page draws no vehicle icons (t797 frame 8; mapVehTick), unset / 1 = it does; mp_flag_claim_s = seconds
+        // a raider holds a pole (FLAG_CLAIM_DEF_S); mp_raid_c4_only 1 = molotov fire no longer burns structures (raidTick); mp_loot_items =
+        // "id:pct,id:pct" - each roll of a loot spot keeps an item of that inventory id with pct % chance (0 = never, 100 = as now, up to 300:
+        // a second copy with (pct - 100) % chance; lootItemsTick, patch 97zzz-r79 L)
+        ["mp_map_vehicles", "Vehicles shown on the map"], ["mp_flag_claim_s", "Flag pole takeover: seconds the raider must stay at the pole"],
+        ["mp_raid_c4_only", "Raiding: only C-4 damages structures (molotov fire does not)"], ["mp_loot_items", "Loot control per item"]], RULES_KEY = "mdz_native_rules";
+    var FLAG_CLAIM_DEF_S = 180, LOOT_ITEMS_MAX = 300;
     var RAID_LEVEL_NAMES = ["Easy (1 / 2)", "Normal (2 / 4)", "Hard (3 / 6)", "Very hard (4 / 10)"], LOCK_BATTERY_DAYS_DEF = 7;
     var ITEM_LIFE_DEF = 45, CRATE_RESPAWN_DEF = 45, REJOIN_WAIT_DEF = 60;
     // (round 52, the user: "the line of sight in multiplayer p2p/lan seems to be not working as i dont see the circle, only when aiming
@@ -14878,7 +15521,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     var NPC_CATS = [["common", "Common infected", [1, 7, 17, 19]], ["riot", "Riot infected", [5]], ["fast", "Fast infected", [3]], ["hazmat", "Hazmat infected", [8, 24]],
         ["army", "Army infected", [9]], ["altyn", "Altyn (army boss)", [22]], ["shooter", "Gunners and riflemen", [4, 10, 11, 18]], ["spitter", "Spitters", [25]],
         ["screamer", "Screamers", [6]], ["tank", "The Tank", [12]], ["jumper", "Jumpers", [16]], ["fastboss", "Fast boss", [23]], ["witch", "Witches", [28]],
-        ["fanger", "Blood Fanger", [99]], ["bandit", "Bandits", [29]], ["wildlife", "Wildlife", [13, 14, 15, 20, 21, 26, 27]]];
+        ["fanger", "Blood Fanger", [99]], ["bandit", "Bandits", [29]], ["wildlife", "Wildlife", [13, 14, 15, 20, 21, 26, 27]],
+        // (round 62) 2.4.1's infected: Spawn_NPC 30 = the Ravager (enrages under half life), 31 = the Infected Grenadier (bursts when shot)
+        ["ravager", "Ravager", [30]], ["grenadier", "Infected Grenadier", [31]]];
     function npcOffValue(value) {
         var want = String(value === null || value === undefined ? "" : value).split(",").map(function (x) { return x.trim(); });
         var out = NPC_CATS.filter(function (c) { return want.indexOf(c[0]) >= 0; }).map(function (c) { return c[0]; });
@@ -14890,8 +15535,18 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         NPC_CATS.forEach(function (c) { if (off.indexOf(c[0]) >= 0) k = k.concat(c[2]); });
         return k.length ? "," + k.join(",") + "," : "";
     }
+    // (round 79) the per-item loot list: "id:pct" pairs (inventory item id, 0-300 %), one per id, at most 300
+    function lootItemsValue(value) {
+        var out = [], seen = {};
+        String(value === null || value === undefined ? "" : value).split(/[,;\s]+/).forEach(function (x) {
+            var m = /^#?(\d{1,5})\s*[:=]\s*(\d{1,3})%?$/.exec(x.trim()); if (!m) return;
+            var id = Number(m[1]), p = Math.min(LOOT_ITEMS_MAX, Number(m[2])); if (!(id > 0) || seen[id]) return; seen[id] = 1; out.push(id + ":" + p); });
+        return out.slice(0, 300).join(",");
+    }
+    function lootItemsMap(value) { var M = {}; lootItemsValue(value).split(",").forEach(function (x) { if (x) { var p = x.split(":"); M[p[0]] = Number(p[1]); } }); return M; }
     function ruleValue(key, value) {
         if (key === "mp_npc_off") return npcOffValue(value);                                                  // (round 49) a list
+        if (key === "mp_loot_items") return lootItemsValue(value);                                           // (round 79) a list
         var v = Number(value); if (!isFinite(v)) return null;
         if (key === "mp_los_darkness") return Math.round(Math.max(0.05, Math.min(1, v)) * 100) / 100;
         if (key === "mp_los_range") return Math.round(Math.max(0.3, Math.min(3, v)) * 100) / 100;
@@ -14903,6 +15558,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         if (key === "mp_ferry_wait") return Math.round(Math.max(0, Math.min(30, v)));
         if (key === "mp_rejoin_wait") return Math.round(Math.max(0, Math.min(600, v)));
         if (key === "mp_flag_radius") return Math.round(Math.max(0, Math.min(3000, v)));
+        if (key === "mp_flag_claim_s") return Math.round(Math.max(10, Math.min(3600, v)));                // (round 79) seconds
         if (key === "mp_raid_level") return Math.round(Math.max(0, Math.min(3, v)));                       // (round 30)
         if (key === "mp_lock_battery_days") return Math.round(Math.max(0, Math.min(60, v)));
         if (key === "mp_item_life" || key === "mp_crate_respawn") return Math.round(Math.max(0, Math.min(1440, v)));   // (round 21) minutes          // (round 17) a flag pole's territory, px; 0 = none
@@ -14949,7 +15605,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.rulesApply = function () {
         var r = this.rules, rt = this.b, k;
         if (!r || !inGame(rt)) return;
-        for (k in r) if (k !== "mp_npc_off" && RULES.some(function (q) { return q[0] === k; })) { var v = ruleValue(k,r[k]); if (v !== null && getGlobal(rt, k) !== v) setGlobal(rt, k, v); }
+        for (k in r) if (k !== "mp_npc_off" && k !== "mp_loot_items" && RULES.some(function (q) { return q[0] === k; })) { var v = ruleValue(k,r[k]); if (v !== null && getGlobal(rt, k) !== v) setGlobal(rt, k, v); }
         for (k in VIS_DEFAULTS) if (!(k in r)) setGlobal(rt,k,VIS_DEFAULTS[k]);
         if (!("mp_team_ff" in r)) setGlobal(rt,"mp_team_ff",0);
         if (!("mp_npc_budget" in r)) setGlobal(rt, "mp_npc_budget", NPC_BUDGET);
@@ -14960,11 +15616,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         ["mp_no_bunker", "mp_no_travel"].forEach(function (k) { if (!(k in r) && Number(getGlobal(rt, k))) setGlobal(rt, k, 0); });   // (round 9: no rule = open)
         if (!("mp_map_all" in r) && Number(getGlobal(rt, "mp_map_all")) === 1) setGlobal(rt, "mp_map_all", 0);      // "player's own" = off
     };
-    var CAR_KINDS = { 1: "UAZ", 2: "Volga", 3: "Humvee", 4: "KA", 5: "Tank" };
+    var CAR_KINDS = { 1: "UAZ", 2: "Volga", 3: "Humvee", 4: "KA", 5: "Tank", 6: "Camper RV", 7: "Bell 47G", 8: "Rubber Boat", 9: "UH-1Y Venom" };   // (round 72 b: 6)
     var NPC_LIST = [[1, "Zombie"], [3, "Fast zombie"], [9, "Army zombie"], [4, "Gunner zombie"], [6, "Screamer"], [22, "Army boss"], [23, "Fast boss"],
         // (round 49) the rest of the game's kinds, the bandit and the Blood Fanger (99: its own fanger_spawn)
         [5, "Riot zombie"], [8, "Red hazmat zombie"], [24, "Hazmat zombie"], [10, "Rifleman zombie"], [18, "Shooter zombie"], [25, "Spitter"], [16, "Jumper"],
-        [12, "The Tank"], [28, "Witch"], [99, "Blood Fanger"], [29, "Bandit"],
+        [12, "The Tank"], [28, "Witch"], [99, "Blood Fanger"], [29, "Bandit"], [30, "Ravager"], [31, "Infected Grenadier"],   // (round 62: 2.4.1)
         [13, "Wolf"], [26, "Bear"], [14, "Deer"], [15, "Rabbit"], [21, "Chicken"], [27, "Pig"]];
     // (round 49) an admin's spawn is never turned into another kind: the game's switches for its special infected (off: Spawn_NPC calls
     // itself with a plain kind) and the world's NPC types off ($mp_npc_off) are lifted for the call
@@ -15005,6 +15661,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var say = function (key, text) { if (!st.told[key]) { st.told[key] = 1; self.serverLine("all", text); } };
         if (st.phase === 0) {
             if (noBunker) { st.at = Math.max(st.at, t + 60000); return this.bkSend(); }
+            /* (round 79 V1: the bridge strip and the bunker share the band below the island - no opening during a crossing) */
+            if ((this.bridge || Number(getGlobal(rt, "onBridge"))) && left <= 60) { st.at = Math.max(st.at, t + 60000); return this.bkSend(); }
             if (left <= 300 && left > 60) say("5", L("The bunker opens in {0} minutes", min(left)));
             if (left <= 60 && left > 0) say("1", L("The bunker opens in {0} minutes", 1));
             if (t >= st.at) this.bkOpen(t);
@@ -15138,6 +15796,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.bkAdmin = function (act) {
         if (this.role !== "host" || !inGame(this.b)) return false;
         var t = now(); if (!this.bk) this.bk = { phase: 0, at: t, told: {} };
+        if (act === "open" && (this.bridge || Number(getGlobal(this.b, "onBridge")))) return false;   /* (round 79 V1: not while the session is on the bridge - the same band) */
         if (act === "open" && this.bk.phase === 0 && this.bkLevel() >= 1) { this.bkOpen(t); return true; }
         if (act === "close" && this.bk.phase === 1) { this.bk.at = t; this.bkTick(t + 1000); return true; }
         if (act === "close" && this.bk.phase === 2) { this.bkClose(t); return true; }
@@ -15156,7 +15815,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // fire button, the keyboard, the melee button, auto melee, a bow). The host: a hidden remote player ("st" sneak field 2)
     // gets a sight blocker of patch 89's type ($mp_sneak_bt), at it, unless an NPC is within SNEAK_NOTICE px of it. The
     // blockers are marked as copies (never saved), and go when the player is seen, leaves or the session ends.
-    var SNEAK_NOTICE = 150, SNEAK_NPC = [256, 400, 279, 719, 720, 715, 935, 556, 829, 252, 547];
+    var SNEAK_NOTICE = 150, SNEAK_NPC = [256, 400, 279, 719, 720, 715, 935, 556, 2075, 829, 252, 547];   // (2075: the UN squad's bot, round 73; a build without it has no such type)
     function npcNear(rt, x, y, r) {
         var i, k, q, o;
         for (i = 0; i < SNEAK_NPC.length; i++) { q = rt.S[SNEAK_NPC[i]] && rt.S[SNEAK_NPC[i]].q || [];
@@ -15398,7 +16057,23 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // (its feet within the bush), that bush goes above it (Buildings) and turns see-through: the survivor is in the bush.
     // Being in one is cover for the stealth visibility (stVeg). Never saved (NoSave): a chunk is built again after a load.
     var ST_FOL_TYPE = 1577;   // (patch 97g writes the cover type's index here)
-    var FOL_TILES = [25, 26, 27, 28, 29, 36, 75, 76, 77, 78], FOL_TILE = 30, FOL_SEE = 55, FOL_STILL = 1000;
+    var FOL_TILES = [25, 26, 27, 28, 29, 36, 75, 76, 77, 78], FOL_TILE = 30, FOL_SEE = 55, FOL_STILL = 1000, FOL_LINE = 4;   // (FOL_LINE: round 64 - the front / behind line, px above a cover's drawn base)
+    // (round 64 follow-up d) the drawn feet: the survivor's doll (30 x 30) is CENTRED on the anchor t193 - its shoes end 9..12 px below it
+    // in every direction, the body layer's feet 13.5 (tools/test/round64-probes/r64feet3.cjs: each doll part's frame pixels), so "the feet" =
+    // anchor + FOL_FEET. A cover's
+    // drawn base: its art ends FOL_GAP[frame] px above the frame's bottom (= the instance's y: origin bottom middle) - foliage-sheet0's
+    // last opaque rows 29 / 27 x 5 / 24 x 4
+    var FOL_FEET = 13, FOL_GAP = [0, 2, 2, 2, 2, 2, 5, 5, 5, 5], FOL_DX = 22;
+    // (round 62) the floors / big wrecks over a decoration chunk: their boxes ([left, top, right, bottom]), 4 px inside the edges (a bush
+    // just outside a wall stays)
+    function folFloors(rt, m) {
+        var out = [], L = m.x, Tp = m.y, R = m.x + m.width, B = m.y + m.height;
+        [1048, 1051].forEach(function (fam) { var F = rt.S[fam]; if (!F || !F.fg) return;
+            F.fg.forEach(function (ty) { (ty.q || []).forEach(function (i) { if (!i || i.x < -1000) return; if (i.la) i.la(); var b = i.ka; if (!b) return;
+                if (b.right < L || b.left > R || b.bottom < Tp || b.top > B) return; out.push([b.left + 4, b.top + 4, b.right - 4, b.bottom - 4]); }); }); });
+        return out;
+    }
+    function folOnFloor(floors, x, y) { for (var i = 0; i < floors.length; i++) { var b = floors[i]; if (x > b[0] && x < b[2] && y > b[1] && y < b[3]) return true; } return false; }
     function rleDecode(s) { var out = [], parts = String(s).split(","), i, p, k, n, v; for (i = 0; i < parts.length; i++) { p = parts[i]; if (p === "") continue; k = p.indexOf("x"); if (k > 0) { n = Number(p.slice(0, k)); v = Number(p.slice(k + 1)); } else { n = 1; v = Number(p); } while (n-- > 0) out.push(v); } return out; }
     I.folTick = function (t) {
         var rt = this.b, FT = ST_FOL_TYPE >= 0 ? rt.S[ST_FOL_TYPE] : null, self = this;
@@ -15425,8 +16100,17 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 var data = rleDecode(raw), cols = Math.round(m.width / FOL_TILE), k, f, o, n = 0;
                 if (!(cols > 0) || data.length % cols) return;
                 if (!ch) { ch = { uid: m.uid, inst: m, covers: [] }; self.folChunks.push(ch); m.__mdzFol = m.uid; }
+                // (round 62, 12-08 third list: "the new airport in island B and our own small airport, the new buildings seems to have
+                //  bushes and grass inside it, same with the train ... make sure there isnt foliage spawning inside these buildings")
+                // the chunk's decoration is filled at random, buildings or not: the 2.3.3 floors hide its flat tiles, but a bush / tall
+                // grass becomes a cover sprite here (on Zeds, over every floor) - a cell whose middle lies on a floor (family t1048: every
+                // building's floor / inside, his hangars, ATC, tents, train cars ...) or a big wreck (t1051: the C-130, the jets) is
+                // only taken off the ground, no cover made
+                var floors = folFloors(rt, m);
                 for (k = 0; k < data.length; k++) {
                     f = FOL_TILES.indexOf(data[k]); if (f < 0) continue;
+                    if (floors.length && folOnFloor(floors, m.x + (k % cols) * FOL_TILE + FOL_TILE / 2, m.y + Math.floor(k / cols) * FOL_TILE + FOL_TILE / 2)) {
+                        try { m.hk(k % cols, Math.floor(k / cols), -1); } catch (e) { } MDZN.folSkipped = (MDZN.folSkipped || 0) + 1; continue; }
                     o = rt.Yn(FT, low, m.x + (k % cols) * FOL_TILE + FOL_TILE / 2, m.y + Math.floor(k / cols) * FOL_TILE + FOL_TILE); if (!o) continue;
                     SA.QB.call(o, f); o.__mdzFolFrame = f; o.__mdzFolCell = k; o.__mdzFolTile = data[k]; ch.covers.push(o); n++;
                     // (the tile off the ground: the tilemap's own setTileAt, as its EraseTileRange action does - a whole-map
@@ -15438,6 +16122,15 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 MDZN.folCovers = (MDZN.folCovers || 0) + n;
             });
         }
+        // (round 62) covers made before a building stood there (the place's build adds its buildings over a few seconds): every 3 s the
+        // chunks near the survivor - any cover now on a floor goes
+        var mv0 = rt.S[193] && rt.S[193].q[0];
+        if (mv0 && t >= (this.folSweepAt || 0)) {
+            this.folSweepAt = t + 3000;
+            (this.folChunks || []).forEach(function (c) { var mi = c.inst; if (Math.abs(mi.x + mi.width / 2 - mv0.x) > mi.width + 1500 || Math.abs(mi.y + mi.height / 2 - mv0.y) > mi.height + 1500) return;
+                var fl = folFloors(rt, mi); if (!fl.length) return;
+                c.covers = c.covers.filter(function (o) { if (rt.tj(o.uid) !== o) return false; if (folOnFloor(fl, o.x, o.y - FOL_TILE / 2)) { rt.$e(o); MDZN.folSkipped = (MDZN.folSkipped || 0) + 1; return false; } return true; }); });
+        }
         // this machine's survivor in a bush: that bush above it, see-through
         var mover = rt.S[193] && rt.S[193].q[0], me = rt.S[181] && rt.S[181].q[0], inside = false, up = this.folUp || (this.folUp = []);
         if (mover && me && !me.cc[45]) {
@@ -15445,10 +16138,58 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             this.folChunks.forEach(function (c) { if (Math.abs(c.inst.x + c.inst.width / 2 - fx) > c.inst.width || Math.abs(c.inst.y + c.inst.height / 2 - fy) > c.inst.height) return;
                 c.covers.forEach(function (o) { if (Math.abs(o.x - fx) < 16 && fy > o.y - FOL_TILE + 2 && fy <= o.y + 3) now2.push(o); }); });
             inside = now2.length > 0;
-            now2.forEach(function (o) { if (up.indexOf(o) < 0) { SA.Cq.call(o, high); SA.Zu.call(o, FOL_SEE); up.push(o); } });
-            this.folUp = up.filter(function (o) { if (now2.indexOf(o) >= 0) return true; if (rt.tj(o.uid) === o) { SA.Cq.call(o, low); SA.Zu.call(o, 100); } return false; });
+            // (round 64, user 12-09: "as i hide on it and walk forward, half of my body is hidden like the bush is floating ... should
+            //  have a certain line where it hides and shows the player aka if the player is on front or if player is at the back.
+            //  applies to all foliages") a cover goes over the survivor only while the feet are BEHIND its line (FOL_LINE px above its
+            //  base - the cover's origin is its bottom middle); at its front edge or past it the survivor is drawn over it (as the
+            //  game's own trees: Obstacles_transparenting, t181.Y vs image point 2). Being in it (stVeg, stealth cover) is unchanged.
+            //  (follow-up d, user: "my feet is already in the front but my body is still behind": b22 compared the ANCHOR - the body's
+            //  middle, 12 px above the drawn feet - with the frame's bottom, 2-5 px below the bush's drawn base. Now the drawn feet
+            //  against the drawn base: over the survivor only while the feet are above base - FOL_LINE and the bush's art reaches them
+            //  (the feet below its top), within FOL_DX sideways (b22: 16 - a survivor half beside a bush was drawn over it))
+            var feet = fy + FOL_FEET, back = [];
+            this.folChunks.forEach(function (c) { if (Math.abs(c.inst.x + c.inst.width / 2 - fx) > c.inst.width || Math.abs(c.inst.y + c.inst.height / 2 - fy) > c.inst.height) return;
+                c.covers.forEach(function (o) { if (Math.abs(o.x - fx) >= FOL_DX) return; var base = o.y - (FOL_GAP[o.__mdzFolFrame] || 0);
+                    if (feet <= base - FOL_LINE && feet > o.y - FOL_TILE) back.push(o); }); });
+            back.forEach(function (o) { if (up.indexOf(o) < 0) { SA.Cq.call(o, high); SA.Zu.call(o, FOL_SEE); up.push(o); } });
+            this.folUp = up.filter(function (o) { if (back.indexOf(o) >= 0) return true; if (rt.tj(o.uid) === o) { SA.Cq.call(o, low); SA.Zu.call(o, 100); } return false; });
         }
         this.stVeg = inside;
+    };
+    // ---- (round 66) the Judgement is native: patch 97zzq-r66 (the game's events, sprites, engine shaders ym_grade / ym_ripple, sound files) --
+    // The user 12-09: "is it possible that we could make it native without making the effect change or lose its quality ... i know external
+    // mod scripts lags the game". Left here: the PC hold. The keys are MDZNet's own (rebindable): $ym_pc_held 1 while the melee / fire key
+    // or the left mouse button is held (the events read it with PC controls; touch: the game's own $mp_mel_held). A blur lets go.
+    I.ymTick = function () {
+        var rt = this.b; if (!rt || !inGame(rt)) return;
+        if (!this.ymIn) { var self = this, In = this.ymIn = { kd: false, md: false };
+            var isKey = function (k) { return k === self.keyCode("melee") || k === self.keyCode("fire"); };
+            window.addEventListener("keydown", function (e) { if (isKey(e.keyCode)) In.kd = true; }, true);
+            window.addEventListener("keyup", function (e) { if (isKey(e.keyCode)) In.kd = false; }, true);
+            window.addEventListener("mousedown", function (e) { if (e.button === 0) In.md = true; }, true);
+            window.addEventListener("mouseup", function (e) { if (e.button === 0) In.md = false; }, true);
+            window.addEventListener("blur", function () { In.kd = In.md = false; }); }
+        var v = this.ymIn.kd || this.ymIn.md ? 1 : 0; if (v !== this.ymPcHeld) { this.ymPcHeld = v; setGlobal(rt, "ym_pc_held", v); }
+    };
+    // ---- round 65 b: the east coast barrier on maps of one island -------------------------------------------------------------------
+    // The user 12-09: "fix the bug on islands that dont have a radiation island or island B and C (e.g. island 1, 2nd island, 3rd island,
+    // etc.) add a wall to not let the brdm2 go further the east coast. similarly to what the west coast invisible wall barrier does".
+    // On such a map ($map_three 0, $isle_split 0, not the static map) the west sea ends at the layout's edge, x 0 - the strip "Left" (t208,
+    // instance var 0 = its name) from x -95, about 690 px of water off the coast; the east strip "Right" goes on and the layout is 102400
+    // wide: a swimming BRDM-2 drove on east for ever (r65coast.cjs: island 2, Right at 17235). Every tick a vehicle (family t1067) east of
+    // Right.x + the Left strip's width is held at that line (the same water width as in the west); the strips read every 2 s.
+    I.coastTick = function (t) {
+        var rt = this.b; if (!inGame(rt) || !rt.wa || rt.wa.name !== "Map") return;
+        if (Number(getGlobal(rt, "map_three")) !== 0 || Number(getGlobal(rt, "isle_split")) !== 0 || String(getGlobal(rt, "map_static") || "") !== "") { this.coastX = null; return; }
+        if (window.MDZOilRig && window.MDZOilRig.eastSea && window.MDZOilRig.eastSea()) { this.coastX = null; return; }   // (round 73) the wide sea has its own wall (net/mdz_oilrig.js wallTick)
+        if (t >= (this.coastAt || 0)) { this.coastAt = t + 2000; this.coastX = null;
+            var W = sndType(rt, "t208"), Lf = null, Rt = null; (W && W.q || []).forEach(function (o) { if (o.cc[0] === "Left") Lf = o; else if (o.cc[0] === "Right") Rt = o; });
+            if (Lf && Rt && Rt.width > 50 && Lf.width > 50) { this.coastX = Rt.x + Lf.width + Math.min(0, Lf.x); this.coastY = [Rt.y - 400, Rt.y + Rt.height + 400]; } }
+        if (this.coastX === null || this.coastX === undefined) return;
+        var V = sndType(rt, "t1067"), X = this.coastX, Y = this.coastY, n = 0;
+        (V && V.fg || []).forEach(function (T) { (T.q || []).forEach(function (o) { if (!o || o.x <= X || o.x > X + 60000 || o.y < Y[0] || o.y > Y[1]) return; o.x = X; o.P(); n++; }); });
+        if (n) MDZN.coastHeld = (MDZN.coastHeld || 0) + n;
+        MDZN.coastX = X;
     };
     // ---- round 27: the ground's tiles from the host ---------------------------------------------------------------------------
     // The user: "the 2nd player isnt fully synchronized at all, only after he relog in ... the 2nd player sees the enviroment tiles
@@ -16038,8 +16779,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 pos = this.posOf(by); if (!pos || !CAR_KINDS[a.kind]) return false;
                 var dp = admDropAt(a, pos) || { x: pos.x + 150, y: pos.y };
                 var u = window.c2_callFunction("Car_spawn_at", [Number(a.kind), Math.round(dp.x), Math.round(dp.y), 0]), c = u ? rt.tj(u) : null;
-                if (c && c.cc) { c.cc[1] = c.cc[2]; c.cc[3] = c.cc[4] || c.cc[3]; }
+                if (c && c.cc) { c.cc[1] = c.cc[2]; c.cc[3] = c.cc[4] || c.cc[3]; carSet(c, a); }
                 return !!c;
+            // (round 73, the toolkit's "SET THESE VALUES" / "CALL A BANDIT BELL 47G" from a client admin)                  /*bell-card*/
+            case "carset":
+                var cs = rt.tj(Math.round(Number(a.uid) || 0)); if (!cs || !cs.cc || !CAR_KINDS[cs.cc[0]] || cs.cc.length < 10) return false; carSet(cs, a); return true;
+            case "unsquad": return !!(window.MDZUN && window.MDZUN.spawn && (pos = this.posOf(by)) && window.MDZUN.spawn(false, pos.x + 270, pos.y));
+            case "bellfoe": return !!(window.MDZBell && window.MDZBell.callFoe && window.MDZBell.callFoe());
             case "npc":
                 pos = this.posOf(by); if (!pos) return false;
                 var np = admDropAt(a, pos) || { x: pos.x + 120, y: pos.y };
@@ -16145,11 +16891,23 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // survivor's saved globals bring $sneak_on back (sneaking = half speed): a session's survivor starts standing - at the join's end
     // and when the local body is a new one (a respawn); the game's own rules put the layers / button back from $sneak_on 0
     // (round 53) a loaded world whose big places were drawn as fields on its minimap (edited before this fix): their pieces once a world
+    // (round 72 b) road cells built before leGrid's tile size fix (a saved world): painted again once each. A cell is taken as built when
+    // its marker says so (cc[3]) and its ground tilemap is there; the passes change only what differs
+    I.roadHealTick = function () {
+        var rt = this.b, self = this, raw = String(getGlobal(rt, "af_road_arms") || ""), q = rt.S[514] ? rt.S[514].q : []; if ((!raw || raw === "{}") && !window.MDZ_KIND_TEMPLATES) return 0;
+        if (Number(getGlobal(rt, "level_loading")) === 1 || Number(getGlobal(rt, "levelchanging")) === 1) return 0;
+        var n = 0; q.forEach(function (m) { if (!Number(m.cc[3]) || m.__mdzRoadHeal === m.uid || n >= 4) return;
+            var ra = self.roadArmsOf(m), gt = self.tplGateTiles(m), gcap = self.tplGateCap(m); if (!ra && !gt && !gcap) { m.__mdzRoadHeal = m.uid; return; }
+            if (self.tplGroundAt(m.x, m.y) < 0) return; m.__mdzRoadHeal = m.uid; n++;
+            if (ra) self.roadArmsApply(m, ra); if (gt) self.tplGateApply(m, gt, ra); if (gcap) self.leApplyTiles(m, gcap); self.roadRepair(m); });
+        MDZN.roadHealed = (MDZN.roadHealed || 0) + n; return n;
+    };
     I.tplMinimapTick = function (t) {
         if (t - (this.tplMmAt || 0) < 3000) return; this.tplMmAt = t;
+        try { if (inGame(this.b) && !this.worldLoading) this.roadHealTick(); } catch (e) { }
         var rt = this.b; if (!inGame(rt) || this.worldLoading || !rt.S[519] || !rt.S[519].q.length || !window.MDZ_KIND_TEMPLATES) return;
         var key = String(getGlobal(rt, "mdz_world_seed")) + ":" + getGlobal(rt, "CurrentLevel") + ":" + rt.S[519].q.length;
-        if (this.tplMmKey === key) return; this.tplMmKey = key; try { this.tplMinimap(); } catch (e) { }
+        if (this.tplMmKey === key) { try { this.tplMinimapRoadsFix(); } catch (e) { } return; } this.tplMmKey = key; try { this.tplMinimap(); } catch (e) { }
     };
     // (round 53, the user: "The button layout screen seems to always assume your GUI scale is at 100, so when its set lower than that,
     // you can't place buttons where you want them") the layout screen (the menu's stick_controls) and the game's HUD (GUI_controls) are
@@ -16166,7 +16924,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         // only a value seen on two looks in a row)
         if (Number(getGlobal(rt, "saveandexit")) === 1 || Number(getGlobal(rt, "levelchanging")) === 1 || Number(getGlobal(rt, "level_loading")) === 1) { this.hudZCand = null; return; }
         var cand = z + "|" + s + "|" + k; if (this.hudZCand !== cand) { this.hudZCand = cand; return; }
-        this.hudZ = { z: z, s: s, k: k, p: this.hudPrefNow() }; lsSet("mdz_hud_zoom", this.hudZ); MDZN.hudZoom = this.hudZ;
+        this.hudZ = { z: z, s: s, k: k, p: this.hudPrefNow(), v: 3 }; lsSet("mdz_hud_zoom", this.hudZ); MDZN.hudZoom = this.hudZ;
     };
     I.sneakOff = function (why) { var rt = this.b; if (Number(getGlobal(rt, "sneak_on")) === 1) { setGlobal(rt, "sneak_on", 0); MDZN.sneakOff = (MDZN.sneakOff || 0) + 1; MDZN.sneakOffWhy = why; } };
     I.sneakSpawnTick = function (t) {
@@ -16244,6 +17002,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // drop through while dragging; a drop on the panel itself = nothing). A tap (no drag) makes it next to you as before. Pointer
     // events: mouse and touch alike; while dragging the game does not see the pointer (window capture listeners).
     var DROP_MAX = 3000;                 // (a dropped spot farther than this from the admin's survivor: refused - the screen is ~1300 px)
+    // a car's condition v1 (maximum v2), gas v3 (maximum v4), its gun's rounds v9; v5 = broken
+    function carSet(c, a) {
+        var n = function (k) { var v = Number(a[k]); return a[k] === undefined || a[k] === null || !isFinite(v) ? null : Math.max(0, Math.min(99999, v)); }, v = c.cc, q = n("cond"), g = n("gas"), m = n("ammo");
+        if (q !== null) { v[1] = q; if (q > v[2]) v[2] = q; } if (g !== null) { v[3] = g; if (g > v[4]) v[4] = g; } if (m !== null && v.length > 9) v[9] = m; if (v[1] > 0 && (q !== null || g !== null)) v[5] = 0;
+    }
     function admDropAt(a, pos) {
         var x = Number(a.x), y = Number(a.y);
         if (a.x === undefined || a.y === undefined || !isFinite(x) || !isFinite(y)) return null;
@@ -16298,8 +17061,35 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     };
     I.admFlash = function (t, txt) { var o = t.getAttribute("data-label") || t.textContent; t.setAttribute("data-label", o); t.textContent = txt; setTimeout(function () { t.textContent = t.getAttribute("data-label"); }, 900); };
     // (round 55 S5) the world rules' table: the admin panel's "World rules" and the Options' Server settings window (rulesWin)
+    // (round 79) the loot list editor: a row per item (its % box, a remove button), an "add an item" list and the raw text; each edit writes the
+    // text box and fires its change (data-str: the rules windows keep it a string), so every rules window stores it as its other rules
+    function lootItemsHtml(v) {
+        var A = admItems(), names = {}, M = lootItemsMap(v), ids = Object.keys(M), list = A ? A.list : (MDZN.items || []);
+        list.forEach(function (i) { names[i.id] = i.name; });
+        var rows = ids.map(function (id) { return "<div style='white-space:nowrap;margin:2px 0'>" + esc(names[id] || "#" + id) + " <span class='dim'>#" + id + "</span> <input type='number' min='0' max='" + LOOT_ITEMS_MAX + "' step='5' style='width:64px' data-lootid='" + id + "' value='" + M[id] + "' onchange='mdzLootEdit(event,this)'>% <button type='button' data-lootdel='" + id + "' onclick='mdzLootEdit(event,this)' style='padding:2px 8px'>&times;</button></div>"; }).join("");
+        var opts = list.filter(function (i) { return i && i.id > 0 && !(String(i.id) in M); }).slice().sort(function (a, b) { return String(a.name).localeCompare(String(b.name)); })
+            .map(function (i) { return "<option value='" + i.id + "'>" + esc(i.name) + " (#" + i.id + ")</option>"; }).join("");
+        return "<div data-lootbox='1' style='text-align:left'>" + (rows || "<span class='dim'>every item as normal</span>") +
+            "<div style='margin-top:4px'><select data-lootadd='1' onchange='mdzLootEdit(event,this)' style='max-width:220px'><option value=''>+ add an item...</option>" + opts + "</select></div>" +
+            "<input type='text' data-rule='mp_loot_items' data-str='1' style='width:100%;box-sizing:border-box;margin-top:4px;font-size:12px' placeholder='id:% , id:%' value='" + esc(lootItemsValue(v)) + "'></div>";
+    }
+    if (typeof window !== "undefined" && !window.mdzLootEdit) window.mdzLootEdit = function (ev, el) {
+        if (ev && ev.stopPropagation) ev.stopPropagation();
+        var box = el.closest ? el.closest("[data-lootbox]") : null, txt = box && box.querySelector("input[data-rule='mp_loot_items']"); if (!txt) return;
+        var M = lootItemsMap(txt.value);
+        if (el.dataset.lootid) M[el.dataset.lootid] = Math.max(0, Math.min(LOOT_ITEMS_MAX, Math.round(Number(el.value) || 0)));
+        if (el.dataset.lootdel) delete M[el.dataset.lootdel];
+        if (el.dataset.lootadd) { if (!el.value) return; M[el.value] = 50; }
+        txt.value = Object.keys(M).map(function (k) { return k + ":" + M[k]; }).join(",");
+        var ce; try { ce = new Event("change", { bubbles: true }); } catch (e) { ce = document.createEvent("Event"); ce.initEvent("change", true, false); }
+        txt.dispatchEvent(ce);
+    };
     function rulesTableHtml(ru) {
         return "<table>" + RULES.map(function (q) { var v = ru[q[0]];
+                if(q[0]==='mp_loot_items')return "<tr><td>"+esc(q[1])+"<br><span class='dim'>% chance each loot spot keeps the item: 0 = never spawns, 100 = normal, up to 300 = sometimes a second one</span></td><td>"+lootItemsHtml(v)+"</td></tr>";   // (round 79)
+                if(q[0]==='mp_flag_claim_s')return "<tr><td>"+esc(q[1])+"</td><td><input type='number' data-rule='mp_flag_claim_s' min='10' max='3600' step='10' value='"+(v===undefined?FLAG_CLAIM_DEF_S:v)+"'></td></tr>";
+                if(q[0]==='mp_map_vehicles')return "<tr><td>"+esc(q[1])+"</td><td><select data-rule='mp_map_vehicles'><option value=''"+(v!==0?" selected":"")+">shown</option><option value='0'"+(v===0?" selected":"")+">hidden</option></select></td></tr>";
+                if(q[0]==='mp_raid_c4_only')return "<tr><td>"+esc(q[1])+"</td><td><select data-rule='mp_raid_c4_only'><option value=''"+(v!==1?" selected":"")+">C-4 and molotovs</option><option value='1'"+(v===1?" selected":"")+">only C-4</option></select></td></tr>";
                 if(q[0]==='mp_loot_pct')return "<tr><td>"+esc(q[1])+"</td><td><input type='number' data-rule='mp_loot_pct' min='0' max='300' step='10' value='"+(v===undefined?100:v)+"'></td></tr>";   // (round 49)
                 if(q[0]==='mp_tg_bandits')return "<tr><td>"+esc(q[1])+"</td><td><select data-rule='mp_tg_bandits'><option value='0'"+(v!==1?" selected":"")+">infected + Altyn bosses</option><option value='1'"+(v===1?" selected":"")+">bandits</option></select></td></tr>";
                 if(q[0]==='mp_npc_off'){var off=String(v||"").split(",");return "<tr><td>"+esc(q[1])+"<br><span class='dim'>unticked = never spawns</span></td><td>"+NPC_CATS.map(function(c){return "<label style='display:inline-block;margin-right:8px;white-space:nowrap'><input type='checkbox' data-npcon='"+c[0]+"'"+(off.indexOf(c[0])<0?" checked":"")+"> "+esc(c[1])+"</label>";}).join("")+"</td></tr>";}
@@ -16345,7 +17135,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             w.addEventListener("click", function (e) { var c = e.target && e.target.dataset && e.target.dataset.rw; if (!c) return;
                 if (c === "close") self.rulesWinClose(); else if (c === "reset") self.rulesWinSet({}); else if (c === "admin") { self.rulesWinClose(); self.adminOpen(); } });
             w.addEventListener("change", function (e) { var t = e.target, nr = JSON.parse(JSON.stringify(self.rulesWinRules()));
-                if (t.dataset && t.dataset.rule) { if (t.value === "") delete nr[t.dataset.rule]; else nr[t.dataset.rule] = Number(t.value); self.rulesWinSet(nr); }
+                if (t.dataset && t.dataset.rule) { if (t.value === "") delete nr[t.dataset.rule]; else nr[t.dataset.rule] = t.dataset.str ? t.value : Number(t.value); self.rulesWinSet(nr); }
                 else if (t.dataset && t.dataset.npcon) { var offs = []; Array.prototype.forEach.call(w.querySelectorAll("[data-npcon]"), function (b) { if (!b.checked) offs.push(b.dataset.npcon); });
                     if (offs.length) nr.mp_npc_off = offs.join(","); else delete nr.mp_npc_off; self.rulesWinSet(nr); } }); }
         w.style.display = "flex"; this.rulesWinRender(); MDZN.rulesWinOpened = (MDZN.rulesWinOpened || 0) + 1;
@@ -16411,7 +17201,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.hostWinRule = function (t) {
         var w = document.getElementById("mdzHostNow"); if (!w) return;
         var live = this.hostWinMode === "live", nr = JSON.parse(JSON.stringify(live ? (this.rules || {}) : (lsGet(RULES_KEY, {}) || {})));
-        if (t.dataset.rule) { if (t.value === "") delete nr[t.dataset.rule]; else nr[t.dataset.rule] = Number(t.value); }
+        if (t.dataset.rule) { if (t.value === "") delete nr[t.dataset.rule]; else nr[t.dataset.rule] = t.dataset.str ? t.value : Number(t.value); }
         else { var offs = []; Array.prototype.forEach.call(w.querySelectorAll("[data-npcon]"), function (b) { if (!b.checked) offs.push(b.dataset.npcon); }); if (offs.length) nr.mp_npc_off = offs.join(","); else delete nr.mp_npc_off; }
         this.hostWinRulesSet(nr);
     };
@@ -16474,7 +17264,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         MDZN.roomSets = (MDZN.roomSets || 0) + 1; MDZN.roomSetLast = { max: max, name: name, locked: !!pw };
         return true;
     };
-    // ---- (round 55 follow-up 4, the user: "the adrenaline injector item when used in multiplayer, it makes player immortal" -> the
+    // ---- (round 62: item 45 is his Morphine since the 2.4.1 merge - the messages say Morphine) (round 55 follow-up 4, the user: "the adrenaline injector item when used in multiplayer, it makes player immortal" -> the
     // recommendation, applied) in a session the injector (item 45, $perk_mf, 20 s) no longer refills health every tick (patch 97zzc D):
     //   adrenUsed (the use rule): +30 health (up to 100, 150 with Double life limit)
     //   adrenTick: while $perk_mf = 1 every drop of health is 30 % smaller (ADREN_KEEP of each drop given back); $mp_adren_ok = 0 while it
@@ -16493,7 +17283,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     };
     I.adrenBlocked = function () {
         var on = Number(getGlobal(this.b, "perk_mf")) === 1, left = Math.max(1, Math.ceil(((this.adrenReady || 0) - now()) / 1000));
-        var msg = on ? this.tr("Adrenaline is still working.") : this.trf("Adrenaline: wait {0} s before the next one.", left);
+        var mor = !!(this.b && this.b.S && this.b.S.length >= 1956);   // (round 62: the 2.4.1 merge renamed item 45 Morphine - more than 1955 types = a merged game)
+        var msg = on ? (mor ? this.tr("Morphine is still working.") : this.tr("Adrenaline is still working.")) : (mor ? this.trf("Morphine: wait {0} s before the next one.", left) : this.trf("Adrenaline: wait {0} s before the next one.", left));
         try { window.c2_callFunction("client_log", [msg, 7923320]); } catch (e) { }
         MDZN.adrenBlocks = (MDZN.adrenBlocks || 0) + 1;
     };
@@ -16511,6 +17302,56 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             MDZN.adrenSaved = (MDZN.adrenSaved || 0) + back;
         }
         this.adrenHp = hp;
+    };
+    // (round 69 b, the user: "after exiting the multiplayer game. both host or client, the main menu shows this" - its plates off the board
+    // and cut at the screen's edges) the game draws the main menu once, for the window size of that moment: a later size (a resized /
+    // side-by-side window, the size the world left behind) kept the side plates (Facebook, Tutorial, Character, WIKI, Breach, Continue
+    // server ...) where they were - r69menuresize: 489 px off the screen. The main menu is drawn again the game's own way (the Back
+    // button's: menu_clear, 0.2 s, menu_draw_main) when the window's size changed (settled 0.5 s) and once 1.2 s after coming back to
+    // the menu from the world
+    I.menuRedrawTick = function (t) {
+        var rt = this.b, onMenu = !!(rt && rt.wa && rt.wa.name === "Menu");
+        if (!onMenu) { this.mrWorld = !!(rt && rt.wa && rt.wa.name === "Map"); this.mrSize = ""; return; }
+        // (round 69 b, the user's menu screenshot after leaving a session) the session pause menu's "Map grid" box (Options_menu sid
+        // 3325117677470417: panel t660 v0 8090, its texts t1500 v0 92, the switches t1524 / t1525) is made of GLOBAL types: Save & Exit
+        // with the pause menu open carried it to the main menu - a dark board behind the plates (boardwho: t660 8090 on menu_elements).
+        // The game's own pause panels go with its clear; these are taken off here
+        if (this.mrWorld || !this.mrSize) {
+            var gone = 0;
+            [["t660", 8090], ["t1500", 92], ["t1524", null], ["t1525", null]].forEach(function (k) { var T = sndType(rt, k[0]); if (!T) return;
+                T.q.slice().forEach(function (o) { if (k[1] === null || Number(o.cc && o.cc[0]) === k[1]) { try { rt.$e(o); gone++; } catch (e) { } } }); });
+            if (gone) MDZN.menuLeftovers = (MDZN.menuLeftovers || 0) + gone;
+        }
+        var sz = Math.round(window.innerWidth) + "x" + Math.round(window.innerHeight);
+        if (getGlobal(rt, "menu_section") !== "main" || Number(getGlobal(rt, "switching")) !== 0 || this.mrBusy) { if (!this.mrSize) this.mrSize = sz; return; }
+        if (!this.mrSize) { this.mrSize = sz; this.mrAt = t; if (this.mrWorld) { this.mrWorld = false; this.mrDue = t + 1200; } return; }
+        if (sz !== this.mrSize) { this.mrSize = sz; this.mrDue = t + 500; }
+        if (!(this.mrDue > 0) || t < this.mrDue) return;
+        this.mrDue = 0; this.mrBusy = true; var self = this;
+        try { setGlobal(rt, "switching", 1); window.c2_callFunction("menu_clear", []); } catch (e) { }
+        setTimeout(function () { try { if (getGlobal(rt, "menu_section") === "main") window.c2_callFunction("menu_draw_main", []); } catch (e) { }
+            setGlobal(rt, "switching", 0); self.mrBusy = false; MDZN.menuRedraws = (MDZN.menuRedraws || 0) + 1; }, 200);
+    };
+    // (round 69 b, the user: "brdm2, any players riding it cant even submerge on to the ocean") the BRDM-2 goes into water by its two side
+    // points t1884 (made by Car_spawn_at / the generator, pinned to it at +-50 px): both in water -> $mp_brdm_n, the body's collisions off.
+    // They are not replicated: a client's copy of the host's BRDM had none - its water rules never ran and it stopped at the shore
+    // (r69brdmwater: B's copy at x 1794, the host's own drive went in). Every copy of a BRDM on a client gets its own two (local, pinned
+    // mode 1 as the game pins them), removed with the copy
+    I.brdmPtsTick = function (t) {
+        var rt = this.b; if (!this.connected || this.role !== "client" || !inGame(rt) || t - (this.bpAt || 0) < 500) return; this.bpAt = t;
+        var CT = sndType(rt, "t1365"), PT = sndType(rt, "t1884"); if (!CT || !PT) return;
+        // the hull t1366 (ReplicateTypeAs 3: a follower made without collisions) is what the game's water rule tests - "t1366 IsOverlapping
+        // t208 -> t1365 collisions off" (sid 414635664165668) - and the engine's overlap test needs collisions on: a client's hull never
+        // touched the sea, its body stayed solid there (r69brdmwater sea: the hull over the water, the body's .Gd still 1). On, as the host's
+        var HT = sndType(rt, "t1366"); if (HT) for (var hi = 0; hi < HT.q.length; hi++) if (isPuppet(HT.q[hi]) && !HT.q[hi].Gd) HT.q[hi].Gd = true;
+        var have = this.bpHave || (this.bpHave = {}), alive = {};
+        for (var i = 0; i < CT.q.length; i++) { var c = CT.q[i]; if (!isPuppet(c)) continue; alive[c.uid] = 1;
+            var h = have[c.uid]; if (h && h.every(function (p) { return p && p.uid === p.__bpUid && PT.q.indexOf(p) >= 0; })) continue;
+            if (h) h.forEach(function (p) { if (p && PT.q.indexOf(p) >= 0) try { rt.$e(p); } catch (e) { } });
+            var L = motoLayer(rt, "items_on_ground") || c.C, pts = [];
+            [50, -50].forEach(function (dx) { var a = c.u || 0, p = rt.Yn(PT, L, c.x + Math.cos(a) * dx, c.y + Math.sin(a) * dx); if (!p) return; p.__bpUid = p.uid; motoPin(p, c, 1); pts.push(p); });
+            have[c.uid] = pts; MDZN.brdmPtsMade = (MDZN.brdmPtsMade || 0) + 1; }
+        Object.keys(have).forEach(function (u) { if (alive[u]) return; (have[u] || []).forEach(function (p) { if (p && p.uid === p.__bpUid && PT.q.indexOf(p) >= 0) try { rt.$e(p); } catch (e) { } }); delete have[u]; });
     };
     // on the menu after the save and exit: the world into the server slot, then the sheet's "Continue server"
     I.hostNowTick = function (t) {
@@ -16672,7 +17513,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             el.addEventListener("change", function (e) {
                 if (e.target.id === "admCat") { self.admCat = e.target.value; self.adminRender(true); }
                 if (e.target.id === "admTarget") self.admTarget = e.target.value;
-                if (e.target.dataset && e.target.dataset.rule) { var nr = JSON.parse(JSON.stringify(self.rules || {})); if (e.target.value === "") delete nr[e.target.dataset.rule]; else nr[e.target.dataset.rule] = Number(e.target.value); self.adminAction("rules", nr); }
+                if (e.target.dataset && e.target.dataset.rule) { var nr = JSON.parse(JSON.stringify(self.rules || {})); if (e.target.value === "") delete nr[e.target.dataset.rule]; else nr[e.target.dataset.rule] = e.target.dataset.str ? e.target.value : Number(e.target.value); self.adminAction("rules", nr); }
                 if (e.target.dataset && e.target.dataset.npcon) { var offs = [], nr2 = JSON.parse(JSON.stringify(self.rules || {})); Array.prototype.forEach.call(el.querySelectorAll("[data-npcon]"), function (b) { if (!b.checked) offs.push(b.dataset.npcon); });
                     if (offs.length) nr2.mp_npc_off = offs.join(","); else delete nr2.mp_npc_off; self.adminAction("rules", nr2); }   // (round 49)
             });
@@ -16952,6 +17793,30 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     };
     try { document.addEventListener("visibilitychange", function () { var k = MDZN && MDZN.inst; if (document.hidden && k && k.hostSaveNow) k.hostSaveNow("background"); }); } catch (e) { }
     try { window.addEventListener("pagehide", function () { var k = MDZN && MDZN.inst; if (k && k.hostSaveNow) k.hostSaveNow("closing"); }); } catch (e) { }
+    // (round 79, 12-23, the user: "i tested the apk without shader, the option to continue is there after getting out of the game, this only happened on
+    // the one with the shader. 2 times, tried 2 runs there and after exiting there was no continue option, only new game") the single player's run
+    // was saved only by Save & Exit / Exit (the game's SaveState at the end of a tick). Save & Exit works with the shader too (probe
+    // r79shadercont.cjs, a phone window; the debug APK in the emulator: Save & Exit -> Continue, closed and opened again -> Continue) - but a phone
+    // sent to the background (home button / swipe away) with the shader's heavier WebGL is killed by Android far sooner, and a run never saved
+    // then has no Continue at all (the boot's spRepair clears a flag with no save). Now, as the host's world above: the moment the app goes to the
+    // background or closes, the run straight into the game's own slot "mysave" (the runtime's save text = what SaveState writes; On load complete
+    // resets saveandexit / levelchanging) and the Continue flag gamesav_v7 = "1". Only the Map layout, a living survivor, no level being laid,
+    // never in a multiplayer session (inSession: those go to mp_* slots).
+    I.spSaveNow = function (why) {
+        var rt = this.b, me = rt && rt.S[181] && rt.S[181].q[0], text, lf = window.localforage;
+        if (DED || !rt || !lf || this.inSession() || !rt.wa || rt.wa.name !== "Map") return false;
+        if (!me || Number(me.cc[15]) <= 0 || Number(getGlobal(rt, "mp_dead")) === 1) return false;
+        if (Number(getGlobal(rt, "levelchanging")) === 1 || Number(getGlobal(rt, "level_loading")) === 1 || Number(getGlobal(rt, "saveandexit")) === 1) return false;
+        try { text = rt.cH(); } catch (e) { return false; }
+        if (!text) return false;
+        c2SaveDb(function (db) { if (!db) return; try { var tx = db.transaction("saves", "readwrite"); tx.objectStore("saves").put({ slot: "mysave", data: text });
+            tx.oncomplete = function () { db.close(); try { lf.setItem("gamesav_v7", "1"); } catch (e) { } MDZN.spSaved = { why: why, at: Date.now(), size: text.length }; };
+            tx.onerror = function () { db.close(); }; } catch (e) { try { db.close(); } catch (e2) { } } });
+        return true;
+    };
+    try { document.addEventListener("visibilitychange", function () { var k = MDZN && MDZN.inst; if (document.hidden && k && k.spSaveNow) k.spSaveNow("background"); }); } catch (e) { }
+    try { window.addEventListener("pagehide", function () { var k = MDZN && MDZN.inst; if (k && k.spSaveNow) k.spSaveNow("closing"); }); } catch (e) { }
+    try { document.addEventListener("pause", function () { var k = MDZN && MDZN.inst; if (k && k.spSaveNow) k.spSaveNow("app paused"); if (k && k.hostSaveNow) k.hostSaveNow("background"); }, false); } catch (e) { }
     // the world, now: into the game's own slot (Continue) and a backup file
     I.dedSave = function () {
         var rt = this.b, text;
@@ -17338,6 +18203,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     var SND_LOCAL = /^(crow_|fence_destroy_|open_door|close_door|shengdan|fireplace_loop|rain|blizzard|ambient|night_loop|md_winter|rad_|bunker_ambient|card$|tutor_)/;
     var sndAudio = null, sndVB = null, sndTB = null, sndYN = null, sndReplay = false;
     function sndStat(k, what) { var s = MDZN && (MDZN.soundStats || (MDZN.soundStats = { sent: {}, played: {}, skip: {} })); if (s) { s[k] = s[k] || {}; s[k][what] = (s[k][what] || 0) + 1; } }
+    // (round 69) an armed car's gun part (its container's turret: the Humvee t920 -> t930, the BRDM-2 t1365 -> t1367): the one at the car
+    var CAR_GUN_PART = { t920: "t930", t1365: "t1367" };
+    function carGunPart(rt, car) { var pn = car && car.type && CAR_GUN_PART[car.type.name], T = pn && sndType(rt, pn); if (!T) return null;
+        var best = null, bd = 70; for (var i = 0; i < T.q.length; i++) { var g = T.q[i], d = Math.hypot(g.x - car.x, g.y - car.y); if (d < bd) { bd = d; best = g; } } return best; }
     function sndType(rt, name) { var c = rt.__mdzSndT || (rt.__mdzSndT = {}); if (!(name in c)) c[name] = rt.S.filter(function (t) { return t.name === name; })[0] || null; return c[name]; }
     function sndMe(rt) { var t = sndType(rt, "t181"); return t && t.q && t.q[0] || null; }
     function sndIsCar(rt, inst) { var car = sndType(rt, SND_CAR_FAMILY); return !!(car && car.fg && car.fg.indexOf(inst.type) >= 0); }
@@ -17440,8 +18309,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             var me = sndMe(rt);
             if (net.role === "host" || (me && Math.abs(x - me.x) < 80 && Math.abs(y - me.y) < 80)) net.soundOut(name, loop, db, x, y);
         }
+        // (12-20, round 78 N9) window.MDZSoundFilter(name, objectType or null): false = this machine does not play (nor send) that sound - mdz_swim.js:
+        // no footsteps while its survivor swims / wades (its own water sounds play instead). Received sounds (sndReplay) are never filtered here
+        function sndDrop(name, ty) { var F = window.MDZSoundFilter; if (!F || sndReplay) return false; try { return F(String(name || ""), ty || null) === false; } catch (x) { return false; } }
         acts.tB = function (a, b, d, c, e, g, h, f, k) {
-            sndAudio = this;
+            sndAudio = this; if (sndDrop(b, e)) return;
             var r = tB.apply(this, arguments);
             out(function (net, rt) { atObject(net, rt, b, d, c, e && e.sj ? e.sj() : null, k); });
             return r;
@@ -17461,7 +18333,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         if (typeof acts.sB === "function" && typeof acts.uB === "function" && typeof acts.Play === "function") {
             var sB = acts.sB, uB = acts.uB, Play = acts.Play, fileName = function (a) { return a && a[0] ? String(a[0]) : ""; };
             acts.sB = function (a, b, d, c, e, g, h, f) {
-                sndAudio = this;
+                sndAudio = this; if (sndDrop(fileName(a), c)) return;
                 var r = sB.apply(this, arguments);
                 out(function (net, rt) { atObject(net, rt, fileName(a), b, d, c && c.sj ? c.sj() : null, f); });
                 return r;
@@ -17480,10 +18352,20 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             };
         } else console.error("MDZNet: Audio file acts not found - their sounds are not shared");
         acts.wB = function (a, b, d, c) {
-            sndAudio = this;
+            sndAudio = this; if (sndDrop(b, null)) return;
             var r = wB.apply(this, arguments);
             out(function (net, rt) { var me = sndMe(rt); if (me && SND_PLAIN.indexOf(String(b).toLowerCase()) >= 0) net.soundOut(b, d, c, me.x, me.y); });
             return r;
+        };
+        // (round 71) mdz_swim.js's sounds (media/mdz_sw_*.ogg): by name at a place through the game's one Audio object - its volume and
+        // mute; the wrapped PlayAtPosition above sends a player's own sound near its survivor to the others
+        window.MDZPlaySound = function (name, db, x, y) {
+            try {
+                var rt = typeof cr_getC2Runtime === "function" ? cr_getC2Runtime() : null, aud = rt && sndAud(rt);
+                if (!aud || !name || !isFinite(x) || !isFinite(y)) return false;
+                acts.vB.call(aud, 0, String(name), 0, Number(db) || 0, x, y, 0, 360, 360, 5, "");
+                return true;
+            } catch (e) { return false; }
         };
     })();
 
@@ -17923,6 +18805,44 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         });
         if (moved) MDZN.airSpread = (MDZN.airSpread || 0) + moved;
     };
+    // ---- round 79: the rule mp_map_vehicles = 0 - the map page's vehicle icons (the game makes a t797 at frame 8 for each car t1067 / t1915 /
+    // t1892 as the map opens) hidden on every machine (a client's own map too: the rules reach everyone). The admins' map (mapIcons) keeps them
+    I.mapVehTick = function (t) {
+        if (!this.connected || t < (this.mapVehAt || 0)) return; this.mapVehAt = t + 150;
+        if (Number((this.rules || {}).mp_map_vehicles) !== 0) return;
+        var T = sndType(this.b, "t797"), q = T && T.q, n = 0; if (!q) return;
+        for (var i = 0; i < q.length; i++) if (q[i] && q[i].Y === 8 && q[i].visible) { q[i].visible = false; n++; }
+        if (n) { this.b.X = true; MDZN.mapVehHidden = (MDZN.mapVehHidden || 0) + n; }
+    };
+    // ---- round 79: the rule mp_loot_items (the host). Patch 97zzz-r79 L: each loot spot t218 that rolls (Trigger_spawn) adds "x:y:uid|" to
+    // $mdz_loot_at; a new loose ground item (uid above the spot's - made after it) within LOOT_SPOT_R px of such a spot, seen within
+    // LOOT_SPOT_MS, is one that roll made: an item whose inventory id is in the list stays with its % chance (0 = gone at once) and above 100 %
+    // gets a second copy with (% - 100) chance. Each item is judged once. Clients empty the global (no list there)
+    var LOOT_SPOT_R = 90, LOOT_SPOT_MS = 2500;
+    I.lootItemsTick = function (t) {
+        var rt = this.b; if (!this.connected || !inGame(rt)) return;
+        var raw = String(getGlobal(rt, "mdz_loot_at") || ""), self = this;
+        if (raw) setGlobal(rt, "mdz_loot_at", "");
+        if (this.role !== "host") return;
+        var S = this.lootSpots || (this.lootSpots = []);
+        if (raw) raw.split("|").forEach(function (k) { var p = k.split(":").map(Number); if (p.length === 3 && isFinite(p[0]) && isFinite(p[1]) && isFinite(p[2])) S.push({ x: p[0], y: p[1], u: p[2], t: t }); });
+        while (S.length && (t - S[0].t > LOOT_SPOT_MS || S.length > 400)) S.shift();
+        if (!S.length) return;
+        var r = this.rules || {}; if (this.lootItemsRaw !== r.mp_loot_items) { this.lootItemsRaw = r.mp_loot_items; this.lootItemsM = lootItemsMap(r.mp_loot_items); }
+        var M = this.lootItemsM || {}; if (!Object.keys(M).length) { S.length = 0; return; }
+        var J = this.lootJudged || (this.lootJudged = {}), gone = 0, extra = [], fams = [[sndType(rt, "t1033"), 3], [sndType(rt, "t1030"), 0]];
+        var near = function (it) { for (var i = 0; i < S.length; i++) { var sp = S[i]; if (it.uid > sp.u && Math.abs(it.x - sp.x) <= LOOT_SPOT_R && Math.abs(it.y - sp.y) <= LOOT_SPOT_R) return true; } return false; };
+        fams.forEach(function (fv, fi) { var F = fv[0]; if (!F || !F.fg) return; F.fg.forEach(function (tp) { var lk = famVar(tp, F, fv[1]); if (lk < 0) return;
+            tp.q.slice().forEach(function (it) { if (!it || J[it.uid] || isPuppet(it) || !it.C || it.C.name !== "items_on_ground" || Number(it.cc[lk]) !== 0 || !near(it)) return;
+                J[it.uid] = t; var id = itemIdOf(rt, it), p = M[id]; if (p === undefined) return;
+                if (p < 100 && Math.random() * 100 >= p) { destroyItem(rt, it, self); gone++; return; }
+                if (p > 100 && Math.random() * 100 < p - 100) extra.push([id, it.x, it.y]); }); }); });
+        extra.forEach(function (e) { self.spawnItems(e[0], 1, 100, e[1] + 14, e[2] + 6, {}); });
+        if (extra.length) fams.forEach(function (fv) { var F = fv[0]; if (F && F.fg) F.fg.forEach(function (tp) { tp.q.forEach(function (it) { if (it && near(it)) J[it.uid] = J[it.uid] || t; }); }); });
+        for (var k in J) if (t - J[k] > 60000) delete J[k];
+        if (gone) { rt.X = true; MDZN.lootItemsGone = (MDZN.lootItemsGone || 0) + gone; }
+        if (extra.length) MDZN.lootItemsExtra = (MDZN.lootItemsExtra || 0) + extra.length;
+    };
     I.decayTick = function (t) {
         if (this.role !== "host" || !this.connected || !inGame(this.b) || t < (this.decayAt || 0)) return;
         this.decayAt = t + 10000;
@@ -17976,8 +18896,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             if (isPuppet(inst)) continue;
             if (inst.__mdzLootUid !== inst.uid) {
                 inst.__mdzLootUid = inst.uid; inst.__mdzLootKey = "";
+                // (round 70: the submarine captain's crates 130 / 131 and the bridge's Killa crate 132 - one per island for the whole
+                // session: a "c" key (never refilled by lootExpireTick) without the bunker's opening count; a rejoined player or a
+                // second player whose own first sub visit builds them again finds them opened)
+                var kind70 = Number(inst.cc[0]);
+                if (kind70 === 130 || kind70 === 131 || kind70 === 132) inst.__mdzLootKey = "c" + lv + ":" + Math.round(inst.x) + ":" + Math.round(inst.y);
                 // (round 10: a loot box of the bunker - below the island: its opening's, so every opening is fresh)
-                if (inst.y > 17000 + (Number(getGlobal(rt, "map_dy")) || 0)) inst.__mdzLootKey = "c" + lv + "b" + (Number(getGlobal(rt, "mp_bk_n")) || 0) + ":" + Math.round(inst.x) + ":" + Math.round(inst.y);
+                else if (inst.y > 17000 + (Number(getGlobal(rt, "map_dy")) || 0)) inst.__mdzLootKey = "c" + lv + "b" + (Number(getGlobal(rt, "mp_bk_n")) || 0) + ":" + Math.round(inst.x) + ":" + Math.round(inst.y);
                 else
                 for (k = 0; k < places.length; k++) if (LOOT_KINDS.indexOf(Number(places[k].cc[0])) >= 0 && Math.abs(places[k].x - inst.x) <= 520 && Math.abs(places[k].y - inst.y) <= 520) { inst.__mdzLootKey = "c" + lv + ":" + Math.round(inst.x) + ":" + Math.round(inst.y); break; }
                 // (round 21, user: "crates in the map, such as in certain location, or someone who shot an airdrop, the crates are not
@@ -18215,6 +19140,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var rt = this.b, self = this, k = 1;
         if (this.role !== "host" || !inGame(rt)) return;
         if ((Number(getGlobal(rt, "CurrentLevel")) || 0) !== 3) { this.islandGo(to); return; }
+        if (this.bk && this.bk.phase) this.bkClose(now());                             /* (round 79 V1: the bunker's world part off the bridge's band) */
         this.bridge = { to: to, at: now(), arrived: {}, first: 0, seen: now() };
         this.serverLine("all", L("Everyone goes onto the bridge: cross it to reach island {0}", to));
         this.players.forEach(function (p) { if (p.id !== self.myId) self.sendMsg(p.id, "bgw", String(k++)); });
@@ -18225,6 +19151,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.bridgeEnter = function (k) {
         var rt = this.b;
         if (!inGame(rt) || Number(getGlobal(rt, "mp_dead")) === 1) return;
+        if (Number(getGlobal(rt, "mp_bk_built")) || Number(getGlobal(rt, "inBunker"))) this.bkErase();   /* (round 79 V1) */
         setGlobal(rt, "mp_bridge_enter", Math.max(0, Math.min(40, k | 0)) + 1);          // (patch 97p C's event takes it: its Wait needs an event)
         this.bridgeSeen = now();
     };
@@ -18307,10 +19234,31 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     var BOAT_HOP = 610, BOAT_BACK_MS = 300000, BOAT_Y_TOL = 30, BOAT_FUEL = 50;
     function boatType(rt) { var t = rt.S[1113]; return t && t.name === "t1113" ? t : null; }
     function radMap(rt) { return Number(getGlobal(rt, "CurrentLevel")) >= 4 && Number(getGlobal(rt, "map_rx")) < 99999; }
+    // (round 74, user: "There's a chance that the boat travel to radiation island cannot be found") since the 2.4.1 merge islands 5+ are
+    // three parts ($map_three: A | B | C = radiation) joined by the railway bridge only: the boat t1113 stayed parked off the map (-352, -160)
+    // and a session's return boat was made beside it. Now a boat waits on BOTH rivers (A | B: $map_rx - 59, B | C: $map_cx - 369, the same place
+    // in their river columns; their y from the island exit's, so the same after a load), and every boat is on the map from the start (v0: the
+    // game showed one only once it was touched). Alone and on the host; a client's boats are the host's ("bt").
+    I.boatThreeTick = function (rt) {
+        var bt = boatType(rt), i; if (!bt || !bt.q.length || !radMap(rt) || Number(getGlobal(rt, "level_loading")) || Number(getGlobal(rt, "levelchanging"))) return;
+        for (i = 0; i < bt.q.length; i++) if (!Number(bt.q[i].cc[0])) bt.q[i].cc[0] = 1;
+        if (Number(getGlobal(rt, "map_three")) !== 1 || (this.connected && this.role !== "host")) return;
+        var ex = rt.S[621] && rt.S[621].name === "t621" && rt.S[621].q[0], rx = Number(getGlobal(rt, "map_rx")), cx = Number(getGlobal(rt, "map_cx")); if (!ex) return;
+        var y = function (k) { var v = 3500 + (Math.round(ex.y) * k) % 9500; return Math.abs(v - ex.y) < 500 ? v + (v > 8000 ? -900 : 900) : v; }, want = [[rx - 59, y(7919)], [cx - 369, y(104729)]], off = bt.q.filter(function (b) { return b.x < 0; });
+        if (Math.abs(want[0][1] - want[1][1]) < 200) want[1][1] += 400;
+        var y2 = Number(getGlobal(rt, "mp_boat2_y")) || 0;
+        for (i = 0; i < 2; i++) {
+            var w = want[i], there = bt.q.some(function (b) { return Math.abs(b.x - w[0] - BOAT_HOP / 2) < BOAT_HOP / 2 + 60 && !(y2 && Math.abs(b.y - y2) < BOAT_Y_TOL); }); if (there) continue;   // (any boat of that river, an older world's too; not the session's return boat)
+            var b = off.shift() || rt.Yn(bt, bt.q[0].C, w[0], w[1]); if (!b) continue;
+            b.x = w[0]; b.y = w[1]; b.cc[0] = 1; b.cc[1] = 0; b.cc[2] = 0; MDZ_SPRITE_ACTS().QB.call(b, 0); b.P(); MDZN.boatsPut = (MDZN.boatsPut || 0) + 1;
+        }
+    };
     I.boatTick = function (t) {
         var rt = this.b;
-        if (!this.connected || !inGame(rt) || t < (this.boatAt || 0)) return;
+        if (!inGame(rt) || t < (this.boatAt || 0)) return;
         this.boatAt = t + 500;
+        this.boatThreeTick(rt);
+        if (!this.connected) return;
         var bt = boatType(rt);
         if (!bt || !radMap(rt) || Number(getGlobal(rt, "level_loading")) || Number(getGlobal(rt, "levelchanging"))) { this.boatFsSince = 0; return; }
         this.radSideTick(t, rt, bt);
@@ -18339,7 +19287,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var me = rt.S[193] && rt.S[193].q[0], i;
         for (i = 0; i < bt.q.length; i++) if (Number(bt.q[i].cc[2])) { this.boatFsSince = 0; return; }       // (a crossing: the game's)
         if (!me || Number(getGlobal(rt, "inBunker")) || (DED && this.role === "host")) { this.boatFsSince = 0; return; }
-        var side = me.x > Number(getGlobal(rt, "map_rx")) ? 1 : 0, fs = Number(getGlobal(rt, "map_fs")) ? 1 : 0;
+        // (round 62) with the 2.4.1 three islands ($map_three) the radiation island is C, east of $map_cx - B is not "rad"
+        var radX = Number(getGlobal(rt, "map_three")) === 1 ? Number(getGlobal(rt, "map_cx")) : Number(getGlobal(rt, "map_rx"));
+        var side = me.x > radX ? 1 : 0, fs = Number(getGlobal(rt, "map_fs")) ? 1 : 0;
         if (side === fs) { this.boatFsSince = 0; return; }
         if (!this.boatFsSince) { this.boatFsSince = t; return; }
         if (t - this.boatFsSince < 1500) return;
@@ -18349,9 +19299,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.boatHostTick = function (t, rt, bt) {
         var q = bt.q, i, y2 = Number(getGlobal(rt, "mp_boat2_y")) || 0, ret = null, main = null, off = Number((this.rules || {}).mp_no_return_boat) === 1, SA = MDZ_SPRITE_ACTS();
         var away = this.boatAway || (this.boatAway = {});
+        var rx3 = Number(getGlobal(rt, "map_three")) === 1;                 // (round 74) three parts: the return boat is on the radiation island's river
         if (!this.worldSettled()) return;
-        for (i = 0; i < q.length; i++) { if (y2 && !ret && Math.abs(q[i].y - y2) < BOAT_Y_TOL) ret = q[i]; else if (!main) main = q[i]; }
-        if (!main) return;
+        for (i = 0; i < q.length; i++) { if (y2 && !ret && Math.abs(q[i].y - y2) < BOAT_Y_TOL) ret = q[i]; else if (!main || (rx3 && q[i].x > main.x)) main = q[i]; }
+        if (!main || main.x < 0) return;
         var x0 = main.x - ((main.Y | 0) === 1 ? BOAT_HOP : 0);
         if (!ret && !off) {
             // the return boat: on the same river, 4000+ px from the game's boat, clear of the island's exit (t621) and the map's ends
@@ -18422,7 +19373,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 pend[key] = { f: bf, fuel: fuel, at: t }; this.sendMsg("host", "bx", key + "|" + bf + "|" + fuel); MDZN.boatSends = (MDZN.boatSends || 0) + 1;
                 continue;
             }
-            if (h[4]) { b.cc[0] = 1; this.boatRet = { x: h[0], y: h[1] }; }                       // (round 22) the return boat: on the map
+            b.cc[0] = 1; if (h[4]) { this.boatRet = { x: h[0], y: h[1] }; }                       // (round 22) the return boat: on the map
             if (bf !== h[2]) SA.QB.call(b, h[2]);
             if (Math.abs(b.x - h[0]) > 1 || Math.abs(b.y - h[1]) > 1) { b.x = h[0]; b.y = h[1]; b.P(); }
             b.cc[1] = h[3]; done[key] = { f: h[2], fuel: h[3] };
@@ -18614,7 +19565,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         for (gi = 0; gi < (rt.tD || []).length; gi++) { v = rt.tD[gi]; if (v && names.indexOf(v.name) >= 0) keep[v.name] = v.data; }
         // (round 15) a player new to this world (no survivor kept for it) starts fresh unless the server lets newcomers bring
         // theirs (rule mp_bring_own): its run's progress - perks, score, karma, stats, worn slots - at the game's first values
-        if (this.worldInfo.fresh && !this.worldInfo.rec) for (gi = 0; gi < (rt.tD || []).length; gi++) { v = rt.tD[gi]; if (v && isProgressName(v.name) && v.gs !== undefined && v.name in keep) keep[v.name] = v.gs; }
+        // (12-22 S10, the user: "I spawned in as bandit bob character, and I didn't get the npc or starting kit") - not the character the player
+        // chose (Player_skin_type: the device's Characters card, t422 "Player_skin"): reset to 1 here, every newcomer came in as the default
+        // survivor and mp_newcomer gave that one's start (r78bobjoin.cjs)
+        if (this.worldInfo.fresh && !this.worldInfo.rec) for (gi = 0; gi < (rt.tD || []).length; gi++) { v = rt.tD[gi]; if (v && isProgressName(v.name) && v.name !== "Player_skin_type" && v.gs !== undefined && v.name in keep) keep[v.name] = v.gs; }
         this.freshJoin = !!(this.worldInfo.fresh && !this.worldInfo.rec);
         this.worldKeep = keep;
         this.worldLoading = now(); this.joinStage = 4;
@@ -18727,8 +19681,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var car = me && !isPuppet(me) ? pinTarget(rt, me) : null;
         if (!(car && isPuppet(car) && ((car.type.__mdzRepMode | 0) & 32))) car = null;
         if (car && !(this.mySeat === 0 && this.myCar === car.__mdzPuppet)) car = null;   // a passenger (or no seat yet) does not drive
+        // (round 62) the Ural M62 rides the other way round: the game pins the BIKE to the survivor (t181) - a copy of a host bike
+        // pinned to this player's survivor is ridden here (no seats: one rider, the host takes the first)
+        if (!car) { var me181 = motoRider(rt), MT = sndType(rt, MOTO); if (me181 && MT) for (var mi = 0; mi < MT.q.length; mi++) { var mb = MT.q[mi]; if (isPuppet(mb) && pinTarget(rt, mb) === me181) { car = mb; break; } } }
         if (this.drivenCar && this.drivenCar !== car) {                  // out of it: the host's again, from where it stands
             var o = this.drivenCar;
+            // (round 62) a bike got off: its last state (parked: opacity 0, its frame, fuel) to the host, which lets it go
+            if (alive(rt, o) && o.type.name === MOTO && this.ws && this.connected) this.ws.send(JSON.stringify({ t: "msg", to: "host", tag: "cv", data: JSON.stringify({ u: o.__mdzPuppet, x: Math.round(o.x * 10) / 10, y: Math.round(o.y * 10) / 10, a: Math.round((o.u || 0) * 1000) / 1000, v: hostVars(rt, o), f: o.Y, o: o.opacity, end: 1 }) }));
             if (alive(rt, o)) { stopVehicle(o); o.__mdzOwned = false; o.__mdzTx = o.x; o.__mdzTy = o.y; o.__mdzHostCc = o.cc.slice(); o.__mdzCcSig = JSON.stringify(o.cc);
                                 o.__mdzMot = null; motionPush(o, o.x, o.y, o.u || 0); }      // its samples start again here (not before the drive)
             this.drivenCar = null;
@@ -18738,9 +19697,150 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         this.drivenCar = car;
         if (t < (this.nextDrive || 0)) return;
         this.nextDrive = t + DRIVE_MS;
-        var msg = JSON.stringify({ u: car.__mdzPuppet, x: Math.round(car.x * 10) / 10, y: Math.round(car.y * 10) / 10, a: Math.round((car.u || 0) * 1000) / 1000, v: hostVars(rt, car) });
+        var cvm = { u: car.__mdzPuppet, x: Math.round(car.x * 10) / 10, y: Math.round(car.y * 10) / 10, a: Math.round((car.u || 0) * 1000) / 1000, v: hostVars(rt, car) };
+        if (car.type.name === MOTO) { cvm.f = car.Y; cvm.o = car.opacity; }   // (round 62) a bike's look is its rider's: facing frame, shown
+        // (round 69, the user: "BRD-m2 and ural arent properly synced yet in multiplayer") an armed car's gun looks where its DRIVER aims: the game
+        // turns it by frame (Interaction > Aiming: t1367 / t930 SetAnimFrame by the angle to the aim marker t507) only on the driver's machine -
+        // the host's gun, and every other player's copy of it, stayed where it was (r69vehmp: B's turret frame 4, the host's 0). The driver's
+        // gun frame goes with its drive ("gf"); the host sets its own gun to it (replicated to the others with the gun's frames)
+        var gp = carGunPart(rt, car); if (gp) cvm.gf = gp.Y;
+        var msg = JSON.stringify(cvm);
         MDZN.driveSent = (MDZN.driveSent || 0) + 1;
         if (this.ws && this.connected) this.ws.send(JSON.stringify({ t: "msg", to: "host", tag: "cv", data: msg }));
+    };
+    // ---- round 62: the Ural M62 (MiniDayZ+ 2.4.1's motorcycle) in a session ------------------------------------------------
+    // The game: the bike t1892 (v0 fuel 0-100, v1 sound state) with its part t1893 pinned to it (Pin mode 1). Get on (the context
+    // button t512 frame 22): the bike shown (opacity 100) and pinned to the survivor t181 (mode 0), $player_moto = 1; get off (frame
+    // 23): unpinned, opacity 0 - parked, its part is what shows. A broken one (t1915, made by the world generator on every machine)
+    // repaired by an item = a new bike + part there and the wreck gone. Riding kept over a save: the game makes a new bike under the
+    // survivor ($player_moto = 1, $moto_qiyou = fuel).
+    // In a session (data.js: ReplicateTypeAs(t1892, 48) = item + drivable, (t1893, 5) = follower, no collisions - fixups §18):
+    //  - the bikes are the host's; a client RIDES a host bike when its copy is pinned to its survivor (driveTick: "cv" with the
+    //    bike's frame and opacity; the host takes one rider at a time and the last "cv" (end) frees it)
+    //  - a bike a client's game makes (repair / ride kept / toolkit) is not that client's (the item rule would remove it): it goes to
+    //    the host as "mk" {x, y, v, r: riding} and is removed here; the host takes that player's bike near there (a ride kept) or
+    //    makes one with its part, and removes the wreck there; a rider without its bike gets the host's pinned again when it comes
+    //  - repaired wrecks: the host's list ("mw", on a change and every 10 s) - every machine's own wreck there goes (late joiners too)
+    var MOTO = "t1892", MOTO_PART = "t1893", MOTO_WRECK = "t1915", MOTO_REUSE = 400, MOTO_WRECK_R = 150, MOTO_HP = 2;
+    // (round 69, the user: "add a durability on the ural motorcycle ... when it gets destroyed, it should respawn") patch 97zzv U5: the
+    // host's game (or a single player's) blows a bike up at condition 0 and calls this: the session's clients get "md" x|y (the
+    // explosion there, their rider off - data function ural_off_local); the respawned bike is the host's, every client gets its copy
+    I.motoBoom = function (x, y) { MDZN.motoBoomSent = (MDZN.motoBoomSent || 0) + 1; if (this.connected && this.role === "host") this.sendMsg("all", "md", Math.round(Number(x)) + "|" + Math.round(Number(y))); };
+    function motoRider(rt) { var T = sndType(rt, "t181"); return T && T.q.length ? T.q[0] : null; }
+    function motoLayer(rt, name) { var L = rt.wa && (rt.wa.ua || rt.wa.layers); if (!L) return null; for (var i = 0; i < L.length; i++) if (L[i] && L[i].name === name) return L[i]; return null; }
+    function motoPartOf(rt, bike) { var T = sndType(rt, MOTO_PART); if (!T) return null; for (var i = 0; i < T.q.length; i++) if (pinTarget(rt, T.q[i]) === bike) return T.q[i]; return null; }
+    // the Pin behaviour's pin act on its fields (as the toolkit's round 61 Ural: Gb target, pm angle, mg distance, Vj / xd own angle,
+    // cq target angle, mode)
+    function motoPin(child, parent, mode) {
+        var da = child && child.da || [], i, s;
+        for (i = 0; i < da.length; i++) { if (typeof da[i].Fa !== "function") continue; try { s = da[i].Fa(); } catch (e) { continue; }
+            if (s && typeof s === "object" && "pa" in s && "pd" in s) { var b = da[i]; b.Gb = parent; b.pm = Math.atan2(child.y - parent.y, child.x - parent.x) - (parent.u || 0); b.mg = Math.hypot(child.x - parent.x, child.y - parent.y); b.xd = b.Vj = child.u || 0; b.cq = parent.u || 0; b.mode = mode; return true; } }
+        return false;
+    }
+    I.motoTick = function () {
+        var rt = this.b, t = now(); if (!this.connected || !inGame(rt)) return;
+        this.mapSeen = true;                                             // (round 69: a.Leave - in the world while connected)
+        if (!MDZN.jsErrHook) { MDZN.jsErrHook = 1; window.addEventListener("error", function (e) { try { MDZN.lastJsError = { t: now(), m: String(e && e.message || e).slice(0, 160) }; } catch (x) { } }); }
+        var MT = sndType(rt, MOTO); if (!MT) return;
+        if (this.role === "client") {
+            for (var i = MT.q.length - 1; i >= 0; i--) {
+                var b = MT.q[i]; if (!b || isPuppet(b)) continue;
+                if (b.__mdzMkUid !== b.uid) { b.__mdzMkUid = b.uid; b.__mdzMkAt = t; b.__mdzMineUid = b.uid; b.__mdzMineUntil = t + 5000; continue; }   // (itemWatch leaves it)
+                if (t - b.__mdzMkAt < 250) continue;                     // let the game finish making it (fuel, its part)
+                var pt = pinTarget(rt, b), riding = !!(pt && pt.type && pt.type.name === "t181");
+                this.sendMsg("host", "mk", JSON.stringify({ x: Math.round(b.x), y: Math.round(b.y), v: hostVars(rt, b), r: riding ? 1 : 0, o: b.opacity }));
+                MDZN.motoMade = (MDZN.motoMade || 0) + 1;
+                var part = motoPartOf(rt, b); if (part) rt.$e(part); rt.$e(b);
+                if (riding) this.motoWant = t + 10000;
+            }
+            // a rider whose own bike went to the host: the host's copy near it, pinned to it as the game's get-on does
+            if (this.motoWant > t && Number(getGlobal(rt, "player_moto")) === 1) {
+                var me = motoRider(rt), best = null, bd = 300;
+                if (me && !MT.q.some(function (x) { return pinTarget(rt, x) === me; })) MT.q.forEach(function (x) { if (!isPuppet(x)) return; var d = Math.hypot(x.x - me.x, x.y - me.y); if (d < bd) { bd = d; best = x; } });
+                if (best) { best.x = me.x; best.y = me.y; best.opacity = 1; motoPin(best, me, 0); best.P(); this.motoWant = 0; MDZN.motoRepinned = (MDZN.motoRepinned || 0) + 1; }
+            }
+        }
+        // (round 69 b) the bike's part copies (follower: place only) take their bike's frame - on the watchers they stayed on frame 0
+        //  (r69uralview: the host's part 2, its copy 0)
+        if (this.role === "client") { var PTc = sndType(rt, MOTO_PART);
+            if (PTc) for (var pi = 0; pi < PTc.q.length; pi++) { var pc = PTc.q[pi]; if (!isPuppet(pc)) continue; var bb = null, bd2 = 40;
+                for (var bi = 0; bi < MT.q.length; bi++) { var bk = MT.q[bi], dd = Math.hypot(bk.x - pc.x, bk.y - pc.y); if (dd < bd2) { bd2 = dd; bb = bk; } }
+                if (bb && pc.Y !== bb.Y) { try { MDZ_SPRITE_ACTS().QB.call(pc, bb.Y); MDZN.motoPartFrames = (MDZN.motoPartFrames || 0) + 1; } catch (e) { } } } }
+        // the host: a wreck its own game repaired = a NEW bike where a wreck was a moment ago (a wreck that only went with its region
+        // is not a repair) - joins the list
+        if (this.role === "host") {
+            var WT = sndType(rt, MOTO_WRECK), now2 = {}, list = this.motoFixed || (this.motoFixed = []), seen = this.motoSeen || (this.motoSeen = {}), prevW = this.motoWrecks || {};
+            if (WT) WT.q.forEach(function (w) { now2[w.uid] = [Math.round(w.x), Math.round(w.y)]; });
+            if (this.motoWa === rt.wa) MT.q.forEach(function (b) {
+                if (seen[b.uid]) return; seen[b.uid] = 1;
+                for (var u in prevW) if (!now2[u] && Math.abs(prevW[u][0] - b.x) < MOTO_WRECK_R && Math.abs(prevW[u][1] - b.y) < MOTO_WRECK_R) { list.push(prevW[u]); this.motoFixedSig = ""; }
+            }, this); else MT.q.forEach(function (b) { seen[b.uid] = 1; });
+            this.motoWrecks = now2; this.motoWa = rt.wa;
+            var sig = JSON.stringify(list);
+            if (sig !== this.motoFixedSig || t - (this.motoFixedAt || 0) > 10000) { this.motoFixedSig = sig; this.motoFixedAt = t; if (list.length) this.sendMsg("all", "mw", sig); }
+        }
+        // every machine: the wrecks on the list are gone here too
+        if (this.motoFixed && this.motoFixed.length && t - (this.motoWreckAt || 0) > 2000) {
+            this.motoWreckAt = t; var W2 = sndType(rt, MOTO_WRECK), fx = this.motoFixed;
+            if (W2) for (var wi = W2.q.length - 1; wi >= 0; wi--) { var w = W2.q[wi]; if (fx.some(function (p) { return Math.abs(p[0] - w.x) < MOTO_WRECK_R && Math.abs(p[1] - w.y) < MOTO_WRECK_R; })) { if (this.role === "host" && this.motoWrecks) delete this.motoWrecks[w.uid]; rt.$e(w); } }
+        }
+    };
+    I.motoFromClient = function (from, data) {
+        var rt = this.b, m; try { m = JSON.parse(data); } catch (e) { return; }
+        if (!m || !isFinite(m.x) || !isFinite(m.y) || !Array.isArray(m.v) || !inGame(rt)) return;
+        var MT = sndType(rt, MOTO), PT = sndType(rt, MOTO_PART); if (!MT || !PT) return;
+        var bike = null, bd = MOTO_REUSE;
+        // a ride kept over a relog / respawn: that player's bike near there (nobody else riding it)
+        if (m.r) MT.q.forEach(function (b) { if (b.__mdzDrivenBy && b.__mdzDrivenBy !== from && b.__mdzDrivenUntil > now()) return; var d = Math.hypot(b.x - m.x, b.y - m.y); if (d < bd) { bd = d; bike = b; } });
+        if (!bike) {
+            var lb = motoLayer(rt, "Buildings"), lg = motoLayer(rt, "items_on_ground") || lb; if (!lb) return;
+            bike = rt.Yn(MT, lb, m.x, m.y); if (!bike) return;
+            var part = rt.Yn(PT, lg, m.x, m.y); if (part) motoPin(part, bike, 1);
+            MDZN.motoHostMade = (MDZN.motoHostMade || 0) + 1;
+        }
+        setVars(bike, m.v, null);
+        bike.opacity = m.r ? 1 : (typeof m.o === "number" ? Math.max(0, Math.min(1, m.o)) : bike.opacity);
+        if (m.r) { bike.__mdzDrivenBy = from; bike.__mdzDrivenUntil = now() + 3000; }
+        bike.P(); rt.X = true;
+        // a repair: the wreck there is gone (here and, by the list, everywhere)
+        if (!m.r) { var WT = sndType(rt, MOTO_WRECK), gone = 0;
+            if (WT) for (var i = WT.q.length - 1; i >= 0; i--) { var w = WT.q[i]; if (Math.abs(w.x - m.x) < MOTO_WRECK_R && Math.abs(w.y - m.y) < MOTO_WRECK_R) { (this.motoFixed || (this.motoFixed = [])).push([Math.round(w.x), Math.round(w.y)]); if (this.motoWrecks) delete this.motoWrecks[w.uid]; rt.$e(w); gone++; } }
+            if (gone) this.motoFixedSig = ""; }
+    };
+    // ---- round 62: world switches every machine shares ----------------------------------------------------------------------------
+    // MiniDayZ+ 2.4.1's bunker power room: the generator t1946 (the context button's frame 24 = "switch on / off") toggles the global
+    // $map_fdj (0 off, 1 on: its animation "qd", the power-gated doors / keycard room read it). One machine's toggle was nobody else's.
+    // Host: the values of WORLD_SWITCHES to everyone ("ws" = [values], on a change and every 10 s). Client: takes them (and the
+    // generator's look); a value its own game changed (the player's toggle) goes to the host as "wq" {n, v} - the host sets it and
+    // everyone gets it with the next "ws".
+    var WORLD_SWITCHES = ["map_fdj"];
+    function switchLook(rt, name, v) {
+        if (name !== "map_fdj") return;
+        var T = sndType(rt, "t1946"); if (!T || typeof MDZ_SPRITE_ACTS !== "function") return;
+        T.q.forEach(function (g) { var want = v ? "qd" : "Default"; if (!g.ab || g.ab.name !== want) { try { MDZ_SPRITE_ACTS().PB.call(g, want, 1); } catch (e) { } } });
+    }
+    I.switchTick = function () {
+        var rt = this.b, t = now(), self = this; if (!this.connected || !inGame(rt)) return;
+        if (this.role === "host") {
+            var sig = JSON.stringify(WORLD_SWITCHES.map(function (n) { return Number(getGlobal(rt, n)) || 0; }));
+            if (sig !== this.switchSig || t - (this.switchAt || 0) > 10000) { this.switchSig = sig; this.switchAt = t; this.sendMsg("all", "ws", sig); }
+            return;
+        }
+        var hv = this.switchHost; if (!hv) return;                       // (nothing asked before the host's first values)
+        var asked = this.switchAsked || (this.switchAsked = {});
+        WORLD_SWITCHES.forEach(function (n) { var v = Number(getGlobal(rt, n)) || 0;
+            if (hv[n] !== undefined && v !== hv[n] && !(asked[n] > t)) { asked[n] = t + 2000; self.sendMsg("host", "wq", JSON.stringify({ n: n, v: v })); } });
+    };
+    I.switchFromHost = function (data) {
+        var rt = this.b, a; try { a = JSON.parse(data); } catch (e) { return; } if (!Array.isArray(a) || !inGame(rt)) return;
+        var hv = this.switchHost || (this.switchHost = {}), asked = this.switchAsked || {};
+        WORLD_SWITCHES.forEach(function (n, i) { var v = Number(a[i]) || 0; hv[n] = v; asked[n] = 0;
+            if ((Number(getGlobal(rt, n)) || 0) !== v) { setGlobal(rt, n, v); switchLook(rt, n, v); } });
+    };
+    I.switchFromClient = function (from, data) {
+        var rt = this.b, m; try { m = JSON.parse(data); } catch (e) { return; }
+        if (!m || WORLD_SWITCHES.indexOf(m.n) < 0 || !isFinite(m.v) || !inGame(rt)) return;
+        var v = Number(m.v) ? 1 : 0; setGlobal(rt, m.n, v); switchLook(rt, m.n, v); MDZN.switchFromClients = (MDZN.switchFromClients || 0) + 1;
     };
     // ---- cars between updates (user report 2026-10-03: "vehicle jitter when two ride") ---------------------------------
     // A car's place reached the other machines 10 times a second (the host's replication) or 15 (a client driver's "cv"
@@ -19031,7 +20131,20 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     a.SendTo = function (peer, tag, msg) { this.sendMsg(String(peer), tag, msg); };
     a.Host = function (name, pw, max, pvp, lan) { this.host(name, pw, max, pvp, lan); };
     a.Join = function (address, pw, name) { this.join(address, pw, name); };
-    a.Leave = function () { this.leave(); };
+    // (round 69, the user: "when pressing continue server after creating a host LAN/p2p or unlisted, the game kicks the player out for some
+    // reason, and without any warning at all") not reproduced here (r69cont: LAN / P2P / not listed, the same page, the game reopened, the
+    // pause menu's Host this world, the real frame clock - all hosting 45-150 s later). The one quiet way out of a session is the game going
+    // back to the main menu while connected (MDZ_MP_session_errors: the Menu's start leaves) without the player's own Save & Exit: that
+    // now says so (E211, with the last script error of the 30 s before, if any) and is kept in LocalStorage "mdz_session_ends" (10)
+    a.Leave = function () {
+        var rt = this.b, quiet = this.connected && this.mapSeen && rt.wa && rt.wa.name === "Menu" && Number(getGlobal(rt, "saveandexit")) !== 1 && !(this.errCode > 0);
+        var je = MDZN.lastJsError && now() - MDZN.lastJsError.t < 30000 ? MDZN.lastJsError.m : "", role = this.role;
+        this.leave();
+        if (!quiet) return;
+        var l = lsGet("mdz_session_ends", []); if (!Array.isArray(l)) l = []; l.unshift({ t: Date.now(), role: role, err: je }); lsSet("mdz_session_ends", l.slice(0, 10));
+        MDZN.quietEnds = (MDZN.quietEnds || 0) + 1;
+        this.error(211, je);
+    };
     a.ScanLAN = function (on) { this.scan(!!on); };
     a.RefreshOnline = function (url) { this.refreshOnline(url); };
     // replicate every instance of an object type (a family: all its members) from the host to clients
@@ -19772,6 +20885,28 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             if (xs) for (id in xs) { var r = a.rd[Number(id)]; if (r && r[0] && (r[0][0] === 0 || r[0][0] === "")) { r[0][0] = xs[id]; fill++; } } }
         if (fill) MDZN.tkTextFilled = (MDZN.tkTextFilled || 0) + fill;
     };
+    // (round 75) the item card's title (t913, "18pt Arial", 299 px; every SetText of it is an item name t540) wraps and shows only its
+    // FIRST line: "LShZ-2DTM Vulkan (Armored Face Shield)" read "LShZ-2DTM Vulkan", 20-57 names per language were cut. A name too wide
+    // for one line gets a smaller font (one step at a time, down to 9 pt) until it fits one line, via the Text plugin's own SetFontSize (Text.acts.SetFontSize
+    // = Y.prototype.n.aC, called on the instance: sets .ng (pt size), .ym (line height) and rebuilds .font; found on the type object
+    // t913 the way the plugin table is reached, once, in this.__fitSet). Instance internals: .text, .width, .ng, .Wg (face),
+    // .pj (style). Measured once per text + width (o.__mdzFit); the original size is kept in o.__mdzPt.
+    I.titleFitTick = function (t) {
+        var tp = this.b.S[913], i, o, c, pt, room, st, key, k, v, set = this.__fitSet;
+        if (!tp || !tp.q || !tp.q.length) return;
+        if (set === undefined) { set = null; for (k in tp) { v = tp[k]; if (v && v.prototype && v.prototype.n && typeof v.prototype.n.aC === "function") set = v.prototype.n.aC; else if (v && v.n && typeof v.n.aC === "function") set = v.n.aC; if (set) break; } this.__fitSet = set; }
+        if (!set) return;
+        for (i = 0; i < tp.q.length; i++) { o = tp.q[i];
+            if (!o || typeof o.text !== "string" || !o.width) continue;
+            key = o.text + "|" + o.width; if (o.__mdzFit === key) continue; o.__mdzFit = key;
+            if (!o.__mdzPt) o.__mdzPt = o.ng || 18;
+            c = this.__fitCtx || (this.__fitCtx = document.createElement("canvas").getContext("2d"));
+            pt = o.__mdzPt; room = o.width - 12; st = o.pj ? o.pj + " " : "";
+            // the largest size at which the whole name fits ONE line (the box draws only its first line - a two-line title at 14 pt
+            // still showed one line: tested), down to 9 pt
+            for (; pt > 9; pt--) { c.font = st + pt + "pt " + (o.Wg || "Arial"); if (c.measureText(o.text).width <= room) break; }
+            if (o.ng !== pt) set.call(o, pt); }
+    };
     // (patch 97zh) the SCAR-17's skin (tan / black / grey) is its HSL effect "Colors" (saturation / luminosity: patch 97zh A); the
     // firearm card t1 shows frame 54 / 55 / 56 to match: the firearm slot's and the item card's (the weapon in hand, t181 v2), a pile
     // list row's (its t1 v10 = the weapon's UID). Instance internals: .ob effect params by the type's .qa effect index, .Y the frame.
@@ -19840,6 +20975,33 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 if (o.__scSk !== sk) self.scarSkinDraw(o, sk, SA); return x && x.O ? x.O : null; }; })(c); }
         MDZN.pdInstalled = true;
     };
+    // (round 62, the user 12-08: "when player is using gun sling with a scar and a different primary weapon ... when i switch my weapon to
+    // another gun and switch back to my scar again, and did it many times. i notice the scar changes color ... make sure all the colors of
+    // the SCAR-17 and KAC SR25 are properly implemented ... and shouldnt changed unless player uses dye bucket") the sling swap REBUILDS
+    // the gun (out: its values to $perk_gun0-7 and the gun destroyed; back: Spawn_drop - a new rifle with a RANDOM colour - and the
+    // values put back). The colour is the rifle's HSL effect only, so every swap re-rolled it. Every frame: the skinned rifle in the hands
+    // is remembered (its effect values + its signature: item id, condition, ammo, attachment slots 17-23); when it leaves the hands and
+    // its instance is gone (onto the sling), the memory waits there with the runtime's next UID at that moment; a skinned rifle made AFTER
+    // it (a higher UID) that comes into the hands with the same signature gets that colour back - before its first frame is drawn.
+    I.slingSkinTick = function () {
+        var rt = this.b, pl = rt && rt.S[181] && rt.S[181].q[0]; if (!pl || !pl.cc) return;
+        var w = rt.tj(Number(pl.cc[2])), L = this.skinList(), cfg = w && w.type ? this.skinCfgOf(w.type) : null, fam = rt.S[1030];
+        var self = this, sigOf = function (o, st) { var s = [st.index], k, vs = [16, 6, 3, 17, 18, 19, 20, 21, 22, 23];
+            for (k = 0; k < vs.length; k++) { var fi = famVar(st, fam, vs[k]); s.push(fi >= 0 ? (vs[k] === 6 ? Number(o.cc[fi]).toFixed(3) : o.cc[fi]) : ""); } return s.join("|"); };
+        var fxOf = function (o) { var qa = o.type.qa || [], z; for (z = 0; z < qa.length; z++) if (qa[z].name === "Colors") return o.ob && o.ob[qa[z].index]; return null; };
+        var held = this.slHeld, mem = this.slMem || (this.slMem = []);
+        // the rifle that was in the hands is gone (the sling took it): remember it
+        if (held && (!w || w.uid !== held.uid) && rt.tj(held.uid) !== held.o) { mem.push({ sig: held.sig, fx: held.fx, am: rt.am || 0, at: Date.now() }); if (mem.length > 6) mem.shift(); MDZN.slingSkinKept = (MDZN.slingSkinKept || 0) + 1; }
+        if (!cfg || !L.length || !fam) { this.slHeld = null; return; }
+        var fx = fxOf(w); if (!fx) { this.slHeld = null; return; }
+        var sig = sigOf(w, w.type);
+        if (!held || held.uid !== w.uid) {
+            // a rifle just come into the hands: one made after a remembered one left, with its values -> that one's colour
+            for (var i = mem.length - 1; i >= 0; i--) { var m = mem[i]; if (m.sig !== sig || w.uid < m.am || Date.now() - m.at > 600000) continue;
+                for (var z = 0; z < m.fx.length && z < fx.length; z++) fx[z] = m.fx[z]; mem.splice(i, 1); rt.X = true; MDZN.slingSkinBack = (MDZN.slingSkinBack || 0) + 1; break; }
+        }
+        this.slHeld = { uid: w.uid, o: w, sig: sig, fx: Array.prototype.slice.call(fx) };
+    };
     I.scarTick = function (t) { if (!this.skinList().length) return; this.pdInstall(); if (t - (this.scarAt || 0) < 100) return; this.scarAt = t; this.scarSync();
         var L = this.skinList(), SA = typeof MDZ_SPRITE_ACTS === "function" ? MDZ_SPRITE_ACTS() : null, j, i;
         for (j = 0; j < L.length && SA; j++) { var st = this.b && this.b.S[L[j].type]; if (st && st.q.length && this.scarSkinFrames(st, L[j])) for (i = 0; i < st.q.length; i++) this.scarSkinDraw(st.q[i], this.scarSkinOf(st.q[i], L[j]), SA); }
@@ -19868,7 +21030,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             if (kId < 0 || kC < 0 || fi < 0) continue;
             for (i = 0; i < st.q.length; i++) { var w = st.q[i]; if (isPuppet(w) || !w.cc || !w.ob || !w.ob[fi]) continue;
                 var fx = w.ob[fi], sig = cfg.type + "|" + w.cc[kId] + "|" + Number(w.cc[kC]).toFixed(3) + "|" + (kA >= 0 ? w.cc[kA] : ""), skin = this.scarSkinOf(w, cfg), m = memo[sig];
-                if (restoring && m && m.s !== skin && !w.__skmDone && this.skmJoinUids && this.skmJoinUids[w.uid] && !w.__wmRestored) { for (z = 0; z < m.fx.length && z < fx.length; z++) fx[z] = m.fx[z]; w.__skmDone = true; rt.X = true; MDZN.skinRestored = (MDZN.skinRestored || 0) + 1; continue; }
+                if (restoring && m && m.s !== skin && !w.__skmDone && this.skmJoinUids && this.skmJoinUids[w.uid] && !w.__wmRestored && w.__slingSet !== w.uid) { for (z = 0; z < m.fx.length && z < fx.length; z++) fx[z] = m.fx[z]; w.__skmDone = true; rt.X = true; MDZN.skinRestored = (MDZN.skinRestored || 0) + 1; continue; }
                 if (!m || m.s !== skin) { memo[sig] = { s: skin, fx: Array.prototype.slice.call(fx), at: Date.now() }; dirty = true; } } }
         if (dirty) { var ks = Object.keys(memo); if (ks.length > SKIN_MEMO_MAX) ks.sort(function (a, b) { return memo[a].at - memo[b].at; }).slice(0, ks.length - SKIN_MEMO_MAX).forEach(function (k) { delete memo[k]; });
             lsSet(SKIN_MEMO_KEY, memo); }
@@ -20017,6 +21179,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // Each island, once (_def: the islands done): every place whose buildings include a military one -> a zone (admins may remove it)
     var NB_MIL = { "7:24": 1, "7:25": 1, "7:26": 1, "7:34": 1, "7:40": 1, "7:113": 1, "7:114": 1, "7:115": 1, "7:116": 1, "4:39": 1, "4:40": 1, "4:41": 1 };
     for (var nbk = 121; nbk <= 129; nbk++) NB_MIL["7:" + nbk] = 1;                                         // the airfield's
+    for (nbk = 151; nbk <= 159; nbk++) NB_MIL["7:" + nbk] = 1;   // (round 62) his military island B's buildings (2.4.1's 7:121-129 renumbered)
     I.nbSet = function (a) {
         if (!this.nbAll || !a || !a.all || typeof a.all !== "object") return false;
         if (String(a.w || "") !== String(getGlobal(this.b, "mdz_world_seed") || "")) return false;
@@ -20316,6 +21479,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     function raidDist(g, x, y) { var dx = Math.max(0, Math.abs(x - g.x) - Math.abs(g.width) / 2), dy = Math.max(0, Math.abs(y - g.y) - Math.abs(g.height) / 2); return Math.hypot(dx, dy); }
     // (round 31) single player: raiding on (the user: "make the raiding default enabled in singleplayer"), the rules' defaults -
     // the gates break, the walls not; the Options switch's $sp_no_raid turns it off
+    I.raidC4Only = function () { return Number((this.rules || {}).mp_raid_c4_only) === 1; };
     I.raidOff = function () {
         if (!this.connected) { raidWalls = false; raidLevel = RAID_LEVEL_DEF; return Number(getGlobal(this.b, "sp_no_raid")) === 1; }
         var r = this.rules || {}; raidWalls = Number(r.mp_raid_walls) === 1;
@@ -20410,7 +21574,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var M = this.raidMolo || (this.raidMolo = {}), mt = sndType(rt, "t899");
         if (mt) for (i = 0; i < mt.q.length; i++) M[mt.q[i].uid + ":" + (isPuppet(mt.q[i]) ? "c" : "h")] = { x: mt.q[i].x, y: mt.q[i].y, t: t };
         for (k in M) if (t - M[k].t > RAID_MOLO_MS) delete M[k];
-        if (!this.raidOff() && Object.keys(M).length) {
+        // (round 79) the rule mp_raid_c4_only: the fire burns nothing built
+        if (!this.raidOff() && !this.raidC4Only() && Object.keys(M).length) {
             var fires = [], self = this;
             ["t900", "t901"].forEach(function (nm) { var ft = sndType(rt, nm); if (ft) for (i = 0; i < ft.q.length; i++) { var f = ft.q[i];
                 for (k in M) if (Math.hypot(M[k].x - f.x, M[k].y - f.y) <= RAID_MOLO_NEAR) { fires.push(f); break; } } });
@@ -20615,7 +21780,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         // base the nearest was often the window next to it. $mp_lock_gate = the nearest lockable gate (shut, no lock, not a window, not a
         // tent) by its body (box), for patch 97zzb's lock rules
         var lgT = sndType(rt, "t1527"), lg = -1, lgd = 1e9;
-        if (lgT) for (i = 0; i < lgT.q.length; i++) { var lgg = lgT.q[i]; if (!lgg || lgg.visible === false || !(lgg.x > 0) || /^tent/.test(rpAnim(lgg))) continue;
+        if (lgT) for (i = 0; i < lgT.q.length; i++) { var lgg = lgT.q[i]; if (!lgg || (lgg.visible === false && !lgg.__mdzRV) || !(lgg.x > 0) || /^tent/.test(rpAnim(lgg))) continue;   // (12-13: the RV's door is invisible: mdz_rv.js)
             if (Number(lgg.cc[4]) !== 0 || Number(lgg.cc[1]) !== 0 || lgg.Y !== 0) continue;
             if (Math.abs(lgg.x - pos.x) > 260 || Math.abs(lgg.y - pos.y) > 260) continue;
             var lgdd = raidDist(lgg, pos.x, pos.y); if (lgdd <= LOCK_REACH && lgdd < lgd) { lgd = lgdd; lg = lgg.uid; } }
@@ -20657,6 +21822,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         }
         return false;
     };
+    // (round 79) the takeover's length: the rule mp_flag_claim_s (seconds, default FLAG_CLAIM_DEF_S = 3 minutes; it was FLAG_CLAIM_MS, 1 minute)
+    I.flagClaimMs = function () { var r = this.rules && this.rules.mp_flag_claim_s, v = r === undefined || r === null ? FLAG_CLAIM_DEF_S : ruleValue("mp_flag_claim_s", r); return (v || FLAG_CLAIM_DEF_S) * 1000; };
     I.flagTakeOver = function (g, from, u) {
         g.cc[1] = u; g.cc[5] = String(this.nameOfPeer(from)).replace(/[,|]/g, " ").slice(0, 24); g.cc[2] = ""; g.cc[6] = ""; g.cc[7] = ""; g.cc[3] = this.teamOf(from) || "";
         MDZN.flagTakeovers = (MDZN.flagTakeovers || 0) + 1;
@@ -20676,13 +21843,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 if (op && op !== c.from) this.flagTell(op, L("You stopped {0} taking over your flag pole.", this.nameOfPeer(c.from)));
                 continue;
             }
-            if (t - c.t >= FLAG_CLAIM_MS) {
+            if (t - c.t >= this.flagClaimMs()) {
                 this.flagTakeOver(g, c.from, c.u); delete CL[k]; this.flagClaimDirty = true;
                 this.flagTell(c.from, L("You took over the flag pole."));
                 if (op && op !== c.from) this.flagTell(op, L("{0} took over your flag pole.", this.nameOfPeer(c.from)));
                 continue;
             }
-            out[g.uid] = [c.from, this.nameOfPeer(c.from), Math.max(1, Math.ceil((FLAG_CLAIM_MS - (t - c.t)) / 1000))];
+            out[g.uid] = [c.from, this.nameOfPeer(c.from), Math.max(1, Math.ceil((this.flagClaimMs() - (t - c.t)) / 1000))];
         }
         if (this.flagClaimDirty || (Object.keys(out).length && t - (this.flagClaimSentAt || 0) > 4000)) {
             this.flagClaimDirty = false; this.flagClaimSentAt = t; this.sendMsg("all", "fq", JSON.stringify(out));
@@ -20697,7 +21864,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // the takeover running at a pole on this machine: {n: the claimer's name, left: seconds, me}
     I.flagClaimOf = function (g) {
         if (!this.connected || !g) return null;
-        if (this.role === "host") { var c = (this.flagClaims || {})[g.uid]; return c ? { n: this.nameOfPeer(c.from), left: Math.max(1, Math.ceil((FLAG_CLAIM_MS - (now() - c.t)) / 1000)), me: c.from === this.myId } : null; }
+        if (this.role === "host") { var c = (this.flagClaims || {})[g.uid]; return c ? { n: this.nameOfPeer(c.from), left: Math.max(1, Math.ceil((this.flagClaimMs() - (now() - c.t)) / 1000)), me: c.from === this.myId } : null; }
         var i = (this.flagClaimsIn || {})[isPuppet(g) ? g.__mdzPuppet : -1];
         return i && i.end > now() ? { n: i.n, left: Math.ceil((i.end - now()) / 1000), me: i.me } : null;
     };
@@ -20713,8 +21880,12 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // and every 10 s.
     var DOOR_HP = 500, DOOR_REACH = 200;
     function doorKey(x, y) { return Math.round(Number(x)) + "|" + Math.round(Number(y)); }
+    function doorSealedAt(x, y) { try { return typeof MDZN.doorSealed === "function" && !!MDZN.doorSealed(Number(x), Number(y)); } catch (e) { return false; } }
     I.doorApply = function (op, x, y, v) {
         var L2 = this.doorLocks || (this.doorLocks = {}), k = doorKey(x, y), r;
+        // (round 78 C4, the user: "the new building in East Oil Rig should be now locked shut, not even lockpick can open it") a door mdz_vault.js
+        // seals (MDZNet.doorSealed): no pick, no lock, no forcing - it opens only by the vault's own rule (power + the access card)
+        if (doorSealedAt(x, y)) return op === "pick" ? "fail" : op === "lock" ? "locked" : "";
         if (op === "lock") { if (L2[k] > 0) return "locked"; L2[k] = DOOR_HP; r = "ok"; }
         else if (op === "pick") { if (!(L2[k] > 0)) return "nolock"; var p = Math.random(); if (p < 0.5) { delete L2[k]; r = "ok"; } else r = p < 0.85 ? "fail" : "broke"; }
         else if (op === "hit") { if (!(L2[k] > 0)) return ""; L2[k] -= Math.max(0, Math.min(200, Number(v) || 0)); if (L2[k] <= 0) { delete L2[k]; r = "gave"; } else r = ""; }
@@ -21147,12 +22318,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // moving my aim around and i cant properly manually aim to the target") while the aim stick's knob is pushed out in this hold ($mp_sht_used 1 - $mp_sht_out is the fire-by-stick mode's only) at
     // $aim_sens under 100, the aim's angle $sht_ang (degrees: the stick's t507 aim, the crosshair) turns by the knob's turn x $aim_sens %;
     // the events give it the knob's own angle while the knob is not out (the push out - the first shot - goes where it is pushed)
+    var AIM_DEAD = 14;
     I.aimSensTick = function () {
         var rt = this.b, sens = Number(getGlobal(rt, "aim_sens"));
         if (!(sens > 0) || sens >= 100 || Number(getGlobal(rt, "mp_sht_held")) !== 1) { this.sensPrev = null; return; }
         var si = Number(getGlobal(rt, "aim_shb_t")) || 0, kb = si > 0 && rt.S[si] && rt.S[si].q[0], kk = si > 0 && rt.S[si + 1] && rt.S[si + 1].q[0];
         if (!kb || !kk) { this.sensPrev = null; return; }
-        var dx = kk.x - kb.x, dy = kk.y - kb.y; if (Math.hypot(dx, dy) < 4) return;
+        var dx = kk.x - kb.x, dy = kk.y - kb.y; if (Math.hypot(dx, dy) <= AIM_DEAD) { this.sensPrev = null; return; }      // (round 74: at rest near the middle the aim stays)
         var a = Math.atan2(dy, dx) * 180 / Math.PI;
         if (Number(getGlobal(rt, "mp_sht_used")) !== 1 || this.sensPrev === null || this.sensPrev === undefined) { this.sensPrev = a; return; }
         var d = a - this.sensPrev; while (d > 180) d -= 360; while (d < -180) d += 360;
@@ -21202,8 +22374,13 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 var ox = kb && kk ? kk.x - kb.x : 0, oy = kb && kk ? kk.y - kb.y : 0, ol = Math.hypot(ox, oy), push = Math.min(1, ol / AIM_KNOB);
                 // (round 41) the aim's own angle while the knob is out at a sensitivity under 100 % (aimSensTick)
                 if (ol >= 0.5 && Number(getGlobal(rt, "mp_sht_used")) === 1 && Number(getGlobal(rt, "aim_sens")) < 100) { var sa0 = Number(getGlobal(rt, "sht_ang")) * Math.PI / 180; ox = Math.cos(sa0) * ol; oy = Math.sin(sa0) * ol; }
+                // (round 74 C14, the user: "If the circle crosshair is close to the characters position, the crosshair and line of sight misaligned (red
+                // line where it shoot)") the stick's dead middle (AIM_DEAD px: the events aim past it only): the crosshair swung to the thumb's angle,
+                // the shot, the spread and the line of sight stayed on the marker's last place in the world. One aim for all: the last angle, the marker with it
+                var rest = ol <= AIM_DEAD && Number(getGlobal(rt, "mp_sht_used")) === 1; if (rest) { ox = oy = ol = 0; push = 0; }
                 if (ol < 0.5) { ox = Math.cos(this.aimLastA || 0); oy = Math.sin(this.aimLastA || 0); ol = 1; } else this.aimLastA = Math.atan2(oy, ox);
-                var dl = Math.max(80, push * R); ax = body.x + ox / ol * dl; ay = body.y + oy / ol * dl; pp = layerToPage(B, ax, ay); frac = push; }
+                var dl = Math.max(80, push * R); ax = body.x + ox / ol * dl; ay = body.y + oy / ol * dl; pp = layerToPage(B, ax, ay); frac = push;
+                if (rest && steady && marker && !(Number(marker.cc[0]) >= 0)) { var mp2 = fitPin(marker); if (mp2 && mp2.Gb) mp2.Gb = null; marker.x = ax; marker.y = ay; marker.P(); M.aimRest = (M.aimRest || 0) + 1; } }
         }
         // the camera's lead
         var lx = 0, ly = 0, Lmax = 0;
@@ -21282,10 +22459,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         if (!this.steerSolids) this.steerSolids = this.steerNames.map(function (nm) { return sndType(rt, nm); }).filter(Boolean);
         var me = rt.S[181] && rt.S[181].q.filter(function (i) { return !i.__mdzRemoteVisual && !i.__mdzHurtbox; })[0];
         STEER_TYPES.forEach(function (nm, k) { var T = sndType(rt, nm), slot = k + 1; if (!T) return; T.q.forEach(function (c) {
-            if (!c.cc || !c.cc[18] || !(c.x > 0) || isPuppet(c)) return;
+            if (!c.cc || !c.cc[18] || !(c.x > 0 || c.y > 0) || isPuppet(c)) return;   // (12-23 Q20: the west rig lies at x < 0; parked slots at x and y < 0)
             var pt = Number(getGlobal(rt, "comp_pt_" + slot)) || 0, tx, ty;
             if (pt) { tx = Number(getGlobal(rt, (pt === 1 ? "comp_bx_" : "comp_ax_") + slot)); ty = Number(getGlobal(rt, (pt === 1 ? "comp_by_" : "comp_ay_") + slot)); }
-            else if (!c.cc[31] && me && Math.hypot(me.x - c.x, me.y - c.y) > 90) { tx = me.x; ty = me.y; }
+            else if (!c.cc[31] && me && !(t - (c.__mdzNavOn || 0) < 500) && Math.hypot(me.x - c.x, me.y - c.y) > 90) { tx = me.x; ty = me.y; }
             else { c.__mdzSteer = null; return; }
             var st = c.__mdzSteer || (c.__mdzSteer = { x: c.x, y: c.y, t: t });
             if (Math.hypot(c.x - st.x, c.y - st.y) > 3) { st.x = c.x; st.y = c.y; st.t = t; return; }
@@ -21341,7 +22518,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     //   - (the user: "maybe use a different button texture, the wooden one doesnt fit well on it") a row's plate shows nothing (its
     //     animation "opt_blank" - it stays for its taps): patch 97za's button (OPTROW, var 0 = slot x 3 + piece) is drawn under it
     // Moves only what is not in place yet (a laid-out screen stays as it is). MDZN.optLayout: the last layout (for the probes).
-    var OPT_TOP = 80, OPT_BOT = 52, OPT_W = 640, OPT_TAB_H = 34, OPT_TAB_LIFT = 4, OPT_TAB_JOIN = 6, OPT_ROW = 42, OPT_ROW_MIN = 26, OPT_PAD_X = 18, OPT_PAD_Y = 12,
+    var OPT_TOP = 80, OPT_BOT = 52, OPT_W = 640, OPT_TAB_H = 34, OPT_TAB_LIFT = 4, OPT_TAB_JOIN = 6, OPT_ROW = 42, OPT_ROW_MIN = 20, OPT_PAD_X = 18, OPT_PAD_Y = 12,
         OPT_EDGE = 14, OPT_BACK_W = 120, OPT_COL_GAP = 14, OPT_TWO_COLS_W = 440, OPT_TAB_CAP = 16, OPT_ROW_CAP = 4, OPT_OFF = -3000, OPT_PT = 15;
     // (round 39, the user: "i want the new options menu to use the vanilla buttons instead, the ones used maybe in the New game, black
     //  buttons, or green button") the rows' buttons are the New game screen's Map button (images/menu_btn_map-sheet0.png: black,
@@ -21371,25 +22548,128 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // and the bottom; on leaving, the layer's scale goes back. MDZN.subFit: the last fit (the probes)
     var SUBFIT = { keys: { layer: "menu_elements", types: [1454, 1465], banner: true, bottom: 52 },             // (bottom: the menu's black bar, 48 px, drawn above menu_elements)
         ctl_choice: { layer: "achieves", types: [1454, 1465, 1506, 1507, 1875], banner: false },
-        stick: { layer: "test", types: [415, 630, 1052, 1053, 1455, 1456, 1464, 1465], banner: false } };
+        stick: { layer: "test", types: [415, 630, 1052, 1053, 1455, 1456, 1464, 1465], banner: false },
+        // (round 67 b) the wiki's page: its texts (cfg.texts), by their boxes
+        wiki: { layer: "achieves", types: [], texts: true, banner: false, cover: [[660, 2, 1], [827, -1, 0]], corner: [662], lift: true } };
     var SUBFIT_EDGE = 6, SUBFIT_MIN = 0.35, SUBFIT_TL = { 1464: 1, 1465: 1 }, SUBFIT_TM = { 415: 1 };
+    // ---- (round 67 d) the wiki centred and fitted (subFitTick's "wiki": cfg.lift) --------------------------------------------------------
+    // The user 12-10 (a phone): "the wiki is somewhat a little way smaller and the close button is closer to the middle instead of being in
+    // the top right corner". The wiki is laid out for 720 px of height with its content in the lower two thirds (cards from ~ y 230); scaled
+    // about the screen's middle it had to shrink to ~ 0.5 on a 372 px tall screen. Its pieces cannot be moved one by one (the cards are
+    // pinned to the drag strip t827, the description and the stat rows are placed from each other - moved apart they came apart), so the
+    // LAYER'S VIEW is moved instead: the layer's canvas -> layer conversion (q.prototype.Wa - the view (q.mq -> Jp) and every touch on the
+    // layer come from it) gets a vertical offset on this layer only (layer.__mdzOffY, layer units: the view's middle moves down = the
+    // content moves up). The content - every visible piece where the game put it, from the cards' top to the page's last piece, a text by
+    // its drawn lines - is centred on the screen, then the layer scaled to fit. The rust panel t660 v0 2 and the strip keep covering the
+    // (moved) screen, the close button t662 its corner and its size. Leaving the wiki: the offset back to 0 (subFitTick).
+    I.subLift = function (cfg, cur, L, sec) {
+        var rt = this.b, W = rt.ga, H = rt.fa; if (!(W > 0 && H > 0)) return true;
+        // (canvas -> layer: Wa - the view and the touches; layer -> canvas: Ra - where a Text draws itself: both moved alike)
+        if (!L.__mdzWa && typeof L.Wa === "function" && typeof L.Ra === "function") { var ownWa = L.Wa, ownRa = L.Ra;
+            L.Wa = function (x, y, gx) { var v = ownWa.apply(this, arguments); return gx ? v : v + (this.__mdzOffY || 0); };
+            L.Ra = function (x, y, gx, da) { return ownRa.call(this, x, y - (this.__mdzOffY || 0), gx, da); };
+            L.__mdzWa = true; }
+        var off = L.__mdzOffY || 0, base = cur.base, z0 = L.Lc() || 1, unit = z0 / (L.scale || 1) * base;
+        var lay = L.Eb, cx = lay ? (lay.scrollX - rt.Mx) * L.Rb + rt.Mx : (L.Ca + L.Ha) / 2, vcy = lay ? (lay.scrollY - rt.Nx) * L.Sb + rt.Nx : (L.Da + L.Ga) / 2 - off;
+        if (!(isFinite(cx) && isFinite(vcy))) { cx = (L.Ca + L.Ha) / 2; vcy = (L.Da + L.Ga) / 2 - off; }
+        var hw = W / unit / 2, hh = H / unit / 2, skipT = {};
+        [660, 827].concat(cfg.corner || []).forEach(function (t) { skipT[t] = 1; });
+        var y0 = 1e9, y1 = -1e9, rx = 0, n = 0, strip = (rt.S[827] && rt.S[827].q || []).filter(function (i) { return i && i.C === L; });
+        // (round 67 e) the cards' rows scroll sideways: a type with a piece wholly outside the view sideways is a row - all its pieces count,
+        // for the height only, wherever the strip has scrolled them (measured in view only, the page re-scaled while dragging)
+        var rowT = {}; (L.q || []).forEach(function (i) { if (!i || i.visible === false || typeof i.text === "string" || i.x < -1500 || i.y < -1500) return;
+            i.la && i.la(); var k = i.ka; if (k && (k.right < cx - hw || k.left > cx + hw) && k.bottom > vcy - hh * 1.6 && k.top < vcy + hh * 1.6) rowT[rt.S.indexOf(i.type)] = 1; });
+        (L.q || []).forEach(function (i) {
+            if (!i || i.visible === false || !(i.opacity > 0) || i.x < -1500 || i.y < -1500) return;
+            var ti = rt.S.indexOf(i.type); if (skipT[ti]) return;
+            i.la && i.la(); var k = i.ka; if (!k) return;
+            if (rowT[ti] && typeof i.text !== "string") { if (k.bottom > vcy - hh * 1.6 && k.top < vcy + hh * 1.6) { y0 = Math.min(y0, k.top); y1 = Math.max(y1, k.bottom); n++; } return; }
+            if (k.right < cx - hw || k.left > cx + hw || k.bottom < vcy - hh * 1.6 || k.top > vcy + hh * 1.6) return;      // parked (wholly outside sideways, far above / below)
+            var l = k.left, r = k.right, top = k.top, bot = k.bottom;
+            if (typeof i.text === "string") { if (!i.text.trim()) return; var ff = fitFontOf(i); if (ff) { var lw = 0, nl = 0; String(i.text).split("\n").forEach(function (ln) { lw = Math.max(lw, fitMeasure(ff, ln)); nl++; });
+                var af = (Number(i.Wf) || 0) / 2; if (lw > 0 && lw < r - l) { l = l + (r - l - lw) * af; r = l + lw; }          // (Text .Wf: 0 left / 1 centre / 2 right)
+                var pm = /(\d+(\.\d+)?)pt/.exec(ff), lh = pm ? Number(pm[1]) * 4 / 3 * 1.25 : 0; if (lh > 0 && top + nl * lh < bot) bot = top + nl * lh; } }
+            var pd = fitPin(i), onStrip = !!(pd && pd.Gb && strip.indexOf(pd.Gb) >= 0);              // a card: its row scrolls sideways
+            // (round 70) a TEXT counts sideways however wide it is: only wide art (backgrounds) is skipped - an item card's description
+            // (Text t683, 700 wide) on a 568 px phone ran off both edges, being "wider than the screen" was what kept it out of the fit
+            y0 = Math.min(y0, top); y1 = Math.max(y1, bot); if (!onStrip && (typeof i.text === "string" || r - l < W / unit)) rx = Math.max(rx, cx - l, r - cx); n++;
+        });
+        if (!n) return false;
+        var e = 22 * fitDpr(), k = Math.min(1, (H - 2 * e) / Math.max(1e-6, (y1 - y0) * unit), (W / 2 - e) / Math.max(1e-6, rx * unit)); k = Math.max(SUBFIT_MIN, k);
+        // (round 67 e) a steady page: the scale moves by 2 % or more, the offset by 4 units or more - not for a few pixels of a card
+        var want = base * k; if (Math.abs(want - L.scale) > Math.max(0.004, 0.02 * L.scale) || (k >= 1 && L.scale !== base)) { L.scale = want; rt.X = true; } cur.set = L.scale; k = L.scale / base;
+        var noff = (y0 + y1) / 2 - vcy; if (k >= 1 && (y0 - vcy) * unit >= -H / 2 && (y1 - vcy) * unit <= H / 2) noff = 0;   // (it fits as the game laid it out: as it is)
+        if (Math.abs(noff - off) >= 4 || (noff === 0 && off !== 0)) { L.__mdzOffY = noff; rt.X = true; }
+        var cyv = vcy + (L.__mdzOffY || 0), zf = unit * k, cw = W / zf + 4, chh = H / zf + 4;
+        // the strip (the cards follow its pin), the rust panel, the close button - on the moved view
+        var shh = chh + 2 * Math.abs(L.__mdzOffY || 0);                 // the strip: at the game's place (its cards follow it), tall enough for the moved view
+        var vT = cyv - H / zf / 2, vB = cyv + H / zf / 2;              // the view's top / bottom after this fit
+        strip.forEach(function (i) { if (i.visible === false) return; var sh = 2 * Math.max(Math.abs(i.y - vT), Math.abs(vB - i.y)) + 8;
+            if (Math.abs(i.height - sh) > 0.5) { i.height = sh; i.P(); rt.X = true; } });
+        ((rt.S[660] && rt.S[660].q) || []).forEach(function (i) { if (!i || i.C !== L || i.visible === false || Number(i.cc && i.cc[0]) !== 2) return;
+            if (Math.abs(i.width - cw) > 0.5 || Math.abs(i.height - chh) > 0.5 || Math.abs(i.x - cx) > 0.5 || Math.abs(i.y - cyv) > 0.5) { i.x = cx; i.y = cyv; i.width = cw; i.height = chh; i.P(); rt.X = true; } });
+        (cfg.corner || []).forEach(function (t) { ((rt.S[t] && rt.S[t].q) || []).forEach(function (i) {
+            if (!i || i.C !== L || i.visible === false || i.x < -1500) return;
+            // (its own size in the base scale's px, 6 px in from the screen's top-right corner)
+            if (!i.__sfC || i.__sfC.uid !== i.uid) i.__sfC = { uid: i.uid, w: Math.abs(i.width), h: Math.abs(i.height) };
+            var c = i.__sfC, pw = c.w * unit, ph = c.h * unit, mg = 6 * fitDpr(), nw = c.w * unit / zf, nh = c.h * unit / zf;
+            if (Math.abs(Math.abs(i.width) - nw) > 0.3 || Math.abs(Math.abs(i.height) - nh) > 0.3) { i.width = nw * (i.width < 0 ? -1 : 1); i.height = nh * (i.height < 0 ? -1 : 1); i.P(); rt.X = true; }
+            i.la && i.la(); var bk = i.ka; if (!bk) return;
+            var wantR = cx + (W / 2 - mg) / zf, wantT = cyv + (mg - H / 2) / zf, mx = wantR - bk.right, my = wantT - bk.top;
+            if (Math.abs(mx) > 0.3 || Math.abs(my) > 0.3) { i.x += mx; i.y += my; i.P(); rt.X = true; } }); });
+        MDZN.subFit = { sec: sec, layer: cfg.layer, k: Math.round(k * 1000) / 1000, offY: Math.round(L.__mdzOffY || 0), box: [cx - rx, y0, cx + rx, y1].map(Math.round), screen: [W, H], pieces: n };
+        return true;
+    };
+    // ---- (round 74 C1) the main menu's banner and bar follow the window -----------------------------------------------------------------
+    // The user: "when ... my window is set to a small height and wider width or a small window game size, the options menu ... has its top and
+    // below overflowed behind the main menu footer and header". The rows were laid out for the new size, but the game places the banner (sky
+    // t665 + skyline t661 pinned to it, logo t411, version t756) and the bottom bar (t668, its text t413) once, as the menu opens: after a
+    // resize (a phone turned, its browser's bars) they stood where the old edges were - over the rows, or out of sight. Every menu page, at
+    // the tick the canvas changes: the top ones by the top edge's way, the bar / the two texts to their places on the new edges
+    I.menuBarsTick = function () {
+        var rt = this.b, bar = rt.S[668] && rt.S[668].q; if (!bar || !bar.length) { this.mbars = null; return; }
+        var W = rt.ga, H = rt.fa, B = this.mbars; if (!(W > 0 && H > 0)) return;
+        if (!B || B.lay !== rt.wa) { this.mbars = { lay: rt.wa, W: W, H: H }; return; }
+        if (Math.abs(B.W - W) < 0.5 && Math.abs(B.H - H) < 0.5) return;
+        var dH = H - B.H; B.W = W; B.H = H; MDZN.menuBars = (MDZN.menuBars || 0) + 1;
+        // (the skyline's lower edge, measured with the menu opened at 300 to 720 px: 38 px + 0.0857 x the height - the logo stays at the top)
+        [665, 661, 411].forEach(function (t) { (rt.S[t] && rt.S[t].q || []).forEach(function (o) { var z = o.C && o.C.Lc() || 1; o.y -= dH * (t === 411 ? 0.5 : 0.5 - 0.0857) / z; o.P(); }); });
+        var edge = function (o) { var L = o.C, z = L && L.Lc() || 1, cx = (L.Ca + L.Ha) / 2, cy = (L.Da + L.Ga) / 2; return { l: cx - W / z / 2, t: cy - H / z / 2, w: W / z, b: cy + H / z / 2, cx: cx }; };
+        bar.forEach(function (o) { var e = edge(o); if (Math.abs(o.y - (e.b - dH / 2 / (o.C.Lc() || 1))) > 8) return;      // (a template bar is parked off the screen)
+            o.x = e.cx; o.y = e.b; o.width = e.w + 20; o.P(); });
+        (rt.S[756] && rt.S[756].q || []).forEach(function (o) { var e = edge(o); o.x = e.l; o.y = e.t; o.P(); });
+        (rt.S[413] && rt.S[413].q || []).forEach(function (o) { var e = edge(o); o.x = e.l + 6; o.y = e.b - 48; o.width = e.w - 12; o.P(); });
+        rt.X = true;
+    };
     I.subFitTick = function () {
         var rt = this.b, sec = rt && rt.wa ? String(getGlobal(rt, "menu_section") || "") : "", cfg = SUBFIT[sec] || null;
         var cur = this.subFitOn, L = null;
         if (cfg) L = (rt.wa.ua || []).filter(function (l) { return l && l.name === cfg.layer; })[0] || null;
         if (cur && (!cfg || cur.L !== L || cur.lay !== rt.wa)) {           // left the screen (or the layout changed): its layer's scale back
             if (cur.lay === rt.wa && cur.L && Math.abs(cur.L.scale - cur.set) < 1e-6) { cur.L.scale = cur.base; rt.X = true; }
+            if (cur.L && cur.L.__mdzOffY) { cur.L.__mdzOffY = 0; rt.X = true; }          // (round 67 d) the wiki's view offset
             this.subFitOn = cur = null;
         }
         if (!cfg || !L) return;
         if (!cur) cur = this.subFitOn = { L: L, lay: rt.wa, base: L.scale || 1, set: L.scale || 1, sec: sec };
         if (Math.abs(L.scale - cur.set) > 1e-6) { cur.base = L.scale || 1; cur.set = cur.base; }     // the game set its own scale: start from it
+        if (cfg.lift && this.subLift(cfg, cur, L, sec)) return;          // (round 67 d) the wiki: lifted to the middle, then fitted
         var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, n = 0;
         cfg.types.forEach(function (t) { ((rt.S[t] && rt.S[t].q) || []).forEach(function (i) {
             if (!i || i.C !== L || !i.visible || i.x < -1500 || i.y < -1500) return;
             var w = Math.abs(i.width || 0), h = Math.abs(i.height || 0); if (!w || !h) return;
             var ox = SUBFIT_TL[t] ? 0 : 0.5, oy = SUBFIT_TL[t] || SUBFIT_TM[t] ? 0 : 0.5;     // (the UI kit's texts: x / y their top left; t415 its top middle)
             x0 = Math.min(x0, i.x - w * ox); x1 = Math.max(x1, i.x + w * (1 - ox)); y0 = Math.min(y0, i.y - h * oy); y1 = Math.max(y1, i.y + h * (1 - oy)); n++; }); });
+        // (the layer also parks other screens' texts outside the view - the achievements list: only texts touching the screen at the
+        //  layer's base scale count; the page's own run past its edges, the parked ones lie wholly outside)
+        var tzb = (L.Lc() || 1) / (L.scale || 1) * cur.base, thw = rt.ga / tzb / 2, thh = rt.fa / tzb / 2, tcx = (L.Ca + L.Ha) / 2, tcy = (L.Da + L.Ga) / 2;
+        if (cfg.texts) (L.q || []).forEach(function (i) {
+            if (!i || typeof i.text !== "string" || !i.text.trim() || i.visible === false || !(i.opacity > 0) || i.x < -1500 || i.y < -1500) return;
+            i.la && i.la(); var k = i.ka; if (!k || k.right < tcx - thw || k.left > tcx + thw || k.bottom < tcy - thh || k.top > tcy + thh) return;
+            // (round 67 d) what it draws: its longest line (centred in its box - the description's box is the layout's whole width)
+            var tw = k.right - k.left, ff = fitFontOf(i); if (ff) { var lw = 0; String(i.text).split("\n").forEach(function (ln) { lw = Math.max(lw, fitMeasure(ff, ln)); }); if (lw > 0 && lw < tw) tw = lw; }
+            var tmid = (k.left + k.right) / 2;
+            x0 = Math.min(x0, tmid - tw / 2); x1 = Math.max(x1, tmid + tw / 2); y0 = Math.min(y0, k.top); y1 = Math.max(y1, k.bottom); n++; });
         if (!n) return;
         var base = cur.base, z0 = L.Lc() || 1, cx = (L.Ca + L.Ha) / 2, cy = (L.Da + L.Ga) / 2, W = rt.ga, H = rt.fa;      // (the canvas: px)
         if (!(W > 0 && H > 0)) return;
@@ -21402,14 +22682,320 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var want = base * k;
         if (Math.abs(want - L.scale) > 0.004) { L.scale = want; rt.X = true; }
         cur.set = L.scale;
+        // (round 67 b) a background sized to the screen (cfg.cover: type, var 0) stays over the whole screen at the smaller scale
+        //  cover: [type, var 0 (-1: any), 1 both ways / 0 its height and vertical place only (a strip that scrolls sideways)]
+        if (cfg.cover) { var czf = unit * k, cw = W / czf + 4, chh = H / czf + 4; cfg.cover.forEach(function (cv) { ((rt.S[cv[0]] && rt.S[cv[0]].q) || []).forEach(function (i) {
+            if (!i || i.C !== L || i.visible === false || (cv[1] >= 0 && Number(i.cc && i.cc[0]) !== cv[1])) return;
+            if (cv[2] && (Math.abs(i.width - cw) > 0.5 || Math.abs(i.x - cx) > 0.5)) { i.x = cx; i.width = cw; i.P(); rt.X = true; }
+            if (Math.abs(i.height - chh) > 0.5 || Math.abs(i.y - cy) > 0.5) { i.y = cy; i.height = chh; i.P(); rt.X = true; } }); }); }
+        // (round 67 d) cfg.corner: a button kept at its screen distance from the top-right corner and its size while the layer is smaller
+        // (the game places it in the base scale's units: the distance is read from those, once per object)
+        if (cfg.corner) { var kzf = unit * k; cfg.corner.forEach(function (t) { ((rt.S[t] && rt.S[t].q) || []).forEach(function (i) {
+            if (!i || i.C !== L || i.visible === false || i.x < -1500) return;
+            if (!i.__sfC || i.__sfC.uid !== i.uid) i.__sfC = { uid: i.uid, rx: (cx + W / 2 / unit - i.x) * unit, ty: (i.y - (cy - H / 2 / unit)) * unit, w: i.width, h: i.height };
+            var c = i.__sfC, nx = cx + (W / 2 - c.rx) / kzf, ny = cy + (c.ty - H / 2) / kzf, nw = c.w * unit / kzf, nh = c.h * unit / kzf;
+            if (Math.abs(i.x - nx) > 0.3 || Math.abs(i.y - ny) > 0.3 || Math.abs(i.width - nw) > 0.3 || Math.abs(i.height - nh) > 0.3) { i.x = nx; i.y = ny; i.width = nw; i.height = nh; i.P(); rt.X = true; } }); }); }
         MDZN.subFit = { sec: sec, layer: cfg.layer, k: Math.round(k * 1000) / 1000, box: [x0, y0, x1, y1].map(Math.round), screen: [W, H] };
+    };
+    // ---- (round 67) the in-game pause menu and the weapon panel fit the screen -----------------------------------------------------
+    // The user 12-09: "the weapon stats ... does not adapt in any screen sizes, specially on small window or small screen devices like
+    // phones" and "the options menu is not properly being resized fit adapting on any screen size or device phone screens".
+    // pauseFit (every tick while the pause menu shows: its plate t630 v0 66 on GUI_elements, Map layout, $helpmenu_on 1): the pause
+    // menu is the game's column (its board t438, plates t630 and their captions t415) plus what later rounds put around it, each at
+    // its own spot - the side plates (Shoot button 9706, AutoMelee 9705, ...), the GUI Scale box (t660 + the UI kit's track t1455, knob
+    // t1456, texts t1464), "Host this world" (plate 9868) and on a PC the key guide (patch 97zzn K: KGBG / KGTXT). On a phone they ran
+    // into the HUD buttons and off the screen. Now: blocks side by side - [key guide] [the game's column] [the others, stacked] -
+    // the whole group centred in the part of the screen the HUD leaves (PZ_SAFE: px from each edge), GUI_elements scaled down (never up)
+    // when it is still too big, its scale back when the menu closes (the game sets it only in Device_check). A caption wider than its
+    // plate (a long translation) gets a smaller font. Every piece keeps its first-seen place as the reference (keyed by its UID - the
+    // runtime recycles destroyed objects), so the layout is the same every tick. MDZN.pzFit: the last layout (the probes).
+    // invFit (every tick while the gun pack's weapon panel is open: its picture t1959 g1b_panel / slot boxes t1960 g1b_box on GUI_overs):
+    // the panel is drawn at fixed offsets left of the inventory, which is narrower on a narrow screen (a phone 16:9: the stats' left half
+    // off the screen) - the inventory's layers (INV_FIT_LAYERS) are scaled down together about the screen's middle until the panel is
+    // inside (INV_EDGE px), back when it closes. MDZN.invFit: the last fit.
+    var PZ_SAFE = { top: 50, bot: 28, side: 62 }, PZ_GAP = 12, PZ_MIN = 0.45, PZ_CAP_PAD = 14, PZ_DIM = 0.3;
+    // (round 68 b) the PC key bar: at most PZ_KB_MAX of the screen's height, its font down to PZ_KB_MINF css px; past that the items
+    // leave in this order (their index in 97zzs D's list: 0 W 1 S 2 A 3 D 4 Shift 5 Ctrl 6 Space 7 Q 8 R 9 X 10 J 11 B 12 H 13 L 14 T
+    // 15 Z 16 G 17 E 18 F 19 V 20 Tab 21 M 22 P 23 Y 24 C 25 Esc 26 Mouse) - moving, fire, aim, reload, interact, inventory, Esc stay
+    var PZ_KB_MAX = 0.22, PZ_KB_MINF = 8, PZ_KB_DROP = [28, 27, 11, 12, 13, 16, 15, 14, 26, 24, 23, 22, 21, 19, 9, 10, 29, 5, 4],   // (round 74: 26-28 = eat, zoom in / out; 29 = the mouse)
+        PZ_KB_DROP_PAD = [24, 23, 22, 21, 20, 19, 18, 16, 11, 10, 14, 13, 12, 17, 15, 8, 9];
+    var INV_FIT_LAYERS = ["GUI", "Rust_layer", "GUI_overs", "GUI_drag", "Gui_counters"], INV_EDGE = 6, INV_MIN = 0.5;
+    var fitLayer = function (rt, nm) { return (rt.wa && rt.wa.ua || []).filter(function (l) { return l && l.name === nm; })[0] || null; };
+    var fitDpr = function () { var c = document.getElementById("c2canvas"); if (!c) return 1; var rc = c.getBoundingClientRect(); return rc.width > 0 ? c.width / rc.width : 1; };
+    var fitFontProp = null;
+    var fitFontOf = function (i) {
+        if (fitFontProp && typeof i[fitFontProp] === "string") return i[fitFontProp];
+        for (var k in i) { var v = i[k]; if (typeof v === "string" && /^(bold |italic )*\d+(\.\d+)?pt /.test(v)) { fitFontProp = k; return v; } }
+        return null;
+    };
+    var fitMeasure = (function () { var cv = null; return function (font, text) { if (!cv) cv = document.createElement("canvas").getContext("2d"); cv.font = font; return cv.measureText(String(text || "")).width; }; })();
+    var fitPin = function (i) { var d = i.da || []; for (var k = 0; k < d.length; k++) if (d[k] && "Gb" in d[k] && "vp" in d[k]) return d[k]; return null; };
+    var fitRepin = function (i) { var d = fitPin(i), o = d && d.Gb; if (!o) return; d.pm = Math.atan2(i.y - o.y, i.x - o.x) - (o.u || 0); d.mg = Math.hypot(i.x - o.x, i.y - o.y); d.xd = d.Vj = i.u || 0; d.cq = o.u || 0; };
+    I.pauseFitTick = function () { this.fitDrawHook(); try { this.pauseFit(); } catch (e) { if (!I.__pzWarned) { I.__pzWarned = true; console.warn("[MDZNet] pauseFit", e); } } };
+    // (round 67 d, the user: "theres a split second of it showing flickering" - opening the pause menu, changing the GUI Scale) MDZNet's tick
+    // runs apart from the frame's events: what they made / rescaled was drawn once before the fit moved it (the key guide's caps at the old
+    // panel's size, its rows at the old places, the menu at the new GUI scale). The fits run again right before every frame is drawn:
+    // the runtime's draw entries (rt.nb WebGL, rt.zc canvas - the dedicated server's render=0 swaps them too) wrapped once per runtime
+    I.fitDrawHook = function () {
+        var rt = this.b, self = this; if (!rt || rt.__mdzFitDraw) return; rt.__mdzFitDraw = true;
+        var wrap = function (key) { var own = rt[key]; if (typeof own !== "function") return;
+            rt[key] = function () { try { self.subFitTick(); self.pauseFit(); self.invFit(); } catch (e) { if (!I.__fdWarned) { I.__fdWarned = true; console.warn("[MDZNet] fit before draw", e); } } return own.apply(this, arguments); }; };
+        wrap("nb"); wrap("zc");
+    };
+    // (round 68 d) the menu closed: the other GUI_elements pieces pauseFit held in place get their own place / size / font back (a piece
+    // the game moved since is the game's: left alone)
+    I.pzKeepBack = function (cur) { var rt = this.b, keep = cur && cur.keep; if (!keep) return;
+        var TX = rt.S[415] && rt.S[415].ja && rt.S[415].ja.n;
+        Object.keys(keep).forEach(function (u) { var o = keep[u], i = o.i; if (!i || String(i.uid) !== u || i.x < -1000) return;
+            if (Math.abs(i.x - o.lx) > 0.01 || Math.abs(i.y - o.ly) > 0.01) return;
+            i.x = o.x; i.y = o.y; i.width = o.w; i.height = o.h; i.P(); if (fitPin(i)) fitRepin(i);
+            if (o.pt && o.lpt !== undefined && TX && TX.aC) TX.aC.call(i, o.pt); });
+        cur.keep = null; rt.X = true; };
+    I.pauseFit = function () {
+        var rt = this.b, cur = this.pzOn;
+        // (round 67 d: not $helpmenu_on - the game's "Options" shows the menu, then Waits 0.1 s before setting it; the pause plate 66, made
+        //  nowhere else, is the menu - as patch 97zzn K's key guide tests)
+        var L = rt && rt.wa && rt.wa.name === "Map" ? fitLayer(rt, "GUI_elements") : null;
+        var on = function (i) { return i && i.C === L && i.x > -1000 && i.y > -1000 && i.visible !== false; };
+        var q = function (t) { return L && t > 0 && rt.S[t] && rt.S[t].q ? rt.S[t].q.filter(on) : []; };
+        var plates = q(630), head = plates.filter(function (p) { return Number(p.cc && p.cc[0]) === 66; })[0];
+        // (round 79 Q33, the user: "HUD got 20% opacity ... after quick save, quick load at oil rig, or when loading in a world in saves") the game's
+        // saves keep a layer's opacity: one made with this menu open (Quick save is in it; a pause / app switch saves too) kept GUI_controls
+        // dimmed, and after the load nothing here had the old value - the HUD stayed at PZ_DIM. The game never sets this layer's opacity:
+        // with the menu closed, PZ_DIM exactly is ours - back to full
+        if (!head) { var hud0 = L ? fitLayer(rt, "GUI_controls") : null; if (hud0 && Math.abs(hud0.opacity - PZ_DIM) < 1e-6) { hud0.opacity = cur && cur.hud === hud0 && Math.abs(cur.hudOp - PZ_DIM) > 1e-6 ? cur.hudOp : 1; rt.X = true; I.pzUndim = (I.pzUndim || 0) + 1; }
+            if (cur) { if (cur.L && Math.abs(cur.L.scale - cur.set) < 1e-6) { cur.L.scale = cur.base; rt.X = true; }
+            if (cur.hud && Math.abs(cur.hud.opacity - PZ_DIM) < 1e-6) { cur.hud.opacity = cur.hudOp; rt.X = true; }
+            this.pzKeepBack(cur); this.pzOn = null; } return; }
+        if (!cur || cur.L !== L) cur = this.pzOn = { L: L, base: L.scale || 1, set: L.scale || 1 };
+        // the HUD's buttons (GUI_controls: the aim switch, target, melee stick ...) showed between and through the menu's plates: dimmed
+        // while it is open (the game only ever sets that layer's visibility), back when it closes
+        var hud = fitLayer(rt, "GUI_controls");
+        if (hud && !cur.hud) { cur.hud = hud; cur.hudOp = hud.opacity; }
+        if (hud && Math.abs(hud.opacity - PZ_DIM) > 1e-6) { if (Math.abs(hud.opacity - cur.hudOp) > 1e-6 && hud.opacity !== PZ_DIM) cur.hudOp = hud.opacity; hud.opacity = PZ_DIM; rt.X = true; }
+        if (Math.abs(L.scale - cur.set) > 1e-6) { cur.base = L.scale || 1; cur.set = cur.base; }       // the game set its own scale (Device_check): from it
+        // (round 68, the user: "the slider in pause menu in gui scale and prolly other sliders arent sliding the knob, as i change it to 75 or
+        //  125 the knob seems to be stuck but the number is changing") move() put every piece back at its first-seen place + the menu's shift each
+        //  tick: the knob the game slid (t1456 on its track) went straight back. Now each piece remembers where the fit last put it (lx / ly);
+        //  found somewhere else, the game moved it - the move is taken into its reference place, so the fit shifts the knob's NEW spot
+        var orig = function (i) { var o = i.__pz; if (!o || o.uid !== i.uid) o = i.__pz = { uid: i.uid, x: i.x, y: i.y };
+            else if (o.lx !== undefined && (Math.abs(i.x - o.lx) > 0.01 || Math.abs(i.y - o.ly) > 0.01)) { o.x += i.x - o.lx; o.y += i.y - o.ly; o.lx = i.x; o.ly = i.y; o.moves = (o.moves || 0) + 1; }
+            return o; };
+        var all = []; [438, 630, 415, 660, 1455, 1456, 1464].forEach(function (t) { q(t).forEach(function (i) { orig(i); all.push(i); }); });
+        // (round 69, the user's screenshot of the pause menu in a session: "the grid coordinates and grid lines toggles are not properly
+        //  positioned aswell as when change the GUI scale") a menu panel's own pieces that are none of the types above - the session's
+        //  "Map grid" box (t660 v0 8090): its title / row texts t1500 and its switches t1524 / t1525 - stayed where the game put them while
+        //  their box moved and scaled with the menu (round 68 d even held them on the screen: "Grid coordinates" under the GUI Scale box).
+        //  Every other visible piece whose first-seen middle is inside a menu panel (t660, by its first-seen box) is the menu's
+        var pans = q(660).map(function (p) { p.la && p.la(); var o = orig(p), kk = p.ka, hw = (kk.right - kk.left) / 2, hh = (kk.bottom - kk.top) / 2; return [o.x - hw - 2, o.y - hh - 2, o.x + hw + 2, o.y + hh + 2]; });
+        if (pans.length) { var inAll = {}; all.forEach(function (i) { inAll[i.uid] = 1; });
+            // (round 78 G2) a piece pinned to something outside the menu follows its pin, never the menu: the PC keybindings page's row
+            //  texts (UI kit t1465, pinned to their tab t1454) inside the GUI Scale box under the page went up with the menu's shift
+            //  (-43 px: "Move forward" on the title line, "Move left" on the first row) while their tabs stayed
+            (L.q || []).forEach(function (i) { if (!i || inAll[i.uid] || !on(i)) return; var pn = fitPin(i); if (pn && pn.Gb && !inAll[pn.Gb.uid]) return; var o = orig(i);
+                if (pans.some(function (b) { return o.x >= b[0] && o.x <= b[2] && o.y >= b[1] && o.y <= b[3]; })) { all.push(i); inAll[i.uid] = 1; } });
+            if (MDZN) MDZN.pzPanelPieces = all.length; }
+        // the PC key guide (patch 97zzn K, its look by 97zzs D): the bar KGBG by its picture, its Text type KGTXT made right after it, the
+        // key caps KGCAP by theirs (instances only while the guide shows: looked for until found)
+        if (!(this.pzKg > 0 && this.pzCap > 0) && Number(getGlobal(rt, "GUI_control_type")) === 2) { var kg = -1, kc = -1; rt.S.forEach(function (T, k) { var o = T && T.q && T.q[0], f = o && o.mc, src = f && f.N && f.N.src || "";
+            if (kg < 0 && /kg_bar\.png|keyguide_bg/.test(src)) kg = k; if (kc < 0 && /kg_cap\.png/.test(src)) kc = k; }); if (kg > 0) this.pzKg = kg; if (kc > 0) this.pzCap = kc; }
+        // ((round 68 b) the caps whatever their visibility too: the bar hides a left-out key's cap - listed by "on", the next tick's caps
+        //  were one short and every cap after it paired with the wrong key)
+        var KG = this.pzKg > 0 && rt.S[this.pzKg] ? rt.S[this.pzKg].q.filter(function (i) { return i && i.C === L && i.x > -1000 && i.y > -1000; }) : [],   /* (68 c: hidden too) */ KGC = this.pzCap > 0 && rt.S[this.pzCap] ? rt.S[this.pzCap].q.filter(function (i) { return i && i.C === L && i.x > -1000 && i.y > -1000; }) : [];
+        // (its texts whatever their visibility: the header is hidden below - listed by "on" it left the list and the next text became the header)
+        var KGT = this.pzKg > 0 && rt.S[this.pzKg + 1] ? rt.S[this.pzKg + 1].q.filter(function (i) { return i && i.C === L && i.x > -1000 && i.y > -1000; }) : [];
+        // (round 67, the user: "the pc control guide should be like similar to this" - a console hint bar) the bar along the bottom: per key a
+        // cap with the key's name on it and the action beside it, row after row, each row centred; the bar as tall as its rows; the menu
+        // fitted above it. Laid out in screen px here, placed in layer units below (after the menu's scale is known)
+        var W0 = rt.ga, H0 = rt.fa, dpr0 = fitDpr(), kbar = null, kbFit = null;
+        if (KG.length && KGT.length > 2 && KGC.length && W0 > 0) {
+            var byU = function (a, b) { return a.uid - b.uid; }, txs = KGT.slice().sort(byU), capsK = KGC.slice().sort(byU), nItems = Math.min(Math.floor((txs.length - 1) / 2), capsK.length);
+            // (round 68 b, the user: "in small screens or small window the PC guide and the whole pause menu is not looking good" - at
+            //  987 x 457 the bar took 5 rows, the menu squeezed above it) the bar takes at most PZ_KB_MAX of the screen's height: its font
+            //  steps down from 12 px to PZ_KB_MINF px (gaps with it); still too tall (a phone-sized window) -> the least used keys leave
+            //  first (PZ_KB_DROP: the order 97zzs D makes the items in), the rest stay; a left-out item's cap / texts are hidden
+            var FW = [30, 48, 66], edge = 12 * dpr0, all0 = [];
+            // (round 74: "add controller support, so i can also play with my ps5/xbox") while a controller is used the same bar shows ITS buttons
+            // (PAD_GUIDE, short names), the keyboard's rows back as soon as it is not
+            var padBar = !!(this.pad && this.pad.on && now() - (this.pad.usedAt || 0) < 60000), kbDrop = padBar ? PZ_KB_DROP_PAD : PZ_KB_DROP, selfB = this;
+            for (var ii = 0; ii < nItems; ii++) { var kc1 = capsK[ii], kt1 = txs[1 + 2 * ii], kl1 = txs[2 + 2 * ii], ps = padBar ? PAD_GUIDE[ii] : null;
+                if (!kc1.__kb || kc1.__kb.uid !== kc1.uid) kc1.__kb = { uid: kc1.uid, f: kc1.Y, k: kt1.text, l: kl1.text };
+                var wf = kc1.__kb.f, wk = kc1.__kb.k, wl = kc1.__kb.l; if (ps) { wk = /054c|sony|dual|playstation/i.test(String(MDZN.padConnected || "")) ? ps[0].replace("RT / R2", "R2").replace("LT / L2", "L2").replace("LB / L1", "L1").replace("RB / R1", "R1").replace(/[ABXY] \/ /, "") : ps[0].split(" / ")[0]; wk = wk.replace(/ \+ /, "+"); wl = selfB.tr(ps[1]) + (ps[1] === "Zoom in" ? " / " + selfB.tr("Zoom out") : ""); wf = wk.length < 2 ? 0 : wk.length < 5 ? 1 : 2; }
+                if (kt1.text !== wk) { kt1.text = wk; kt1.Xc = true; rt.X = true; } if (kl1.text !== wl) { kl1.text = wl; kl1.Xc = true; rt.X = true; } if (kc1.Y !== wf) { try { MDZ_SPRITE_ACTS().QB.call(kc1, wf); } catch (e) { } rt.X = true; }
+                if (padBar && !ps) { [kc1, kt1, kl1].forEach(function (x) { if (x.visible !== false) { x.visible = false; rt.X = true; } }); continue; }
+                all0.push({ i: ii, cap: kc1, key: kt1, lab: kl1 }); }
+            var layK = function (f, list) { var capH = Math.round(f * 1.85), padX = f / 2, itemGap = f * 4 / 3, rowGap = f * 5 / 12, pad = f * 7 / 12, items = [];
+                list.forEach(function (o) { var cw = Math.round(capH * (FW[o.cap.Y] || 30) / 30), lw = fitMeasure(f + "px Arial", o.lab.text); items.push({ i: o.i, cap: o.cap, key: o.key, lab: o.lab, cw: cw, lw: lw, w: cw + padX + lw }); });
+                var lines = [[]], lws = [0];
+                items.forEach(function (it) { var l = lines.length - 1; if (lws[l] > 0 && lws[l] + itemGap + it.w > W0 - 2 * edge) { lines.push([]); lws.push(0); l++; } lws[l] += (lws[l] > 0 ? itemGap : 0) + it.w; lines[l].push(it); });
+                return { items: items, lines: lines, lws: lws, fpx: f, capH: capH, padX: padX, itemGap: itemGap, rowGap: rowGap, pad: pad, h: lines.length * capH + (lines.length - 1) * rowGap + 2 * pad }; };
+            // (round 68 c, the user's screenshots: the same window with Keyboard and with touch controls - the Keyboard menu ~0.72 the size:
+            //  "its not fixed!") the bar no longer takes room from the menu: the menu is fitted exactly as with touch controls, then
+            //  kbFit(room) lays the bar in what is left UNDER it (room = screen bottom - the menu's bottom, at most PZ_KB_MAX of the screen).
+            //  No room even at PZ_KB_MINF with the least used keys left out (a short window): the whole bar hidden (its board too) - the
+            //  menu's "PC keybindings" plate lists every key
+            var minF = Math.round(PZ_KB_MINF * dpr0), kbHide = function () { var hs = [KG[0], txs[0]]; all0.forEach(function (o) { hs.push(o.cap, o.key, o.lab); });
+                hs.forEach(function (x) { if (x && x.visible !== false) { x.visible = false; rt.X = true; } }); };
+            kbFit = function (room) { var kbMax = Math.min(room, Math.max(40 * dpr0, H0 * PZ_KB_MAX)), fpx = Math.round(12 * dpr0), kl = layK(fpx, all0);
+                while (kl.h > kbMax && fpx > minF) { fpx = Math.max(minF, fpx - Math.max(1, Math.round(dpr0 / 2))); kl = layK(fpx, all0); }
+                var keep = all0.slice(), dropN = 0;
+                for (var di = 0; kl.h > kbMax && di < kbDrop.length; di++) { var dx = kbDrop[di]; if (dx >= nItems) continue; keep = keep.filter(function (o) { return o.i !== dx; }); dropN++; kl = layK(fpx, keep); }
+                if (kl.h > kbMax || !kl.items.length) { kbHide(); if (MDZN) MDZN.pzKbar = { hidden: true, room: Math.round(room / dpr0), need: Math.round(kl.h / dpr0) }; return null; }
+                all0.forEach(function (o) { if (keep.indexOf(o) >= 0) return; [o.cap, o.key, o.lab].forEach(function (x) { if (x.visible !== false) { x.visible = false; rt.X = true; } }); });
+                if (MDZN) MDZN.pzKbar = { font: Math.round(kl.fpx / dpr0 * 10) / 10, rows: kl.lines.length, items: kl.items.length, dropped: dropN, h: Math.round(kl.h / dpr0), max: Math.round(kbMax / dpr0), room: Math.round(room / dpr0) };
+                return { header: txs[0], items: kl.items, lines: kl.lines, lws: kl.lws, fpx: kl.fpx, capH: kl.capH, padX: kl.padX, itemGap: kl.itemGap, rowGap: kl.rowGap, pad: kl.pad, h: kl.h, bg: KG[0], dropped: dropN }; };
+        }
+        // a caption's plate: the plate made just before it near it, else the nearest (by the first-seen places)
+        var caps = q(415), byUid = {}; plates.forEach(function (p) { byUid[p.uid] = p; });
+        caps.forEach(function (c) {
+            if (c.__pzP && c.__pzP.uid === c.uid && byUid[c.__pzP.plate]) return;
+            var co = orig(c), best = null, bu = -1, bd = 1e9;
+            plates.forEach(function (p) { var po = orig(p), d = Math.hypot(co.x - po.x, co.y + c.height / 2 - po.y); if (p.uid < c.uid && p.uid > bu && d < 120) { bu = p.uid; best = p; } });
+            if (!best) plates.forEach(function (p) { var po = orig(p), d = Math.hypot(co.x - po.x, co.y + c.height / 2 - po.y); if (d < bd) { bd = d; best = p; } });
+            c.__pzP = { uid: c.uid, plate: best ? best.uid : -1 };
+        });
+        var capsOf = function (p) { return caps.filter(function (c) { return c.__pzP.plate === p.uid; }); };
+        // (round 67 c, the user: "i want the pause menu back as is which is centered") every piece stays where the game / its round put it
+        // (its first-seen place); the whole menu is scaled about the screen's middle until it fits the part the HUD and the key bar leave,
+        // and moved up / down to the middle of that part. (Round 67 had laid it out in blocks - the user preferred the game's own look.)
+        var boxOf = function (list) { var b = [1e9, 1e9, -1e9, -1e9]; list.forEach(function (i) { i.la && i.la(); var k = i.ka, o = orig(i); if (!k) return; var dx = i.x - o.x, dy = i.y - o.y;
+            b = [Math.min(b[0], k.left - dx), Math.min(b[1], k.top - dy), Math.max(b[2], k.right - dx), Math.max(b[3], k.bottom - dy)]; }); return b; };
+        var W = rt.ga, H = rt.fa; if (!(W > 0 && H > 0)) return;
+        var dpr = fitDpr(), z0 = L.Lc() || 1, unit = z0 / (L.scale || 1) * cur.base;          // screen px of a layer unit at the base scale
+        var gb = boxOf(all), vcx = (L.Ca + L.Ha) / 2, vcy = (L.Da + L.Ga) / 2;
+        var sT = PZ_SAFE.top * dpr, sB = PZ_SAFE.bot * dpr, sS = PZ_SAFE.side * dpr;      // (round 68 c: the key bar no longer counted here)
+        var reachL = Math.max(1e-6, (vcx - gb[0]) * unit), reachR = Math.max(1e-6, (gb[2] - vcx) * unit), gh = Math.max(1e-6, (gb[3] - gb[1]) * unit);
+        var k = Math.min(1, (W / 2 - sS) / reachL, (W / 2 - sS) / reachR, (H - sT - sB) / gh); k = Math.max(PZ_MIN, k);
+        var want = cur.base * k; if (Math.abs(want - L.scale) > 0.004) { L.scale = want; rt.X = true; } cur.set = L.scale;
+        var zf = unit * k, ty = vcy + ((sT + (H - sB)) / 2 - H / 2) / zf, dy = ty - (gb[1] + gb[3]) / 2;
+        // (round 68 c) the key bar in the room under the menu (its bottom on the screen: the middle of the fit's band + half its height)
+        if (kbFit) kbar = kbFit(H - ((sT + (H - sB)) / 2 + gh * k / 2) - 6 * dpr);
+        var move = function (i, dx, dy) { var o = orig(i), x = o.x + dx, y = o.y + dy; if (Math.abs(i.x - x) > 0.01 || Math.abs(i.y - y) > 0.01) { i.x = x; i.y = y; i.P(); if (fitPin(i)) fitRepin(i); rt.X = true; } o.lx = i.x; o.ly = i.y; };
+        // (round 67 f) the game's column evenly spaced at its own step when two of its plates are squeezed (Video Settings with keyboard controls)
+        var hx0 = orig(head).x, col = plates.filter(function (p) { return Math.abs(orig(p).x - hx0) < 4; }).sort(function (p, q) { return orig(p).y - orig(q).y; }), extra = {};
+        if (col.length >= 3) { var gaps = []; for (var gi = 1; gi < col.length; gi++) gaps.push(orig(col[gi]).y - orig(col[gi - 1]).y);
+            var step = gaps.slice().sort(function (p, q) { return p - q; })[Math.floor(gaps.length / 2)];
+            if (step > 0 && gaps.some(function (g) { return g < step * 0.85; })) col.forEach(function (p, ci) { var e = orig(col[0]).y + ci * step - orig(p).y; extra[p.uid] = e; capsOf(p).forEach(function (c) { extra[c.uid] = e; }); }); }
+        all.forEach(function (i) { move(i, 0, dy + (extra[i.uid] || 0)); });
+        var cols = [1], subs = [], cx = vcx, top = gb[1] + dy, totW = gb[2] - gb[0], totH = gb[3] - gb[1];
+        var TX = rt.S[415] && rt.S[415].ja && rt.S[415].ja.n;
+        // the key guide's bar: screen px -> layer units (the view's middle stays where it is when the scale changes)
+        if (kbar && TX && TX.aC) {
+            var vx = (L.Ca + L.Ha) / 2, vy = (L.Da + L.Ga) / 2, LX = function (px) { return vx + (px - W / 2) / zf; }, LY = function (py) { return vy + (py - H / 2) / zf; };
+            var put = function (i, px, py, pw, ph) { var x = LX(px), y = LY(py), w = pw / zf, h = ph / zf;
+                if (Math.abs(i.x - x) > 0.01 || Math.abs(i.y - y) > 0.01 || Math.abs(i.width - w) > 0.01 || Math.abs(i.height - h) > 0.01) { i.x = x; i.y = y; i.width = w; i.height = h; i.P(); rt.X = true; } };
+            var pt = function (i, p, ink) { var k = i.uid + ":" + p + ":" + ink; if (i.__kbF === k) return; i.__kbF = k; TX.aC.call(i, p); if (ink !== undefined && TX.ZB) TX.ZB.call(i, ink); rt.X = true; };
+            var ptOf = Math.round(kbar.fpx / zf * 0.75 * 4) / 4, top0 = H - kbar.h;
+            put(kbar.bg, 0, top0, W, kbar.h);
+            if (kbar.bg.visible === false) { kbar.bg.visible = true; rt.X = true; }      // (round 68 c: hidden while there was no room)
+            if (kbar.header.visible !== false) { kbar.header.visible = false; rt.X = true; }
+            kbar.lines.forEach(function (line, l) {
+                var xx = (W - kbar.lws[l]) / 2, yy = top0 + kbar.pad + l * (kbar.capH + kbar.rowGap), ty = yy + (kbar.capH - kbar.fpx * 1.25) / 2;
+                line.forEach(function (it) {
+                    put(it.cap, xx, yy, it.cw, kbar.capH);
+                    var kw = fitMeasure("bold " + kbar.fpx + "px Arial", it.key.text);
+                    pt(it.key, ptOf, 16777215); put(it.key, xx + (it.cw - kw) / 2 - 1, ty, kw + 4, kbar.capH);
+                    pt(it.lab, ptOf); put(it.lab, xx + it.cw + kbar.padX, ty, it.lw + 6, kbar.capH);
+                    if (it.key.visible === false || it.lab.visible === false || it.cap.visible === false) { it.key.visible = it.lab.visible = it.cap.visible = true; rt.X = true; }
+                    xx += it.w + kbar.itemGap; });
+            });
+        }
+        // (round 68 d, the user: "the score number moves when i pause the game, same in all sizes") the layer's scale is the fit's, and
+        // GUI_elements also holds HUD pieces that are not the menu's - the portrait's score (t550) and its icon (t603): they slid toward
+        // the screen's middle (~16 px at 987 x 457, over the 3 ticks the game takes to make its menu). Not the game's own animation (the
+        // fit off: nothing moves). Every other piece on the layer now keeps its screen place and size while the menu shows: its spot
+        // from the view's middle, its size and its font x base / scale; a move the game makes meanwhile is adopted; back as it was when
+        // the menu closes (pzKeepBack)
+        var menuU = {}; all.concat(KG, KGC, KGT).forEach(function (i) { menuU[i.uid] = 1; });
+        var rK = cur.base / (L.scale || 1), keepL = cur.keep || (cur.keep = {}), seenK = {};
+        // (round 69, the user: "when i change [the GUI scale], the minimap bugs out" - the journal's MINI MAP with its top rows in a strip under
+        //  the title) the map page's tiles t519 are on this layer too, parked off the screen (t520 at -148, -1000) while the map is closed:
+        //  the hold rescaled them about the view's middle when GUI Scale changed with the menu open; their pins stayed (MDZNet's
+        //  perfTilePins skips pins while t520 does not move) and the map zoom's apply re-pinned them where they were. Only pieces IN the
+        //  view are held now (a margin of 64 units), never the map tiles (their own layout: generate_minimap / the map zoom)
+        var vL = L.Ca - 64, vR = L.Ha + 64, vT = L.Da - 64, vB = L.Ga + 64, mmT = rt.S[519] && rt.S[519].name === "t519" ? rt.S[519] : null;
+        (L.q || []).forEach(function (i) { if (!i || menuU[i.uid] || i.x < -1000 || i.y < -1000) return;
+            if ((mmT && i.type === mmT) || ((!keepL[i.uid] || keepL[i.uid].i !== i) && (i.x < vL || i.x > vR || i.y < vT || i.y > vB))) return; seenK[i.uid] = 1;
+            var o = keepL[i.uid];
+            if (!o || o.i !== i) { var f0 = typeof i.text === "string" ? fitFontOf(i) : null, m0 = f0 && /(\d+(\.\d+)?)pt/.exec(f0);
+                o = keepL[i.uid] = { i: i, x: i.x, y: i.y, w: i.width, h: i.height, pt: m0 ? Number(m0[1]) : 0 }; }
+            else { if (Math.abs(i.x - o.lx) > 0.01 || Math.abs(i.y - o.ly) > 0.01) { o.x = i.x; o.y = i.y; }          // the game moved it
+                if (Math.abs(i.width - o.lw) > 0.01 || Math.abs(i.height - o.lh) > 0.01) { o.w = i.width; o.h = i.height; } }
+            var x = vcx + (o.x - vcx) * rK, y = vcy + (o.y - vcy) * rK, w = o.w * rK, h = o.h * rK;
+            if (Math.abs(i.x - x) > 0.01 || Math.abs(i.y - y) > 0.01 || Math.abs(i.width - w) > 0.01 || Math.abs(i.height - h) > 0.01) {
+                i.x = x; i.y = y; i.width = w; i.height = h; i.P(); if (fitPin(i)) fitRepin(i); rt.X = true; }
+            if (o.pt && TX && TX.aC && i.type && rt.S[415] && i.type.ja === rt.S[415].ja) { var pk = Math.round(o.pt * rK * 100) / 100;
+                if (o.lpt !== pk) { TX.aC.call(i, pk); o.lpt = pk; rt.X = true; } }
+            o.lx = i.x; o.ly = i.y; o.lw = i.width; o.lh = i.height; });
+        Object.keys(keepL).forEach(function (u) { if (!seenK[u]) delete keepL[u]; });
+        // a caption wider than its plate: a smaller font (its first size kept: a shorter text gets it back)
+        caps.forEach(function (c) { var p = byUid[c.__pzP.plate]; if (!p || !TX || !TX.aC) return; var f = fitFontOf(c); if (!f) return;
+            var m = /(\d+(\.\d+)?)pt/.exec(f); if (!m) return; if (!c.__pzPt || c.__pzPt.uid !== c.uid) c.__pzPt = { uid: c.uid, pt: Number(m[1]) };
+            var pt0 = c.__pzPt.pt, room = Math.abs(p.width) - PZ_CAP_PAD, w0 = fitMeasure(f.replace(m[0], pt0 + "pt"), c.text);
+            var pt = w0 > room && w0 > 0 ? Math.max(7, Math.floor(pt0 * room / w0 * 4) / 4) : pt0;
+            if (Math.abs(pt - Number(m[1])) > 0.01) { TX.aC.call(c, pt); rt.X = true; } });
+        if (MDZN) MDZN.pzFit = { k: Math.round(k * 1000) / 1000, cols: cols.length, side: subs.length, guide: kbar ? kbar.lines.length : 0, box: [cx - totW / 2, top, cx + totW / 2, top + totH].map(Math.round), n: all.length };
+    };
+    I.invFitTick = function () { try { this.invFit(); } catch (e) { if (!I.__ivWarned) { I.__ivWarned = true; console.warn("[MDZNet] invFit", e); } } };
+    I.invFit = function () {
+        var rt = this.b, cur = this.ivOn;
+        if (!cur && !(rt && rt.wa && rt.wa.name === "Map" && Number(getGlobal(rt, "Inventory_opened")) === 1)) return;
+        if (!this.ivTypes && rt && rt.S) { var ty = []; rt.S.forEach(function (T, k) { var o = T && T.q && T.q[0], f = o && o.mc, src = f && f.N && f.N.src || ""; if (/g1b_panel\.png|g1b_box\.png/.test(src)) ty.push(k); });
+            if (ty.length) this.ivTypes = ty; }
+        // (the panel's picture is on "GUI", its boxes and texts on "GUI_overs" / "GUI": the inventory's layers share one scale and place)
+        var Lo = rt && rt.wa && rt.wa.name === "Map" && this.ivTypes ? fitLayer(rt, "GUI") : null, Ls0 = Lo ? INV_FIT_LAYERS.map(function (nm) { return fitLayer(rt, nm); }).filter(Boolean) : [];
+        var parts = []; if (Lo) this.ivTypes.forEach(function (t) { (rt.S[t] && rt.S[t].q || []).forEach(function (i) { if (i && Ls0.indexOf(i.C) >= 0 && i.visible !== false && i.x > Lo.Ca - 1500 && i.x < Lo.Ha + 1500 && i.y > Lo.Da - 1500 && i.y < Lo.Ga + 1500) parts.push(i); }); });
+        if (!parts.length) { if (cur) { cur.forEach(function (c) { if (c.L && Math.abs(c.L.scale - c.set) < 1e-6) c.L.scale = c.base; }); rt.X = true; this.ivOn = null; } return; }
+        var Ls = INV_FIT_LAYERS.map(function (nm) { return fitLayer(rt, nm); }).filter(Boolean);
+        if (!cur || cur.length !== Ls.length || cur.some(function (c, n) { return c.L !== Ls[n]; })) cur = this.ivOn = Ls.map(function (L) { return { L: L, base: L.scale || 1, set: L.scale || 1 }; });
+        cur.forEach(function (c) { if (Math.abs(c.L.scale - c.set) > 1e-6) { c.base = c.L.scale || 1; c.set = c.base; } });
+        var co = cur.filter(function (c) { return c.L === Lo; })[0]; if (!co) return;
+        var W = rt.ga, H = rt.fa; if (!(W > 0 && H > 0)) return;
+        var z0 = Lo.Lc() || 1, unit = z0 / (Lo.scale || 1) * co.base, cx = (Lo.Ca + Lo.Ha) / 2, cy = (Lo.Da + Lo.Ga) / 2;
+        var b = [1e9, 1e9, -1e9, -1e9]; parts.forEach(function (i) { i.la && i.la(); var k = i.ka; if (k) b = [Math.min(b[0], k.left), Math.min(b[1], k.top), Math.max(b[2], k.right), Math.max(b[3], k.bottom)]; });
+        // the box's reach from the screen's middle in px at the base scale; the room from the middle to each edge
+        var e = INV_EDGE * fitDpr(), k = Math.min(1, (W / 2 - e) / Math.max(1e-6, (cx - b[0]) * unit), (W / 2 - e) / Math.max(1e-6, (b[2] - cx) * unit),
+            (H / 2 - e) / Math.max(1e-6, (cy - b[1]) * unit), (H / 2 - e) / Math.max(1e-6, (b[3] - cy) * unit));
+        k = Math.max(INV_MIN, k);
+        cur.forEach(function (c) { var want = c.base * k; if (Math.abs(want - c.L.scale) > 0.004) { c.L.scale = want; rt.X = true; } c.set = c.L.scale; });
+        // a text of the panel wider than its box (a long translation: "Перезарядка" in a 40 px column wrapped and was not drawn): a
+        // smaller font, its first size kept
+        var TX = rt.S[415] && rt.S[415].ja && rt.S[415].ja.n, shrunk = 0;
+        if (TX && TX.aC) Ls0.forEach(function (L) { (L.q || []).forEach(function (i) {
+            if (!i || typeof i.text !== "string" || !i.text || i.visible === false || i.x < b[0] - 4 || i.x > b[2] + 4 || i.y < b[1] - 4 || i.y > b[3] + 4) return;
+            var f = fitFontOf(i), m = f && /(\d+(\.\d+)?)pt/.exec(f); if (!m) return;
+            if (!i.__ivPt || i.__ivPt.uid !== i.uid || i.__ivPt.text !== i.text) i.__ivPt = { uid: i.uid, text: i.text, pt: i.__ivPt && i.__ivPt.uid === i.uid ? i.__ivPt.pt : Number(m[1]) };
+            var pt0 = i.__ivPt.pt, room = Math.abs(i.width) - 2, base = f.replace(m[0], pt0 + "pt"), w0 = 0;
+            // (round 69 d, the user: "the info of the weapon description is very small") a box tall enough for 3+ lines (the
+            // description t1978 196x104) wraps its text by word: only its longest WORD has to fit - a whole paragraph measured as one
+            // line took it to 6pt. Short boxes (a label, a slot's name) keep the whole-line rule.
+            var byWord = Math.abs(i.height) >= pt0 * 4;
+            String(i.text).split("\n").forEach(function (ln) { (byWord ? ln.split(/\s+/) : [ln]).forEach(function (wd) { if (wd) w0 = Math.max(w0, fitMeasure(base, wd)); }); });
+            var pt = w0 > room && w0 > 0 && room > 4 ? Math.max(6, Math.floor(pt0 * room / w0 * 4) / 4) : pt0;
+            // ... and its wrapped lines must stay inside the box's height (a long description / translation ran onto the page row):
+            // the runtime's line is ceil(pt * 4/3) + 4 px; down by 0.25 pt to 7 at the least. Kept per text + width (every tick).
+            if (byWord && room > 4) { var hk = pt + "|" + Math.round(room) + "|" + Math.round(Math.abs(i.height));
+                if (i.__ivPt.hk !== hk) { var hp = pt, lines = function (p) { var fo = f.replace(m[0], p + "pt"), sp = fitMeasure(fo, " "), nl = 0;
+                        String(i.text).split("\n").forEach(function (ln) { var x = -1; nl++; ln.split(/\s+/).forEach(function (wd) { if (!wd) return; var w = fitMeasure(fo, wd);
+                            if (x < 0) x = w; else if (x + sp + w <= room) x += sp + w; else { nl++; x = w; } }); }); return nl; };
+                    while (hp > 7 && lines(hp) * (Math.ceil(hp * 4 / 3) + 4) > Math.abs(i.height)) hp -= 0.25;
+                    i.__ivPt.hk = hk; i.__ivPt.hp = hp; }
+                pt = Math.min(pt, i.__ivPt.hp); }
+            if (Math.abs(pt - Number(m[1])) > 0.01) { TX.aC.call(i, pt); shrunk++; rt.X = true; } }); });
+        if (MDZN) MDZN.invFit = { k: Math.round(k * 1000) / 1000, box: b.map(Math.round), parts: parts.length, shrunk: shrunk };
     };
     I.fitOptions = function () {
         var rt = this.b; if (!rt || getGlobal(rt, "menu_section") !== "options" || Number(getGlobal(rt, "opt_unlocks")) === 1) return;   // (round 41: Unlocks says "options" too)
         var layerOf = function (nm) { return (rt.wa && rt.wa.ua || []).filter(function (l) { return l && l.name === nm; })[0]; };
         var L = layerOf("menu_elements"), B = layerOf("btns"); if (!L || !B) return;
         var z = L.Lc() || 1, kz = z / (B.Lc() || 1), VL = L.Ca, VR = L.Ha, VT = L.Da, VB = L.Ga;
-        var TOP = VT + Math.max(OPT_TOP, (VB - VT) * z * 0.145) / z, BOT = VB - OPT_BOT / z, avail = BOT - TOP;
+        // (round 74 C1) the banner's and the bar's own edges on the screen (the banner is 59 to 100 px, twice that on a phone's canvas: 80 px of
+        // it were taken for all - on a short screen the tabs stood under the banner, the last row under the bar)
+        var bt = OPT_TOP, bb = OPT_BOT, Hc = rt.fa, sk = rt.S[661] && rt.S[661].q[0], br = (rt.S[668] && rt.S[668].q || []).filter(function (o) { return o.C && o.C.name === "city"; })[0];
+        if (sk && sk.C) { var zk = sk.C.Lc() || 1, skb; sk.la && sk.la(); skb = sk.ka ? (sk.ka.top + 161 - (sk.C.Da + sk.C.Ga) / 2) * zk + Hc / 2 : 0;         // (the skyline's black ends 161 px down its picture)
+            if (skb > 20 * zk && skb < Hc * 0.4) bt = skb + 9 * zk; }
+        if (br) bb = 50 * (br.C.Lc() || 1);
+        var TOP = VT + Math.max(bt, (VB - VT) * z * 0.145) / z, BOT = VB - bb / z, avail = BOT - TOP;
         var live = function (t, ly) { return ((t > 0 && rt.S[t] && rt.S[t].q) || []).filter(function (i) { return i && i.C === ly; }); };
         var put = function (i, x, y, w, h) {
             var ch = false;
@@ -21455,8 +23041,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var most = Math.max.apply(null, tabs.map(function (r) { return r.length; }).concat([1]));
         var W = Math.min(OPT_W, VR - VL - 24 / z), cols = 1, per = most;
         if (OPT_TAB_H + most * OPT_ROW + 2 * OPT_PAD_Y > avail && W >= OPT_TWO_COLS_W) { cols = 2; per = Math.ceil(most / 2); }
-        var rowH = Math.max(OPT_ROW_MIN, Math.min(OPT_ROW, (avail - OPT_TAB_H - 2 * OPT_PAD_Y) / per));
-        var bodyH = per * rowH + 2 * OPT_PAD_Y, total = OPT_TAB_H + bodyH;
+        var padY = avail < 150 ? 8 : OPT_PAD_Y, rowH = Math.max(OPT_ROW_MIN, Math.min(OPT_ROW, (avail - OPT_TAB_H - 2 * padY) / per));
+        var bodyH = per * rowH + 2 * padY, total = OPT_TAB_H + bodyH;
         var x0 = (VL + VR) / 2 - W / 2, y0 = TOP + Math.max(0, (avail - total) * 0.35), bodyTop = y0 + OPT_TAB_H;
         var EG = OPT_EDGE, xs = [x0, x0 + EG, x0 + W - EG], ws = [EG, W - 2 * EG, EG], ys = [bodyTop, bodyTop + EG, bodyTop + bodyH - EG], hs = [EG, bodyH - 2 * EG, EG];
         live(Number(getGlobal(rt, "opt_win_t")), B).forEach(function (w) { var v = Number(w.cc[0]) || 0; if (v < 0) return; var c = v % 3, r = Math.floor(v / 3); putB(w, xs[c], ys[r], ws[c], hs[r]); });
@@ -21495,7 +23081,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var capPt = function (c, w, h) { var n = String(c.text || "").length || 1; return Math.max(9, Math.min(OPT_PT, Math.floor(w / (n * 0.52)), Math.floor(h * 0.42))); };
         tabs.forEach(function (rows, k) { rows.forEach(function (row, n) {
             var c = Math.floor(n / per), r = n % per, on = k === tab;
-            var cx = on ? x0 + OPT_PAD_X + c * (colW + OPT_COL_GAP) + colW / 2 : OPT_OFF, cy = on ? bodyTop + OPT_PAD_Y + r * rowH + rowH / 2 : OPT_OFF;
+            var cx = on ? x0 + OPT_PAD_X + c * (colW + OPT_COL_GAP) + colW / 2 : OPT_OFF, cy = on ? bodyTop + padY + r * rowH + rowH / 2 : OPT_OFF;
             if (row.plate) {
                 put(row.plate, cx, cy, colW, plateH); button(row.plate, cx, cy, colW, plateH);
                 var cap = capFor(row.plate); if (cap) { put(cap, cx, cy - plateH / 2, colW - 12, plateH); font(cap, capPt(cap, colW - 16, plateH)); }
@@ -21605,12 +23191,12 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var G = { W: W, H: H, ox: ox, oy: oy, block: new Uint8Array(W * H), owner: new Float64Array(W * H), door: new Float64Array(W * H) };
         var mark = function (l, tp, r, b, uid) { var c0 = Math.max(0, Math.floor((l - ox) / NAV_CELL)), c1 = Math.min(W - 1, Math.floor((r - ox) / NAV_CELL)), r0 = Math.max(0, Math.floor((tp - oy) / NAV_CELL)), r1 = Math.min(H - 1, Math.floor((b - oy) / NAV_CELL));
             for (var cy = r0; cy <= r1; cy++) for (var cx = c0; cx <= c1; cx++) { var id = cy * W + cx; G.block[id] = 1; G.owner[id] = uid; } };
-        var seg = function (ax, ay, bx, by, uid) { var len = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.ceil(len / (NAV_CELL / 2)));
-            for (var i = 0; i <= n; i++) { var px = ax + (bx - ax) * i / n, py = ay + (by - ay) * i / n; mark(px - NAV_WALL, py - NAV_WALL, px + NAV_WALL, py + NAV_WALL, uid); } };
+        var seg = function (ax, ay, bx, by, uid, wide) { var hw = wide || NAV_WALL; var len = Math.hypot(bx - ax, by - ay), n = Math.max(1, Math.ceil(len / (NAV_CELL / 2)));
+            for (var i = 0; i <= n; i++) { var px = ax + (bx - ax) * i / n, py = ay + (by - ay) * i / n; mark(px - hw, py - hw, px + hw, py + hw, uid); } };
         // shut, unlocked house doors: their plugs are ways through
         var doors = {}, dt = sndType(rt, "t349"), plugs = {}, self2 = this, DB = this.navDoorBox || (this.navDoorBox = {}), openBoxes = [];
         if (dt) dt.q.forEach(function (d) { if (!(d.x > 0) || d.x < ox - 40 || d.x > ox + W * NAV_CELL + 40 || d.y < oy - 40 || d.y > oy + H * NAV_CELL + 40) return;
-            if (self2.doorLocks && self2.doorLocks[doorKey(d.x, d.y)]) return;
+            if ((self2.doorLocks && self2.doorLocks[doorKey(d.x, d.y)]) || doorSealedAt(d.x, d.y)) return;
             if (d.Y !== 0) { var ob = DB[d.uid]; if (!ob) { if (d.la) d.la(); ob = d.ka && { left: d.ka.left, top: d.ka.top, right: d.ka.right, bottom: d.ka.bottom }; } if (ob) openBoxes.push([ob, d.uid]); return; }
             var p = rt.tj(Number(d.cc[0])); if (!p || p.type.name !== "t348") return;
             if (p.la) p.la(); if (p.ka) DB[d.uid] = { left: p.ka.left, top: p.ka.top, right: p.ka.right, bottom: p.ka.bottom };
@@ -21620,7 +23206,14 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             for (j = 0; j < q.length; j++) { o = q[j]; if (o.uid === self || o.x < -500 || isPuppet(o)) continue; if (o.la) o.la(); k = o.ka; if (!k) continue;
                 if (k.right + NAV_BODY < ox || k.left - NAV_BODY > ox + W * NAV_CELL || k.bottom + NAV_BODY < oy || k.top - NAV_BODY > oy + H * NAV_CELL) continue;
                 if (plugs[o.uid] !== undefined) continue;                                   // (a door: below)
-                var poly = navIntWall(T, o) ? polyOf(o) : null;
+                // (round 74: every solid type of the game is known now, the big odd-shaped ones too - a plane, a railway bridge, a bunker's outside: the
+                //  outline of its collision polygon, a body's half round it; a turned one without a polygon: its own turned box)
+                var intW = navIntWall(T, o), poly = intW ? polyOf(o) : null, turn = Math.abs(((o.u || 0) % (Math.PI / 2) + Math.PI / 2) % (Math.PI / 2)); turn = Math.min(turn, Math.PI / 2 - turn);
+                if (!intW && (Math.max(o.width, o.height) > 90 || turn > 0.06)) { var pb = polyOf(o);
+                    if (pb && pb.hd > 4 || pb && turn > 0.06) { pb.Ng(o.width, o.height, o.u || 0); var pq = pb.Xa, pn = pb.hd; for (var e3 = 0; e3 < pn; e3++) { var f3 = (e3 + 1) % pn; seg(o.x + pq[e3 * 2], o.y + pq[e3 * 2 + 1], o.x + pq[f3 * 2], o.y + pq[f3 * 2 + 1], o.uid, NAV_BODY); } continue; }
+                    if (turn > 0.06 && Math.max(o.width, o.height) > 24) { var ca = Math.cos(o.u), sa = Math.sin(o.u), hx = o.width, hy = o.height, cs = [];
+                        if (k) { var cxm = (k.left + k.right) / 2, cym = (k.top + k.bottom) / 2; [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(function (v) { cs.push([cxm + v[0] * hx / 2 * ca - v[1] * hy / 2 * sa, cym + v[0] * hx / 2 * sa + v[1] * hy / 2 * ca]); });
+                            for (var e4 = 0; e4 < 4; e4++) seg(cs[e4][0], cs[e4][1], cs[(e4 + 1) % 4][0], cs[(e4 + 1) % 4][1], o.uid, NAV_BODY); continue; } } }
                 if (poly) {
                     poly.Ng(o.width, o.height, o.u || 0); var pts = poly.Xa, n = poly.hd;
                     for (var e = 0; e < n; e++) { var f = (e + 1) % n; seg(o.x + pts[e * 2], o.y + pts[e * 2 + 1], o.x + pts[f * 2], o.y + pts[f * 2 + 1], o.uid); }
@@ -21671,11 +23264,20 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // toolkit's MONITOR tab reads navReport()
     var NAV_PERF_WINDOW = 10000;
     I.navPath = function (x0, y0, x1, y1, self, pad) {
+        // (round 78 A8) on an oil rig the deck grid of net/mdz_merc.js (this grid has no decks: the rig stands on the sea)
+        var RG = window.MDZMerc && typeof MDZMerc.rigPath === "function" ? MDZMerc.rigPath(x0, y0, x1, y1) : undefined; if (RG) return RG;
         var pf = window.performance && performance.now ? performance : Date, t0 = pf.now(), out = this.navPathRun(x0, y0, x1, y1, self, pad), ms = pf.now() - t0, tn = now();
         var S = this.navPerf || (this.navPerf = { n: 0, fail: 0, ms: 0, max: 0, last: 0, cells: 0, recent: [], since: tn });
         S.n++; S.ms += ms; S.last = ms; if (ms > S.max) S.max = ms; if (!out) S.fail++; if (this.navLastG) S.cells = this.navLastG.W * this.navLastG.H;
         S.recent.push([tn, ms]); while (S.recent.length && tn - S.recent[0][0] > NAV_PERF_WINDOW) S.recent.shift();
         return out;
+    };
+    // (round 74, the user: "they should pathfind an entrance which is located in the top center of the airport fence") no way inside the
+    // near grid (NAV_PAD round start and goal): a wider one (NAV_PAD2), then a coarse one (NAV_CELL2 px cells, NAV_PAD3 round them)
+    var NAV_PAD2 = 620, NAV_CELL2 = 20, NAV_PAD3 = 1500;
+    I.navFar = function (x0, y0, x1, y1, self) {
+        var out = this.navPath(x0, y0, x1, y1, self, NAV_PAD2), was = NAV_CELL; if (out) return out;
+        NAV_CELL = NAV_CELL2; try { out = this.navPath(x0, y0, x1, y1, self, NAV_PAD3); } finally { NAV_CELL = was; } if (out) MDZN.navFar = (MDZN.navFar || 0) + 1; return out;
     };
     I.navPerfReset = function () { this.navPerf = null; MDZN.npcSqueezes = MDZN.npcDoors = MDZN.npcPasses = 0; };
     I.navReport = function () {
@@ -21735,8 +23337,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var dGoal = Math.hypot(tx - b.x, ty - b.y), st = rec.nst || (rec.nst = { x: b.x, y: b.y, t: t, m: t });
         if (Math.hypot(b.x - st.x, b.y - st.y) > 3) { st.x = b.x; st.y = b.y; st.t = t; st.m = t; }
         rec.still = t - (st.m || t);
-        if (!rec.path || Math.hypot(rec.pgx - tx, rec.pgy - ty) > 24 || t - rec.pathAt > 5000 || t - st.t > 1500) {
-            this.navLastG = null; var np = this.navPath(b.x, b.y, tx, ty, rec.uid);
+        var moved = rec.path ? Math.hypot(rec.pgx - tx, rec.pgy - ty) : 1e9, keep = rec.path && rec.far && rec.pi < rec.path.length - 1 && moved < 180 && t - rec.pathAt < 9000 && t - st.t <= 1500;          // (a long way round: not planned again for a step of the goal)
+        if (!keep && (!rec.path || moved > 24 || t - rec.pathAt > 5000 || t - st.t > 1500)) {
+            this.navLastG = null; var np = this.navPath(b.x, b.y, tx, ty, rec.uid); rec.far = false;
+            if (!np && rec.wide && t - (rec.farAt || 0) > 2500) { rec.farAt = t; np = this.navFar(b.x, b.y, tx, ty, rec.uid); rec.far = !!np; }
             rec.path = np || [{ x: tx, y: ty, door: 0 }]; rec.pi = 0; rec.pgx = tx; rec.pgy = ty; rec.pathAt = np ? t : t - 4000; st.t = t; rec.noPath = !np;          // (none: again in a second)
             rec.grid = this.navLastG; rec.paths = (rec.paths || 0) + 1; rec.pathMs = this.navPerf ? this.navPerf.last : 0;
         }
@@ -21771,6 +23375,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             var pd = Math.hypot(p.x - b.x, p.y - b.y), cx2 = p.x, cy2 = p.y, far2 = rec.still > NAV_SQUEEZE_MS2 ? NAV_SQUEEZE_FAR : NAV_SQUEEZE_R;
             var gr = rec.noPath && rec.still > NAV_SQUEEZE_MS2 ? NAV_GOAL_FAR : NAV_GOAL_R;          // (no path at all - stood inside a wall's cells: further)
             if (dGoal > 3 && dGoal < gr) { pd = dGoal; cx2 = tx; cy2 = ty; far2 = gr; }
+            // (round 78 R1 rig wall carry, the user: "companion phases through the oil rig structures/fences and buildings") never carried across an oil rig wall / prop block
+            var OR1 = window.MDZOilRig; if (OR1 && OR1.wallBetween && OR1.rigs && OR1.rigs.length && OR1.wallBetween(b.x, b.y, cx2, cy2)) { pd = 0; MDZN.npcSqueezeWalls = (MDZN.npcSqueezeWalls || 0) + 1; }
             if (pd > 3 && pd < far2) { var ms2 = pd / NAV_PASS * 1000; (this.navPass || (this.navPass = {}))[b.uid] = { x0: b.x, y0: b.y, x1: cx2, y1: cy2, t0: t, t1: t + ms2 };
                 rec.pass = { t1: t + ms2 + 30 }; MDZN.npcSqueezes = (MDZN.npcSqueezes || 0) + 1; go(b.x, b.y, 0); return dGoal; }
         }
@@ -21842,6 +23448,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         this.raidOrphans(t);
         if (!this.raidersCheckAt) this.raidersCheckAt = t;
         if (t - this.raidersCheckAt < RAID_CHECK_MS && !MDZN.raidNow) return;
+        // (round 74, the user: "when using bob, bob shouldnt get raided at all, since hes a bandit himself. also the bandits shouldnt steal the player's loot")
+        if (Number(getGlobal(rt, "player_bandit")) === 1) { this.raidersCheckAt = t; return; }
         this.raidersCheckAt = t;
         var karma = Number(getGlobal(rt, "karma_points")) || 0;
         var gm = Number(getGlobal(rt, "Day_survived")) * 1440 + Number(getGlobal(rt, "Timer_ALL")), next = Number(getGlobal(rt, "raid_next_gm")) || 0;
@@ -22127,11 +23735,19 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // (round 34) unpinned first: a weapon / clothing / gear item put in a barrel is pinned to it (the game's Pin2) - the pin pulled a
     // dropped one back under the barrel every tick (the user: "i killed the bandit with the green diamond ... it did not drop my items")
     function unpinItem(it) { (it.da || []).forEach(function (d) { if (d && "Gb" in d && "vp" in d && d.Gb) { d.Gb = null; d.vp = -1; } }); }
+    // (round 74, the user: "NPC companions ... the items they drop is unable to pick up by player, even when i check in the ground vicinity")
+    // the game's pile (checkpile) lists a weapon / clothing item only with no owner (t1030 v5 <= 0, or 404 / 888) and only what collides:
+    // one taken from a body or a trunk kept its last owner's UID; the dog's / a stored one its 0 opacity
+    function itemFree(it, rt) {
+        var F = rt.S[1030], k = F && F.fg && F.fg.indexOf(it.type) >= 0 ? famVar(it.type, F, 5) : -1, v = k >= 0 ? Number(it.cc[k]) : 0;
+        if (k >= 0 && v > 0 && v !== 404 && v !== 888) it.cc[k] = -1;
+        if (it.Gd === false) it.Gd = true; if (it.opacity === 0) it.opacity = 1;
+    }
     I.raidDrop = function (uids, x, y, exact) {
         var rt = this.b, n = 0, self = this;
         uids.forEach(function (u) { var it = rt.tj(u); if (!it) return;
             var k = self.raidLinkVar(it); if (k < 0) return;
-            unpinItem(it); it.cc[k] = 0; it.x = x + (exact ? 0 : Math.random() * 28 - 14); it.y = y + (exact ? 0 : Math.random() * 20 - 10); it.visible = true; it.__mdzStored = false; if (it.P) it.P(); n++; });
+            unpinItem(it); it.cc[k] = 0; itemFree(it, rt); it.x = x + (exact ? 0 : Math.random() * 28 - 14); it.y = y + (exact ? 0 : Math.random() * 20 - 10); it.visible = true; it.__mdzStored = false; if (it.P) it.P(); n++; });
         rt.X = true; return n;
     };
     // (round 35, the user: "after i killed it and went to its body, my items arent there at all. its all dropped on the ground instead")
@@ -22293,7 +23909,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         for (i = 0; i < ts.length; i++) { q = ts[i].q; for (j = 0; j < q.length; j++) { o = q[j]; if (o.x < -500) continue; if (o.la) o.la(); k = o.ka; if (k && x > k.left && x < k.right && y > k.top && y < k.bottom) return { x: pl.x, y: pl.y }; } }
         return { x: x, y: y };
     };
-    I.mateInst = function (k) { var T = sndType(this.b, STEER_TYPES[k - 1]); if (!T) return null; for (var i = 0; i < T.q.length; i++) { var c = T.q[i]; if (c.x > 0 && !isPuppet(c) && c.cc && c.cc[18]) return c; } return null; };
+    I.mateInst = function (k) { var T = sndType(this.b, STEER_TYPES[k - 1]); if (!T) return null; for (var i = 0; i < T.q.length; i++) { var c = T.q[i]; if ((c.x > 0 || c.y > 0) && !isPuppet(c) && c.cc && c.cc[18]) return c; } return null; };
     // (round 35) cars with something in the trunk near (x, y): not the survivor's (driven - myCars), not in a base of theirs, not
     // emptied by this companion; nearest first
     I.mateTrunks = function (m, x, y, r) {
@@ -22355,18 +23971,38 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         (this.steerSolids || []).forEach(function (T) { T.q.forEach(function (o) { if (!(o.x > 0) || isPuppet(o) || !navIntWall(T, o)) return; var d = Math.hypot(o.x - x, o.y - y); if (d < MATE_GO_MIN || d > max) return; if (o.la) o.la(); if (o.ka) out.push({ uid: o.uid, x: (o.ka.left + o.ka.right) / 2, y: (o.ka.top + o.ka.bottom) / 2, box: o.ka, d: d }); }); });
         return out.sort(function (p, q) { return p.d - q.d; });
     };
+    // (round 79 Q15, the user: "when you and your npc companion walks by a npc camp .the companion freezes and unable to move unless you move away. they are
+    // doing the animation running/moving but they are stuck on one place") the auto-aim family t1057 holds the friendly too: a camp's survivors t556 (angry =
+    // its v29, set by the game's Bots_team_agro), the UN t2075 (hostile to the survivor = its v29, as net/mdz_bell.js reads it) and the other players t1466. One
+    // of them in sight counted as an enemy: the companion stood to fight, the game's own rules never fired at it - frozen while its survivor walked on
+    function calmFoe(o) { var n = o.type && o.type.name; return n === "t1466" || (n === "t556" || n === "t2075") && !o.cc[29]; }
     function hostileNear(rt, c, r) { var fam = sndType(rt, "t1057"), mem = fam && fam.fg || [], i, j, q, o;
         for (i = 0; i < mem.length; i++) { if (STEER_TYPES.indexOf(mem[i].name) >= 0 || mem[i].name === "t760") continue; q = mem[i].q;
-            for (j = 0; j < q.length; j++) { o = q[j]; if (o.x > 0 && !isPuppet(o) && Math.abs(o.x - c.x) < r && Math.abs(o.y - c.y) < r && Math.hypot(o.x - c.x, o.y - c.y) < r) return true; } } return false; }
+            for (j = 0; j < q.length; j++) { o = q[j]; if (o.x > 0 && !isPuppet(o) && !calmFoe(o) && Math.abs(o.x - c.x) < r && Math.abs(o.y - c.y) < r && Math.hypot(o.x - c.x, o.y - c.y) < r) return true; } } return false; }
     function hostileNearest(rt, c, r) { var fam = sndType(rt, "t1057"), mem = fam && fam.fg || [], i, j, q, o, best = null, bd = r;
         for (i = 0; i < mem.length; i++) { if (STEER_TYPES.indexOf(mem[i].name) >= 0 || mem[i].name === "t760") continue; q = mem[i].q;
-            for (j = 0; j < q.length; j++) { o = q[j]; if (!(o.x > 0) || isPuppet(o) || Math.abs(o.x - c.x) > r || Math.abs(o.y - c.y) > r) continue; var d = Math.hypot(o.x - c.x, o.y - c.y); if (d < bd) { bd = d; best = o; } } } return best; }
+            for (j = 0; j < q.length; j++) { o = q[j]; if (!(o.x > 0) || isPuppet(o) || calmFoe(o) || Math.abs(o.x - c.x) > r || Math.abs(o.y - c.y) > r) continue; var d = Math.hypot(o.x - c.x, o.y - c.y); if (d < bd) { bd = d; best = o; } } } return best; }
     // (round 55 A5, the user: "companions shoot while standing; they move away when hurt or reloading, then stand and shoot again") a
     // companion following or standing by the game's own orders (not looting / dispatched - matesTick has those - nor patrolling, nor
     // in a vehicle) with an enemy within MATE_FIGHT px: it stands and shoots (comp_go to its own spot at a crawl: patch 97v's steering
     // holds it every tick, over the game's following); reloading (its v10 = 1, the game's 3 s) or hurt (health v4 went down) it backs
     // off FIGHT_BACK px from the nearest enemy along a path (navWalk), at most FIGHT_BACK_MS a hit, then stands and shoots again (at
     // least FIGHT_STAND_MS before backing off for a hit again); no enemy for FIGHT_CALM_MS: the game's own following / standing again
+    // (round 74, the user: "npc allies now freeze in place and stop moving as soon as they detect an enemy that is not within firing range
+    // but is within their detection range") an enemy counts when the companion SEES it (its own eyes: walls, cars, trees between) and its
+    // gun reaches it (v23, MATE_FIGHT at least); its survivor more than MATE_LEASH px off: only one right beside it - it goes after them
+    var MATE_LEASH = 430, MATE_CLOSE = 120;
+    I.mateSees = function (c, x, y) {
+        var e = c.__mdzEyes; if (e === undefined) { e = null; (c.da || []).forEach(function (d) { if (d && d.type && d.type.name === "Eyes_frien" && typeof d.lw === "function") e = d; }); c.__mdzEyes = e; } if (!e) return true;
+        var vn = e.Vn, gc = e.gc, ok = true; try { e.Vn = 2 * Math.PI; e.gc = Math.max(gc || 0, Math.hypot(x - c.x, y - c.y) + 20); ok = !!e.lw(x, y); } catch (q) { } e.Vn = vn; e.gc = gc; return ok;
+    };
+    I.mateFoe = function (c, on) {
+        var rt = this.b, pl = rt.S[193] && rt.S[193].q[0], far = pl ? Math.hypot(pl.x - c.x, pl.y - c.y) : 0, R = Math.max(MATE_FIGHT, Math.min(420, Number(c.cc[23]) || 0)) + (on ? 40 : 0); if (far > MATE_LEASH) R = MATE_CLOSE;
+        var fam = sndType(rt, "t1057"), mem = fam && fam.fg || [], i, j, q, o, l = [];
+        for (i = 0; i < mem.length; i++) { if (STEER_TYPES.indexOf(mem[i].name) >= 0 || mem[i].name === "t760") continue; q = mem[i].q;
+            for (j = 0; j < q.length; j++) { o = q[j]; if (!(o.x > 0) || isPuppet(o) || calmFoe(o) || Math.abs(o.x - c.x) > R || Math.abs(o.y - c.y) > R) continue; var d = Math.hypot(o.x - c.x, o.y - c.y); if (d < R) l.push([d, o]); } }
+        l.sort(function (a, b) { return a[0] - b[0]; }); for (i = 0; i < l.length && i < 6; i++) if (this.mateSees(c, l[i][1].x, l[i][1].y)) return l[i][1]; return null;
+    };
     var FIGHT_BACK = 150, FIGHT_BACK_MS = 1400, FIGHT_STAND_MS = 900, FIGHT_CALM_MS = 1200;
     I.mateFightTick = function (t) {
         var rt = this.b; if (!inGame(rt) || (this.connected && this.role !== "host")) return;
@@ -22374,9 +24010,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var F = this.fights || (this.fights = {}), M = this.mates || {}, self = this;
         for (var k = 1; k <= 5; k++) {
             var f = F[k], c = this.mateInst(k), m = M[k];
-            var busy = !c || !(Number(c.cc[4]) > 0) || (m && m.mode && m.mode !== "off") || Number(getGlobal(rt, "comp_pt_" + k));
+            var busy = !c || !(Number(c.cc[4]) > 0) || !!c.cc[29] || (m && m.mode && m.mode !== "off") || Number(getGlobal(rt, "comp_pt_" + k));
             // (in a fight: it stays in it out to where it backs off to - FIGHT_BACK further - not "calm" because it stepped back)
-            var foe = busy ? null : hostileNearest(rt, c, f && f.on ? MATE_FIGHT + FIGHT_BACK + 80 : MATE_FIGHT);
+            var foe = busy ? null : this.mateFoe(c, f && f.on) || (f && f.on && f.phase === "back" ? hostileNearest(rt, c, MATE_FIGHT + FIGHT_BACK + 80) : null);
             var go = function (x, y, sp) { try { window.c2_callFunction("comp_go", [k, Math.round(x), Math.round(y), sp]); } catch (e) { } };
             if (!foe) {
                 if (f && f.on && (busy || t - f.seen > FIGHT_CALM_MS)) { f.on = false; try { window.c2_callFunction("comp_hold", [k]); } catch (e) { } MDZN.fightEnds = (MDZN.fightEnds || 0) + 1; }
@@ -22384,7 +24020,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             }
             if (!f) f = F[k] = { on: false };
             var hp = Number(c.cc[4]);
-            if (!f.on) { f.on = true; f.phase = "stand"; f.hp = hp; f.standAt = t; f.path = null; MDZN.fightStarts = (MDZN.fightStarts || 0) + 1; }
+            if (!f.on) { f.on = true; f.phase = "stand"; this.npcIdle(c); this.mateFollowEnd(k); f.hp = hp; f.standAt = t; f.path = null; MDZN.fightStarts = (MDZN.fightStarts || 0) + 1; }
             f.seen = t;
             var reloading = Number(c.cc[10]) === 1, hurt = hp < f.hp - 0.5; f.hp = hp;
             if (f.phase === "stand" && (reloading || (hurt && t - f.standAt >= FIGHT_STAND_MS))) {
@@ -22398,6 +24034,100 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 else continue;
             }
             go(c.x, c.y, 0.01);          // stand (its gun turns and fires by the game's own rules)
+        }
+    };
+    // (round 74) following: the game walks a companion straight at its survivor. Out of sight of them or stuck (it moved under 8 px in
+    // FOLLOW_STUCK_MS on its way): it goes by a path (navWalk, wide: round a fence to its gate) until it sees them again and is near.
+    // No way at all for FOLLOW_LOST_MS and more than FOLLOW_LOST_R px off (out of the picture): it comes up behind its survivor
+    // (round 79 B19, a player's report: "Teammates sometimes get stuck inside houses after entering") that rule only took a companion with NO way
+    // at all and 1150 px off: one shut in a house with a way it could not walk (a locked door, a corner the walker cannot round) while its
+    // survivor waited outside stayed in for good - also one "moving": carried into a doorway and pushed back, again and again. Now also: on its
+    // way FOLLOW_FIX_MS without getting FOLLOW_FIX_GO px from where it was, more than FOLLOW_FIX_R px off and out of its survivor's sight ->
+    // brought out the same way (a reachable spot ~620 px off its survivor, from where it walks up)
+    var FOLLOW_STUCK_MS = 900, FOLLOW_LOST_MS = 25000, FOLLOW_LOST_R = 1150, FOLLOW_FIX_MS = 12000, FOLLOW_FIX_R = 260, FOLLOW_FIX_GO = 120;
+    I.mateFollowEnd = function (k) { var w = this.follows && this.follows[k]; if (w && w.on) { w.on = false; w.path = null; try { window.c2_callFunction("comp_hold", [k]); } catch (e) { } } };
+    // (round 79 last list 12-23, the user: "companions wont come up in oil rig, aswell as upon exiting and entering the game again. they got stuck
+    // on the sea") two ways a following companion is now brought to its survivor, as the game itself brings its followers along (its rules set
+    // the companion on t193: SetPosToObject):
+    // - ON A RIG (net/mdz_oilrig.js O.mateApart / O.mateBring): the survivor stands on a rig floor, the companion on another level (in the sea, on a
+    //   deck below a roof...) walks the rig's way (O.mateWay: round the sea solids to a ladder, up it, a stair); no nearer to its next point by 16 px
+    //   in RIG_STUCK_MS, or apart for RIG_MAX_MS in all -> up beside the survivor on their floor (its rig level with it)
+    // - RESTORED AT SEA (mateArriveTick): a companion seen for the first time (a load from the menu makes new instances; island travel; a jump of
+    //   300 px+) out in open sea while its survivor stands dry (not in a car / the boat) - once the rigs / seas are laid (O.placedOk) - is set beside
+    //   them (the rig floor, else a dry spot the walk grid reaches). A companion told to stand stays where it was unless that is open sea; then it
+    //   stands by the survivor (the game's own Bot_friend_command_guard there). Seated in a car / the boat: left there. Host / single player only.
+    var MATE_ARRIVE_MS = 10000, MATE_ARRIVE_WAIT = 1200, RIG_STUCK_MS = 9000, RIG_MAX_MS = 45000;
+    I.mateBeside = function (c, me) {
+        var ORG = window.MDZOilRig, p = null; try { p = ORG && typeof ORG.mateBring === "function" ? ORG.mateBring(c) : null; } catch (e) { p = null; }
+        if (p === false) return false; if (p) return p;
+        var S = window.MDZSwim, dry = function (x, y) { return !(S && typeof S.waterPt === "function" && S.waterPt(x, y)); }, q = null, asked = 0;
+        for (var r = 36; r <= 132 && !q && asked < 8; r += 16) for (var i = 0; i < 12 && !q && asked < 8; i++) { var a = i * 0.5236 + r * 0.013, x = me.x + Math.cos(a) * r, y = me.y + Math.sin(a) * r;
+            if (!dry(x, y) || !dry(x + 10, y) || !dry(x - 10, y) || !dry(x, y + 10) || !dry(x, y - 10)) continue; asked++;
+            var pa = null; try { pa = this.navPath(me.x, me.y, x, y, c.uid); } catch (e) { pa = null; } if (pa && pa.length && Math.hypot(pa[pa.length - 1].x - x, pa[pa.length - 1].y - y) < 20) q = [x, y]; }
+        if (!q) q = [me.x, me.y];
+        c.x = Math.round(q[0]); c.y = Math.round(q[1]); c.P && c.P(); return { x: c.x, y: c.y, level: "land" };
+    };
+    I.mateArriveTick = function (k, c, me, pl, t) {
+        var A = this.mateArr || (this.mateArr = {}), a = A[k];
+        if (!a || a.o !== c || a.uid !== c.uid || Math.abs(c.x - a.x) + Math.abs(c.y - a.y) > 300) a = A[k] = { o: c, uid: c.uid, at: t, done: false };
+        a.x = c.x; a.y = c.y; if (a.done) return false;
+        var ORG = window.MDZOilRig; if (ORG && typeof ORG.placedOk === "function" && !ORG.placedOk()) { a.at = t; return false; }   // (the seas not laid yet: a deck reads as nothing)
+        if (t - a.at > MATE_ARRIVE_MS) { a.done = true; return false; }
+        if (t - a.at < MATE_ARRIVE_WAIT) return false;
+        if (c.cc[29] || isPuppet(c)) { a.done = true; return false; }                 // seated in a car / the boat: there
+        if (pl.cc[45]) return false;                                                 // the survivor in a car / the boat: not yet
+        var S = window.MDZSwim; if (!S || typeof S.waterPt !== "function") { a.done = true; return false; }
+        if (S.waterPt(me.x, me.y)) return false;                                     // the survivor in the water: not yet
+        var wet = function (x, y) { return S.waterPt(x, y); };
+        if (!(wet(c.x, c.y) && wet(c.x + 24, c.y) && wet(c.x - 24, c.y) && wet(c.x, c.y + 24) && wet(c.x, c.y - 24))) { a.done = true; return false; }   // not out at sea: where it was
+        var p = this.mateBeside(c, me); if (p === false) return false; a.done = true; if (!p) return false;
+        a.x = c.x; a.y = c.y;
+        if (c.cc[31]) { try { window.c2_callFunction(k === 1 ? "Bot_friend_command_guard" : "Bot_friend_command_guard_c" + k, []); } catch (e) { } }   // (standing: it stands here now)
+        this.mateFollowEnd(k); this.npcIdle(c);
+        MDZN.mateArrived = (MDZN.mateArrived || 0) + 1; MDZN.mateArrivedAt = [k, c.x, c.y, p.level || "land", c.cc[31] ? "stand" : "follow"];
+        return true;
+    };
+    I.mateFollowTick = function (t) {
+        var rt = this.b; if (!inGame(rt) || (this.connected && this.role !== "host")) return; if (t - (this.followAt || 0) < 150) return; this.followAt = t;
+        var W = this.follows || (this.follows = {}), F = this.fights || {}, M = this.mates || {}, me = rt.S[193] && rt.S[193].q[0], pl = rt.S[181] && rt.S[181].q[0]; if (!me || !pl) return;
+        for (var k = 1; k <= 5; k++) {
+            var c = this.mateInst(k), w = W[k], m = M[k];
+            if (c && Number(c.cc[4]) > 0 && this.mateArriveTick(k, c, me, pl, t)) { W[k] = null; c.__mdzNavOn = 0; continue; }   /* (round 79 last list 12-23: restored out at sea -> beside the survivor) */
+            if (!c || !(Number(c.cc[4]) > 0) || c.cc[31] || pl.cc[45] || c.__mdzAboard || (F[k] && F[k].on) || (m && m.mode && m.mode !== "off") || Number(getGlobal(rt, "comp_pt_" + k))) { if (w && w.on) this.mateFollowEnd(k); W[k] = null; c && (c.__mdzNavOn = 0); continue; }
+            if (!w) w = W[k] = { on: false, wide: true, x: c.x, y: c.y, mv: t, uid: c.uid };
+            // (12-23 Q20) on an OilRig: a companion on another level than the survivor (swimming under a deck, on a roof) walks the rig's way - to a
+            // ladder / a stair, then along it (net/mdz_oilrig.js O.mateWay; its guard mateRig never lets it step through a fence onto a deck)
+            var RW = null; try { var ORG = window.MDZOilRig; RW = ORG && ORG.mateWay ? ORG.mateWay(c, me) : null; } catch (e) { RW = null; }
+            // (round 79 last list 12-23) on the rig and apart from the survivor's floor: no way made in RIG_STUCK_MS (no 16 px nearer its next point, the
+            // same level) or RIG_MAX_MS apart in all -> brought up beside the survivor (net/mdz_oilrig.js O.mateBring)
+            var AP = null; try { AP = ORG && typeof ORG.mateApart === "function" ? ORG.mateApart(c) : null; } catch (e) { AP = null; }
+            if (AP && AP.apart) { var rp = w.rap, dm = RW ? Math.hypot(RW.x - c.x, RW.y - c.y) : Math.hypot(me.x - c.x, me.y - c.y), hk = AP.lv + "|" + (RW ? RW.conn + ":" + Math.round(RW.x) + "," + Math.round(RW.y) : "-");
+                if (!rp || rp.uid !== c.uid) rp = w.rap = { uid: c.uid, at: t, prog: t, hk: hk, best: dm };
+                if (hk !== rp.hk) { rp.hk = hk; rp.best = dm; rp.prog = t; } else if (dm < rp.best - 16) { rp.best = dm; rp.prog = t; }
+                if (t - rp.prog > RIG_STUCK_MS || t - rp.at > RIG_MAX_MS) { var BR = null; try { BR = ORG.mateBring(c); } catch (e) { BR = null; }
+                    if (BR) { var why = t - rp.prog > RIG_STUCK_MS ? "stuck" : "slow"; this.mateFollowEnd(k); this.npcIdle(c); W[k] = null; c.__mdzNavOn = 0; MDZN.mateRigBrought = (MDZN.mateRigBrought || 0) + 1; MDZN.mateRigBroughtAt = [k, BR.x, BR.y, BR.level, why, AP.lv]; continue; }
+                    rp.prog = t - RIG_STUCK_MS + 2000; } }
+            else if (!AP || !AP.pause) w.rap = null;
+            if (RW) { if (!w.on) { w.on = true; w.path = null; w.gAt = 0; MDZN.mateRigWays = (MDZN.mateRigWays || 0) + 1; } w.rigWay = RW.conn; c.__mdzNavOn = t; w.mv = t; w.fix = t; w.lost = t; try { window.c2_callFunction("comp_go", [k, Math.round(RW.x), Math.round(RW.y), 115]); } catch (e) { } continue; }
+            if (w.rigWay) { w.rigWay = null; w.path = null; w.gAt = 0; }
+            var d = Math.hypot(me.x - c.x, me.y - c.y), self = this; if (Math.hypot(c.x - w.x, c.y - w.y) > 8) { w.x = c.x; w.y = c.y; w.mv = t; }
+            if (!w.on) {
+                if (d < 135) { w.mv = t; w.hid = 0; continue; }
+                if (t - (w.look || 0) < 450) continue; w.look = t; w.hid = this.mateSees(c, me.x, me.y) ? 0 : (w.hid || 0) + 1;
+                // (it also went to and fro along a fence it could look through - moving, the survivor in sight, never nearer: no nearer in 2 s counts as stuck)
+                if (w.best === undefined || d < w.best - 20 || Math.hypot(me.x - w.bx, me.y - w.by) > 60) { w.best = d; w.bestAt = t; w.bx = me.x; w.by = me.y; }
+                if (!(w.hid >= 2 || t - w.mv > FOLLOW_STUCK_MS || d > 200 && t - w.bestAt > 2000)) continue; w.best = undefined;
+                w.on = true; w.path = null; w.gAt = 0; w.lost = 0; w.ax = c.x; w.ay = c.y; w.fix = t; w.nst = null; w.pass = null; MDZN.mateFollows = (MDZN.mateFollows || 0) + 1;
+            }
+            c.__mdzNavOn = t; if (d < 85 || d < 230 && t - (w.look || 0) > 400 && (w.look = t, this.mateSees(c, me.x, me.y)) && t - w.mv < 400) { this.mateFollowEnd(k); this.npcIdle(c); w.mv = t; w.hid = 0; w.best = undefined; continue; }
+            if (!w.gAt || t - w.gAt > 800 || Math.hypot(w.gx - c.x, w.gy - c.y) < 60) { w.gx = me.x; w.gy = me.y; w.gAt = t; }
+            this.navWalk(w, c, w.gx, w.gy, d > 260 ? 150 : 115, t, function (x, y, sp) { try { window.c2_callFunction("comp_go", [k, Math.round(x), Math.round(y), sp]); } catch (e) { } });
+            if (t - w.mv < 1500) w.lost = t;
+            if (w.ax === undefined || Math.hypot(c.x - w.ax, c.y - w.ay) > FOLLOW_FIX_GO) { w.ax = c.x; w.ay = c.y; w.fix = t; }
+            var lostLong = w.noPath && t - (w.lost || (w.lost = t)) > FOLLOW_LOST_MS && d > FOLLOW_LOST_R, stuckLong = t - (w.fix || (w.fix = t)) > FOLLOW_FIX_MS && d > FOLLOW_FIX_R && !this.mateSees(c, me.x, me.y);
+            if (!w.noPath && t - w.mv >= 1500) w.lost = t;
+            if (lostLong || stuckLong) { var a = Math.random() * 6.283, q = null; for (var i = 0; i < 10 && !q; i++, a += 0.63) { var x = me.x + Math.cos(a) * 620, y = me.y + Math.sin(a) * 380, p = self.navPath(me.x, me.y, x, y, w.uid); if (p && p.length && Math.hypot(p[p.length - 1].x - x, p[p.length - 1].y - y) < 20) q = [x, y]; }
+                if (q) { c.x = q[0]; c.y = q[1]; c.P(); w.lost = t; w.fix = t; w.path = null; MDZN.mateRescued = (MDZN.mateRescued || 0) + 1; if (stuckLong) MDZN.mateUnstuck = (MDZN.mateUnstuck || 0) + 1; } else w.fix = t - FOLLOW_FIX_MS + 2000; }
         }
     };
     I.matesTick = function (t) {
@@ -22435,7 +24165,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 return;
             }
             // a fight: stand and shoot (the game's companion)
-            if (hostileNear(rt, c, MATE_FIGHT)) { if (m.task !== "fight") { m.task = "fight"; m.path = null; } hold(); return; }
+            if (self.mateFoe(c, m.task === "fight")) { if (m.task !== "fight") { m.task = "fight"; m.path = null; } hold(); return; }
             if (m.task === "fight" || m.task === "hurt") m.task = "";
             // back: to the survivor, everything down in front of them, then the game's following
             var cap = m.mode === "dispatch" ? MATE_CAP_D : MATE_CAP;
@@ -22532,7 +24262,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // usual (generate_array_tomap), then staticKinds sets every marker t514's kind (v0) to the map's own - and the game builds the
     // island from there as any island. A map: window.MDZ_STATIC_MAPS[id] = { size, cells: rows x columns of place kinds (the level
     // editor's export: t514 v0) }. t518: X = the row (t514 v2), Y = the column (t514 v1)
-    var STATIC_CODE = { 1: 0, 2: 0, 3: 0, 8: 0, 10: 0, 9: 9, 4: 9, 16: 9, 17: 9, 6: 6, 21: 6, 22: 5, 14: 14, 15: 15, 13: 13, 12: 12, 30: 12, 31: 13, 11: 11, 20: 1, 51: 51 };
+    var STATIC_CODE = { 1: 0, 2: 0, 3: 0, 8: 0, 10: 0, 9: 9, 4: 9, 16: 9, 17: 9, 6: 6, 21: 6, 191: 6, 192: 6, 193: 6, 22: 5, 14: 14, 15: 15, 13: 13, 12: 12, 30: 12, 31: 13, 11: 11, 20: 1, 51: 51 };
     [23, 24, 25, 26, 27, 28, 29, 40, 42, 43, 44, 45, 46, 47, 48, 49, 60, 61, 62, 63, 64].forEach(function (k) { STATIC_CODE[k] = 2; });
     [50, 52, 53, 54, 55, 56, 57, 99, 100, 101, 102, 103, 104, 105].forEach(function (k) { STATIC_CODE[k] = k; });
     I.staticMap = function () {
@@ -22896,37 +24626,87 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // create_map_location hook), the random islands get it in the middle (tplPlan), the minimap a frame for it (tplMinimap)
     function kindTpls() { var K = window.MDZ_KIND_TEMPLATES || {}, out = {}, id, j, i; for (id in K) { var T = K[id]; for (j = 0; j < T.rows; j++) for (i = 0; i < T.cols; i++) out[T.placeKinds[j][i]] = { id: id, T: T, key: i + "," + j }; } return out; }
     I.kindPlace = function (kind) { var k = kindTpls()[kind]; return k ? (k.T.places[k.key] || null) : null; };
-    var TPL_WILD = { 1: 1, 2: 1, 8: 1, 10: 1, 52: 1 }, TPL_ROAD = { 12: 1, 13: 1 };
-    // patch 97zf, before the game plans the cells' buildings (generate_mapgen_toelements) on a random island: each template whose
-    // island it is goes where its whole block is plain wilderness (fields, woods, forest, swamp) - else where at most straight roads
-    // (a row's horizontal road / a column's vertical one) cross it, those cells kept as roads - the block nearest the middle; not on the
-    // outer ring (the coast), not past the island's last column (wide islands: the river / the radiation island)
+    var TPL_WILD = { 1: 1, 2: 1, 8: 1, 10: 1, 52: 1 }, ROAD_K = { 12: 1, 13: 1, 14: 1 };
+    // (round 67 g, the user: "my 2x4 airport is being ignore by the map road generation, it sometimes also gets cutted off. please fix
+    // and make sure it doesnt get occupied by other towns or roads. and make sure the roads are connecting to the airport north
+    // entrance") patch 97zf, before the game plans the cells' buildings (generate_mapgen_toelements) on a random island: each template
+    // whose island it is takes a block of plain wilderness (fields, woods, forest, swamp) or road cells (12 row / 13 column / 14
+    // crossing) - never a town or any other place, not on the outer ring (the coast), not past the island's last column (wide islands:
+    // the river / the radiation island), not on another template. ALL its cells become the template's (before: a block crossed by a
+    // straight road kept those cells as road - the road ran through the airfield and cut it, the denser radiation islands mostly).
+    // The roads that ran into the block are joined again AROUND it (tplLay): the road cells just outside that led in ("stubs") lose
+    // that arm, then each is joined to the others by the shortest road over wilderness (a turn costs half a cell, crossing another road
+    // makes a crossing) - an end no way reaches stays a closed dead end. Then the north gate gets its road (as round 46). Each candidate
+    // block is tried that way first (a trial grid): the score = the distance from the island's middle (squared) + 20 per road cell in the
+    // block + half a cell per road laid around it + 200 per end left cut + 10000 when the gate
+    // gets no road (a town / place joined again: +2; a town cell above the gate made road: +300); the lowest wins (the blocks sorted by their own part, stopped when no better total is possible).
+    // Every road cell this makes or changes gets its real arms in $af_road_arms ("c,r": "NESW" letters, painted on the cell's build:
+    // roadArmsApply), the island's whole set written at the end of the plan (a new island: a clean set).
+    var TPL_OPP = { N: "S", S: "N", E: "W", W: "E" }, TPL_STEP = { N: [0, -1], S: [0, 1], E: [1, 0], W: [-1, 0] };
+    // (places ON a road, their road fixed: gas stations 30 / 31, bridges 50 / 51, the checkpoint 109 - from the captured islands' neighbours)
+    var TPL_ROADPLACE = { 30: "EW", 50: "EW", 31: "NS", 51: "NS", 109: "NS" };
+    // (the plain towns / villages: cities 6 / 21, villages 4 / 9 / 16 / 17, towns 11 / 15 / 103 / 105 - round 47's Chernarus plan's TOWNK)
+    var TPL_TOWN = { 4: 1, 6: 1, 9: 1, 11: 1, 15: 1, 16: 1, 17: 1, 21: 1, 103: 1, 105: 1, 191: 1, 192: 1, 193: 1 };   // (191-193: CN Resurrected's towns, round 79 patch 97zzz-r79cn)
+    function tplKindArms(k) { return k === 12 ? "EW" : k === 13 ? "NS" : k === 14 ? "NESW" : ""; }
+    // (round 72) the arms the game itself paints on a road cell (generate_minimap's rules - the ground the same): a row road 12 also
+    // the arm up / down to a town or crossing there (TPL_TUP), a column road 13 the arm left (TPL_TLEFT) / right (TPL_TUP)
+    var TPL_TUP = { 9: 1, 6: 1, 4: 1, 14: 1, 5: 1, 11: 1, 15: 1, 103: 1 }, TPL_TLEFT = { 9: 1, 6: 1, 4: 1, 14: 1, 5: 1, 11: 1, 12: 1, 15: 1, 103: 1, 175: 1 };
+    function tplGameArms(g, c, r) { var k = g.k(c, r);
+        if (k === 12) return "EW" + (TPL_TUP[g.k(c, r - 1)] ? "N" : "") + (TPL_TUP[g.k(c, r + 1)] ? "S" : "");
+        if (k === 13) return "NS" + (TPL_TLEFT[g.k(c - 1, r)] ? "W" : "") + (TPL_TUP[g.k(c + 1, r)] ? "E" : "");
+        return tplKindArms(k); }
+    function tplArmsKind(a) { var h = /[EW]/.test(a), v = /[NS]/.test(a); return h && v ? 14 : h ? 12 : v ? 13 : 0; }
+    function tplArmsAdd(a, d) { return a.indexOf(d) >= 0 ? a : a + d; }
+    function tplDir(a, b) { return b[0] > a[0] ? "E" : b[0] < a[0] ? "W" : b[1] < a[1] ? "N" : "S"; }
+    // the markers' kinds: real (writes the markers) or a trial (its writes kept aside)
+    function tplGrid(at, trial) { var own = {}; return {
+        k: function (c, r) { var key = c + "," + r; if (own[key] !== undefined) return own[key]; var m = at[key]; return m ? Number(m.cc[0]) : -1; },
+        set: function (c, r, k) { var key = c + "," + r; if (trial) own[key] = k; else { var m = at[key]; if (m) m.cc[0] = k; } } }; }
+    // the cheapest way from a cell to a goal cell (Dijkstra over (cell, the way it was entered): 1 a step, +0.5 a turn, +roadX onto a
+    // road cell that is not the goal); [[c, r] ...] from the start to the goal, or null
+    function tplPath(sc, sr, isGoal, pass, maxCost, roadX, kOf) {
+        var D4 = [[1, 0], [-1, 0], [0, -1], [0, 1]], best = {}, prev = {}, open = [{ c: sc, r: sr, d: -1, cost: 0 }], goal = null, key = function (c, r, d) { return c + "," + r + "," + d; };
+        best[key(sc, sr, -1)] = 0;
+        while (open.length) { var bi = 0; for (var q = 1; q < open.length; q++) if (open[q].cost < open[bi].cost) bi = q; var cur = open.splice(bi, 1)[0];
+            if (cur.cost > maxCost) break; var ck = key(cur.c, cur.r, cur.d); if (best[ck] < cur.cost) continue;
+            if (cur.d >= 0 && isGoal(cur.c, cur.r)) { goal = cur; break; }
+            for (var di = 0; di < 4; di++) { var nc = cur.c + D4[di][0], nr = cur.r + D4[di][1];
+                if (!pass(nc, nr)) continue;
+                var cost = cur.cost + 1 + (cur.d >= 0 && cur.d !== di ? 0.5 : 0) + (roadX && ROAD_K[kOf(nc, nr)] && !isGoal(nc, nr) ? roadX : 0), k2 = key(nc, nr, di);
+                if (best[k2] === undefined || cost < best[k2]) { best[k2] = cost; prev[k2] = ck; open.push({ c: nc, r: nr, d: di, cost: cost }); } } }
+        if (!goal) return null;
+        var path = [], pk = key(goal.c, goal.r, goal.d); while (pk) { var p = pk.split(",").map(Number); path.unshift([p[0], p[1]]); pk = prev[pk]; }
+        return path;
+    }
     I.tplPlan = function () {
         var rt = this.b, K = window.MDZ_KIND_TEMPLATES || {}, lvl = Number(getGlobal(rt, "CurrentLevel")) || 0, q = rt.S[514] ? rt.S[514].q : [], out = [];
         if (String(getGlobal(rt, "map_static") || "") || Number(getGlobal(rt, "SEED_pubg")) === 1 || !q.length) return out;
         var at = {}, cols = 0, rows = 0; q.forEach(function (m) { at[m.cc[1] + "," + m.cc[2]] = m; cols = Math.max(cols, Number(m.cc[1]) + 1); rows = Math.max(rows, Number(m.cc[2]) + 1); });
         var lastCol = Number(getGlobal(rt, "map_left_end")); if (!(lastCol > 0) || lastCol >= cols) lastCol = cols - 1;
-        var skip = Number(getGlobal(rt, "map_skip_col")), taken = {};
+        var X = { rows: rows, lastCol: lastCol, skip: Number(getGlobal(rt, "map_skip_col")), taken: {} }, acc = {};
+        // (round 62) the middle of THIS island's columns (0..lastCol): with 2.4.1's three islands the markers run over A, B and C
+        var midC = Number(getGlobal(rt, "map_three")) === 1 ? (lastCol + 1) / 2 : cols / 2;
         for (var id in K) { var T = K[id]; if (lvl < (T.minLevel || 0)) continue;
-            var best = null;
-            for (var pass = 0; pass < 2 && !best; pass++) {
-                for (var r0 = 1; r0 + T.rows <= rows - 1; r0++) for (var c0 = 1; c0 + T.cols - 1 <= lastCol - 1; c0++) {
-                    var ok = true, roads = 0;
-                    for (var j = 0; j < T.rows && ok; j++) for (var i = 0; i < T.cols && ok; i++) { var key = (c0 + i) + "," + (r0 + j), m = at[key];
-                        if (!m || taken[key] || c0 + i === skip) { ok = false; break; } var k = Number(m.cc[0]);
-                        if (TPL_WILD[k]) continue; if (pass && TPL_ROAD[k]) { roads++; continue; } ok = false; }
-                    if (!ok) continue;
-                    var d = Math.pow(c0 + T.cols / 2 - cols / 2, 2) + Math.pow(r0 + T.rows / 2 - rows / 2, 2) + roads * 0.01;
-                    // (round 46) a block whose gate opens onto a place (a camp, a station ...) cannot get its road: such a block only when
-                    // no other fits
-                    if (T.gate && T.gate.side === "n") { var gok = r0 - 1 >= 1; T.gate.cells.forEach(function (gcol) { var gm = at[(c0 + gcol[0]) + "," + (r0 - 1)], gk = gm ? Number(gm.cc[0]) : -1; if (!TPL_WILD[gk] && !ROAD_K[gk]) gok = false; }); if (!gok) d += 10000; }   // (round 48d: a gate under the edge ring has no road - "the road above it ... is cutted")
-                    if (!best || d < best.d) best = { c0: c0, r0: r0, d: d }; } }
+            var cands = [];
+            for (var r0 = 1; r0 + T.rows <= rows - 1; r0++) for (var c0 = 1; c0 + T.cols - 1 <= lastCol - 1; c0++) {
+                var ok = true, roads = 0;
+                for (var j = 0; j < T.rows && ok; j++) for (var i = 0; i < T.cols && ok; i++) { var key = (c0 + i) + "," + (r0 + j), m = at[key];
+                    if (!m || X.taken[key] || c0 + i === X.skip) { ok = false; break; } var k = Number(m.cc[0]);
+                    if (TPL_WILD[k]) continue; if (ROAD_K[k]) { roads++; continue; } ok = false; }
+                if (ok) cands.push({ c0: c0, r0: r0, base: Math.pow(c0 + T.cols / 2 - midC, 2) + Math.pow(r0 + T.rows / 2 - rows / 2, 2) + roads * 20 }); }
+            cands.sort(function (a, b) { return a.base - b.base; });
+            var best = null, tried = 0;
+            for (var ci = 0; ci < cands.length; ci++) { var cd = cands[ci]; if (best && cd.base >= best.score) break;
+                var trialAcc = {}; for (var ak in acc) trialAcc[ak] = acc[ak];
+                var rr = this.tplLay(T, cd.c0, cd.r0, tplGrid(at, true), trialAcc, X); tried++;
+                cd.score = cd.base + rr.cost; if (!best || cd.score < best.score) best = cd; }
             if (!best) { out.push({ id: id, placed: false }); continue; }
-            var n = 0;
-            for (var j2 = 0; j2 < T.rows; j2++) for (var i2 = 0; i2 < T.cols; i2++) { var key2 = (best.c0 + i2) + "," + (best.r0 + j2), m2 = at[key2]; taken[key2] = 1;
-                if (TPL_ROAD[Number(m2.cc[0])]) continue; m2.cc[0] = T.placeKinds[j2][i2]; n++; }
-            out.push({ id: id, placed: true, col: best.c0, row: best.r0, cells: n, road: this.tplRoad(T, best.c0, best.r0, at, rows, lastCol, skip) });
+            var res = this.tplLay(T, best.c0, best.r0, tplGrid(at, false), acc, X);
+            for (var j2 = 0; j2 < T.rows; j2++) for (var i2 = 0; i2 < T.cols; i2++) X.taken[(best.c0 + i2) + "," + (best.r0 + j2)] = 1;
+            out.push({ id: id, placed: true, col: best.c0, row: best.r0, cells: T.rows * T.cols, score: Math.round(best.score * 10) / 10, tried: tried, candidates: cands.length,
+                roadCells: res.roadCells, ends: res.stubEnds, paths: res.paths, stubs: res.stubs, joined: res.linked, laid: res.laid, cut: res.fails, placesCut: res.places, road: res.gate });
         }
+        this.roadArmsSave(acc);
         MDZN.tplPlaced = out; return out;
     };
     // (round 46, the user: "make sure the road above airfield connects to any road just like similar to the villages where the map
@@ -22937,53 +24717,78 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // path's cells become road kinds the way the map editor's Road tool lays them: straight along a row 12, down a column 13, a turn or a
     // join 14; the road it meets becomes a crossing where it arrives from the side. G always has its west arm (12 or 14): the gate's
     // own stub (tplGateTiles, painted when G and the cell west of it are built) runs down from that arm to the block.
-    var ROAD_K = { 12: 1, 13: 1, 14: 1 };
+    // a template's block at c0 / r0 on a grid (real or trial): its cells set, the roads that ran into it joined around it, the north gate's
+    // road; acc = the road arms ("c,r": letters) so far. Returns what it did and its cost (see tplPlan)
+    I.tplLay = function (T, c0, r0, g, acc, X) {
+        var inBlk = function (c, r) { return c >= c0 && c < c0 + T.cols && r >= r0 && r < r0 + T.rows; };
+        var inner = function (c, r) { return c >= 1 && r >= 1 && c <= X.lastCol - 1 && r <= X.rows - 2 && c !== X.skip && !X.taken[c + "," + r] && !inBlk(c, r); };
+        var armsAt = function (c, r) { var key = c + "," + r; return acc[key] !== undefined ? acc[key] : tplGameArms(g, c, r); };   // (round 72: the game's town arms kept)
+        var setArms = function (c, r, a) { acc[c + "," + r] = a; var k = tplArmsKind(a); if (k) g.set(c, r, k); };
+        var pass = function (c, r) { var k = g.k(c, r); return inner(c, r) && (TPL_WILD[k] || ROAD_K[k]); };
+        var lay = function (p) { for (var x = 0; x < p.length; x++) { var k0 = g.k(p[x][0], p[x][1]); if (!ROAD_K[k0] && !TPL_WILD[k0]) continue; var a = armsAt(p[x][0], p[x][1]);
+            if (x > 0) a = tplArmsAdd(a, tplDir(p[x], p[x - 1])); if (x < p.length - 1) a = tplArmsAdd(a, tplDir(p[x], p[x + 1])); setArms(p[x][0], p[x][1], a); } };
+        var stubs = [], places = 0, roadCells = 0, i, j, d;
+        // 1 the road cells around the block whose arm leads into it lose that arm; those a road of the block led to are joined again
+        // - and a town / place (a gas station 30 / 31 too) beside a road of the block: a cut end as well, its own arms left as they are
+        // (a road reaching it from another side meets its edge, as the game's roads meet a town)
+        for (j = -1; j <= T.rows; j++) for (i = -1; i <= T.cols; i++) { var oc = c0 + i, or = r0 + j; if (inBlk(oc, or)) continue;
+            var ok2 = g.k(oc, or); if (!ROAD_K[ok2]) continue; var oa = armsAt(oc, or), into = "";
+            for (d in TPL_STEP) if (oa.indexOf(d) >= 0 && inBlk(oc + TPL_STEP[d][0], or + TPL_STEP[d][1])) into += d;
+            if (!into) continue;
+            var linked = false; into.split("").forEach(function (dd) { var bc = oc + TPL_STEP[dd][0], br = or + TPL_STEP[dd][1]; if (ROAD_K[g.k(bc, br)] && armsAt(bc, br).indexOf(TPL_OPP[dd]) >= 0) linked = true; });
+            acc[oc + "," + or] = oa.replace(new RegExp("[" + into + "]", "g"), "");
+            if (linked) stubs.push([oc, or]); }
+        for (j = 0; j < T.rows; j++) for (i = 0; i < T.cols; i++) { var bc2 = c0 + i, br2 = r0 + j, bk = g.k(bc2, br2); if (!ROAD_K[bk]) continue; roadCells++;
+            for (d in TPL_STEP) { var nc = bc2 + TPL_STEP[d][0], nr = br2 + TPL_STEP[d][1], nk = g.k(nc, nr);
+                if (!inBlk(nc, nr) && nk >= 0 && !ROAD_K[nk] && !TPL_WILD[nk] && !stubs.some(function (s) { return s[0] === nc && s[1] === nr; })) { places += TPL_ROADPLACE[nk] ? 15 : 1; stubs.push([nc, nr]); } } }
+        // 2 the block's cells: the template's
+        for (j = 0; j < T.rows; j++) for (i = 0; i < T.cols; i++) { g.set(c0 + i, r0 + j, T.placeKinds[j][i]); delete acc[(c0 + i) + "," + (r0 + j)]; }
+        // 3 the cut ends joined again: the road network reached from the first end (road cells through their arms - a road meets the
+        // next one when either has the arm; a town / place joins every road beside it, as the game's roads end in a town that lies by another road); each other end not in it (the block
+        // split the network there) gets the cheapest way to ANY cell of it, then the network is followed again. An end no way reaches
+        // stays a closed dead end (counted)
+        var isPlace = function (k) { return k >= 0 && !ROAD_K[k] && !TPL_WILD[k] && !TPL_ROADPLACE[k]; };
+        var armsR = function (c, r) { var k = g.k(c, r); return ROAD_K[k] ? armsAt(c, r) : TPL_ROADPLACE[k] || ""; }, roadish = function (k) { return ROAD_K[k] || TPL_ROADPLACE[k]; };
+        var reach = function (sc, sr) { var seen = {}, st = [[sc, sr]]; seen[sc + "," + sr] = 1;
+            while (st.length) { var p = st.pop(), kx = g.k(p[0], p[1]), ax = armsR(p[0], p[1]);
+                for (var dd in TPL_STEP) { var nc = p[0] + TPL_STEP[dd][0], nr = p[1] + TPL_STEP[dd][1], nkey = nc + "," + nr; if (seen[nkey] || inBlk(nc, nr)) continue;
+                    var ky = g.k(nc, nr), con = roadish(kx) ? ((roadish(ky) && (ax.indexOf(dd) >= 0 || armsR(nc, nr).indexOf(TPL_OPP[dd]) >= 0)) || isPlace(ky)) : !!roadish(ky);
+                    if (con) { seen[nkey] = 1; st.push([nc, nr]); } } }
+            return seen; };
+        var laid = 0, fails = 0, paths = [], net = stubs.length ? reach(stubs[0][0], stubs[0][1]) : {};
+        stubs.forEach(function (s, si) { if (si === 0 || net[s[0] + "," + s[1]]) return;
+            var p = tplPath(s[0], s[1], function (c, r) { return !!net[c + "," + r]; }, pass, 30, 0.5, g.k);
+            if (!p) { fails++; return; }
+            lay(p); paths.push(p); laid += p.length - 1; net = reach(stubs[0][0], stubs[0][1]); });
+        // 4 the north gate's road (round 46 / 48d): G = the cell above the gate's east column, always with its west arm; the cell west
+        // of it (the gate's stub runs down from both) a road with its east arm. G a road already: joined there; else the cheapest way
+        // from G to any road cell (over wilderness), its cells road kinds with their arms. (A dense island may leave only blocks with a
+        // town right above the gate: a plain town / village cell there - never a unique or secret place - gives way to the gate's road,
+        // +300 a cell; put back when no road is found after all)
+        var gate = null, G = T.gate, townGate = 0;
+        if (G && G.side === "n" && G.cells) {
+            var gc = c0 + G.cells[G.cells.length - 1][0], gl = c0 + G.cells[0][0], gr = r0 - 1;
+            var westOfGate = function () { if (gl === gc) return; var la = tplArmsAdd(armsAt(gl, gr), "E");
+                if (ROAD_K[g.k(gl - 1, gr)]) { la = tplArmsAdd(la, "W"); setArms(gl - 1, gr, tplArmsAdd(armsAt(gl - 1, gr), "E")); } if (la === "E") la = "Eg"; setArms(gl, gr, la); };   // (round 72: "g" = a bend into the stub, no dead end)
+            var gok = function (c) { var k = g.k(c, gr); return inner(c, gr) && (TPL_WILD[k] || ROAD_K[k] || TPL_TOWN[k]); }, was = [];
+            if (gok(gc) && gok(gl)) [gc, gl].forEach(function (c) { var k = g.k(c, gr); if (TPL_TOWN[k] && !was.some(function (w) { return w[0] === c; })) { was.push([c, k]); g.set(c, gr, 1); townGate++; } });
+            if (!gok(gc) || !gok(gl)) gate = { ok: false, why: !inner(gc, gr) || !inner(gl, gr) ? "edge" : "blocked" };
+            else if (ROAD_K[g.k(gc, gr)]) { setArms(gc, gr, tplArmsAdd(armsAt(gc, gr), "W")); westOfGate(); gate = { ok: true, cells: 0, joined: [gc, gr] }; }
+            else { var gp = tplPath(gc, gr, function (c, r) { return ROAD_K[g.k(c, r)] === 1; }, pass, 40, 0, g.k);
+                if (!gp) { gate = { ok: false, why: "no road within reach" }; was.forEach(function (w) { g.set(w[0], gr, w[1]); }); townGate = 0; }
+                else { setArms(gc, gr, "W"); lay(gp); westOfGate(); if (armsAt(gc, gr) === "W") setArms(gc, gr, "Wg"); gate = { ok: true, cells: gp.length - 1, joined: gp[gp.length - 1], path: gp }; } }
+        }
+        // (a town cell made road: the roads that ended at the town now meet it - its arm to each road beside it that points at it)
+        if (gate && gate.ok && townGate) { gate.townCells = townGate;
+            was.forEach(function (w) { var a = armsAt(w[0], gr); ["N", "E", "W"].forEach(function (d) { if (armsR(w[0] + TPL_STEP[d][0], gr + TPL_STEP[d][1]).indexOf(TPL_OPP[d]) >= 0) a = tplArmsAdd(a, d); }); setArms(w[0], gr, a); }); }
+        var cost = laid * 0.5 + fails * 200 + places * 2 + townGate * 300 + (gate && !gate.ok ? 10000 : gate ? gate.cells * 0.3 : 0);
+        return { roadCells: roadCells, stubEnds: stubs, paths: paths, stubs: stubs.length, linked: stubs.length - fails, laid: laid, fails: fails, places: places, gate: gate, cost: cost };
+    };
+    // (the old entry, kept for callers: the gate road alone on the real grid - the arms merged into the island's set)
     I.tplRoad = function (T, c0, r0, at, rows, lastCol, skip) {
-        var G = T.gate; if (!G || G.side !== "n" || !G.cells) return null;
-        var gc = c0 + G.cells[G.cells.length - 1][0], gl = c0 + G.cells[0][0], gr = r0 - 1;
-        var kOf = function (c, r) { var m = at[c + "," + r]; return m ? Number(m.cc[0]) : -1; }, setK = function (c, r, k) { var m = at[c + "," + r]; if (m) m.cc[0] = k; };
-        var inner = function (c, r) { return c >= 1 && r >= 1 && c <= lastCol - 1 && r <= rows - 2 && c !== skip; };
-        if (!inner(gc, gr) || !inner(gl, gr)) return { ok: false, why: "edge" };
-        var kg = kOf(gc, gr), kl = kOf(gl, gr);
-        if (!(TPL_WILD[kg] || ROAD_K[kg]) || !(TPL_WILD[kl] || ROAD_K[kl])) return { ok: false, why: "blocked" };
-        // (round 48d) every road cell this makes or joins gets its real arms (kindArms, then roadArmsSave: painted on build) - a 14 is a
-        // full crossing in the game, so a turn or a T drawn as one had arms running into the grass ("the road ... is cutted")
-        var rarms = {}, addArm = function (c, r, d) { var k = c + "," + r; rarms[k] = (rarms[k] || "").indexOf(d) >= 0 ? rarms[k] : (rarms[k] || "") + d; };   // (rarms: the kinds loop below has its own "arms")
-        var kindArms = function (k) { return k === 12 ? "EW" : k === 13 ? "NS" : k === 14 ? "NESW" : ""; };
-        var westOfGate = function () { if (TPL_WILD[kOf(gl, gr)]) { setK(gl, gr, 12); addArm(gl, gr, "E"); if (ROAD_K[kOf(gl - 1, gr)]) addArm(gl, gr, "W"); } };
-        if (ROAD_K[kg]) { kindArms(kg).split("").forEach(function (d) { addArm(gc, gr, d); }); addArm(gc, gr, "W"); if (kg === 13) setK(gc, gr, 14);
-            westOfGate(); this.roadArmsSave(rarms); return { ok: true, cells: 0, joined: [gc, gr] }; }
-        // Dijkstra over (cell, the way it was entered): 1 a step, +0.5 a turn
-        var D4 = [[1, 0], [-1, 0], [0, -1], [0, 1]], best = {}, prev = {}, open = [{ c: gc, r: gr, d: -1, cost: 0 }], goal = null, key = function (c, r, d) { return c + "," + r + "," + d; };
-        best[key(gc, gr, -1)] = 0;
-        while (open.length) { var bi = 0; for (var q = 1; q < open.length; q++) if (open[q].cost < open[bi].cost) bi = q; var cur = open.splice(bi, 1)[0];
-            if (cur.cost > 40) break; var ck = key(cur.c, cur.r, cur.d); if (best[ck] < cur.cost) continue;
-            if (ROAD_K[kOf(cur.c, cur.r)] && !(cur.c === gc && cur.r === gr)) { goal = cur; break; }
-            for (var di = 0; di < 4; di++) { var nc = cur.c + D4[di][0], nr = cur.r + D4[di][1], nk = kOf(nc, nr);
-                if (!inner(nc, nr) || !(TPL_WILD[nk] || ROAD_K[nk])) continue;
-                var cost = cur.cost + 1 + (cur.d >= 0 && cur.d !== di ? 0.5 : 0), k2 = key(nc, nr, di);
-                if (best[k2] === undefined || cost < best[k2]) { best[k2] = cost; prev[k2] = ck; open.push({ c: nc, r: nr, d: di, cost: cost }); } } }
-        if (!goal) { this.roadArmsSave({}); return { ok: false, why: "no road within reach" }; }
-        var path = [], pk = key(goal.c, goal.r, goal.d); while (pk) { var p = pk.split(",").map(Number); path.unshift(p); pk = prev[pk]; }
-        // the kinds: each cell's arms (to the cell before / after; G also west)
-        var dirOf = function (a, b) { return b[0] > a[0] ? "E" : b[0] < a[0] ? "W" : b[1] < a[1] ? "N" : "S"; };
-        for (var i = 0; i < path.length - 1; i++) { var arms = {};
-            if (i > 0) arms[dirOf(path[i], path[i - 1])] = 1; else arms.W = 1;
-            arms[dirOf(path[i], path[i + 1])] = 1;
-            var hz = (arms.E || arms.W) && !arms.N && !arms.S, vt = (arms.N || arms.S) && !arms.E && !arms.W;
-            setK(path[i][0], path[i][1], hz ? 12 : vt ? 13 : 14); }
-        var end = path[path.length - 1], from = dirOf(end, path[path.length - 2]), ke = kOf(end[0], end[1]);
-        if ((ke === 12 && (from === "N" || from === "S")) || (ke === 13 && (from === "E" || from === "W"))) setK(end[0], end[1], 14);
-        // (the stub's left half is in the cell west of G: when the road left G another way, that cell gets the road too - G's west arm
-        // runs on through it, so the stub meets a road in both)
-        // (round 48d) the arms: G = west + its way on; each path cell = the cells before / after it; the road it meets = its own + the
-        // arrival; the cell west of G = east (+ west when a road is there: else its end is closed)
-        var opp = { N: "S", S: "N", E: "W", W: "E" };
-        for (var ai = 0; ai < path.length - 1; ai++) { if (ai === 0) addArm(path[0][0], path[0][1], "W"); else addArm(path[ai][0], path[ai][1], dirOf(path[ai], path[ai - 1])); addArm(path[ai][0], path[ai][1], dirOf(path[ai], path[ai + 1])); }
-        kindArms(ke).split("").forEach(function (d) { addArm(end[0], end[1], d); }); addArm(end[0], end[1], from);
-        westOfGate();
-        this.roadArmsSave(rarms);
-        return { ok: true, cells: path.length - 1, joined: end, path: path };
+        var acc = {}, raw = String(getGlobal(this.b, "af_road_arms") || ""); try { acc = raw ? JSON.parse(raw) : {}; } catch (e) { acc = {}; }
+        var res = this.tplLay(T, c0, r0, tplGrid(at, false), acc, { rows: rows, lastCol: lastCol, skip: skip, taken: {} });
+        this.roadArmsSave(acc); return res.gate;
     };
     // (round 48d, the user: "make sure it connects in cross intersections, T intersections, vertical roads and horizontal roads above, and
     // if theres a dead end, make sure to close it properly and not leave it uncut with the road texture") the airfield road's cells and
@@ -23001,6 +24806,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     var ROAD_MID = { 15: 1, 16: 1, 20: 1 };
     I.roadArmsTiles = function (arms) {
         var N = arms.indexOf("N") >= 0, E = arms.indexOf("E") >= 0, S = arms.indexOf("S") >= 0, W = arms.indexOf("W") >= 0, out = [];
+        // (round 72) "Eg": the airfield gate's west cell - the road only at the stub's two columns (15 / 16, on the cell's east border):
+        // a bend from the east into the stub, not a road from the middle (a dead end); the stub's left column a rounded top corner 3 and
+        // the left edge 7 down, the right one the top edge 11 and the middle 15
+        var gateW = arms.indexOf("g") >= 0 && arms.replace(/[^NESW]/g, "") === "E", gateE = arms.indexOf("g") >= 0 && arms.replace(/[^NESW]/g, "") === "W";   // ("Wg": the mirror, in the gate's own cell)
         for (var r = 0; r < 17; r++) for (var c = 0; c < 17; c++) {
             var inRow = r >= 7 && r <= 10, inCol = c >= 7 && c <= 10, t = -1;
             if (!inRow && !inCol) continue;
@@ -23013,6 +24822,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 else if (top) t = N ? 15 : 11; else if (bot) t = S ? 15 : 1; else if (lft) t = W ? 15 : 7; else if (rgt) t = E ? 15 : 5; else t = 15;
             } else if (inCol) { var arm = r < 7 ? N : S; t = arm ? (c === 7 ? 7 : c === 10 ? 5 : 15) : 6; }
             else { var armH = c < 7 ? W : E; t = armH ? (r === 7 ? 11 : r === 10 ? 1 : 15) : 6; }
+            if (gateW && inRow && c >= 7) t = c <= 14 ? 6 : c === 15 ? (r === 7 ? 3 : 7) : (r === 7 ? 11 : 15);
+            if (gateE && inRow && c <= 10) t = c >= 2 ? 6 : c === 1 ? (r === 7 ? 4 : 5) : (r === 7 ? 11 : 15);
             out.push([r, c, t]);
         }
         return out;
@@ -23082,6 +24893,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             var e = -1; if (band) e = 10; else for (var k = 8; k <= 16; k++) { if (GATE_ROADISH[self.tplGroundAt(m.x + cl.dx, m.y + ROW(k))]) e = k; else break; }
             if (e < 0) e = 9;   // (no road found under the middle: the stub starts just below it)
             var last = cl.n - 1, join = cl.col === 0 ? GATE_JOIN[0] : cl.col === last ? GATE_JOIN[3] : GATE_JOIN[1];
+            if (cl.col === 0 && A.indexOf("g") >= 0 && A.replace(/[^NESW]/g, "") === "E") join = 7;   // (round 72: the bend - the stub's left edge goes on up)
+            if (cl.col === last && A.indexOf("g") >= 0 && A.replace(/[^NESW]/g, "") === "W") join = 5;   // (the mirror: its right edge)
             tiles.push([LE_GROUND, cl.dx, ROW(e), join]);
             for (var k2 = e + 1; k2 <= 16; k2++) tiles.push([LE_GROUND, cl.dx, ROW(k2), (((k2 - e) % 2) && cl.G.alt ? cl.G.alt : cl.G.tiles)[cl.col]]);
         });
@@ -23134,6 +24947,21 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         for (k in K) { var T = K[k].T, pic = pics[K[k].id], ij = K[k].key.split(","); kf[k] = pic !== undefined ? pic + Number(ij[1]) * T.cols + Number(ij[0]) : (T.minimapFrame === undefined ? 5 : T.minimapFrame); }
         return { frames: fr.map(function (f) { return [String(f.Ni || ""), f.Wj | 0, f.Xj | 0, f.width | 0, f.height | 0]; }), kf: kf };
     };
+    // (round 72) the planner's road cells: the picture of their real arms ($af_road_arms) - the game's straight / crossing / T frames
+    // (1 2 3 10 11 12 13), round 72's dead ends / bends / gate bends (t519 frames from the file "minimap_roads" - the same index in
+    // "Default" and "color": N E S W, NE ES SW NW, "Eg", "Wg"). Returns the tiles changed (also run by tplMinimapTick every 3 s)
+    I.tplMinimapRoadsFix = function () {
+        var rt = this.b, tiles = rt.S[519] ? rt.S[519].q : [], mm = rt.S[520] && rt.S[520].q[0], SA = MDZ_SPRITE_ACTS(), byCell = {}, nr = 0;
+        var araw = String(getGlobal(rt, "af_road_arms") || ""), AR = {}; if (!mm || !tiles.length || !araw || araw === "{}") return 0;
+        try { AR = JSON.parse(araw); } catch (e) { return 0; }
+        tiles.forEach(function (o) { var w = Math.abs(o.width) || 1; byCell[Math.round((o.x - mm.x) / w) + "," + Math.round((o.y - mm.y) / w)] = o; });
+        var fr0 = tiles[0].ab ? tiles[0].ab.frames : [], rb = -1; for (var fi = 0; fi < fr0.length && rb < 0; fi++) if (/minimap_roads/.test(String(fr0[fi].Ni || ""))) rb = fi;
+        var RF = { NS: 1, EW: 2, NESW: 3, ESW: 10, NEW: 11, NSW: 12, NES: 13 }, RB = { N: 0, E: 1, S: 2, W: 3, NE: 4, ES: 5, SW: 6, NW: 7 };
+        for (var ak in AR) { var ro = byCell[ak]; if (!ro) continue; var aa = String(AR[ak]), al = "NESW".split("").filter(function (d) { return aa.indexOf(d) >= 0; }).join(""), rf = RF[al];
+            if (rf === undefined && rb >= 0) rf = aa.indexOf("g") >= 0 && al === "E" ? rb + 8 : aa.indexOf("g") >= 0 && al === "W" ? rb + 9 : RB[al] !== undefined ? rb + RB[al] : undefined;
+            if (rf !== undefined && ro.Y !== rf) { SA.QB.call(ro, rf); nr++; } }
+        MDZN.tplMinimapRoads = (MDZN.tplMinimapRoads || 0) + nr; return nr;
+    };
     // after the minimap is made (patch 97zf, on generate_helicrashes): the template cells' tiles show the template's frame
     I.tplMinimap = function () {
         var rt = this.b, K = kindTpls(), q = rt.S[514] ? rt.S[514].q : [], tiles = rt.S[519] ? rt.S[519].q : [], mm = rt.S[520] && rt.S[520].q[0], SA = MDZ_SPRITE_ACTS(), n = 0, byCell = {};
@@ -23144,6 +24972,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             // (round 43, patch 97zl D) a template with its own picture: each cell its piece (frame index + row * cols + column)
             if (pic !== undefined && o.ab && pic + k.T.cols * k.T.rows <= o.ab.frames.length) f = pic + Number(ij[1]) * k.T.cols + Number(ij[0]);
             if (o.Y !== f) { SA.QB.call(o, f); n++; } });
+        n += this.tplMinimapRoadsFix();   // (round 72: the planner's road cells their real arms' picture)
         MDZN.tplMinimapTiles = n; return n;
     };
     // a template cell just built: the field's grass details (the detail tilemap t230) under its buildings' insides taken off - the game's
@@ -23306,7 +25135,9 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var sv; try { sv = o.Fa(); } catch (e) { return null; }
         var cols = Number(sv.w), cells = rleDecode(sv.d); if (!(cols > 0) || !cells.length) return null;
         var rows = Math.round(cells.length / cols);
-        return (o.__mdzLeG = { uid: o.uid, cols: cols, rows: rows, cells: cells, tw: Math.abs(o.width) / cols, th: Math.abs(o.height) / rows });
+        // (round 72 b) the tile size = the tilemap's own (jc x ic, 60 x 60): width / cols was 1050 / 17 = 61.76 - a tile off from column 12 on
+        var tw = o.jc > 0 && Math.abs(o.jc * cols - Math.abs(o.width)) < o.jc * 1.01 ? o.jc : Math.abs(o.width) / cols, th = o.ic > 0 && Math.abs(o.ic * rows - Math.abs(o.height)) < o.ic * 1.01 ? o.ic : Math.abs(o.height) / rows;
+        return (o.__mdzLeG = { uid: o.uid, cols: cols, rows: rows, cells: cells, tw: tw, th: th });
     }
     I.leTileAt = function (x, y) {
         var rt = this.b, types = tileTypes(rt), ua = (rt.wa && rt.wa.ua) || [], best = null;
@@ -23446,13 +25277,21 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     var CTL_GROUPS = [["stick", "Move stick", [676, 677, 678]], ["bag", "Bag", [497]], ["attack", "Attack", [505, 798]], ["weapon", "Weapon", [509]],
         ["hand", "Hand", [512, 1543]], ["reload", "Reload", [522]], ["sneak", "Sneak", [1436, 1439]], ["melee", "Melee", [1478, 1479, 1480, 1481]],
         ["autoaim", "Auto-aim", [1501, 1502]], ["eat", "Eat", [1572, 1576]], ["aimstick", "Aim stick", [1574, 1575]], ["sprint", "Sprint", [1591, 1592]],
-        ["fire", "Fire", [1593, 1594]]].concat(typeof window !== "undefined" && window.MDZ_R49 && window.MDZ_R49.target ? [["target", "Target switch", [window.MDZ_R49.target]]] : []);
+        ["fire", "Fire", [1593, 1594]]].concat(typeof window !== "undefined" && window.MDZ_R49 && window.MDZ_R49.target ? [["target", "Target switch", [window.MDZ_R49.target]]] : [])
+        // (round 62, 12-08 third list: "show all buttons ... so that the player can properly customize his own HUD") the bayonet / gun-bash /
+        // launcher buttons and their Stick position stand-ins (patch 97zzk H2 writes window.MDZ_R62BTN = { key: [game type, stand-in type] })
+        .concat(typeof window !== "undefined" && window.MDZ_R62BTN ? [["bay", "Bayonet stab"], ["bash", "Gun bash"], ["gl", "Grenade launcher"]]
+            .filter(function (g) { var t = window.MDZ_R62BTN[g[0]]; return t && t[0] > 0 && t[1] > 0; })
+            .map(function (g) { return ["r62_" + g[0], g[1], window.MDZ_R62BTN[g[0]]]; }) : []);
     var CTL_OF = {}, CTL_NAME = {}, CTL_SIZE_ID = 9822, CTL_ALPHA_ID = 9823, CTL_TXT = 1464;
     CTL_GROUPS.forEach(function (g) { CTL_NAME[g[0]] = g[1]; g[2].forEach(function (t) { CTL_OF[t] = g[0]; }); });
     I.ctlPrefs = function () {
-        var p = lsGet("mdz_prefs_num", {}) || {}, S = {}, A = {}, any = false;
+        // (round 69 b, the user: "the buttons are big even tho its just the GUI scale" - and round 69's way, GUI_controls out of the GUI Scale,
+        //  took the portrait / bars on that layer out of place) the GUI Scale choice scales the whole HUD again; each touch button's own size
+        //  (the Stick position screen's) is divided by it, so a button is as big at 150 % as at 100 % - here and on the Stick position screen
+        var p = lsGet("mdz_prefs_num", {}) || {}, S = {}, A = {}, any = false, gp = Number(p.gui_scale), gk = isFinite(gp) && gp >= 50 && gp <= 200 ? gp / 100 : 1;
         CTL_GROUPS.forEach(function (g) { var sz = Number(p["ctl_s_" + g[0]]), al = Number(p["ctl_a_" + g[0]]);
-            S[g[0]] = isFinite(sz) && sz >= 30 && sz <= 200 ? sz / 100 : 1;   // (round 53, the user: "add more size stages for the buttons": 30-200 % by 5, was 50-150 by 10)
+            S[g[0]] = (isFinite(sz) && sz >= 30 && sz <= 200 ? sz / 100 : 1) / gk;   // (round 53, the user: "add more size stages for the buttons": 30-200 % by 5, was 50-150 by 10)
             A[g[0]] = isFinite(al) && al >= 20 && al <= 100 ? al / 100 : 1;
             if (S[g[0]] !== 1 || A[g[0]] !== 1) any = true; });
         this.ctlS = S; this.ctlA = A; this.ctlAny = any;
@@ -23624,6 +25463,31 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             }
         }
         return out;
+    };
+    // (round 68, patch 97zzu B) the backpack tiers came back (School 6 ... ALICE 33; since round 62 every bag had 16 slots): the game
+    // cuts the worn bag's arrays to its width every tick (t198 ids / t234 condition-amount "Set size (bp_w)"). Just before that cut,
+    // when the bag's ids array is wider than its tier, data.js calls bpFit(ids uid, meta uid, bp_w): each item in a cell >= w moves to a
+    // free cell < w (id and condition together); what still does not fit is dropped at the player's feet by the game's own
+    // Drop_slot(cell + 1, "Backpack") (Spawn_drop_from_player: the hand-drop path, replicated in MP). Nothing is cut away.
+    // MDZN.bpFitLog: the last fits {w, from, moved, dropped} (probes).
+    I.bpFit = function (idsUid, metaUid, w) {
+        var rt = this.b, a = rt && rt.tj(Number(idsUid)), d = rt && rt.tj(Number(metaUid)), j, moved = 0, dropped = 0, free = [];
+        w = Math.round(Number(w));
+        if (!a || !a.rd || !(w > 0) || a.rd.length <= w) return 0;
+        var get = function (arr, k) { var c = arr && arr.rd && arr.rd[k]; return c && c[0] ? c[0][0] : 0; };
+        var put = function (arr, k, v) { if (!arr || !arr.rd) return; if (!arr.rd[k] || !arr.rd[k][0]) arr.rd[k] = [[0]]; arr.rd[k][0][0] = v; };
+        var from = a.rd.length;
+        for (j = 0; j < w; j++) if (!Number(get(a, j))) free.push(j);
+        for (j = w; j < from; j++) {
+            var id = get(a, j); if (!Number(id)) continue;
+            if (free.length) { var f = free.shift(); put(a, f, id); put(d, f, get(d, j)); put(a, j, 0); put(d, j, 0); moved++; continue; }
+            try { window.c2_callFunction("Drop_slot", [j + 1, "Backpack"]); } catch (e) { }
+            if (!Number(get(a, j))) dropped++;
+        }
+        if (moved || dropped) try { window.c2_callFunction("Items_update", []); } catch (e) { }
+        (MDZN.bpFitLog = MDZN.bpFitLog || []).push({ w: w, from: from, moved: moved, dropped: dropped });
+        if (MDZN.bpFitLog.length > 20) MDZN.bpFitLog.shift();
+        return moved + dropped;
     };
     I.hudTap = function (frame) {
         var lines = this.hudLines(Number(frame)), t = now();
@@ -24004,11 +25868,14 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         var rt = this.b, L = rt.wa && (rt.wa.ua || []).filter(function (l) { return l && l.name === String(layer); })[0], h = lsGet("mdz_hud_zoom", null), fb = Number(fallback) || 1;
         var k = Math.round(window.innerWidth) + "x" + Math.round(window.innerHeight);
         // (round 55 B13) the game's own HUD layer scale, as last seen in the world on this window size (the GUI Scale choice's change on top)
-        if (h && h.k === k && h.s > 0.05) { var sc0 = h.s * (Number(this.hudPrefNow()) / (Number(h.p) || Number(this.hudPrefNow()))); ret.F(isFinite(sc0) && sc0 > 0.05 && sc0 < 5 ? sc0 : fb); return; }
+        // (round 69 b) the HUD layer has the GUI Scale choice in it again (round 69's G1-G3 undone: the touch buttons keep their size through
+        //  ctlPrefs instead): a kept zoom is the choice of then (p) - scaled by now / then; a b54-b56 record (v: 2) was the game's own scale only
+        var gsK = h ? (h.v === 2 ? Number(this.hudPrefNow()) / 100 : Number(this.hudPrefNow()) / (Number(h.p) || Number(this.hudPrefNow()))) : 1;
+        if (h && h.k === k && h.s > 0.05) { var sc0 = h.s * gsK; ret.F(isFinite(sc0) && sc0 > 0.05 && sc0 < 5 ? sc0 : fb); return; }
         if (!L || !h || !(h.z > 0) || h.k !== k || !(L.ub > 0)) { ret.F(fb); return; }
         // Lc = ((scale x layout scale - 1) x scale rate + 1) x the display's factor (the obfuscation map: Lc / iF); solved for scale,
         // the GUI Scale choice on top (the game's HUD zoom was taken at the choice then: the ratio of the choices now / then)
-        var K = L.Lc() / (L.iF() || 1), E = (L.Eb && L.Eb.scale) || 1, want = h.z * (Number(this.hudPrefNow()) / (Number(h.p) || Number(this.hudPrefNow())));
+        var K = L.Lc() / (L.iF() || 1), E = (L.Eb && L.Eb.scale) || 1, want = h.z * gsK;
         var sc = ((want / K - 1) / L.ub + 1) / E; ret.F(isFinite(sc) && sc > 0.1 && sc < 5 ? sc : fb);
     };
     I.hudPrefNow = function () { var p = lsGet("mdz_prefs_num", {}) || {}, v = Number(p.gui_scale); return isFinite(v) && v > 0 ? v : 100; };
@@ -24077,11 +25944,108 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // (round 31: sprint on Shift as MDZ2X, sneak moved to Ctrl - the user's choice; a key set saved before keeps its other keys,
     // only a sneak still on Shift moves to Ctrl, once)
     // (round 55) aimtarget: the auto-aim's target mode (G), aimswitch: auto aim / manual aim (Z)
-    var KEY_DEFAULTS={forward:87,back:83,left:65,right:68,fire:32,inventory:9,aim:81,sneak:17,map:77,options:27,perks:80,switch:88,reload:82,interact:69,pickup:70,vehicle:86,melee:74,autoaim:84,sleep:89,chat:67,mapin:187,mapout:189,sprint:16,aimtarget:71,aimswitch:90};
+    var KEY_DEFAULTS={forward:87,back:83,left:65,right:68,fire:32,inventory:9,aim:81,sneak:17,map:77,options:27,perks:80,switch:88,reload:82,interact:69,pickup:70,vehicle:86,melee:74,autoaim:84,sleep:89,chat:67,mapin:187,mapout:189,sprint:16,aimtarget:71,aimswitch:90,bayonet:66,gunbash:72,launcher:76,eat:78,missions:79,rv_camp:75,heli_up:32,heli_down:67,heli_engine:88,heli_refuel:82,heli_lamp:76,heli_exit:69};   // (round 78 G2: O the Missions tab; K the RV's camp; the Bell's keys while flying - their own group: they share codes with the keys on foot)   // (round 62: B bayonet stab, H gun bash, L grenade launcher - patch 97zzk C)
     // (optimization pass) the bindings parsed once per stored text (keyCode runs several times a tick: the fire check, sprint, sneak)
     var KB = { raw: undefined, val: null };
     function keybinds() { var raw = null; try { raw = localStorage.getItem('mdz_native_keybinds'); } catch (e) { } if (raw !== KB.raw || !KB.val) { KB.raw = raw; try { KB.val = JSON.parse(raw || 'null') || {}; } catch (e) { KB.val = {}; } } return KB.val; }
     I.keyCode = function (action) { var k=keybinds();if(k&&!k.r31){if(k.sneak===16&&k.sprint===undefined)k.sneak=17;k.r31=1;lsSet('mdz_native_keybinds',k);}var v=k[String(action)];return Number.isInteger(v)&&v>=8&&v<=255?v:(KEY_DEFAULTS[String(action)]||0); };
+    // (round 62, the user 12-08: "add a key guide in pause menu where it shows all the PC keybinds for the user to be guided, only shows the
+    // guide text on the bottom left corner of the screen when in pause options menu when the user is using WASD as controls, kinda like
+    // similar to Xbox control guide thingy") a small panel (#mdz-keyguide, HTML over the canvas, no input) while the in-game options are
+    // open ($helpmenu_on 1 on the Map layout) with PC controls ($GUI_control_type 2): every action with its key - the player's own
+    // bindings (keyCode), names as the PC keybindings page; rebuilt only when a binding or the language changes
+    var KEY_GUIDE = [["forward", "Move forward"], ["back", "Move backward"], ["left", "Move left"], ["right", "Move right"], ["sprint", "Sprint"], ["sneak", "Sneak"],
+        ["fire", "Fire weapon"], ["aim", "Aim"], ["reload", "Reload / alternate"], ["switch", "Switch weapon"], ["melee", "Melee attack"], ["bayonet", "Bayonet stab"],
+        ["gunbash", "Gun bash"], ["launcher", "Grenade launcher"], ["autoaim", "Auto aim"], ["aimswitch", "Auto / manual aim"], ["aimtarget", "Auto-aim target mode"],
+        ["interact", "Interact"], ["pickup", "Pick up / enter vehicle"], ["vehicle", "Exit vehicle"], ["inventory", "Inventory"], ["map", "Minimap"], ["perks", "Perks"],
+        ["eat", "Eat / drink"], ["mapin", "Zoom in"], ["mapout", "Zoom out"], ["sleep", "Sleep"], ["chat", "Chat"], ["options", "In-game options"],
+        ["missions", "Missions"], ["rv_camp", "RV: set up / pack up camp"], ["heli_up", "Helicopter: up"], ["heli_down", "Helicopter: down"], ["heli_engine", "Helicopter: engine"],
+        ["heli_refuel", "Helicopter: refuel"], ["heli_lamp", "Helicopter: ground light"], ["heli_exit", "Helicopter: get out"]];   // (round 78 G2)
+    // (round 74) the same panel for a controller, while one is used: its buttons (padTick); V+ = the View button held
+    var PAD_GUIDE = [["L", "Move"], ["R", "Aim"], ["RT / R2", "Fire weapon"], ["LT / L2", "Aim"], ["A / \u2715", "Interact"], ["B / \u25cb", "Pick up / enter vehicle"], ["X / \u25a1", "Reload / alternate"], ["Y / \u25b3", "Switch weapon"], ["LB / L1", "Melee attack"], ["RB / R1", "Sneak"], ["L3", "Sprint on / off"], ["R3", "Auto-aim target mode"],
+        ["\u2191", "Inventory"], ["\u2193", "Exit vehicle"], ["\u2190", "Perks"], ["\u2192", "Minimap"], ["View", "Auto aim"], ["Menu", "In-game options"], ["View + A / \u2715", "Eat / drink"], ["View + B / \u25cb", "Bayonet stab"], ["View + X / \u25a1", "Grenade launcher"], ["View + Y / \u25b3", "Gun bash"], ["View + \u2191 \u2193", "Zoom in"], ["View + \u2190", "Sleep"], ["View + R3", "Auto / manual aim"]];
+    var KEY_NAMES = { 8: "Backspace", 9: "Tab", 13: "Enter", 16: "Shift", 17: "Ctrl", 18: "Alt", 27: "Esc", 32: "Space", 37: "Left", 38: "Up", 39: "Right", 40: "Down", 46: "Delete", 187: "+", 189: "-" };
+    I.keyGuideTick = function (t) {
+        if (t - (this.kgAt || 0) < 200) return; this.kgAt = t;
+        var rt = this.b, el = document.getElementById("mdz-keyguide");
+        var on = !!rt && !!rt.wa && rt.wa.name === "Map" && Number(getGlobal(rt, "helpmenu_on")) === 1 && Number(getGlobal(rt, "GUI_control_type")) === 2 && Number(getGlobal(rt, "mp_keys_open")) !== 1;
+        // (helpmenu_on is 1 for every game dialog too - the bunker's "Enter?", quests, trade: the guide only with the pause menu itself,
+        //  whose function "Options" makes the plate t630 with v0 = 66 on the Map - set nowhere else)
+        if (on) { var pl = rt.S && rt.S[630] ? rt.S[630].q : []; on = false; for (var pi = 0; pi < pl.length; pi++) if (Number(pl[pi].cc && pl[pi].cc[0]) === 66) { on = true; break; } }
+        if (!on) { if (el && el.style.display !== "none") el.style.display = "none"; return; }
+        if (!el) { el = document.createElement("div"); el.id = "mdz-keyguide";
+            el.style.cssText = "position:fixed;left:10px;bottom:76px;z-index:50;pointer-events:none;font:12px/1.35 Arial,sans-serif;color:#e8e2d0;background:rgba(20,18,14,0.72);border:1px solid rgba(232,226,208,0.25);border-radius:6px;padding:8px 10px;max-width:46vw;columns:2;column-gap:18px;text-shadow:1px 1px 1px #000";
+            document.body.appendChild(el); }
+        var self = this, sig = (lsGet("mdz_native_keybinds", null) ? JSON.stringify(lsGet("mdz_native_keybinds", {})) : "") + "|" + (getGlobal(rt, "Language") || "") + (this.pad && this.pad.on && now() - (this.pad.usedAt || 0) < 60000 ? "|pad" : "");
+        if (this.kgSig !== sig) { this.kgSig = sig;
+            var kn = function (k) { return KEY_NAMES[k] || (k >= 65 && k <= 90 || k >= 48 && k <= 57 ? String.fromCharCode(k) : "Key " + k); };
+            var esc = function (s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); };
+            el.innerHTML = "<div style='column-span:all;font-weight:bold;margin-bottom:4px;color:#fff'>" + esc(self.tr("PC keybindings")) + "</div>" +
+                (/\|pad$/.test(sig) ? PAD_GUIDE : KEY_GUIDE).map(function (a) { if (PAD_GUIDE.indexOf(a) >= 0) return "<div style='break-inside:avoid'><b style='display:inline-block;min-width:74px;color:#ffd27a'>" + esc(a[0]) + "</b> " + esc(self.tr(a[1]) + (a[1] === "Zoom in" ? " / " + self.tr("Zoom out") : "")) + "</div>"; return "<div style='break-inside:avoid'><b style='display:inline-block;min-width:44px;color:#ffd27a'>" + esc(kn(self.keyCode(a[0]))) + "</b> " + esc(self.tr(a[1])) + "</div>"; }).join("") +
+                "<div style='break-inside:avoid'><b style='display:inline-block;min-width:44px;color:#ffd27a'>" + esc(self.tr("Mouse")) + "</b> " + esc(self.tr("Aim / left click fires")) + "</div>"; }
+        if (el.style.display === "none") el.style.display = "";
+        MDZN.keyGuideShown = (MDZN.keyGuideShown || 0) + 1;
+    };
+    // (round 62, the user 12-08: "add this prop in shores. randomly and far apart just like in dayz ... spawn this new prop in both west coast
+    // and east coast") patch 97zzm's shore wrecks: once per world (none of the type there yet; single player / the host - a client gets the
+    // host's world), along the west coast (the leftmost water strip t208) and the east coast (the rightmost), on the beach just inland of the
+    // water (20-50 px), every 3200-4600 px of the coast between the world's first and last location rows, a spot clear of walls / houses /
+    // other water (t348 / t1048 / t1049 / t208 within 140 px); the patch's function mp_shore_wreck(x, y, boat) makes the wreck and its loot.
+    // (round 62, 12-08 third list: "the island C west coast is somewhat the water has some errors in blending") each island's coast is
+    // its own water tilemap t208 (instance var 0 = its name; the map generation sizes them: Tilemap SetSize). In a strait two of them
+    // overlap - island B's east coast "Right2" (490 / 790 wide) under island C's west coast "C_Left" (690), and the same between A and B
+    // ("Right" / "Left2"): the water is see-through, so the overlap drew darker and the under strip's edge ran as a line through the sea
+    // (tools/test/round62-probes/r62coast.cjs: Right2 34565-35055, C_Left 34625-35315). The under strip is cut back to where the other
+    // begins (its own coast tiles - its left edge - stay; the other strip's water and coast are whole): one layer of water, no line.
+    // Every 2 s on the Map (the generation sizes them again for a new island); only while they really overlap (a strip not in use is
+    // 1 x 1 - left alone). A tilemap redraws its tiles when its width changes (c2runtime Tilemap drawGL: lastwidth).
+    var STRAITS = [["Right", "Left2"], ["Right2", "C_Left"]];
+    I.straitTick = function (t) {
+        if (t - (this.stzAt || 0) < 2000) return; this.stzAt = t;
+        var rt = this.b; if (!rt || !rt.wa || rt.wa.name !== "Map") return;
+        var W = rt.S[208]; if (!W || W.name !== "t208" || !W.q) return;
+        var by = {}; W.q.forEach(function (o) { var k = o.cc && o.cc[0]; if (typeof k === "string") by[k] = o; });
+        // (round 62, 12-08 third list: "make sure the boats are native") patch 97zzm D places the shore wrecks with events, but no event can
+        // read a tilemap's width (this build's ACE table has no Tilemap Width): the west coast's water edge (the leftmost big strip's right
+        // edge) and the east coast's (the rightmost one's left edge) for it - globals $sw_wr / $sw_el, $sw_geo 1 once known
+        // (round 69 c) no more: a coast strip is 1 x 1 until the camera nears it - the "leftmost big strip" was often a far strait's, the
+        // wrecks of a loaded world stood mid-map and none on the west. Patch 97zzw S finds the coasts natively from the strips' positions
+        // (no width needed); builds without it keep this
+        var native = rt.tD && rt.tD.some(function (v) { return v.name === "sw_he"; });
+        var big = native ? [] : W.q.filter(function (o) { return o.width > 300 && o.height > 3000; });
+        if (big.length) { var wst = big.reduce(function (p, q) { return q.x < p.x ? q : p; }), est = big.reduce(function (p, q) { return q.x + q.width > p.x + p.width ? q : p; });
+            setGlobal(rt, "sw_wr", Math.round(wst.x + wst.width)); setGlobal(rt, "sw_el", Math.round(est.x)); setGlobal(rt, "sw_geo", 1); }
+        STRAITS.forEach(function (p) { var w = by[p[0]], e = by[p[1]]; if (!w || !e || w.width < 4 || e.width < 4 || w.height < 4 || e.height < 4) return;
+            if (e.x > w.x + 4 && e.x < w.x + w.width - 1) { w.width = Math.round(e.x - w.x); if (w.P) w.P(); rt.X = true; MDZN.straitCuts = (MDZN.straitCuts || 0) + 1; } });
+    };
+    I.shoreWreckTick = function (t) {
+        if (t - (this.swAt || 0) < 3000) return; this.swAt = t;
+        var rt = this.b, cfg = typeof window !== "undefined" && window.MDZ_SHORE; if (!cfg || cfg.native || !rt || !rt.wa || rt.wa.name !== "Map" || !rt.S[cfg.type]) return;   // (12-08 third list: patch 97zzm D places them natively - native: 1)
+        if (this.connected && this.role === "client") return;
+        if (Number(getGlobal(rt, "level_loading")) || Number(getGlobal(rt, "levelchanging")) || Number(getGlobal(rt, "map_static")) || !(rt.S[181] && rt.S[181].q.length)) return;
+        var W = rt.S[cfg.type], i;
+        for (i = 0; i < W.q.length; i++) if (W.q[i].x > 0) return;
+        var mk = rt.S[514] ? rt.S[514].q : []; if (mk.length < 20) return;
+        var y0 = Infinity, y1 = -Infinity; mk.forEach(function (m) { if (m.y < y0) y0 = m.y; if (m.y > y1) y1 = m.y; });
+        var water = (rt.S[208] ? rt.S[208].q : []).filter(function (o) { if (!o.C || o.width < 300 || o.height < 3000) return false; o.la && o.la(); return true; });
+        if (water.length < 1) return;
+        var west = water.reduce(function (a, b) { return b.ka.left < a.ka.left ? b : a; }), east = water.reduce(function (a, b) { return b.ka.right > a.ka.right ? b : a; });
+        var boxes = []; [348, 1048, 1049, 208].forEach(function (k) { var tp = rt.S[k]; (tp ? tp.q : []).forEach(function (o) { if (!o.C) return; o.la && o.la(); boxes.push(o.ka); }); });
+        var clear = function (x, y, skip) { for (var j = 0; j < boxes.length; j++) { var b = boxes[j]; if (b === skip) continue; if (x + 70 > b.left && x - 70 < b.right && y + 60 > b.top && y - 60 < b.bottom) return false; } return true; };
+        var made = 0, self = this;
+        [[west, 1], [east, -1]].forEach(function (c) {
+            var strip = c[0], side = c[1], x0 = side > 0 ? strip.ka.right : strip.ka.left, y = y0 + 600 + Math.random() * 1500;
+            while (y < y1 - 400) {
+                for (var tries = 0; tries < 8; tries++) {
+                    var x = Math.round(x0 + side * (20 + Math.random() * 30)), yy = Math.round(y + tries * 170);
+                    // (the beach: outside the strip itself, clear of the rest)
+                    if ((side > 0 ? x > strip.ka.right : x < strip.ka.left) && clear(x, yy, strip.ka)) { try { window.c2_callFunction("mp_shore_wreck", [x, yy, Math.random() < 0.5 ? 0 : 1]); made++; } catch (e) { } break; }
+                }
+                y += 3200 + Math.random() * 1400;
+            }
+        });
+        MDZN.shoreWrecks = made; this.swMade = made;
+    };
     // (round 49) TAB is the inventory key: the browser must not move its focus off the game with it
     if (typeof window !== "undefined" && !window.__mdzTabKey) { window.__mdzTabKey = true; window.addEventListener("keydown", function (e) { if (e.keyCode === 9) { var a = document.activeElement; if (!(a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))) e.preventDefault(); } }, true); }
     // (round 49, the user: "add controller support specifically Xbox controllers") the Gamepad API (the browser's "standard" mapping:
@@ -24092,6 +26056,11 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // key press (the bindings above: a player's own keys are used). Out of the game / in the inventory: a cursor (the left stick
     // moves it, A clicks / taps, B = Esc).
     var PAD_BTN = { 0: "interact", 1: "pickup", 2: "reload", 3: "switch", 4: "melee", 5: "sneak", 6: "aim", 7: "fire", 8: "autoaim", 9: "options", 10: "sprint", 12: "inventory", 13: "vehicle", 14: "perks", 15: "map" };
+    // (round 74, the user: "some commands are still missing"; "just click L3 once to activate running and click again to disable"; "could you add the eat
+    // function") L3 switches the sprint on and off; View held = a second set (PAD_ALT: eat, bayonet, launcher, gun bash, zoom, sleep, auto / manual aim), View alone let
+    // go = auto-aim as before; the touch pad's button of a PS5 pad = eat. The controls go over to the keys' kind (GUI_control_type 2: without it the game does not read
+    // them) when a pad is used, back to touch at the next finger on the screen
+    var PAD_ALT = { 0: "eat", 1: "bayonet", 2: "launcher", 3: "gunbash", 12: "mapin", 13: "mapout", 14: "sleep", 11: "aimswitch" };
     function padKey(code, down) { if (!code) return; var ev = new KeyboardEvent(down ? "keydown" : "keyup", { bubbles: true, cancelable: true });
         try { Object.defineProperty(ev, "keyCode", { get: function () { return code; } }); Object.defineProperty(ev, "which", { get: function () { return code; } }); } catch (e) { }
         document.dispatchEvent(ev); }
@@ -24100,15 +26069,22 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     I.padTick = function () {
         var pads = navigator.getGamepads ? navigator.getGamepads() : null, p = null, i; if (!pads) return;
         for (i = 0; i < pads.length; i++) if (pads[i] && pads[i].connected && pads[i].buttons.length >= 16) { p = pads[i]; break; }
-        var st = this.pad || (this.pad = { keys: {}, btn: [], cur: null, aim: false });
+        var self = this, st = this.pad || (this.pad = { keys: {}, btn: [], cur: null, aim: false });
         if (!p) { if (st.on) { Object.keys(st.keys).forEach(function (k) { padKey(Number(k), false); }); st.keys = {}; st.on = false; } return; }
         if (!st.on) { st.on = true; MDZN.padConnected = p.id; }
-        var rt = this.b, self = this, game = inGame(rt) && Number(getGlobal(rt, "Inventory_opened")) !== 1, ax = p.axes, dz = 0.35, c = document.getElementById("c2canvas"), rc = c ? c.getBoundingClientRect() : null;
+        var used = false; for (i = 0; i < p.buttons.length; i++) if (p.buttons[i] && p.buttons[i].pressed) used = true; for (i = 0; i < 4; i++) if (Math.abs(p.axes[i] || 0) > 0.5) used = true; if (used) st.usedAt = now();
+        if (used && this.b && inGame(this.b)) { var ct = Number(getGlobal(this.b, "GUI_control_type")); if (ct !== 2) { st.back = ct; setGlobal(this.b, "GUI_control_type", 2); try { window.c2_callFunction("mp_apply_controls", []); } catch (e) { } if (!st.touchHook) { st.touchHook = true; window.addEventListener("touchstart", function () { var rt2 = self.b; if (st.back === undefined || !inGame(rt2) || now() - (st.usedAt || 0) < 1500) return; setGlobal(rt2, "GUI_control_type", st.back); st.back = undefined; st.run = false; try { window.c2_callFunction("mp_apply_controls", []); } catch (e) { } }, true); } } }
+        var rt = this.b, t0 = now(), gv1 = function (k) { return Number(getGlobal(rt, k)) === 1; }, book = inGame(rt) && gv1("Pad_on"), perks = inGame(rt) && gv1("perkmenu_on"), game = inGame(rt) && !gv1("Inventory_opened") && !gv1("helpmenu_on") && !book && !perks, ax = p.axes, dz = 0.35, c = document.getElementById("c2canvas"), rc = c ? c.getBoundingClientRect() : null;
         var want = {}, hold = function (action) { var k = self.keyCode(action); if (k) want[k] = 1; };
         var B = function (k) { var b = p.buttons[k]; return !!(b && (b.pressed || b.value > 0.5)); }, pressed = function (k) { return B(k) && !st.btn[k]; };
         if (game) {
             if (ax[1] < -dz) hold("forward"); if (ax[1] > dz) hold("back"); if (ax[0] < -dz) hold("left"); if (ax[0] > dz) hold("right");
-            Object.keys(PAD_BTN).forEach(function (k) { if (B(Number(k))) hold(PAD_BTN[k]); });
+            var alt = B(8); if (pressed(8)) st.altUsed = false; if (pressed(10)) { st.run = !st.run; MDZN.padRuns = (MDZN.padRuns || 0) + 1; } if (st.run && !alt) hold("sprint");
+            if (alt) Object.keys(PAD_ALT).forEach(function (k) { if (B(Number(k))) { hold(PAD_ALT[k]); st.altUsed = true; } });
+            if (!alt && st.btn[8] && !st.altUsed) st.tapView = t0 + 90; if (st.tapView && t0 < st.tapView) hold("autoaim"); else st.tapView = 0; if (pressed(17)) st.tapEat = t0 + 90; if (st.tapEat && t0 < st.tapEat) hold("eat"); else st.tapEat = 0;
+            Object.keys(PAD_BTN).forEach(function (k) { k = Number(k); if (k === 8 || k === 10 || alt && PAD_ALT[k]) return; if (B(k) && !(st.mute && st.mute[k])) hold(PAD_BTN[k]); });
+            // (a button that was part of a View combination does nothing more until it is let go)
+            st.mute = st.mute || {}; for (i = 0; i < 16; i++) { if (alt && PAD_ALT[i] && B(i)) st.mute[i] = 1; else if (!B(i)) st.mute[i] = 0; }
             // the right stick: the PC aim at the survivor + the stick (its length = how far), the right button held
             var m = this.mouseInit(), me = rt.S[193] && rt.S[193].q[0], rx = ax[2] || 0, ry = ax[3] || 0, len = Math.sqrt(rx * rx + ry * ry);
             if (me && rc && me.C && (len > dz || B(7))) { var L = me.C, z = L.Lc() || 1, sx = rc.left + ((me.x - (L.Ca + L.Ha) / 2) * z + c.width / 2) * rc.width / c.width, sy = rc.top + ((me.y - (L.Da + L.Ga) / 2) * z + c.height / 2) * rc.height / c.height;
@@ -24116,7 +26092,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
                 else if (st.aim) { m.held[2] = 0; st.aim = false; } }
             else if (st.aim) { m.held[2] = 0; st.aim = false; }
             if (pressed(7)) { m.held[0] = 1; m.clicks[0]++; } else if (!B(7) && st.btn[7]) m.held[0] = 0;
-            if (pressed(11) && !aimSwitchOff(rt)) { var tg = Number(getGlobal(rt, "mp_aim_target")) || 0; try { window.c2_callFunction("mdz_aim_target_set", [(tg + 1) % AIM_MODES]); } catch (e) { } }
+            if (pressed(11) && !alt && !aimSwitchOff(rt)) { var tg = Number(getGlobal(rt, "mp_aim_target")) || 0; try { window.c2_callFunction("mdz_aim_target_set", [(tg + 1) % AIM_MODES]); } catch (e) { } }
             if (st.cur) { st.cur.el.style.display = "none"; }
         } else if (rc) {
             // the cursor: menus, the inventory, dialogs
@@ -24126,16 +26102,16 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
             cu.x = Math.max(rc.left, Math.min(rc.right - 1, cu.x)); cu.y = Math.max(rc.top, Math.min(rc.bottom - 1, cu.y)); cu.el.style.left = cu.x + "px"; cu.el.style.top = cu.y + "px"; cu.el.style.display = "";
             if (Math.abs(ax[0]) > 0.2 || Math.abs(ax[1]) > 0.2) padMouse("mousemove", cu.x, cu.y);
             if (pressed(0)) padMouse("mousedown", cu.x, cu.y); if (!B(0) && st.btn[0]) padMouse("mouseup", cu.x, cu.y);
-            if (B(1)) want[27] = 1; if (B(12)) hold("inventory");
+            if (B(1) || B(9)) { if (book) hold("map"); else if (perks) hold("perks"); else if (inGame(rt) && gv1("Inventory_opened")) hold("inventory"); else want[27] = 1; } if (B(12) && !book && !perks) hold("inventory"); if (B(15) && book) hold("map"); if (B(14) && perks) hold("perks");
         }
         Object.keys(want).forEach(function (k) { if (!st.keys[k]) { padKey(Number(k), true); st.keys[k] = 1; } });
         Object.keys(st.keys).forEach(function (k) { if (!want[k]) { padKey(Number(k), false); delete st.keys[k]; } });
-        for (i = 0; i < 16; i++) st.btn[i] = B(i);
+        for (i = 0; i < 18; i++) st.btn[i] = B(i);
     };
     I.keysReady = function () {var a=document.activeElement;return !(a&&(a.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)));};
     I.keyDown = function (action) {if(!this.keysReady())return false;var q=this.b.S[180].q[0];return !!(q&&q.Jj[this.keyCode(action)]);};
     I.canHarm = function (from,to) {var tm=this.teamOf(String(from));return !!(this.connected&&this.room&&this.room.pvp&&String(from)!==String(to)&&(!tm||tm!==this.teamOf(String(to))||Number((this.rules||{}).mp_team_ff)));};
-    a.BindKey = function (action,code) {action=String(action);code=Number(code);if(!(action in KEY_DEFAULTS)||!Number.isInteger(code)||code<8||code>255)return;var k=lsGet('mdz_native_keybinds',{}),old=this.keyCode(action),self=this;Object.keys(KEY_DEFAULTS).forEach(function (other) {if(other!==action&&self.keyCode(other)===code)k[other]=old;});k[action]=code;lsSet('mdz_native_keybinds',k);};
+    a.BindKey = function (action,code) {action=String(action);code=Number(code);if(!(action in KEY_DEFAULTS)||!Number.isInteger(code)||code<8||code>255)return;var k=lsGet('mdz_native_keybinds',{}),old=this.keyCode(action),self=this,grp=function (a) { return /^heli_/.test(a) ? 1 : 0; };Object.keys(KEY_DEFAULTS).forEach(function (other) {if(other!==action&&grp(other)===grp(action)&&self.keyCode(other)===code)k[other]=old;});k[action]=code;lsSet('mdz_native_keybinds',k);};
     a.ResetKeys = function () {lsSet('mdz_native_keybinds',{});};
     a.SaveAutoMelee = function (v) {lsSet('mdz_native_auto_melee',Number(v)?1:0);};
     x.KeysReady = function (ret) {ret.W(this.keysReady()?1:0);};
@@ -24259,7 +26235,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // manual aim pointing elsewhere, the marker was not on the infected touching the survivor: no strike. Patch 97zy A: just before
     // that rule (melee in hand, contact, auto melee on) the marker goes to the nearest one touching the survivor (its pin puts it back
     // next tick)
-    var AM_TYPES = ["t547", "t252", "t476", "t616", "t1222", "t479", "t716", "t850", "t935", "t829", "t556", "t1862"];
+    var AM_TYPES = ["t547", "t252", "t476", "t616", "t1222", "t479", "t716", "t850", "t935", "t829", "t556", "t2075", "t1862"];
     // (round 53, a player report: "All new weapons has their color and attachments disappear after switching") a primary put on the
     // sling is kept in $perk_gun0-7 (item id, condition, ammo, v17-v21) and the item destroyed; taken back, Spawn_drop makes it again:
     // a new random colour (its HSL effect "Colors" is not in those globals) and the new weapons' own variables (their attachments past
@@ -24360,14 +26336,33 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     // and Weapon Case rules cannot read it through t1030): into a global (the sling's $perk_gun9, the case's $box_x) and back onto the rifle
     // made again. The SR-25's type = MDZ_SKINS' entry for item 249 (patch 97zv H)
     function srType(rt) { var sk = (window.MDZ_SKINS || []).filter(function (s) { return Number(s.id) === 249; })[0]; return sk ? rt.S[Number(sk.type)] : null; }
-    I.ownV23 = function (uid, g) { var rt = this.b, i = rt.tj(Number(uid)), T = srType(rt); setGlobal(rt, String(g), i && T && i.type === T ? Number(i.cc[23]) || 0 : 0); };
+    // (round 74, a player report: "I stored a black SCAR H and withdrew it in tan color") the case keeps numbers only - no colour: the rifle's
+    // HSL "Colors" values kept beside it (LocalStorage mdz_case_fx), found again by the same numbers (id, condition, rounds, attachments)
+    function caseKey(i, rt) { var F = rt.S[1030], k = F && F.fg && F.fg.indexOf(i.type) >= 0 ? famVar(i.type, F, 0) : -1; if (k < 0) return null; var c = i.cc, r = [16, 3, 17, 18, 19, 20, 21].map(function (n) { return Math.round(Number(c[k + n]) || 0); }); r.push(Math.floor(Number(c[k + 6]) || 0)); return r.join("_"); }
+    function caseFx(i) { var fx = (i.type.qa || []).filter(function (e) { return e.name === "Colors"; })[0]; return fx && i.ob ? fx.index : -1; }
+    I.caseLook = function (uid, put) {
+        var rt = this.b, i = rt.tj(Number(uid)); if (!i || !i.cc) return; var f = caseFx(i), key = caseKey(i, rt), M = lsGet("mdz_case_fx", null) || [], z; if (f < 0 || !key || !i.ob[f]) return;
+        if (put) { M.push([key, Array.prototype.slice.call(i.ob[f])]); if (M.length > 60) M = M.slice(-60); lsSet("mdz_case_fx", M); MDZN.casePut = (MDZN.casePut || 0) + 1; return; }
+        for (z = M.length - 1; z >= 0; z--) if (M[z][0] === key) { for (var q = 0; q < M[z][1].length && q < i.ob[f].length; q++) i.ob[f][q] = M[z][1][q]; i.__wmRestored = true; M.splice(z, 1); lsSet("mdz_case_fx", M); rt.X = true; MDZN.caseBack = (MDZN.caseBack || 0) + 1; return; }
+    };
+    I.ownV23 = function (uid, g) { if (g === "box_x") this.caseLook(uid, true); var rt = this.b, i = rt.tj(Number(uid)), T = srType(rt); var v = i && T && i.type === T ? Number(i.cc[23]) || 0 : 0;
+        // (round 74, the user: "use gun sling ... press the switch ... 10-20 times and you will see the color changes") the colour goes with the
+        // rifle in the game's own number: $perk_gun9 = v23 + 10 x (colour + 1) - swapped, saved and carried into a session with the sling's other values.
+        // (Before: three memories beside it matched rifles by their values - two alike, or a missed look, and a colour was lost)
+        if (g === "perk_gun9" && i && i.cc) { var cf = this.skinCfgOf(i.type); if (cf) v = (v > 0 ? 1 : 0) + 10 * (this.scarSkinOf(i, cf) + 1); }
+        setGlobal(rt, String(g), v); };
+    I.skinSet = function (o, cfg, sk) { var f = caseFx(o), fx = f >= 0 && o.ob[f]; if (!fx) return; if (cfg.mark === "sat") fx[1] = sk ? 0.99 : 1; else if (sk === 1) { fx[2] = 0.5; fx[1] = 1; } else if (sk === 2) { fx[2] = 1; fx[1] = 0.3; } else { fx[2] = 1; fx[1] = 1; } this.b.X = true; };
     I.ownV23Set = function (uid, g) {
-        var rt = this.b, i = rt.tj(Number(uid)), T = srType(rt); if (!i || !T || i.type !== T) return;
-        i.cc[23] = Number(getGlobal(rt, String(g))) || 0; rt.X = true; MDZN.ownV23Set = (MDZN.ownV23Set || 0) + 1;
+        if (g === "box_j") this.caseLook(uid, false);
+        var rt = this.b, i = rt.tj(Number(uid)), T = srType(rt), gv9 = Number(getGlobal(rt, String(g))) || 0;
+        if (g === "perk_gun9" && i && i.cc) { var cf = this.skinCfgOf(i.type); if (cf && gv9 >= 10) { this.skinSet(i, cf, Math.floor(gv9 / 10) - 1); i.__slingSet = i.uid; MDZN.slingSkins = (MDZN.slingSkins || 0) + 1; } gv9 = gv9 % 10; }
+        if (!i || !T || i.type !== T) return;
+        i.cc[23] = gv9; rt.X = true; MDZN.ownV23Set = (MDZN.ownV23Set || 0) + 1;
         var me = rt.S[181] && rt.S[181].q[0]; if (me && me.cc && Number(me.cc[2]) === i.uid) try { window.c2_callFunction("set_wpn_dispersion_f", []); } catch (e) { }
     };
     // a kept weapon's colour (its HSL "Colors" values) and own variables onto the weapon made again (its entry in this look updated too)
     I.wmApply = function (n, entry, S) {
+        if (n.__slingSet === n.uid) return;          // (round 74: the sling itself gave it its colour and bipod back)
         if (S.fx && n.ob && entry.fi >= 0 && n.ob[entry.fi]) for (var z = 0; z < S.fx.length && z < n.ob[entry.fi].length; z++) n.ob[entry.fi][z] = S.fx[z];
         (S.own || []).forEach(function (p) { if (typeof p[1] === "number" || typeof p[1] === "string") n.cc[p[0]] = p[1]; });
         if (S.fx) entry.fx = S.fx.slice(); entry.own = (S.own || []).slice(); this.b.X = true; n.__wmRestored = true;
@@ -24414,6 +26409,8 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     x.AimAllowed = function (ret, uid) {
         var inst = this.b.tj(Number(uid)), peer = inst && inst.type.name === "t1466" ? String(inst.cc[0]) : "";
         if (!inst) { ret.W(0); return; }
+        // (12-16, mdz_depth.js) on an OilRig a body under / over the floor is not aimed at (only at its edge)
+        if (window.MDZDepth && !window.MDZDepth.aimOk(inst, this.b)) { ret.W(0); return; }
         // (round 49, the user: "it is common to aim at enemies but lock onto animals, and cars passing by cannot aim and attack") the
         // target switch: people and infected (0, the default) / vehicles (1) / animals (2)
         // (round 53, the user: "add a disable/enable option for the 3 aim button, disabling it will use the vanilla aim focus button as
@@ -24583,7 +26580,7 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
         ret.W(c === undefined ? -1 : c);
     };
     x.FlagInfo = function (ret, uid, key, i) { var v = this.flagInfo(this.b.tj(Number(uid)), String(key), Math.floor(Number(i)) || 0); if (typeof v === "string") ret.xa(v); else ret.W(v); };
-    x.DoorLocked = function (ret, px, py) { ret.W((this.doorLocks || {})[doorKey(px, py)] > 0 ? 1 : 0); };
+    x.DoorLocked = function (ret, px, py) { ret.W((this.doorLocks || {})[doorKey(px, py)] > 0 || doorSealedAt(px, py) ? 1 : 0); };
     // round 17: flag pole territories (CanBuildHere / CanPeerBuild / PeerUid: see FlagType)
     x.CanBuildHere = function (ret, px, py) {
         if (!this.connected) { ret.W(1); return; }
@@ -24624,7 +26621,10 @@ function MDZNetPlugin(runtime) { this.b = runtime; }
     x.PvpBoardRow = function (ret, i, col) {
         var r = this.lbData && this.lbData.t ? this.lbData.t[Math.floor(Number(i)) || 0] : null, c = Math.floor(Number(col)) || 0;
         if (!r) { ret.xa(""); return; }
-        ret.xa(c === 0 ? (Math.floor(Number(i)) + 1) + ". " + String(r[0]).slice(0, 24) : c === 1 ? String(r[1]) : c === 2 ? String(r[2]) : String(r[3]));
+        // (round 69 b) 4 the name alone, 5 K/D (kills / deaths, 2 decimals; no deaths: the kills), 6 "1" = this player's own row
+        var kd = (Number(r[2]) > 0 ? Number(r[1]) / Number(r[2]) : Number(r[1]) || 0).toFixed(2), nm = String(r[0]).slice(0, 16);   // (a 16-letter name + " (you)" fits the 255-unit column)
+        ret.xa(c === 0 ? (Math.floor(Number(i)) + 1) + ". " + nm : c === 1 ? String(r[1]) : c === 2 ? String(r[2]) : c === 4 ? nm
+            : c === 5 ? kd : c === 6 ? (r[4] && String(r[4]) === this.deviceUid() ? "1" : "0") : String(r[3]));
     };
     x.TeamColorName = function (ret, i) { var k = Math.floor(Number(i)); ret.xa(k >= 0 && k < TEAM_COLORS.length ? this.tr(TEAM_COLORS[k]) : this.tr("None")); };
     // round 11 (user 2026-10-09: "add grid coordinates that players can see when zooming, kinda like rust"): the square of a
@@ -25056,12 +27056,88 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
         return b;
     }
     // the current world, whole: the game's save, the host's session world and the survivors kept for them
+    // (round 78 G4 /*r78saves*/) the PROFILE beside the world in every slot: the game's settings / progress store (IndexedDB "localforage",
+    // "keyvaluepairs") and localStorage. A load puts back only the entries this device lacks (never overwrites: no lost unlocks).
+    var PROF_MAX = 400000;
+    function readProfile() {
+        var out = { ls: {}, lf: {} }; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), v = localStorage.getItem(k); if (v !== null && v.length < PROF_MAX) out.ls[k] = v; } } catch (e) { }
+        return new Promise(function (ok) { var done = function () { ok(out); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var st = db.transaction("keyvaluepairs", "readonly").objectStore("keyvaluepairs"), c = st.openCursor();
+                c.onsuccess = function () { var cur = c.result; if (!cur) { db.close(); done(); return; } var v = cur.value; if ((typeof v === "string" && v.length < PROF_MAX) || typeof v === "number" || typeof v === "boolean") out.lf[String(cur.key)] = v; cur["continue"](); };
+                c.onerror = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    function mergeProfile(p) {
+        if (!p || typeof p !== "object") return Promise.resolve(0); var n = 0;
+        try { var ls = p.ls || {}; for (var k in ls) if (typeof ls[k] === "string" && localStorage.getItem(k) === null) { localStorage.setItem(k, ls[k]); n++; } } catch (e) { }
+        var lf = p.lf || {}, keys = Object.keys(lf); if (!keys.length) return Promise.resolve(n);
+        return new Promise(function (ok) { var done = function () { ok(n); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var tx = db.transaction("keyvaluepairs", "readwrite"), st = tx.objectStore("keyvaluepairs");
+                keys.forEach(function (k) { var g = st.get(k); g.onsuccess = function () { if (g.result === undefined) { st.put(lf[k], k); n++; } }; });
+                tx.oncomplete = function () { db.close(); done(); }; tx.onerror = tx.onabort = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    // (round 78 G4 /*r78saves*/) the PROFILE beside the world in every slot: the game's settings / progress store (IndexedDB "localforage",
+    // "keyvaluepairs") and localStorage. A load puts back only the entries this device lacks (never overwrites: no lost unlocks).
+    var PROF_MAX = 400000;
+    function readProfile() {
+        var out = { ls: {}, lf: {} }; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), v = localStorage.getItem(k); if (v !== null && v.length < PROF_MAX) out.ls[k] = v; } } catch (e) { }
+        return new Promise(function (ok) { var done = function () { ok(out); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var st = db.transaction("keyvaluepairs", "readonly").objectStore("keyvaluepairs"), c = st.openCursor();
+                c.onsuccess = function () { var cur = c.result; if (!cur) { db.close(); done(); return; } var v = cur.value; if ((typeof v === "string" && v.length < PROF_MAX) || typeof v === "number" || typeof v === "boolean") out.lf[String(cur.key)] = v; cur["continue"](); };
+                c.onerror = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    function mergeProfile(p) {
+        if (!p || typeof p !== "object") return Promise.resolve(0); var n = 0;
+        try { var ls = p.ls || {}; for (var k in ls) if (typeof ls[k] === "string" && localStorage.getItem(k) === null) { localStorage.setItem(k, ls[k]); n++; } } catch (e) { }
+        var lf = p.lf || {}, keys = Object.keys(lf); if (!keys.length) return Promise.resolve(n);
+        return new Promise(function (ok) { var done = function () { ok(n); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var tx = db.transaction("keyvaluepairs", "readwrite"), st = tx.objectStore("keyvaluepairs");
+                keys.forEach(function (k) { var g = st.get(k); g.onsuccess = function () { if (g.result === undefined) { st.put(lf[k], k); n++; } }; });
+                tx.oncomplete = function () { db.close(); done(); }; tx.onerror = tx.onabort = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    // (round 78 G4 /*r78saves*/) the PROFILE beside the world in every slot: the game's settings / progress store (IndexedDB "localforage",
+    // "keyvaluepairs") and localStorage. A load puts back only the entries this device lacks (never overwrites: no lost unlocks).
+    var PROF_MAX = 400000;
+    function readProfile() {
+        var out = { ls: {}, lf: {} }; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), v = localStorage.getItem(k); if (v !== null && v.length < PROF_MAX) out.ls[k] = v; } } catch (e) { }
+        return new Promise(function (ok) { var done = function () { ok(out); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var st = db.transaction("keyvaluepairs", "readonly").objectStore("keyvaluepairs"), c = st.openCursor();
+                c.onsuccess = function () { var cur = c.result; if (!cur) { db.close(); done(); return; } var v = cur.value; if ((typeof v === "string" && v.length < PROF_MAX) || typeof v === "number" || typeof v === "boolean") out.lf[String(cur.key)] = v; cur["continue"](); };
+                c.onerror = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    function mergeProfile(p) {
+        if (!p || typeof p !== "object") return Promise.resolve(0); var n = 0;
+        try { var ls = p.ls || {}; for (var k in ls) if (typeof ls[k] === "string" && localStorage.getItem(k) === null) { localStorage.setItem(k, ls[k]); n++; } } catch (e) { }
+        var lf = p.lf || {}, keys = Object.keys(lf); if (!keys.length) return Promise.resolve(n);
+        return new Promise(function (ok) { var done = function () { ok(n); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var tx = db.transaction("keyvaluepairs", "readwrite"), st = tx.objectStore("keyvaluepairs");
+                keys.forEach(function (k) { var g = st.get(k); g.onsuccess = function () { if (g.result === undefined) { st.put(lf[k], k); n++; } }; });
+                tx.oncomplete = function () { db.close(); done(); }; tx.onerror = tx.onabort = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    // (round 78 G4 /*r78saves*/) the PROFILE beside the world in every slot: the game's settings / progress store (IndexedDB "localforage",
+    // "keyvaluepairs") and localStorage. A load puts back only the entries this device lacks (never overwrites: no lost unlocks).
+    var PROF_MAX = 400000;
+    function readProfile() {
+        var out = { ls: {}, lf: {} }; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), v = localStorage.getItem(k); if (v !== null && v.length < PROF_MAX) out.ls[k] = v; } } catch (e) { }
+        return new Promise(function (ok) { var done = function () { ok(out); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var st = db.transaction("keyvaluepairs", "readonly").objectStore("keyvaluepairs"), c = st.openCursor();
+                c.onsuccess = function () { var cur = c.result; if (!cur) { db.close(); done(); return; } var v = cur.value; if ((typeof v === "string" && v.length < PROF_MAX) || typeof v === "number" || typeof v === "boolean") out.lf[String(cur.key)] = v; cur["continue"](); };
+                c.onerror = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
+    function mergeProfile(p) {
+        if (!p || typeof p !== "object") return Promise.resolve(0); var n = 0;
+        try { var ls = p.ls || {}; for (var k in ls) if (typeof ls[k] === "string" && localStorage.getItem(k) === null) { localStorage.setItem(k, ls[k]); n++; } } catch (e) { }
+        var lf = p.lf || {}, keys = Object.keys(lf); if (!keys.length) return Promise.resolve(n);
+        return new Promise(function (ok) { var done = function () { ok(n); }; try { var r = indexedDB.open("localforage"); r.onerror = done; r.onsuccess = function () { var db = r.result;
+            try { if (!db.objectStoreNames.contains("keyvaluepairs")) { db.close(); done(); return; } var tx = db.transaction("keyvaluepairs", "readwrite"), st = tx.objectStore("keyvaluepairs");
+                keys.forEach(function (k) { var g = st.get(k); g.onsuccess = function () { if (g.result === undefined) { st.put(lf[k], k); n++; } }; });
+                tx.oncomplete = function () { db.close(); done(); }; tx.onerror = tx.onabort = function () { db.close(); done(); }; } catch (e) { try { db.close(); } catch (x) { } done(); } }; } catch (e) { done(); } });
+    }
     function readAll() {
         return Promise.all([readWorld(), readHostWorld()]).then(function (r) {
             if (!r[0] && !r[1]) return null;
             var main = r[0] || { slot: "mysave", data: r[1].data };
             var seeds = [seedOf(main.data)].concat(r[1] ? [seedOf(r[1].data)] : []).filter(function (s) { return s; });
-            return Promise.all([readSurvivors(seeds), readIslands(seeds)]).then(function (x) { return bundleOf(main, r[1], x[0], x[1]); });
+            return Promise.all([readSurvivors(seeds), readIslands(seeds), readProfile()]).then(function (x) { var b = bundleOf(main, r[1], x[0], x[1]); if (x[2]) b.profile = x[2]; return b; });
         });
     }
     // a file's text -> bundle, or an Error with a message for the player
@@ -25131,7 +27207,8 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
     function inApk() { return location.protocol === "file:"; }
     // the APK: the phone's Download folder first, then the app's folder on shared storage, then app storage
     function nativeDirs() {
-        var f = window.cordova.file, out = [];
+        var f = window.cordova.file, out = [], io = window.MDZFiles && window.MDZFiles.dirs();   /*r79saves C*/
+        if (io) return io;   // iOS: the Documents folder (the Files app)
         if (f.externalRootDirectory) out.push({ url: f.externalRootDirectory + "Download/", label: "Download" });
         if (f.externalDataDirectory) out.push({ url: f.externalDataDirectory, label: "Android/data/" + (f.externalDataDirectory.split("/Android/data/")[1] || "").replace(/\/+$/, "") });
         if (f.dataDirectory) out.push({ url: f.dataDirectory, label: "app storage" });
@@ -25215,8 +27292,11 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
         if (!pick) return Promise.reject(new Error("that .zip is empty"));
         var start = pick.loc + 30 + v.getUint16(pick.loc + 26, true) + v.getUint16(pick.loc + 28, true), data = u8.subarray(start, start + pick.csize);
         if (pick.method === 0) return Promise.resolve(dec.decode(data));
-        if (pick.method !== 8 || typeof DecompressionStream !== "function") return Promise.reject(new Error("this device cannot open that .zip"));
-        return streamBytes(data, DecompressionStream, "deflate-raw").then(function (b) { return dec.decode(b); });
+        // (round 79 /*r79saves B*/) no DecompressionStream "deflate-raw" (older Android WebViews, iOS < 16.4), or it failed: MDZFiles.inflate
+        var js = function () { return window.MDZFiles ? Promise.resolve().then(function () { return dec.decode(window.MDZFiles.inflate(data)); }) : Promise.reject(new Error("this device cannot open that .zip")); };
+        if (pick.method !== 8) return Promise.reject(new Error("this device cannot open that .zip"));
+        if (typeof DecompressionStream !== "function") return js();
+        return streamBytes(data, DecompressionStream, "deflate-raw").then(function (b) { return dec.decode(b); }, js);
     }
     function readme(w) {
         return "MiniDayZ+ Reimagined - a world backup\r\n\r\nworld.json: the world (format mdz-world-backup, version " + (w.b.version || 2) + "), seed " + (w.b.seed || "-") + ", exported " + w.b.exportedAt +
@@ -25231,12 +27311,12 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
     function chooseFile(cb) {
         var inp = document.getElementById("mdzsaves_file");
         if (!inp) {
-            inp = document.createElement("input"); inp.type = "file"; inp.id = "mdzsaves_file"; inp.accept = ".zip,.json,application/zip,application/json";
+            inp = document.createElement("input"); inp.type = "file"; inp.id = "mdzsaves_file"; inp.accept = window.MDZFiles ? window.MDZFiles.accept(!!(window.MDZDebug && window.MDZDebug.on())) : "application/zip,.zip";   /*r79saves A*/   /*r78saves*/
             inp.style.cssText = "position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0";
             document.body.appendChild(inp);
         }
         inp.value = "";
-        inp.onchange = function () { var f = inp.files && inp.files[0]; if (f) cb(f); };
+        if (inp.id === "mdzsaves_file") inp.accept = window.MDZFiles ? window.MDZFiles.accept(!!(window.MDZDebug && window.MDZDebug.on())) : "application/zip,.zip";   /*r79saves A*/   /*r78saves on open*/ inp.onchange = function () { var f = inp.files && inp.files[0]; if (f) cb(f); };
         inp.click();
     }
 
@@ -25306,7 +27386,7 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
                     return writeWorld(w.save).then(function () { return writeHostWorld(w.host); })
                         .then(function () { return replaceBySeed(SURV_DB, "s", survUpgrade, ws, w.survivors, survivorOk); })
                         .then(function () { try { var n = window.MDZNet && window.MDZNet.inst; if (n) n.survivorCache = {}; } catch (e) {} })
-                        .then(function () { return replaceBySeed(ISL_DB, "w", islUpgrade, ws, w.islands, islandOk); }); };
+                        .then(function () { return replaceBySeed(ISL_DB, "w", islUpgrade, ws, w.islands, islandOk); }).then(function () { return mergeProfile(w.profile); }); };
                 var before = null;
                 return autoBackup("Before loading " + rec.name).then(function (s0) { before = s0; return write(b); })
                     .then(function () { return T("loaded \"{0}\"", rec.name); }, function (e) {
@@ -25346,7 +27426,7 @@ function MDZSavesPlugin(runtime) { this.b = runtime; }
             var r = new FileReader();
             var failed = function (m) { self.lastOp = "import"; self.message = m || T("the file could not be read"); fire(self, C.OnFailed); };
             r.onload = function () { var u8 = new Uint8Array(r.result || new ArrayBuffer(0));
-                (isZip(u8) ? readZipText(u8) : Promise.resolve(new TextDecoder().decode(u8))).then(function (text) { self.importText(String(text || ""), slotNameOf(f.name)); },
+                (isZip(u8) ? readZipText(u8) : !(window.MDZDebug && window.MDZDebug.on()) ? Promise.reject(new Error(T("only .zip saves can be imported"))) : Promise.resolve(new TextDecoder().decode(u8))).then(function (text) { self.importText(String(text || ""), slotNameOf(f.name)); },
                     function (e) { failed(T(e && e.message || "the file could not be read")); }); };
             r.onerror = function () { failed(); };
             r.readAsArrayBuffer(f);

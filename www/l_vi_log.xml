@@ -880,4 +880,24 @@
 <id>255</id>
 <name>Súng đã hết điện.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Tôi không thể ra khỏi xe khi đang ở dưới nước.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Trời đang mưa axit; tôi nên có đồ chống mưa.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Tôi cần chìa khóa phòng thuyền trưởng.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Chiếc mô tô này trông như bị hỏng; có lẽ tôi sửa được.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Tôi đã vào vùng phóng xạ nặng.</name>
+</text>
 </list>

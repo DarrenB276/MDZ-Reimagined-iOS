@@ -2723,4 +2723,108 @@ Máu: 1500 / 2250 (nổi điên)</name>
 Đã mở khóa
 Nơi tìm thấy: boong-ke dưới lòng đất (thùng vũ khí lớn)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Bạn có muốn vào tàu ngầm nhiễm xạ không?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Bạn có muốn rời tàu ngầm nhiễm xạ không?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Đảo B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Đảo C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Xe địa hình hạng nhẹ UAZ
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 800
+Bình xăng: 150
+Tốc độ: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Xe sedan Volga
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 550
+Bình xăng: 100
+Tốc độ: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Xe quân sự Humvee
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền)
+Độ bền: 800
+Bình xăng: 150
+Tốc độ: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Xe tải V3S
+Có thể gia cố (khi đã gia cố, va chạm không làm giảm độ bền), sát thương khi đâm +50%
+Độ bền: 800
+Bình xăng: 300
+Tốc độ: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Xe bọc thép lội nước BRDM-2
+Không thể gia cố; va chạm không làm giảm độ bền; giảm sát thương từ đạn
+Độ bền: 800
+Bình xăng: 200
+Tốc độ: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Mô tô hạng nặng Ural M62
+Độ bền: 100
+Bình xăng: 100
+Tốc độ: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infected Grenadier
+Tên nhiễm bệnh này vẫn mang theo vài quả lựu đạn chưa dùng; hãy tấn công đúng cách và giữ khoảng cách.
+Máu: 100 / 200 (vùng phóng xạ)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Wrecker
+Một chi của kẻ nhiễm bệnh đáng sợ này đã teo lại, thay bằng một chiếc vuốt khổng lồ đầy sức mạnh.
+Máu: không / 1500 (vùng phóng xạ)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Gắn tấm che mặt</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Tháo tấm che mặt</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Lính gìn giữ hòa bình LHQ]
+Tuần tra trên đường theo tổ ba người, do một người lính đội mũ nồi xanh chỉ huy. Họ chống lại bọn cướp và người nhiễm bệnh, cho người sống sót đồ tiếp tế và nhờ giúp làm nhiệm vụ.
+Ai có nghiệp xấu sẽ bị bắn ngay.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Sức khỏe: 260</name>
+</text>
 </list>

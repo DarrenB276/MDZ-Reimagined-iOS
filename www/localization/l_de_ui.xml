@@ -2232,7 +2232,7 @@ Gesundheit: 500</name>
 <id>606</id>
 <name>[Huhn]
 Landhühner, die frei auf den umliegenden Bauernhöfen leben.
- ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ �� ̶ ̶ ̶ ̶ 
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Gesundheit: 5
 Lieblingsessen: Cranberry, Moltebeere, Heidelbeere, Holunderbeere und Regenwürmer</name>
 </text>
@@ -2442,7 +2442,7 @@ Gesundheit: 250</name>
 <id>635</id>
 <name>[Stalker-Bandit]
 Das Erkundungsteam der Black Bandit-Fraktion wurde in die Strahlungszonen geschickt; Ausgestattet mit besseren Waffen, um mit stärkeren Infizierten fertig zu werden.
- ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ �� ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Gesundheit: 150</name>
 </text>
 <text>
@@ -2470,7 +2470,7 @@ Gesundheit: 600</name>
 <id>639</id>
 <name>[Camo-Rebell]
 Die mächtigsten feindlichen Einheiten, die über extrem hohe Tarn- und Scharfschützenfähigkeiten verfügen.
- ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ �� ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
 Gesundheit: 300</name>
 </text>
 <text>
@@ -2651,5 +2651,109 @@ Schwierigkeit: "Legendär".</name>
 	<name>OSV-96
 Freigeschaltet
 Fundorte: Unterirdische Bunker (die große Waffenkiste)</name>
+</text>
+<text>
+	<id>676</id>
+	<name>Willst du das verstrahlte U-Boot betreten?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Willst du das verstrahlte U-Boot verlassen?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Insel B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Insel C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Leichter Geländewagen UAZ
+Kann verstärkt werden (verstärkt kosten Zusammenstöße keine Haltbarkeit)
+Haltbarkeit: 800
+Tank: 150
+Tempo: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Limousine Wolga
+Kann verstärkt werden (verstärkt kosten Zusammenstöße keine Haltbarkeit)
+Haltbarkeit: 550
+Tank: 100
+Tempo: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Militär-Humvee
+Kann verstärkt werden (verstärkt kosten Zusammenstöße keine Haltbarkeit)
+Haltbarkeit: 800
+Tank: 150
+Tempo: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Lastwagen V3S
+Kann verstärkt werden (verstärkt kosten Zusammenstöße keine Haltbarkeit), Rammschaden +50 %
+Haltbarkeit: 800
+Tank: 300
+Tempo: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Amphibischer Spähpanzer BRDM-2
+Kann nicht verstärkt werden; Zusammenstöße kosten keine Haltbarkeit; weniger Schaden durch Kugeln
+Haltbarkeit: 800
+Tank: 200
+Tempo: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Schweres Motorrad Ural M62
+Haltbarkeit: 100
+Tank: 100
+Tempo: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infizierter Grenadier
+Dieser Infizierte trägt noch einige unbenutzte Granaten; greif ihn richtig an und halte Abstand.
+Lebenspunkte: 100 / 200 (Strahlungszone)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Zerstörer
+Eine Gliedmaße dieses furchterregenden Infizierten ist verkümmert, an ihrer Stelle sitzt eine riesige, kräftige Klaue.
+Lebenspunkte: keine / 1500 (Strahlungszone)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Rebell in schwerer Rüstung
+Eine der stärksten Einheiten der feindlichen Fraktion, mit hervorragenden Waffen und der stärksten Rüstung.
+Lebenspunkte: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Rebell im Tarnanzug
+Eine der stärksten Einheiten der feindlichen Fraktion, äußerst unauffällig und aggressiv.
+Lebenspunkte: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Gesichtsschutz anbringen</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Gesichtsschutz abnehmen</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[UN-Friedenssoldat]
+Patrouilliert in Dreiergruppen auf den Straßen, angeführt von einem Soldaten mit blauem Barett. Sie bekämpfen Banditen und Infizierte, bieten Überlebenden Vorräte an und bitten um Hilfe bei Missionen.
+Auf wen mit schlechtem Karma wird sofort geschossen.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Gesundheit: 260</name>
 </text>
 </list>

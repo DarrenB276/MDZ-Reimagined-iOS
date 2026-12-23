@@ -1,0 +1,29 @@
+{
+ "ach": {
+  "id": 34,
+  "type": 2028,
+  "pic": "ach_vgrl_dmc5-sheet0.png",
+  "title": 134,
+  "desc": 184
+ },
+ "bar": {
+  "frame": 2029,
+  "fill": 2030
+ },
+ "ym": {
+  "slash": 2031,
+  "streak": 2032,
+  "arc": 2033,
+  "ring": 2034,
+  "flash": 2035,
+  "px": 2036,
+  "blood": 2037,
+  "feet": 2038,
+  "ghost": 2039,
+  "quote": 2040,
+  "probe": 2041,
+  "ripple": 2042,
+  "grade": 2043,
+  "vignette": 2044
+ }
+}

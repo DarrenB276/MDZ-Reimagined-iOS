@@ -3,6 +3,8 @@
 # 2. the servers' anti-cheat on WebKit (Apple's engine): the game in Chromium (a server) and WebKit (Safari / the app's files) - nothing to punish
 # 3. Cordova iOS app; the app's www = www/ + the iOS Cordova files the servers accept (ios/tools/check-platform.cjs); Xcode archive, no signing
 # 4. the .ipa as a workflow artifact, and on the release (tag "v" + ios/version.txt) when run from main
+# 5. (3.0.0-mp29a) two .ipa: the game as released, and "NoShader" = the same www with the shader removed by ios/tools/strip-shader.cjs
+#    (mdz_lighting.js + mdz_shader_menu.js and their tags - the same step as the no-shader PC / APK builds)
 name: Build iOS app (.ipa)
 
 on:
@@ -49,10 +51,14 @@ jobs:
           if-no-files-found: ignore
 
   ipa:
-    name: Build the .ipa
+    name: Build the .ipa (${{ matrix.variant }})
     needs: anticheat-webkit
     runs-on: macos-15
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [full, noshader]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -60,19 +66,24 @@ jobs:
           node-version: 22
       - name: www is the released game
         run: node ios/tools/check-www.cjs check www ios/www-manifest.json
+      - name: The game for this variant
+        run: |
+          G="$RUNNER_TEMP/game" && rm -rf "$G" && cp -R "$GITHUB_WORKSPACE/www" "$G"
+          if [ "${{ matrix.variant }}" = noshader ]; then node ios/tools/strip-shader.cjs "$G"; fi
+          echo "GAME_WWW=$G" >> "$GITHUB_ENV"
       - name: Cordova iOS project
         run: |
           npm install -g --no-audit --no-fund "cordova@$CORDOVA_VERSION"
           cordova create "$RUNNER_TEMP/app" com.altero.minidayzreimagined "Minidayz+ Reimagined"
           cd "$RUNNER_TEMP/app"
-          rm -rf www && cp -R "$GITHUB_WORKSPACE/www" www
+          rm -rf www && cp -R "$GAME_WWW" www
           cp "$GITHUB_WORKSPACE/ios/config.xml" config.xml
           mkdir -p res && cp "$GITHUB_WORKSPACE/ios/res/icon-1024.png" res/
           cordova platform add "ios@$CORDOVA_IOS_VERSION" --no-telemetry
           cordova plugin add "cordova-plugin-file@$FILE_PLUGIN_VERSION" --no-telemetry
           cordova prepare ios --no-telemetry
       - name: The app's www = the game + the servers' iOS files
-        run: node ios/tools/check-platform.cjs "$RUNNER_TEMP/app/platforms/ios/www" ios/platform_www www ios/ac-platform.json
+        run: node ios/tools/check-platform.cjs "$RUNNER_TEMP/app/platforms/ios/www" ios/platform_www "$GAME_WWW" ios/ac-platform.json
       - name: Xcode archive (unsigned)
         run: |
           cd "$RUNNER_TEMP/app/platforms/ios"
@@ -86,12 +97,12 @@ jobs:
         id: pkg
         run: |
           V="$(tr -d ' \r\n' < ios/version.txt)"
-          NAME="MDZ-Reimagined-$V-iOS-unsigned.ipa"
+          if [ "${{ matrix.variant }}" = noshader ]; then NAME="MDZ-Reimagined-$V-iOS-NoShader-unsigned.ipa"; else NAME="MDZ-Reimagined-$V-iOS-unsigned.ipa"; fi
           cd "$RUNNER_TEMP" && rm -rf Payload && mkdir Payload
           cp -R App.xcarchive/Products/Applications/*.app Payload/
-          # the game inside the app is still the released game, byte for byte
+          # the game inside the app is still the released game (or its no-shader copy), byte for byte
           APPWWW="$(ls -d Payload/*.app)/www"
-          node "$GITHUB_WORKSPACE/ios/tools/check-platform.cjs" "$APPWWW" "$GITHUB_WORKSPACE/ios/platform_www" "$GITHUB_WORKSPACE/www" "$GITHUB_WORKSPACE/ios/ac-platform.json" | tail -1
+          node "$GITHUB_WORKSPACE/ios/tools/check-platform.cjs" "$APPWWW" "$GITHUB_WORKSPACE/ios/platform_www" "$GAME_WWW" "$GITHUB_WORKSPACE/ios/ac-platform.json" | tail -1
           zip -qry "$NAME" Payload
           ls -la "$NAME"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
@@ -109,4 +120,4 @@ jobs:
           TAG="v${{ steps.pkg.outputs.version }}"
           F="$RUNNER_TEMP/${{ steps.pkg.outputs.name }}"
           if gh release view "$TAG" >/dev/null 2>&1; then gh release upload "$TAG" "$F" --clobber
-          else gh release create "$TAG" "$F" --title "MDZ+ Reimagined ${{ steps.pkg.outputs.version }} (iOS)" --notes-file ios/release-notes.md; fi
+          else gh release create "$TAG" "$F" --title "MDZ+ Reimagined ${{ steps.pkg.outputs.version }} (iOS)" --notes-file ios/release-notes.md || gh release upload "$TAG" "$F" --clobber; fi

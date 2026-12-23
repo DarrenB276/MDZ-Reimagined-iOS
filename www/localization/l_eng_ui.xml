@@ -3413,4 +3413,108 @@ Difficulty Requirement: "Legendary" difficulty.</name>
 Unlocked
 Spawn Locations: Underground bunkers (the big weapon crate)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Do you want to enter the irradiated submarine?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Do you want to leave the irradiated submarine?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Island B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Island C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>UAZ light off-roader
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 800
+Fuel tank: 150
+Speed: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Volga sedan
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 550
+Fuel tank: 100
+Speed: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee military vehicle
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 800
+Fuel tank: 150
+Speed: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>V3S truck
+Can be reinforced (when reinforced, collisions cost no durability), ramming damage +50%
+Durability: 800
+Fuel tank: 300
+Speed: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>BRDM-2 amphibious armored car
+Can't be reinforced; collisions cost no durability; reduced bullet damage
+Durability: 800
+Fuel tank: 200
+Speed: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Ural M62 heavy motorcycle
+Durability: 100
+Fuel tank: 100
+Speed: 300</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infected Grenadier
+This infected still carries several unused grenades; attack it the right way and keep your distance.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Wrecker
+One of this terrifying infected's limbs has withered away, replaced by a huge, powerful claw.
+Health: none / 1500 (radiation zone)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Attach face shield</name>
+</text>
+<text>
+	<id>710</id>
+	<name>Remove face shield</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[UN Peacekeeper]
+Patrols the roads in squads of three, led by a soldier in a blue beret. They fight bandits and the infected, offer supplies to survivors and ask for help with missions.
+Those with bad karma are shot on sight.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Health: 260</name>
+</text>
 </list>

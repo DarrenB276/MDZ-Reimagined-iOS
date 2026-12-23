@@ -181,8 +181,8 @@
 <name>Pisau Jagal</name>
 </item>
 <item>
-<id>45</id>
-<name>Adrenalin</name>
+	<id>45</id>
+	<name>Morfin</name>
 </item>
 <item>
 <id>46</id>
@@ -598,8 +598,8 @@
 <name>Pegangan Rel Laser</name>
 </item>
 <item>
-<id>149</id>
-<name>Peredam 7.62/.308</name>
+	<id>149</id>
+	<name>Peredam 7.62</name>
 </item>
 
 <item>
@@ -647,16 +647,16 @@
 <name>Kandang Anjing</name>
 </item>
 <item>
-<id>710</id>
-<name>Stimulan</name>
+	<id>710</id>
+	<name>Adrenalin</name>
 </item>
 <item>
 <id>711</id>
 <name>Pakaian CBRN</name>
 </item>
 <item>
-<id>712</id>
-<name>Peta Laut</name>
+	<id>712</id>
+	<name>Peta Lanjutan</name>
 </item>
 <item>
 <id>713</id>
@@ -1653,6 +1653,13 @@
 <id>790</id>
 <name>NVG P45</name>
 </item>
+
+<!--GPNVG-18 device (round 70)-->
+<item>
+	<id>823</id>
+	<name>GPNVG-18</name>
+</item>
+
 <item>
 <id>791</id>
 <name>Helm Serbu P45</name>
@@ -1682,467 +1689,467 @@
 <!-- round 40, Tarkov mode: the new items 1001-1384 (English for now) -->
 <item>
 	<id>1001</id>
-	<name>Rusty Bolts</name>
+	<name>Baut Berkarat</name>
 </item>
 
 <item>
 	<id>1002</id>
-	<name>Hex Nuts</name>
+	<name>Mur Segi Enam</name>
 </item>
 
 <item>
 	<id>1003</id>
-	<name>Metal Washers</name>
+	<name>Ring Logam</name>
 </item>
 
 <item>
 	<id>1004</id>
-	<name>Nails</name>
+	<name>Paku</name>
 </item>
 
 <item>
 	<id>1005</id>
-	<name>Screws</name>
+	<name>Sekrup</name>
 </item>
 
 <item>
 	<id>1006</id>
-	<name>Ball Bearing</name>
+	<name>Bantalan Bola</name>
 </item>
 
 <item>
 	<id>1007</id>
-	<name>Steel Spring</name>
+	<name>Pegas Baja</name>
 </item>
 
 <item>
 	<id>1008</id>
-	<name>Scrap Metal</name>
+	<name>Besi Tua</name>
 </item>
 
 <item>
 	<id>1009</id>
-	<name>Copper Wire</name>
+	<name>Kawat Tembaga</name>
 </item>
 
 <item>
 	<id>1010</id>
-	<name>Insulated Wires</name>
+	<name>Kabel Berisolasi</name>
 </item>
 
 <item>
 	<id>1011</id>
-	<name>Electrical Tape</name>
+	<name>Selotip Listrik</name>
 </item>
 
 <item>
 	<id>1012</id>
-	<name>Duct Tape</name>
+	<name>Lakban</name>
 </item>
 
 <item>
 	<id>1013</id>
-	<name>Cable Ties</name>
+	<name>Kabel Tis</name>
 </item>
 
 <item>
 	<id>1014</id>
-	<name>Electrical Fuse</name>
+	<name>Sekering</name>
 </item>
 
 <item>
 	<id>1015</id>
-	<name>Light Bulb</name>
+	<name>Bola Lampu</name>
 </item>
 
 <item>
 	<id>1016</id>
-	<name>Spark Plug</name>
+	<name>Busi</name>
 </item>
 
 <item>
 	<id>1017</id>
-	<name>AA Battery</name>
+	<name>Baterai AA</name>
 </item>
 
 <item>
 	<id>1018</id>
-	<name>D Battery</name>
+	<name>Baterai D</name>
 </item>
 
 <item>
 	<id>1019</id>
-	<name>Ceramic Insulator</name>
+	<name>Isolator Keramik</name>
 </item>
 
 <item>
 	<id>1020</id>
-	<name>Rechargeable Battery Pack</name>
+	<name>Paket Baterai Isi Ulang</name>
 </item>
 
 <item>
 	<id>1021</id>
-	<name>Circuit Board</name>
+	<name>Papan Sirkuit</name>
 </item>
 
 <item>
 	<id>1022</id>
-	<name>RAM Module</name>
+	<name>Modul RAM</name>
 </item>
 
 <item>
 	<id>1023</id>
-	<name>Processor</name>
+	<name>Prosesor</name>
 </item>
 
 <item>
 	<id>1024</id>
-	<name>Broken Smartphone</name>
+	<name>Ponsel Rusak</name>
 </item>
 
 <item>
 	<id>1025</id>
-	<name>Cracked LCD Panel</name>
+	<name>Panel LCD Retak</name>
 </item>
 
 <item>
 	<id>1026</id>
-	<name>Computer Fan</name>
+	<name>Kipas Komputer</name>
 </item>
 
 <item>
 	<id>1027</id>
-	<name>Hard Drive</name>
+	<name>Hard Disk</name>
 </item>
 
 <item>
 	<id>1028</id>
-	<name>Power Supply Unit</name>
+	<name>Catu Daya</name>
 </item>
 
 <item>
 	<id>1029</id>
-	<name>Electric Motor</name>
+	<name>Motor Listrik</name>
 </item>
 
 <item>
 	<id>1030</id>
-	<name>Electrical Relay</name>
+	<name>Relai Listrik</name>
 </item>
 
 <item>
 	<id>1031</id>
-	<name>Capacitors</name>
+	<name>Kapasitor</name>
 </item>
 
 <item>
 	<id>1032</id>
-	<name>Transformer</name>
+	<name>Trafo</name>
 </item>
 
 <item>
 	<id>1033</id>
-	<name>Wrench</name>
+	<name>Kunci Pas</name>
 </item>
 
 <item>
 	<id>1034</id>
-	<name>Pliers</name>
+	<name>Tang</name>
 </item>
 
 <item>
 	<id>1035</id>
-	<name>Screwdriver</name>
+	<name>Obeng</name>
 </item>
 
 <item>
 	<id>1036</id>
-	<name>Hammer</name>
+	<name>Palu</name>
 </item>
 
 <item>
 	<id>1037</id>
-	<name>Hacksaw</name>
+	<name>Gergaji Besi</name>
 </item>
 
 <item>
 	<id>1038</id>
-	<name>Measuring Tape</name>
+	<name>Meteran</name>
 </item>
 
 <item>
 	<id>1039</id>
-	<name>Metal File</name>
+	<name>Kikir Logam</name>
 </item>
 
 <item>
 	<id>1040</id>
-	<name>Hand Drill</name>
+	<name>Bor Tangan</name>
 </item>
 
 <item>
 	<id>1041</id>
-	<name>Empty Tin Can</name>
+	<name>Kaleng Kosong</name>
 </item>
 
 <item>
 	<id>1042</id>
-	<name>Crushed Aluminium Can</name>
+	<name>Kaleng Aluminium Penyok</name>
 </item>
 
 <item>
 	<id>1043</id>
-	<name>Empty Glass Bottle</name>
+	<name>Botol Kaca Kosong</name>
 </item>
 
 <item>
 	<id>1044</id>
-	<name>Broken Glass</name>
+	<name>Pecahan Kaca</name>
 </item>
 
 <item>
 	<id>1045</id>
-	<name>Silica Gel Packet</name>
+	<name>Bungkus Silika Gel</name>
 </item>
 
 <item>
 	<id>1046</id>
-	<name>Rubber Hose</name>
+	<name>Selang Karet</name>
 </item>
 
 <item>
 	<id>1047</id>
-	<name>Rubber Scraps</name>
+	<name>Sobekan Karet</name>
 </item>
 
 <item>
 	<id>1048</id>
-	<name>Worn Tyre Chunk</name>
+	<name>Potongan Ban</name>
 </item>
 
 <item>
 	<id>1049</id>
-	<name>Pressure Gauge</name>
+	<name>Pengukur Tekanan</name>
 </item>
 
 <item>
 	<id>1050</id>
-	<name>Valve Wheel</name>
+	<name>Roda Katup</name>
 </item>
 
 <item>
 	<id>1051</id>
-	<name>Pipe Elbow</name>
+	<name>Sambungan Siku Pipa</name>
 </item>
 
 <item>
 	<id>1052</id>
-	<name>Rusty Pipe</name>
+	<name>Pipa Berkarat</name>
 </item>
 
 <item>
 	<id>1053</id>
-	<name>Bicycle Chain</name>
+	<name>Rantai Sepeda</name>
 </item>
 
 <item>
 	<id>1054</id>
-	<name>Gear Cog</name>
+	<name>Roda Gigi</name>
 </item>
 
 <item>
 	<id>1055</id>
-	<name>Padlock</name>
+	<name>Gembok</name>
 </item>
 
 <item>
 	<id>1056</id>
-	<name>Key Ring</name>
+	<name>Gantungan Kunci</name>
 </item>
 
 <item>
 	<id>1057</id>
-	<name>Sewing Thread</name>
+	<name>Benang Jahit</name>
 </item>
 
 <item>
 	<id>1058</id>
-	<name>Fabric Scraps</name>
+	<name>Sobekan Kain</name>
 </item>
 
 <item>
 	<id>1059</id>
-	<name>Leather Scraps</name>
+	<name>Sobekan Kulit</name>
 </item>
 
 <item>
 	<id>1060</id>
-	<name>Rope</name>
+	<name>Tali</name>
 </item>
 
 <item>
 	<id>1061</id>
-	<name>Soap</name>
+	<name>Sabun</name>
 </item>
 
 <item>
 	<id>1062</id>
-	<name>Toothpaste</name>
+	<name>Pasta Gigi</name>
 </item>
 
 <item>
 	<id>1063</id>
-	<name>Empty Oil Tin</name>
+	<name>Kaleng Oli Kosong</name>
 </item>
 
 <item>
 	<id>1064</id>
-	<name>Air Filter</name>
+	<name>Filter Udara</name>
 </item>
 
 <item>
 	<id>1065</id>
-	<name>Gold Wristwatch</name>
+	<name>Jam Tangan Emas</name>
 </item>
 
 <item>
 	<id>1066</id>
-	<name>Silver Pocket Watch</name>
+	<name>Jam Saku Perak</name>
 </item>
 
 <item>
 	<id>1067</id>
-	<name>Gold Chain</name>
+	<name>Kalung Rantai Emas</name>
 </item>
 
 <item>
 	<id>1068</id>
-	<name>Ruby Ring</name>
+	<name>Cincin Rubi</name>
 </item>
 
 <item>
 	<id>1069</id>
-	<name>Pearl Necklace</name>
+	<name>Kalung Mutiara</name>
 </item>
 
 <item>
 	<id>1070</id>
-	<name>Golden Brooch</name>
+	<name>Bros Emas</name>
 </item>
 
 <item>
 	<id>1071</id>
-	<name>Silver Bracelet</name>
+	<name>Gelang Perak</name>
 </item>
 
 <item>
 	<id>1072</id>
-	<name>Gold Ingot</name>
+	<name>Emas Batangan</name>
 </item>
 
 <item>
 	<id>1073</id>
-	<name>Silver Ingot</name>
+	<name>Perak Batangan</name>
 </item>
 
 <item>
 	<id>1074</id>
-	<name>Old Coins</name>
+	<name>Koin Kuno</name>
 </item>
 
 <item>
 	<id>1075</id>
-	<name>Banknote Roll</name>
+	<name>Gulungan Uang Kertas</name>
 </item>
 
 <item>
 	<id>1076</id>
-	<name>Leather Wallet</name>
+	<name>Dompet Kulit</name>
 </item>
 
 <item>
 	<id>1077</id>
-	<name>Passport</name>
+	<name>Paspor</name>
 </item>
 
 <item>
 	<id>1078</id>
-	<name>Classified Documents</name>
+	<name>Dokumen Rahasia</name>
 </item>
 
 <item>
 	<id>1079</id>
-	<name>Red Access Keycard</name>
+	<name>Kartu Akses Merah</name>
 </item>
 
 <item>
 	<id>1080</id>
-	<name>Blue Access Keycard</name>
+	<name>Kartu Akses Biru</name>
 </item>
 
 <item>
 	<id>1081</id>
-	<name>USB Flash Drive</name>
+	<name>Flashdisk USB</name>
 </item>
 
 <item>
 	<id>1082</id>
-	<name>SD Memory Card</name>
+	<name>Kartu SD</name>
 </item>
 
 <item>
 	<id>1083</id>
-	<name>Solid-State Drive</name>
+	<name>SSD</name>
 </item>
 
 <item>
 	<id>1084</id>
-	<name>Graphics Card</name>
+	<name>Kartu Grafis</name>
 </item>
 
 <item>
 	<id>1085</id>
-	<name>Handheld Radio</name>
+	<name>Radio Genggam</name>
 </item>
 
 <item>
 	<id>1086</id>
-	<name>Digital Camera</name>
+	<name>Kamera Digital</name>
 </item>
 
 <item>
 	<id>1087</id>
-	<name>Camera Lens</name>
+	<name>Lensa Kamera</name>
 </item>
 
 <item>
 	<id>1088</id>
-	<name>Handheld Game Console</name>
+	<name>Konsol Game Genggam</name>
 </item>
 
 <item>
 	<id>1089</id>
-	<name>Radiation Dosimeter</name>
+	<name>Dosimeter Radiasi</name>
 </item>
 
 <item>
 	<id>1090</id>
-	<name>Digital Multimeter</name>
+	<name>Multimeter Digital</name>
 </item>
 
 <item>
 	<id>1091</id>
-	<name>Compass</name>
+	<name>Kompas</name>
 </item>
 
 <item>
 	<id>1092</id>
-	<name>Binoculars (broken)</name>
+	<name>Teropong (rusak)</name>
 </item>
 
 <item>
 	<id>1093</id>
-	<name>Brass Telescope</name>
+	<name>Teleskop Kuningan</name>
 </item>
 
 <item>
@@ -2152,392 +2159,392 @@
 
 <item>
 	<id>1095</id>
-	<name>Security Key Fob</name>
+	<name>Kunci Keamanan</name>
 </item>
 
 <item>
 	<id>1096</id>
-	<name>GPS Receiver</name>
+	<name>Penerima GPS</name>
 </item>
 
 <item>
 	<id>1097</id>
-	<name>Golden Cat Figurine</name>
+	<name>Patung Kucing Emas</name>
 </item>
 
 <item>
 	<id>1098</id>
-	<name>Bronze Horse Figurine</name>
+	<name>Patung Kuda Perunggu</name>
 </item>
 
 <item>
 	<id>1099</id>
-	<name>Wooden Bear Figurine</name>
+	<name>Patung Beruang Kayu</name>
 </item>
 
 <item>
 	<id>1100</id>
-	<name>Porcelain Teacup</name>
+	<name>Cangkir Porselen</name>
 </item>
 
 <item>
 	<id>1101</id>
-	<name>Silver Spoon</name>
+	<name>Sendok Perak</name>
 </item>
 
 <item>
 	<id>1102</id>
-	<name>Brass Candlestick</name>
+	<name>Tempat Lilin Kuningan</name>
 </item>
 
 <item>
 	<id>1103</id>
-	<name>Jade Pendant</name>
+	<name>Liontin Giok</name>
 </item>
 
 <item>
 	<id>1104</id>
-	<name>Purple Gemstone</name>
+	<name>Batu Permata Ungu</name>
 </item>
 
 <item>
 	<id>1105</id>
-	<name>Coffee Bag</name>
+	<name>Kantong Kopi</name>
 </item>
 
 <item>
 	<id>1106</id>
-	<name>Tea Box</name>
+	<name>Kotak Teh</name>
 </item>
 
 <item>
 	<id>1107</id>
-	<name>Chocolate Bar</name>
+	<name>Batang Cokelat</name>
 </item>
 
 <item>
 	<id>1108</id>
-	<name>Sugar Packet</name>
+	<name>Bungkus Gula</name>
 </item>
 
 <item>
 	<id>1109</id>
-	<name>Chewing Gum</name>
+	<name>Permen Karet</name>
 </item>
 
 <item>
 	<id>1110</id>
-	<name>Cigarette Carton</name>
+	<name>Slop Rokok</name>
 </item>
 
 <item>
 	<id>1111</id>
-	<name>Cigar Case</name>
+	<name>Kotak Cerutu</name>
 </item>
 
 <item>
 	<id>1112</id>
-	<name>Matchbox</name>
+	<name>Kotak Korek Api</name>
 </item>
 
 <item>
 	<id>1113</id>
-	<name>Fuel Conditioner</name>
+	<name>Aditif Bahan Bakar</name>
 </item>
 
 <item>
 	<id>1114</id>
-	<name>Gun Oil</name>
+	<name>Minyak Senjata</name>
 </item>
 
 <item>
 	<id>1115</id>
-	<name>Sewing Kit</name>
+	<name>Kit Jahit</name>
 </item>
 
 <item>
 	<id>1116</id>
-	<name>Copper Foil</name>
+	<name>Lembaran Tembaga</name>
 </item>
 
 <item>
 	<id>1117</id>
-	<name>Silicone Sealant</name>
+	<name>Lem Silikon</name>
 </item>
 
 <item>
 	<id>1118</id>
-	<name>Instant Glue</name>
+	<name>Lem Instan</name>
 </item>
 
 <item>
 	<id>1119</id>
-	<name>Polishing Paste</name>
+	<name>Pasta Pemoles</name>
 </item>
 
 <item>
 	<id>1120</id>
-	<name>Metal Rivets</name>
+	<name>Paku Keling</name>
 </item>
 
 <item>
 	<id>1121</id>
-	<name>Document Pouch</name>
+	<name>Kantong Dokumen</name>
 </item>
 
 <item>
 	<id>1122</id>
-	<name>Technical Blueprint</name>
+	<name>Cetak Biru Teknis</name>
 </item>
 
 <item>
 	<id>1123</id>
-	<name>Microfilm Reel</name>
+	<name>Gulungan Mikrofilm</name>
 </item>
 
 <item>
 	<id>1124</id>
-	<name>Cassette Tape</name>
+	<name>Kaset Audio</name>
 </item>
 
 <item>
 	<id>1125</id>
-	<name>VHS Tape</name>
+	<name>Kaset VHS</name>
 </item>
 
 <item>
 	<id>1126</id>
-	<name>Floppy Disk</name>
+	<name>Disket</name>
 </item>
 
 <item>
 	<id>1127</id>
-	<name>Military Dog Tags</name>
+	<name>Kalung Identitas Militer</name>
 </item>
 
 <item>
 	<id>1128</id>
-	<name>Stamp Album</name>
+	<name>Album Perangko</name>
 </item>
 
 <item>
 	<id>1129</id>
-	<name>Sterile Swab Tube</name>
+	<name>Tabung Swab Steril</name>
 </item>
 
 <item>
 	<id>1130</id>
-	<name>Specimen Jar</name>
+	<name>Wadah Spesimen</name>
 </item>
 
 <item>
 	<id>1131</id>
-	<name>Petri Dish</name>
+	<name>Cawan Petri</name>
 </item>
 
 <item>
 	<id>1132</id>
-	<name>Test Tube Rack</name>
+	<name>Rak Tabung Reaksi</name>
 </item>
 
 <item>
 	<id>1133</id>
-	<name>Microscope Slide Box</name>
+	<name>Kotak Kaca Preparat</name>
 </item>
 
 <item>
 	<id>1134</id>
-	<name>Glass Pipette</name>
+	<name>Pipet Kaca</name>
 </item>
 
 <item>
 	<id>1135</id>
-	<name>Graduated Cylinder</name>
+	<name>Gelas Ukur</name>
 </item>
 
 <item>
 	<id>1136</id>
-	<name>Conical Flask</name>
+	<name>Labu Erlenmeyer</name>
 </item>
 
 <item>
 	<id>1137</id>
-	<name>Amber Reagent Vial</name>
+	<name>Botol Reagen Cokelat</name>
 </item>
 
 <item>
 	<id>1138</id>
-	<name>Litmus Paper Booklet</name>
+	<name>Buku Kertas Lakmus</name>
 </item>
 
 <item>
 	<id>1139</id>
-	<name>Chromatography Strip Tin</name>
+	<name>Kaleng Strip Uji</name>
 </item>
 
 <item>
 	<id>1140</id>
-	<name>Glass Stirring Rod</name>
+	<name>Batang Pengaduk Kaca</name>
 </item>
 
 <item>
 	<id>1141</id>
-	<name>Porcelain Crucible</name>
+	<name>Cawan Lebur Porselen</name>
 </item>
 
 <item>
 	<id>1142</id>
-	<name>Mortar and Pestle</name>
+	<name>Lumpang dan Alu</name>
 </item>
 
 <item>
 	<id>1143</id>
-	<name>Glass Funnel</name>
+	<name>Corong Kaca</name>
 </item>
 
 <item>
 	<id>1144</id>
-	<name>Laboratory Powder Scoop</name>
+	<name>Sendok Bubuk Lab</name>
 </item>
 
 <item>
 	<id>1145</id>
-	<name>Surgical Scissors</name>
+	<name>Gunting Bedah</name>
 </item>
 
 <item>
 	<id>1146</id>
-	<name>Hemostat Forceps</name>
+	<name>Klem Hemostat</name>
 </item>
 
 <item>
 	<id>1147</id>
-	<name>Precision Tweezers</name>
+	<name>Pinset Presisi</name>
 </item>
 
 <item>
 	<id>1148</id>
-	<name>Scalpel</name>
+	<name>Pisau Bedah</name>
 </item>
 
 <item>
 	<id>1149</id>
-	<name>Dental Mirror</name>
+	<name>Kaca Mulut</name>
 </item>
 
 <item>
 	<id>1150</id>
-	<name>Dental Probe</name>
+	<name>Sonde Gigi</name>
 </item>
 
 <item>
 	<id>1151</id>
-	<name>Stethoscope</name>
+	<name>Stetoskop</name>
 </item>
 
 <item>
 	<id>1152</id>
-	<name>Otoscope</name>
+	<name>Otoskop</name>
 </item>
 
 <item>
 	<id>1153</id>
-	<name>Pulse Oximeter</name>
+	<name>Oksimeter Nadi</name>
 </item>
 
 <item>
 	<id>1154</id>
-	<name>Digital Thermometer</name>
+	<name>Termometer Digital</name>
 </item>
 
 <item>
 	<id>1155</id>
-	<name>Blood Pressure Cuff</name>
+	<name>Manset Tensimeter</name>
 </item>
 
 <item>
 	<id>1156</id>
-	<name>Ophthalmoscope</name>
+	<name>Oftalmoskop</name>
 </item>
 
 <item>
 	<id>1157</id>
-	<name>Reflex Hammer</name>
+	<name>Palu Refleks</name>
 </item>
 
 <item>
 	<id>1158</id>
-	<name>Tongue Depressor Pack</name>
+	<name>Bungkus Spatula Lidah</name>
 </item>
 
 <item>
 	<id>1159</id>
-	<name>Dental Crown</name>
+	<name>Mahkota Gigi</name>
 </item>
 
 <item>
 	<id>1160</id>
-	<name>Denture Case</name>
+	<name>Wadah Gigi Palsu</name>
 </item>
 
 <item>
 	<id>1161</id>
-	<name>Saline IV Bag</name>
+	<name>Kantong Infus Salin</name>
 </item>
 
 <item>
 	<id>1162</id>
-	<name>Blood Bag</name>
+	<name>Kantong Darah</name>
 </item>
 
 <item>
 	<id>1163</id>
-	<name>IV Drip Tubing</name>
+	<name>Selang Infus</name>
 </item>
 
 <item>
 	<id>1164</id>
-	<name>Sterile Syringe</name>
+	<name>Jarum Suntik Steril</name>
 </item>
 
 <item>
 	<id>1165</id>
-	<name>Sterile Needle Packet</name>
+	<name>Bungkus Jarum Steril</name>
 </item>
 
 <item>
 	<id>1166</id>
-	<name>Suture Kit</name>
+	<name>Kit Jahit Luka</name>
 </item>
 
 <item>
 	<id>1167</id>
-	<name>Tourniquet</name>
+	<name>Torniket</name>
 </item>
 
 <item>
 	<id>1168</id>
-	<name>Medical Splint</name>
+	<name>Bidai Medis</name>
 </item>
 
 <item>
 	<id>1169</id>
-	<name>Instant Cold Pack</name>
+	<name>Kompres Dingin Instan</name>
 </item>
 
 <item>
 	<id>1170</id>
-	<name>Heat Patch</name>
+	<name>Koyok Penghangat</name>
 </item>
 
 <item>
 	<id>1171</id>
-	<name>Burn Gel Sachet</name>
+	<name>Sachet Gel Luka Bakar</name>
 </item>
 
 <item>
 	<id>1172</id>
-	<name>Alcohol Wipe Sachet</name>
+	<name>Tisu Alkohol</name>
 </item>
 
 <item>
@@ -2547,307 +2554,307 @@
 
 <item>
 	<id>1174</id>
-	<name>Nasal Spray</name>
+	<name>Semprotan Hidung</name>
 </item>
 
 <item>
 	<id>1175</id>
-	<name>Eye Drops</name>
+	<name>Obat Tetes Mata</name>
 </item>
 
 <item>
 	<id>1176</id>
-	<name>Dental Cement Pot</name>
+	<name>Semen Gigi</name>
 </item>
 
 <item>
 	<id>1177</id>
-	<name>Protective Goggles</name>
+	<name>Kacamata Pelindung</name>
 </item>
 
 <item>
 	<id>1178</id>
-	<name>Surgical Glove Pack</name>
+	<name>Sarung Tangan Bedah</name>
 </item>
 
 <item>
 	<id>1179</id>
-	<name>Bouffant Cap</name>
+	<name>Topi Bedah</name>
 </item>
 
 <item>
 	<id>1180</id>
-	<name>Shoe Cover Pack</name>
+	<name>Pembungkus Sepatu</name>
 </item>
 
 <item>
 	<id>1181</id>
-	<name>Folded Sterile Drape</name>
+	<name>Kain Steril Terlipat</name>
 </item>
 
 <item>
 	<id>1182</id>
-	<name>Folded Laboratory Apron</name>
+	<name>Celemek Lab Terlipat</name>
 </item>
 
 <item>
 	<id>1183</id>
-	<name>Biohazard Sample Case</name>
+	<name>Koper Sampel Biohazard</name>
 </item>
 
 <item>
 	<id>1184</id>
-	<name>Film Radiation Badge</name>
+	<name>Lencana Radiasi Film</name>
 </item>
 
 <item>
 	<id>1185</id>
-	<name>Microscope Objective</name>
+	<name>Lensa Objektif Mikroskop</name>
 </item>
 
 <item>
 	<id>1186</id>
-	<name>Centrifuge Rotor</name>
+	<name>Rotor Sentrifus</name>
 </item>
 
 <item>
 	<id>1187</id>
-	<name>Microscope Eyepiece</name>
+	<name>Lensa Okuler Mikroskop</name>
 </item>
 
 <item>
 	<id>1188</id>
-	<name>Vacuum Flask Stopper</name>
+	<name>Sumbat Labu Vakum</name>
 </item>
 
 <item>
 	<id>1189</id>
-	<name>Rubber Lab Stopper</name>
+	<name>Sumbat Karet Lab</name>
 </item>
 
 <item>
 	<id>1190</id>
-	<name>Test Tube Brush</name>
+	<name>Sikat Tabung Reaksi</name>
 </item>
 
 <item>
 	<id>1191</id>
-	<name>Reagent Bottle Caps</name>
+	<name>Tutup Botol Reagen</name>
 </item>
 
 <item>
 	<id>1192</id>
-	<name>Specimen Transport Envelope</name>
+	<name>Amplop Kirim Spesimen</name>
 </item>
 
 <item>
 	<id>1193</id>
-	<name>Ratchet Driver</name>
+	<name>Gagang Ratchet</name>
 </item>
 
 <item>
 	<id>1194</id>
-	<name>Socket Set Case</name>
+	<name>Kotak Set Kunci Sok</name>
 </item>
 
 <item>
 	<id>1195</id>
-	<name>Hex Key Set</name>
+	<name>Set Kunci L</name>
 </item>
 
 <item>
 	<id>1196</id>
-	<name>Bolt Cutters</name>
+	<name>Gunting Baut</name>
 </item>
 
 <item>
 	<id>1197</id>
-	<name>Crowbar</name>
+	<name>Linggis</name>
 </item>
 
 <item>
 	<id>1198</id>
-	<name>Pipe Wrench</name>
+	<name>Kunci Pipa</name>
 </item>
 
 <item>
 	<id>1199</id>
-	<name>Wire Strippers</name>
+	<name>Tang Kupas Kabel</name>
 </item>
 
 <item>
 	<id>1200</id>
-	<name>Tin Snips</name>
+	<name>Gunting Seng</name>
 </item>
 
 <item>
 	<id>1201</id>
-	<name>Chisel</name>
+	<name>Pahat</name>
 </item>
 
 <item>
 	<id>1202</id>
-	<name>Centre Punch</name>
+	<name>Penitik</name>
 </item>
 
 <item>
 	<id>1203</id>
-	<name>Bench Vise</name>
+	<name>Ragum</name>
 </item>
 
 <item>
 	<id>1204</id>
-	<name>G Clamp</name>
+	<name>Klem C</name>
 </item>
 
 <item>
 	<id>1205</id>
-	<name>Spirit Level</name>
+	<name>Waterpas</name>
 </item>
 
 <item>
 	<id>1206</id>
-	<name>Vernier Calipers</name>
+	<name>Jangka Sorong</name>
 </item>
 
 <item>
 	<id>1207</id>
-	<name>Soldering Iron</name>
+	<name>Solder</name>
 </item>
 
 <item>
 	<id>1208</id>
-	<name>Solder Spool</name>
+	<name>Gulungan Timah Solder</name>
 </item>
 
 <item>
 	<id>1209</id>
-	<name>Drill Bit Set</name>
+	<name>Set Mata Bor</name>
 </item>
 
 <item>
 	<id>1210</id>
-	<name>Grinding Disc</name>
+	<name>Batu Gerinda</name>
 </item>
 
 <item>
 	<id>1211</id>
-	<name>Cutting Disc</name>
+	<name>Cakram Potong</name>
 </item>
 
 <item>
 	<id>1212</id>
-	<name>Sandpaper Sheets</name>
+	<name>Lembar Amplas</name>
 </item>
 
 <item>
 	<id>1213</id>
-	<name>Wire Brush</name>
+	<name>Sikat Kawat</name>
 </item>
 
 <item>
 	<id>1214</id>
-	<name>Welding Electrode Bundle</name>
+	<name>Seikat Elektroda Las</name>
 </item>
 
 <item>
 	<id>1215</id>
-	<name>Propane Cylinder</name>
+	<name>Tabung Propana</name>
 </item>
 
 <item>
 	<id>1216</id>
-	<name>Blowtorch Head</name>
+	<name>Kepala Las Api</name>
 </item>
 
 <item>
 	<id>1217</id>
-	<name>Hydraulic Jack</name>
+	<name>Dongkrak Hidrolik</name>
 </item>
 
 <item>
 	<id>1218</id>
-	<name>Pulley Block</name>
+	<name>Blok Katrol</name>
 </item>
 
 <item>
 	<id>1219</id>
-	<name>Turnbuckle</name>
+	<name>Spanskrup</name>
 </item>
 
 <item>
 	<id>1220</id>
-	<name>Carabiner</name>
+	<name>Karabiner</name>
 </item>
 
 <item>
 	<id>1221</id>
-	<name>Steel Cable Reel</name>
+	<name>Gulungan Kabel Baja</name>
 </item>
 
 <item>
 	<id>1222</id>
-	<name>Chain Hook</name>
+	<name>Kait Rantai</name>
 </item>
 
 <item>
 	<id>1223</id>
-	<name>Lifting Shackle</name>
+	<name>Segel Angkat</name>
 </item>
 
 <item>
 	<id>1224</id>
-	<name>Lifting Strap</name>
+	<name>Tali Angkat</name>
 </item>
 
 <item>
 	<id>1225</id>
-	<name>Plumbing Tee</name>
+	<name>Sambungan T Pipa</name>
 </item>
 
 <item>
 	<id>1226</id>
-	<name>Pipe Flange</name>
+	<name>Flens Pipa</name>
 </item>
 
 <item>
 	<id>1227</id>
-	<name>Water Tap</name>
+	<name>Keran Air</name>
 </item>
 
 <item>
 	<id>1228</id>
-	<name>Brass Coupler</name>
+	<name>Sambungan Kuningan</name>
 </item>
 
 <item>
 	<id>1229</id>
-	<name>Radiator Cap</name>
+	<name>Tutup Radiator</name>
 </item>
 
 <item>
 	<id>1230</id>
-	<name>Thermostat Housing</name>
+	<name>Rumah Termostat</name>
 </item>
 
 <item>
 	<id>1231</id>
-	<name>Engine Piston</name>
+	<name>Piston Mesin</name>
 </item>
 
 <item>
 	<id>1232</id>
-	<name>Connecting Rod</name>
+	<name>Setang Piston</name>
 </item>
 
 <item>
 	<id>1233</id>
-	<name>Camshaft</name>
+	<name>Noken As</name>
 </item>
 
 <item>
 	<id>1234</id>
-	<name>Crankshaft</name>
+	<name>Kruk As</name>
 </item>
 
 <item>
@@ -2857,602 +2864,602 @@
 
 <item>
 	<id>1236</id>
-	<name>Starter Motor</name>
+	<name>Motor Starter</name>
 </item>
 
 <item>
 	<id>1237</id>
-	<name>Clutch Plate</name>
+	<name>Plat Kopling</name>
 </item>
 
 <item>
 	<id>1238</id>
-	<name>Brake Pads</name>
+	<name>Kampas Rem</name>
 </item>
 
 <item>
 	<id>1239</id>
-	<name>Brake Disc</name>
+	<name>Cakram Rem</name>
 </item>
 
 <item>
 	<id>1240</id>
-	<name>Fuel Filter</name>
+	<name>Filter Bensin</name>
 </item>
 
 <item>
 	<id>1241</id>
-	<name>Ceramic Tile</name>
+	<name>Ubin Keramik</name>
 </item>
 
 <item>
 	<id>1242</id>
-	<name>Clay Brick</name>
+	<name>Bata Merah</name>
 </item>
 
 <item>
 	<id>1243</id>
-	<name>Cement Bag</name>
+	<name>Karung Semen</name>
 </item>
 
 <item>
 	<id>1244</id>
-	<name>Plaster Bag</name>
+	<name>Karung Gipsum</name>
 </item>
 
 <item>
 	<id>1245</id>
-	<name>Roofing Shingles</name>
+	<name>Sirap Atap</name>
 </item>
 
 <item>
 	<id>1246</id>
-	<name>Insulation Foam</name>
+	<name>Busa Insulasi</name>
 </item>
 
 <item>
 	<id>1247</id>
-	<name>Plywood Boards</name>
+	<name>Papan Tripleks</name>
 </item>
 
 <item>
 	<id>1248</id>
-	<name>Fibreglass Roll</name>
+	<name>Gulungan Glasswool</name>
 </item>
 
 <item>
 	<id>1249</id>
-	<name>Gunpowder Jar</name>
+	<name>Toples Mesiu</name>
 </item>
 
 <item>
 	<id>1250</id>
-	<name>Sulphur Bag</name>
+	<name>Karung Belerang</name>
 </item>
 
 <item>
 	<id>1251</id>
-	<name>Coal Lump</name>
+	<name>Bongkah Batu Bara</name>
 </item>
 
 <item>
 	<id>1252</id>
-	<name>Charcoal Lump</name>
+	<name>Bongkah Arang</name>
 </item>
 
 <item>
 	<id>1253</id>
-	<name>Lead Scrap</name>
+	<name>Rongsokan Timbal</name>
 </item>
 
 <item>
 	<id>1254</id>
-	<name>Zinc Scrap</name>
+	<name>Rongsokan Seng</name>
 </item>
 
 <item>
 	<id>1255</id>
-	<name>Steel Rebar Bundle</name>
+	<name>Ikatan Besi Beton</name>
 </item>
 
 <item>
 	<id>1256</id>
-	<name>Aluminium Extrusion</name>
+	<name>Profil Aluminium</name>
 </item>
 
 <item>
 	<id>1257</id>
-	<name>Wedding Photograph</name>
+	<name>Foto Pernikahan</name>
 </item>
 
 <item>
 	<id>1258</id>
-	<name>Portrait Frame</name>
+	<name>Bingkai Potret</name>
 </item>
 
 <item>
 	<id>1259</id>
-	<name>Military Medal</name>
+	<name>Medali Militer</name>
 </item>
 
 <item>
 	<id>1260</id>
-	<name>Award Ribbon</name>
+	<name>Pita Penghargaan</name>
 </item>
 
 <item>
 	<id>1261</id>
-	<name>Enamel Pin</name>
+	<name>Pin Enamel</name>
 </item>
 
 <item>
 	<id>1262</id>
-	<name>Sheriff Badge</name>
+	<name>Lencana Sheriff</name>
 </item>
 
 <item>
 	<id>1263</id>
-	<name>Hockey Mask</name>
+	<name>Topeng Hoki</name>
 </item>
 
 <item>
 	<id>1264</id>
-	<name>Ceramic Vase</name>
+	<name>Vas Keramik</name>
 </item>
 
 <item>
 	<id>1265</id>
-	<name>Harmonica</name>
+	<name>Harmonika</name>
 </item>
 
 <item>
 	<id>1266</id>
-	<name>Music Box</name>
+	<name>Kotak Musik</name>
 </item>
 
 <item>
 	<id>1267</id>
-	<name>Chess Knight</name>
+	<name>Kuda Catur</name>
 </item>
 
 <item>
 	<id>1268</id>
-	<name>Domino Tiles</name>
+	<name>Kartu Domino</name>
 </item>
 
 <item>
 	<id>1269</id>
-	<name>Playing Cards</name>
+	<name>Kartu Remi</name>
 </item>
 
 <item>
 	<id>1270</id>
-	<name>Dice Pair</name>
+	<name>Sepasang Dadu</name>
 </item>
 
 <item>
 	<id>1271</id>
-	<name>Puzzle Cube</name>
+	<name>Kubus Teka-teki</name>
 </item>
 
 <item>
 	<id>1272</id>
-	<name>Yo-Yo</name>
+	<name>Yoyo</name>
 </item>
 
 <item>
 	<id>1273</id>
-	<name>Toothbrush</name>
+	<name>Sikat Gigi</name>
 </item>
 
 <item>
 	<id>1274</id>
-	<name>Comb</name>
+	<name>Sisir</name>
 </item>
 
 <item>
 	<id>1275</id>
-	<name>Folding Razor</name>
+	<name>Pisau Cukur Lipat</name>
 </item>
 
 <item>
 	<id>1276</id>
-	<name>Shaving Brush</name>
+	<name>Kuas Cukur</name>
 </item>
 
 <item>
 	<id>1277</id>
-	<name>Razor Blade Pack</name>
+	<name>Bungkus Silet</name>
 </item>
 
 <item>
 	<id>1278</id>
-	<name>Nail Clippers</name>
+	<name>Gunting Kuku</name>
 </item>
 
 <item>
 	<id>1279</id>
-	<name>Hand Mirror</name>
+	<name>Cermin Tangan</name>
 </item>
 
 <item>
 	<id>1280</id>
-	<name>Hair Clip</name>
+	<name>Jepit Rambut</name>
 </item>
 
 <item>
 	<id>1281</id>
-	<name>Dishcloth</name>
+	<name>Lap Piring</name>
 </item>
 
 <item>
 	<id>1282</id>
-	<name>Cleaning Sponge</name>
+	<name>Spons Cuci</name>
 </item>
 
 <item>
 	<id>1283</id>
-	<name>Steel Wool</name>
+	<name>Sabut Baja</name>
 </item>
 
 <item>
 	<id>1284</id>
-	<name>Scouring Powder Tin</name>
+	<name>Kaleng Bubuk Penggosok</name>
 </item>
 
 <item>
 	<id>1285</id>
-	<name>Detergent Packet</name>
+	<name>Sachet Deterjen</name>
 </item>
 
 <item>
 	<id>1286</id>
-	<name>Laundry Powder Box</name>
+	<name>Kotak Deterjen Bubuk</name>
 </item>
 
 <item>
 	<id>1287</id>
-	<name>Beeswax Block</name>
+	<name>Balok Lilin Lebah</name>
 </item>
 
 <item>
 	<id>1288</id>
-	<name>Shoe Polish Tin</name>
+	<name>Kaleng Semir Sepatu</name>
 </item>
 
 <item>
 	<id>1289</id>
-	<name>Empty Food Jar</name>
+	<name>Toples Kosong</name>
 </item>
 
 <item>
 	<id>1290</id>
-	<name>Can Opener</name>
+	<name>Pembuka Kaleng</name>
 </item>
 
 <item>
 	<id>1291</id>
-	<name>Corkscrew</name>
+	<name>Pembuka Gabus</name>
 </item>
 
 <item>
 	<id>1292</id>
-	<name>Tea Strainer</name>
+	<name>Saringan Teh</name>
 </item>
 
 <item>
 	<id>1293</id>
-	<name>Fork</name>
+	<name>Garpu</name>
 </item>
 
 <item>
 	<id>1294</id>
-	<name>Ladle</name>
+	<name>Sendok Sayur</name>
 </item>
 
 <item>
 	<id>1295</id>
-	<name>Saucepan</name>
+	<name>Panci Kecil</name>
 </item>
 
 <item>
 	<id>1296</id>
-	<name>Mess Tin</name>
+	<name>Rantang Militer</name>
 </item>
 
 <item>
 	<id>1297</id>
-	<name>Fishing Line Spool</name>
+	<name>Gulungan Senar Pancing</name>
 </item>
 
 <item>
 	<id>1298</id>
-	<name>Fish Hook Packet</name>
+	<name>Bungkus Kail</name>
 </item>
 
 <item>
 	<id>1299</id>
-	<name>Fishing Sinkers</name>
+	<name>Pemberat Pancing</name>
 </item>
 
 <item>
 	<id>1300</id>
-	<name>Fishing Bobber</name>
+	<name>Pelampung Pancing</name>
 </item>
 
 <item>
 	<id>1301</id>
-	<name>Metal Fishing Lure</name>
+	<name>Umpan Logam</name>
 </item>
 
 <item>
 	<id>1302</id>
-	<name>Foam Fishing Float</name>
+	<name>Pelampung Busa</name>
 </item>
 
 <item>
 	<id>1303</id>
-	<name>Folded Gill Net</name>
+	<name>Jaring Insang Terlipat</name>
 </item>
 
 <item>
 	<id>1304</id>
-	<name>Folded Crab Trap</name>
+	<name>Bubu Kepiting Terlipat</name>
 </item>
 
 <item>
 	<id>1305</id>
-	<name>Tent Peg Bundle</name>
+	<name>Ikatan Pasak Tenda</name>
 </item>
 
 <item>
 	<id>1306</id>
-	<name>Folded Tarpaulin</name>
+	<name>Terpal Terlipat</name>
 </item>
 
 <item>
 	<id>1307</id>
-	<name>Rolled Sleeping Mat</name>
+	<name>Matras Gulung</name>
 </item>
 
 <item>
 	<id>1308</id>
-	<name>Emergency Foil Blanket</name>
+	<name>Selimut Darurat</name>
 </item>
 
 <item>
 	<id>1309</id>
-	<name>Mosquito Net</name>
+	<name>Kelambu</name>
 </item>
 
 <item>
 	<id>1310</id>
-	<name>Survival Whistle</name>
+	<name>Peluit Darurat</name>
 </item>
 
 <item>
 	<id>1311</id>
-	<name>Signal Mirror</name>
+	<name>Cermin Sinyal</name>
 </item>
 
 <item>
 	<id>1312</id>
-	<name>Hand Warmer Packet</name>
+	<name>Penghangat Tangan</name>
 </item>
 
 <item>
 	<id>1313</id>
-	<name>Empty Map Case</name>
+	<name>Tempat Peta Kosong</name>
 </item>
 
 <item>
 	<id>1314</id>
-	<name>Waterproof Notebook</name>
+	<name>Buku Catatan Tahan Air</name>
 </item>
 
 <item>
 	<id>1315</id>
-	<name>Pencil Bundle</name>
+	<name>Ikatan Pensil</name>
 </item>
 
 <item>
 	<id>1316</id>
-	<name>Fountain Pen</name>
+	<name>Pena Celup</name>
 </item>
 
 <item>
 	<id>1317</id>
-	<name>Ink Bottle</name>
+	<name>Botol Tinta</name>
 </item>
 
 <item>
 	<id>1318</id>
-	<name>Magnifying Glass</name>
+	<name>Kaca Pembesar</name>
 </item>
 
 <item>
 	<id>1319</id>
-	<name>Old Hardcover Book</name>
+	<name>Buku Tua</name>
 </item>
 
 <item>
 	<id>1320</id>
-	<name>Binocular Case</name>
+	<name>Tas Teropong</name>
 </item>
 
 <item>
 	<id>1321</id>
-	<name>Rigid Solar Panel</name>
+	<name>Panel Surya Kaku</name>
 </item>
 
 <item>
 	<id>1322</id>
-	<name>Folding Solar Panel</name>
+	<name>Panel Surya Lipat</name>
 </item>
 
 <item>
 	<id>1323</id>
-	<name>Cracked Solar Panel</name>
+	<name>Panel Surya Retak</name>
 </item>
 
 <item>
 	<id>1324</id>
-	<name>Loose Photovoltaic Cell</name>
+	<name>Sel Surya Lepas</name>
 </item>
 
 <item>
 	<id>1325</id>
-	<name>Solar Mounting Rail</name>
+	<name>Rel Dudukan Surya</name>
 </item>
 
 <item>
 	<id>1326</id>
-	<name>Panel Tilt Bracket</name>
+	<name>Braket Kemiringan</name>
 </item>
 
 <item>
 	<id>1327</id>
-	<name>Solar Junction Box</name>
+	<name>Kotak Sambung Surya</name>
 </item>
 
 <item>
 	<id>1328</id>
-	<name>MC4 Connector Pair</name>
+	<name>Sepasang Konektor MC4</name>
 </item>
 
 <item>
 	<id>1329</id>
-	<name>PWM Charge Controller</name>
+	<name>Pengontrol Muatan PWM</name>
 </item>
 
 <item>
 	<id>1330</id>
-	<name>MPPT Charge Controller</name>
+	<name>Pengontrol Muatan MPPT</name>
 </item>
 
 <item>
 	<id>1331</id>
-	<name>Power Inverter</name>
+	<name>Inverter Daya</name>
 </item>
 
 <item>
 	<id>1332</id>
-	<name>DC-DC Converter</name>
+	<name>Konverter DC-DC</name>
 </item>
 
 <item>
 	<id>1333</id>
-	<name>DC Circuit Breaker</name>
+	<name>Pemutus Sirkuit DC</name>
 </item>
 
 <item>
 	<id>1334</id>
-	<name>Inline Fuse Holder</name>
+	<name>Dudukan Sekering</name>
 </item>
 
 <item>
 	<id>1335</id>
-	<name>Busbar Block</name>
+	<name>Blok Busbar</name>
 </item>
 
 <item>
 	<id>1336</id>
-	<name>Grounding Rod</name>
+	<name>Batang Arde</name>
 </item>
 
 <item>
 	<id>1337</id>
-	<name>Deep-Cycle Battery</name>
+	<name>Aki Deep-Cycle</name>
 </item>
 
 <item>
 	<id>1338</id>
-	<name>Lithium Storage Battery</name>
+	<name>Baterai Lithium</name>
 </item>
 
 <item>
 	<id>1339</id>
-	<name>Battery Isolator Switch</name>
+	<name>Saklar Pemutus Aki</name>
 </item>
 
 <item>
 	<id>1340</id>
-	<name>Battery Terminal Clamps</name>
+	<name>Klem Terminal Aki</name>
 </item>
 
 <item>
 	<id>1341</id>
-	<name>Heavy Battery Leads</name>
+	<name>Kabel Aki Tebal</name>
 </item>
 
 <item>
 	<id>1342</id>
-	<name>Battery Balancer Board</name>
+	<name>Papan Balancer</name>
 </item>
 
 <item>
 	<id>1343</id>
-	<name>Panel-Mount Voltmeter</name>
+	<name>Voltmeter Panel</name>
 </item>
 
 <item>
 	<id>1344</id>
-	<name>Battery Hydrometer</name>
+	<name>Hidrometer Aki</name>
 </item>
 
 <item>
 	<id>1345</id>
-	<name>Compact Wind Turbine</name>
+	<name>Turbin Angin Kecil</name>
 </item>
 
 <item>
 	<id>1346</id>
-	<name>Micro Water Turbine</name>
+	<name>Turbin Air Mikro</name>
 </item>
 
 <item>
 	<id>1347</id>
-	<name>Hand-Crank Dynamo</name>
+	<name>Dinamo Engkol Tangan</name>
 </item>
 
 <item>
 	<id>1348</id>
-	<name>Thermoelectric Module</name>
+	<name>Modul Termoelektrik</name>
 </item>
 
 <item>
 	<id>1349</id>
-	<name>Pedal Generator</name>
+	<name>Generator Pedal</name>
 </item>
 
 <item>
 	<id>1350</id>
-	<name>Generator Pull Starter</name>
+	<name>Tali Starter Generator</name>
 </item>
 
 <item>
 	<id>1351</id>
-	<name>Generator Regulator Module</name>
+	<name>Regulator Generator</name>
 </item>
 
 <item>
 	<id>1352</id>
-	<name>Generator Carbon Brushes</name>
+	<name>Sikat Karbon Generator</name>
 </item>
 
 <item>
 	<id>1353</id>
-	<name>Extension Cord Reel</name>
+	<name>Gulungan Kabel Rol</name>
 </item>
 
 <item>
 	<id>1354</id>
-	<name>Outdoor Power Strip</name>
+	<name>Stopkontak Luar Ruang</name>
 </item>
 
 <item>
 	<id>1355</id>
-	<name>Weatherproof Socket</name>
+	<name>Stopkontak Tahan Cuaca</name>
 </item>
 
 <item>
@@ -3462,182 +3469,182 @@
 
 <item>
 	<id>1357</id>
-	<name>Crimp Terminal Box</name>
+	<name>Kotak Skun Kabel</name>
 </item>
 
 <item>
 	<id>1358</id>
-	<name>Cable Gland Set</name>
+	<name>Set Gland Kabel</name>
 </item>
 
 <item>
 	<id>1359</id>
-	<name>Heat-Shrink Tubing</name>
+	<name>Selongsong Bakar</name>
 </item>
 
 <item>
 	<id>1360</id>
-	<name>Electrical Conduit Bend</name>
+	<name>Siku Konduit Listrik</name>
 </item>
 
 <item>
 	<id>1361</id>
-	<name>LED Work Light</name>
+	<name>Lampu Kerja LED</name>
 </item>
 
 <item>
 	<id>1362</id>
-	<name>Solar Lantern</name>
+	<name>Lentera Surya</name>
 </item>
 
 <item>
 	<id>1363</id>
-	<name>Motion Detector</name>
+	<name>Sensor Gerak</name>
 </item>
 
 <item>
 	<id>1364</id>
-	<name>Photocell Sensor</name>
+	<name>Sensor Cahaya</name>
 </item>
 
 <item>
 	<id>1365</id>
-	<name>Timer Switch</name>
+	<name>Saklar Timer</name>
 </item>
 
 <item>
 	<id>1366</id>
-	<name>Float Switch</name>
+	<name>Saklar Pelampung</name>
 </item>
 
 <item>
 	<id>1367</id>
-	<name>Thermostat Switch</name>
+	<name>Saklar Termostat</name>
 </item>
 
 <item>
 	<id>1368</id>
-	<name>Electrical Enclosure</name>
+	<name>Panel Listrik</name>
 </item>
 
 <item>
 	<id>1369</id>
-	<name>Submersible Water Pump</name>
+	<name>Pompa Air Celup</name>
 </item>
 
 <item>
 	<id>1370</id>
-	<name>Diaphragm Water Pump</name>
+	<name>Pompa Air Diafragma</name>
 </item>
 
 <item>
 	<id>1371</id>
-	<name>Inline Water Strainer</name>
+	<name>Saringan Air Segaris</name>
 </item>
 
 <item>
 	<id>1372</id>
-	<name>Sediment Filter Cartridge</name>
+	<name>Kartrid Filter Sedimen</name>
 </item>
 
 <item>
 	<id>1373</id>
-	<name>Ceramic Water Filter</name>
+	<name>Filter Air Keramik</name>
 </item>
 
 <item>
 	<id>1374</id>
-	<name>Rainwater Diverter</name>
+	<name>Pengalih Air Hujan</name>
 </item>
 
 <item>
 	<id>1375</id>
-	<name>Drip Irrigation Nozzle</name>
+	<name>Nosel Irigasi Tetes</name>
 </item>
 
 <item>
 	<id>1376</id>
-	<name>Hose Quick Connector</name>
+	<name>Konektor Cepat Selang</name>
 </item>
 
 <item>
 	<id>1377</id>
-	<name>Foldable Antenna</name>
+	<name>Antena Lipat</name>
 </item>
 
 <item>
 	<id>1378</id>
-	<name>Coaxial Cable</name>
+	<name>Kabel Koaksial</name>
 </item>
 
 <item>
 	<id>1379</id>
-	<name>PoE Injector</name>
+	<name>Injektor PoE</name>
 </item>
 
 <item>
 	<id>1380</id>
-	<name>Ethernet Switch</name>
+	<name>Switch Ethernet</name>
 </item>
 
 <item>
 	<id>1381</id>
-	<name>Wireless Access Point</name>
+	<name>Access Point Nirkabel</name>
 </item>
 
 <item>
 	<id>1382</id>
-	<name>Ceramic Heating Element</name>
+	<name>Pemanas Keramik</name>
 </item>
 
 <item>
 	<id>1383</id>
-	<name>Power Resistor</name>
+	<name>Resistor Daya</name>
 </item>
 
 <item>
 	<id>1384</id>
-	<name>Copper Heat Sink</name>
+	<name>Heatsink Tembaga</name>
 </item>
 
 <item>
 	<id>1385</id>
-	<name>Red Key</name>
+	<name>Kunci Merah</name>
 </item>
 
 <item>
 	<id>1386</id>
-	<name>Blue Key</name>
+	<name>Kunci Biru</name>
 </item>
 
 <item>
 	<id>1387</id>
-	<name>Green Key</name>
+	<name>Kunci Hijau</name>
 </item>
 
 <item>
 	<id>1388</id>
-	<name>Yellow Key</name>
+	<name>Kunci Kuning</name>
 </item>
 
 <item>
 	<id>1389</id>
-	<name>Orange Key</name>
+	<name>Kunci Oranye</name>
 </item>
 
 <item>
 	<id>1390</id>
-	<name>White Key</name>
+	<name>Kunci Putih</name>
 </item>
 
 <item>
 	<id>1391</id>
-	<name>Purple Key</name>
+	<name>Kunci Ungu</name>
 </item>
 
 <item>
 	<id>1392</id>
-	<name>Black Key</name>
+	<name>Kunci Hitam</name>
 </item>
 
 <item>
@@ -3653,7 +3660,7 @@
 
 <item>
 	<id>463</id>
-	<name>ALICE Backpack</name>
+	<name>Ransel ALICE</name>
 </item>
 
 <!-- round 44: the weapon attachments 797-815 -->
@@ -3764,6 +3771,68 @@
 	<name>Helm T65</name>
 </item>
 
+<!--GPNVG-18, Ops-Core FAST MT, Maska-1SCh Killa (round 70)-->
+<item>
+	<id>279</id>
+	<name>GPNVG-18</name>
+</item>
+
+<item>
+	<id>280</id>
+	<name>Helm Serbu GPNVG-18</name>
+</item>
+
+<item>
+	<id>281</id>
+	<name>Helm Serbu GPNVG-18</name>
+</item>
+
+<item>
+	<id>282</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>283</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>284</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>285</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>286</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>287</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>288</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>289</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>290</id>
+	<name>Maska-1SCh Killa</name>
+</item>
+
+
 <item>
 	<id>816</id>
 	<name>Peredam Sig Sauer Spear QD</name>
@@ -3794,4 +3863,390 @@
 	<id>820</id>
 	<name>Bipod Harris</name>
 </item>
+<item>
+	<id>1410</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>850</id>
+	<name>M14</name>
+</item>
+<item>
+	<id>1394</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>1395</id>
+	<name>Teropong 1P21</name>
+</item>
+<item>
+	<id>1397</id>
+	<name>Peredam .308</name>
+</item>
+<item>
+	<id>1398</id>
+	<name>Sarung Tangan Wol</name>
+</item>
+<item>
+	<id>1399</id>
+	<name>Sarung Tangan Tempur</name>
+</item>
+<item>
+	<id>1400</id>
+	<name>Sepatu Bot Tempur</name>
+</item>
+<item>
+	<id>1401</id>
+	<name>Sepatu Bot Hujan</name>
+</item>
+<item>
+	<id>1402</id>
+	<name>Persik Kuning Kalengan</name>
+</item>
+<item>
+	<id>1403</id>
+	<name>Spageti Kalengan</name>
+</item>
+<item>
+	<id>1404</id>
+	<name>Kaleng Misterius</name>
+</item>
+<item>
+	<id>1405</id>
+	<name>Daging Kepiting Kalengan</name>
+</item>
+<item>
+	<id>1406</id>
+	<name>Bayonet 6x4</name>
+</item>
+<item>
+	<id>1407</id>
+	<name>Bayonet M9</name>
+</item>
+<item>
+	<id>1408</id>
+	<name>Kunci Kabin Kapten</name>
+</item>
+<item>
+	<id>1409</id>
+	<name>Kartu Akses Tingkat Tinggi</name>
+</item>
+<item>
+	<id>1411</id>
+	<name>Sarung Tangan Bedah</name>
+</item>
+<item>
+	<id>1412</id>
+	<name>Sepatu Bot Hiking</name>
+</item>
+<item>
+	<id>1413</id>
+	<name>Sepatu Bot Kerja</name>
+</item>
+<item>
+	<id>1414</id>
+	<name>Sepatu Bot Musim Dingin</name>
+</item>
+<item>
+	<id>1415</id>
+	<name>Sarung Tangan Dinas</name>
+</item>
+<item>
+	<id>1416</id>
+	<name>Sarung Tangan Berlapis</name>
+</item>
+
+<!-- round 62: the DryBag Backpack (five colours) -->
+<item>
+	<id>1417</id>
+	<name>Ransel Kedap Air (kuning)</name>
+</item>
+
+<item>
+	<id>1418</id>
+	<name>Ransel Kedap Air (oranye)</name>
+</item>
+
+<item>
+	<id>1419</id>
+	<name>Ransel Kedap Air (hijau)</name>
+</item>
+
+<item>
+	<id>1420</id>
+	<name>Ransel Kedap Air (biru)</name>
+</item>
+
+<item>
+	<id>1421</id>
+	<name>Ransel Kedap Air (hitam)</name>
+</item>
+
+
+<!-- round 64 (3.0.0-mp28b) -->
+<item>
+	<id>219</id>
+	<name>Katana Yamato</name>
+</item>
+
+<item>
+	<id>416</id>
+	<name>Rompi Anti-Tusuk</name>
+</item>
+
+<item>
+	<id>821</id>
+	<name>Kacang Zagorky</name>
+</item>
+
+<item>
+	<id>822</id>
+	<name>Pájka (pate)</name>
+</item>
+
+<item>
+	<id>851</id>
+	<name>AA-12</name>
+</item>
+<!--Vulkan helmet, UN Army Helmet (round 73)-->
+<item>
+	<id>291</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>292</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>293</id>
+	<name>LShZ-2DTM Vulkan (Pelindung Wajah)</name>
+</item>
+<item>
+	<id>294</id>
+	<name>LShZ-2DTM Vulkan (Pelindung Wajah)</name>
+</item>
+<item>
+	<id>295</id>
+	<name>LShZ-2DTM Vulkan (Pelindung Wajah Baja)</name>
+</item>
+<item>
+	<id>296</id>
+	<name>LShZ-2DTM Vulkan (Pelindung Wajah Baja)</name>
+</item>
+<item>
+	<id>297</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>298</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>299</id>
+	<name>Helm Tentara PBB</name>
+</item>
+<item>
+	<id>1422</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1423</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1424</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1425</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1426</id>
+	<name>Pelindung Wajah Vulkan</name>
+</item>
+<item>
+	<id>1427</id>
+	<name>Pelindung Wajah Baja Vulkan</name>
+</item>
+
+
+<item>
+	<id>852</id>
+	<name>QBZ-95</name>
+</item>
+
+
+<item>
+	<id>853</id>
+	<name>QBZ-191</name>
+</item>
+
+
+<item>
+	<id>854</id>
+	<name>Amunisi 5.8x42</name>
+</item>
+
+
+<item>
+	<id>855</id>
+	<name>Amunisi .338</name>
+</item>
+
+
+<item>
+	<id>856</id>
+	<name>Barrett M82</name>
+</item>
+
+
+<item>
+	<id>857</id>
+	<name>AX-50</name>
+</item>
+
+
+<item>
+	<id>858</id>
+	<name>AWM L114A1</name>
+</item>
+
+
+<item>
+	<id>859</id>
+	<name>R700</name>
+</item>
+
+
+<item>
+	<id>860</id>
+	<name>C14 Timberwolf</name>
+</item>
+
+
+<item>
+	<id>861</id>
+	<name>SPAZ-12</name>
+</item>
+
+
+<item>
+	<id>862</id>
+	<name>MK18</name>
+</item>
+
+
+<item>
+	<id>863</id>
+	<name>MK47</name>
+</item>
+
+
+<item>
+	<id>864</id>
+	<name>SA58 Para</name>
+</item>
+
+
+<item>
+	<id>865</id>
+	<name>MK47 w/Drum</name>
+</item>
+
+
+<item>
+	<id>866</id>
+	<name>Peredam PSB-1</name>
+</item>
+
+
+<item>
+	<id>867</id>
+	<name>Peredam AI .338 LM</name>
+</item>
+
+
+<item>
+	<id>868</id>
+	<name>Kunci Hitam Anjungan</name>
+</item>
+
+
+<item>
+	<id>869</id>
+	<name>Kunci Oranye Anjungan</name>
+</item>
+
+
+<item>
+	<id>870</id>
+	<name>Kunci Merah Anjungan</name>
+</item>
+
+
+<item>
+	<id>871</id>
+	<name>Kunci Biru Kapal Kargo</name>
+</item>
+
+
+<item>
+	<id>872</id>
+	<name>Kartu Akses Merah Anjungan</name>
+</item>
+
+
+<item>
+	<id>873</id>
+	<name>Kartu Kunci Biru Kapal Kargo</name>
+</item>
+
+
+<item>
+	<id>874</id>
+	<name>Kartu Akses Hijau</name>
+</item>
+
+
+
+<item>
+	<id>877</id>
+	<name>MK18 w/Drum</name>
+</item>
+
+
+
+<item>
+	<id>878</id>
+	<name>AK-101</name>
+</item>
+
+
+<item>
+	<id>879</id>
+	<name>AK-101 w/Drum</name>
+</item>
+
+
+<!--QGF-03 UN Helmet (round 78)-->
+<item>
+	<id>875</id>
+	<name>Helm PBB QGF-03</name>
+</item>
+<!--Yellow King Helmet (round 78)-->
+<item>
+	<id>876</id>
+	<name>Helm Raja Berbaju Kuning</name>
+</item>
+<!--Potato / Carrot (round 79)-->
+<item>
+	<id>880</id>
+	<name>Kentang</name>
+</item>
+<item>
+	<id>881</id>
+	<name>Wortel</name>
+</item>
+
 </list>

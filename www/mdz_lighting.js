@@ -105,6 +105,28 @@
         tileShadows: true, // rocks, stumps and bushes painted in the ground tilemap cast shadows too
         fpsCap: isMobile ? 60 : 0, // frame limit (0 = none); phones with 90/120 Hz screens otherwise draw everything twice as often
         weather: true,   // rain thickens fog, kills the sun shafts, softens shadows
+        // (round 56, the user: "do your top 5, gore on by default") effects - every one local to this screen:
+        ripples: 1.0,    // rain rings in the puddles (needs Puddles above 0)
+        impacts: 1.0,    // bullet impacts: dust, chips and sparks where rounds hit walls and obstacles
+        gore: 1.0,       // blood spray on hits, headshot bursts, heads bursting on a headshot kill, blood pools (0 = off)
+        blasts: 1.0,     // explosions: the shock ring bending the picture, debris, smoke, the flash
+        flashShadows: true, // the flashlight throws shadows (zombies, people, trees, objects in its beam) at night
+        // (round 57, the user: "do all of them") more effects - local to this screen as well:
+        reflections: 1.0, // fires, lamps, headlights and muzzle flashes mirrored in the puddles at night
+        drips: 1.0,      // drops falling from roof edges in the rain and a while after it
+        wakes: 1.0,      // rings in the water behind people, infected and boats moving through it
+        lightningShadows: true, // a lightning flash throws everything's shadow for a moment
+        heat: 1.0,       // heat haze over fires, burning cars and hot gun barrels
+        smoke: 1.0,      // muzzle smoke, smoke rising from fires, plumes from burning cars
+        sky: 1.0,        // the Blood Moon's red light, northern lights on the snow island, cloud shadows drifting by day
+        trample: 1.0,    // grass and bushes pushed aside by whoever walks through, trees shaking near explosions
+        birds: 1.0,      // crows taking off from the trees at gunfire and explosions
+        screenFx: 1.0,   // blood on the screen edge a hit came from, radiation shimmer and static
+        menuBlur: true,  // the game blurred behind the pause menu, inventory and the like
+        // (round 58) trees and bushes - with the lighting look on or off:
+        treeFade: true,  // a tree hiding your survivor turns see-through (still a little visible)
+        bushFade: false, // the bush / tall grass you stand in turns see-through (off: it covers you)
+        grass: 0,        // (round 60) procedural grass on open ground: 0 off, 1 low, 2 medium, 3 lush (shader on or off) - (round 61e) OFF by default: beta / experimental
         hour: null       // preview: a fixed hour instead of the game clock
     };
     // Round 6: the player's requested custom Performance defaults. Saved custom settings are preserved.
@@ -118,6 +140,8 @@
     } catch (e) {}
     const cfg = Object.assign({}, DEFAULTS);
     try { Object.assign(cfg, JSON.parse(localStorage.getItem(CFG_KEY)) || {}); } catch (e) {}
+    // (round 61e) grass off once for settings saved while it was on by default (beta / experimental now: the player turns it on)
+    try { if (!localStorage.getItem(CFG_KEY + '.grass61e')) { cfg.grass = 0; localStorage.setItem(CFG_KEY + '.grass61e', '1'); try { const o = JSON.parse(localStorage.getItem(CFG_KEY)); if (o && typeof o === 'object') { o.grass = 0; localStorage.setItem(CFG_KEY, JSON.stringify(o)); } } catch (e) {} } } catch (e) {}
     // (a preview hour is never saved: next session follows the game clock again)
     // Server visibility never overwrites the player's offline preferences.
     const saveCfg = () => { try { localStorage.setItem(CFG_KEY, JSON.stringify(Object.assign({}, cfg, MPV.personal || {}, { hour: null }))); } catch (e) {} };
@@ -274,7 +298,12 @@ uniform vec4 uShade;   // on, texel x, texel y, unused
 uniform lowp sampler2D samplerSun;   // sun-shadow silhouettes (alpha)
 uniform vec4 uRayO;    // on, step towards the light x, y (uv), 1/strength
 uniform vec4 uCA;      // colour split: strength (uv), unused x3
-uniform vec4 uNvg;     // night vision: amount, time (wrapped), P45 (blue) 0..1, unused
+uniform vec4 uNvg;     // night vision: amount, time (wrapped), P45 (blue) 0..1, native lens (round 70: 1 NVG/P45, 2 GPNVG-18, 3 visor)
+uniform vec4 uSkyA;    // (round 57) northern lights amount, cloud shadow amount, time (s, wrapped), unused
+uniform vec4 uSkyO;    // (round 57) the view's origin in sky cells (x, y), its span in cells (x, y)
+uniform vec4 uHurt;    // (round 57) a hit: from (screen dir x, y), amount, seed
+uniform vec4 uRad;     // (round 57) radiation: amount, time, unused x2
+uniform vec2 uArt;     // (round 57) the view in art pixels (2 world px each)
 
 float hashG(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y) * p3.z); }
 float hash1(float p) { p = mod(p, 64.0); p = fract(p * 0.1031); p *= p + 33.33; p *= p + p; return fract(p); }
@@ -294,7 +323,15 @@ float fbm(vec2 p) {
 float luma(vec3 c) { return dot(c, vec3(0.299, 0.587, 0.114)); }
 
 void main(void) {
-    vec4 src = texture2D(samplerFront, vTex);
+    // (round 57) radiation: the air wavers towards the screen edges (whole art pixels)
+    vec2 tex0 = vTex;
+    if (uRad.x > 0.001) {
+        vec2 pq = floor(vTex * uArt) / uArt;
+        vec2 rb0 = abs(vTex - 0.5) * 2.0;
+        float re = smoothstep(0.55, 0.95, max(rb0.x, rb0.y));   // (round 57c: from the edge)
+        tex0 += floor(vec2(sin(pq.y * 70.0 + uRad.y * 5.0), cos(pq.x * 55.0 + uRad.y * 4.0)) * 1.6 * uRad.x * re + 0.5) / uArt;
+    }
+    vec4 src = texture2D(samplerFront, tex0);
     // colour split (hit, low blood): red and blue pulled apart, more at the edges
     if (uCA.x > 0.00001) {
         vec2 dc = vTex - 0.5;
@@ -319,6 +356,16 @@ void main(void) {
     c = mix(vec3(luma(c)), c, uGradeB.w);
     c = (c - 0.5) * uGradeC.x + 0.5;
 
+    // (round 57) cloud shadows drifting over the ground by day: world-anchored, in whole art pixels, three steps
+    float cloud = 0.0;
+    if (uSkyA.y > 0.001) {
+        vec2 sq = (floor(suv * uArt) + 0.5) / uArt;
+        vec2 cp = uSkyO.xy + sq * uSkyO.zw + vec2(uSkyA.z * 0.010, uSkyA.z * 0.004);
+        cloud = smoothstep(0.52, 0.66, fbm(cp));
+        cloud = floor(cloud * 3.0 + 0.5) / 3.0;
+        c *= 1.0 - cloud * uSkyA.y;
+    }
+
     // light shafts: bands across the light direction, broken up along it
     if (uRayB.x > 0.001) {
         vec2 dir = uRayA.zw, perp = vec2(-dir.y, dir.x);
@@ -329,7 +376,7 @@ void main(void) {
         float broken = 0.45 + 0.55 * vnoise1(along + 31.0);
         // brighter on the side the light comes from
         float side = clamp(0.85 - dot(suv - 0.5, dir) * 1.1, 0.0, 1.0);
-        float r = band * broken * side * uRayB.x;
+        float r = band * broken * side * uRayB.x * (1.0 - cloud);   // (round 57: no shafts under a cloud)
         // object-aware: a shaft reaching this spot is cut where something
         // stands between it and the light - they come through the gaps
         if (uRayO.x > 0.5) {
@@ -371,7 +418,7 @@ void main(void) {
         occ = texture2D(samplerShade, vTex).a * 0.4 + 0.15 * (texture2D(samplerShade, vTex + vec2(o.x, 0.0)).a + texture2D(samplerShade, vTex - vec2(o.x, 0.0)).a
             + texture2D(samplerShade, vTex + vec2(0.0, o.y)).a + texture2D(samplerShade, vTex - vec2(0.0, o.y)).a);
     }
-    float here = clamp(max(lit.r, max(lit.g, lit.b)) * 1.4 + max(mRaw.r, max(mRaw.g, mRaw.b)) * 1.8, 0.0, 1.0);
+    float here = clamp(max(lit.r, max(lit.g, lit.b)) * 1.4 + max(mRaw.r, max(mRaw.g, mRaw.b)) * 1.8 + uMask.z * 1.2, 0.0, 1.0);   // (round 57: a lightning flash lights everything - its shadows show)
     vec3 shade = vec3(1.0) - occ * here * 0.55 * vec3(1.0, 0.94, 0.82);   // as strong as a sun shadow, a little cool
     vec3 base = src.rgb * shade;
     c *= shade;
@@ -396,6 +443,18 @@ void main(void) {
         c = mix(c, soft, clamp(lw * 2.0, 0.0, 1.0));
     }
 
+    // (round 57) northern lights: slow green / violet curtains over the snow island's night, brightest on the snow
+    if (uSkyA.x > 0.001) {
+        vec2 sq = (floor(suv * uArt) + 0.5) / uArt;
+        vec2 ap = uSkyO.xy * 3.0 + sq * uSkyO.zw * 3.0;
+        float tt = uSkyA.z;
+        float curtain = sin(ap.x * 1.7 + vnoise2(ap * 0.6 + vec2(tt * 0.05, 0.0)) * 5.0 + tt * 0.25);
+        float aband = smoothstep(0.55, 1.0, curtain) * (0.4 + 0.6 * vnoise2(vec2(ap.x * 0.8, ap.y * 0.3 + tt * 0.08)));
+        aband = floor(aband * 4.0 + 0.5) / 4.0;
+        vec3 ac = mix(vec3(0.15, 1.0, 0.55), vec3(0.55, 0.3, 1.0), vnoise2(ap * 0.25 + 7.0));
+        c += ac * aband * uSkyA.x * (0.2 + 0.4 * snow);   // (round 57c: brighter)
+    }
+
     // lightning
     if (uMask.z > 0.001) c = c + (c * 1.1 + vec3(0.06, 0.07, 0.10)) * uMask.z;
 
@@ -406,6 +465,29 @@ void main(void) {
     // grain
     c += (hashG(floor(suv * vec2(900.0 * uScreen.x, 900.0)) + uGradeC.w) - 0.5) * uGradeC.z;
 
+    // (round 57) a hit: pixel blood blots on the screen edge it came from, fading
+    if (uHurt.z > 0.001) {
+        // (round 57c) from the edge: box distance 0 (middle) .. 1 (the screen's edge); the side it came from
+        vec2 dv = (suv - 0.5) * vec2(uScreen.x, 1.0);
+        vec2 bx = abs(suv - 0.5) * 2.0;
+        float box = max(bx.x, bx.y);
+        float side = smoothstep(0.15, 0.8, dot(dv / max(length(dv), 0.0001), uHurt.xy));
+        vec2 bq = floor(suv * vec2(64.0 * uScreen.x, 64.0));
+        float blot = vnoise2(bq * 0.35 + uHurt.w) * 0.7 + hashG(bq + uHurt.w) * 0.3;
+        float edge = smoothstep(0.78, 0.97, box + (blot - 0.5) * 0.16);
+        float m = step(0.45, edge * side * (0.7 + 0.5 * blot));
+        c = mix(c, vec3(0.32, 0.0, 0.02) + c * 0.15, m * min(1.0, uHurt.z) * 0.8);
+    }
+    // (round 57) radiation: green static towards the edges
+    if (uRad.x > 0.001) {
+        vec2 rb = abs(suv - 0.5) * 2.0;
+        float redge = smoothstep(0.6, 0.98, max(rb.x, rb.y));   // (round 57c: from the edge)
+        vec2 rq = floor(suv * vec2(160.0 * uScreen.x, 160.0));
+        float st = hashG(rq + floor(uRad.y * 12.0) * 1.7);
+        c += vec3(0.12, 0.45, 0.16) * step(0.86, st) * redge * min(1.0, uRad.x) * 0.6;
+        c = mix(c, c * vec3(0.85, 1.05, 0.85), redge * min(1.0, uRad.x) * 0.5);
+    }
+
     c = mix(src.rgb, clamp(c, 0.0, 1.0), uScreen.z);
 
     // night vision: an image intensifier - brightness only, lifted hard in the
@@ -414,7 +496,7 @@ void main(void) {
     if (uNvg.x > 0.001) {
         float L = luma(c);
         // lifted, then an S-curve so bright ground (snow) keeps its detail
-        float g = 1.0 - exp(-L * 2.4);
+        float g = 1.0 - exp(-L * mix(2.4, 4.2, step(1.5, uNvg.w) * step(uNvg.w, 2.5)));   // (round 70) the GPNVG-18 brighter
         g = mix(g, g * g * (3.0 - 2.0 * g), 0.6);
         // P45 (the blue NVG): white-blue phosphor instead of green
         vec3 phDark = mix(vec3(0.01, 0.045, 0.02), vec3(0.015, 0.025, 0.05), uNvg.z);
@@ -425,7 +507,7 @@ void main(void) {
         ph += (hashG(floor(suv * vec2(420.0 * uScreen.x, 420.0)) + uNvg.y) - 0.5) * 0.11;
         ph *= 0.9 + 0.1 * step(0.5, fract(gl_FragCoord.y * 0.5));
         float tube = length((suv - 0.5) * vec2(uScreen.x, 1.0));
-        ph *= 1.0 - 0.8 * smoothstep(0.55, 0.9, tube);
+        ph *= 1.0 - 0.8 * smoothstep(0.55, 0.9, tube) * (1.0 - step(0.5, uNvg.w));   // (round 70) no tube edge under a native lens
         c = mix(c, clamp(ph, 0.0, 1.0), uNvg.x);
     }
     gl_FragColor = vec4(c * src.a, src.a);
@@ -454,6 +536,10 @@ uniform lowp sampler2D samplerFront;
 uniform vec4 uWet;     // wetness, sparkle time, flipY, rain now
 uniform vec4 uPud;     // puddle origin (lattice), span (lattice)
 uniform vec3 uSky;     // what the puddles reflect
+uniform vec4 uRip;     // (round 56) rain rings: strength, time (s), how many cells drop, -
+uniform vec4 uRef[6];  // (round 57) lights mirrored in the puddles: x, y (screen 0..1, top down), streak width (screen heights), strength
+uniform vec3 uRefCol[6];
+uniform vec4 uRefS;    // (round 57) how many, the view in art pixels (x, y), aspect
 float hashG(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y) * p3.z); }
 float hash2(vec2 p) { p = mod(p, 64.0); return hashG(p); }
 float vnoise2(vec2 p) {
@@ -486,7 +572,160 @@ void main(void) {
     vec2 q = p * 24.0;
     float sp = step(0.993, hashG(floor(q) + floor(uWet.y * 11.0) * 7.31)) * pud * uWet.w;   // drops only while it rains
     c += uSky * sp * 0.35;
+    // (round 56) rain rings: a lattice of cells (about 18 world px), each one a drop now and then at its own spot - its ring grows
+    // and fades; a bright crest catching the sky and a dark trough inside it. Only in the puddles, only while it rains
+    if (uRip.x > 0.0 && pud > 0.02) {
+        vec2 rp = (floor(p * 40.0) + 0.5) / 40.0 * 4.5;   // (pixel art: worked out per art pixel = 2 world px; 80 = PUD_CELL)
+        vec2 ci = floor(rp), cf = fract(rp);
+        float ph = uRip.y * (0.8 + 0.5 * hashG(ci + 41.9)) + hashG(ci) * 8.0;
+        float cyc = floor(ph), t = fract(ph);
+        float on = step(hashG(ci + cyc * 3.17 + 5.3), uRip.z);
+        vec2 ctr = 0.28 + 0.44 * vec2(hashG(ci + cyc * 1.31), hashG(ci + cyc * 2.77 + 9.1));
+        float d = length(cf - ctr), r = 0.04 + t * 0.4, fade = (1.0 - t) * (1.0 - t) * on * pud * uRip.x;
+        float px = 4.5 / 40.0;   // one art pixel (2 world px) in cell units
+        float crest = step(abs(d - r), px * 0.55), trough = step(abs(d - (r - px)), px * 0.55) * (1.0 - crest);
+        fade = floor(fade * 3.0 + 0.5) / 3.0;
+        c += uSky * crest * fade * 0.6;
+        c *= 1.0 - trough * fade * 0.22;
+    }
+    // (round 57) the lights mirrored in the puddles: a wobbling streak below each, in whole art pixels and four steps
+    if (uRefS.x > 0.5 && pud > 0.02) {
+        vec2 sq = (floor(suv * uRefS.yz) + 0.5) / uRefS.yz;
+        vec3 add = vec3(0.0);
+        for (int i = 0; i < 6; i++) {
+            if (float(i) >= uRefS.x) break;
+            vec4 R = uRef[i];
+            float dy = sq.y - R.y;
+            if (dy < -0.004) continue;
+            float wob = sin(sq.y * 380.0 + uWet.y * 5.0 + R.x * 40.0) * R.z * 0.35;
+            float dx = (sq.x - R.x) * uRefS.w + wob;
+            float v = exp(-(dx * dx) / (R.z * R.z)) * (1.0 - smoothstep(0.0, R.z * 9.0, dy));
+            add += uRefCol[i] * v * R.w;
+        }
+        add = floor(add * 4.0 + 0.5) / 4.0;
+        c += add * pud * 0.8;
+    }
     gl_FragColor = vec4(clamp(c, 0.0, 1.0) * src.a, src.a);
+}`;
+    // (round 56) explosions: up to four shock rings - the frame so far pushed outwards across each ring's front, with a faint bright
+    // edge. Centres in texture units (y flipped as the frame copy is), radius in texture-height units, strength 0..1
+    const SHOCK_FRAG = () => `
+precision mediump float;
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform vec4 uW0;
+uniform vec4 uW1;
+uniform vec4 uW2;
+uniform vec4 uW3;
+uniform float uAsp;
+uniform vec2 uPx;      // one world px in texture units (the art pixel)
+vec2 bend(vec4 w, vec2 uv, inout float edge) {
+    if (w.w <= 0.0) return vec2(0.0);
+    vec2 d = uv - w.xy; d.x *= uAsp;
+    float l = length(d);
+    if (l < 0.0001) return vec2(0.0);
+    float k = 1.0 - smoothstep(0.0, 0.03 + w.z * 0.12, abs(l - w.z));
+    edge += k * w.w;
+    vec2 o = d / l * k * w.w * 0.016;
+    o.x /= uAsp;
+    return o;
+}
+void main(void) {
+    float edge = 0.0;
+    vec2 q = (floor(vTex / uPx) + 0.5) * uPx;   // (pixel art: one push per art pixel, by whole pixels)
+    vec2 o = bend(uW0, q, edge) + bend(uW1, q, edge) + bend(uW2, q, edge) + bend(uW3, q, edge);
+    o = floor(o / uPx + 0.5) * uPx;
+    vec4 c = texture2D(samplerFront, vTex - o);
+    c.rgb += vec3(1.0, 0.88, 0.7) * floor(min(edge, 1.0) * 3.0 + 0.5) / 3.0 * 0.08 * c.a;
+    gl_FragColor = c;
+}`;
+    // (round 56) the effects' pixels: the picture sampled at the centre of each art pixel of the quad (uSteps: its size in world px -
+    // one world px is one art pixel of the game), the alpha in four steps (as the pixel fireflies blink), tinted. A dot quad: uSteps 0
+    const PIX_FRAG = () => `
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform lowp float opacity;
+uniform mediump vec3 uTint;
+uniform mediump vec2 uSteps;
+void main(void) {
+    mediump vec2 uv = uSteps.x > 0.5 ? (floor(vTex * uSteps) + 0.5) / uSteps : vTex;
+    lowp vec4 t = texture2D(samplerFront, uv);
+    mediump float a = floor(t.a * opacity * 4.0 + 0.5) / 4.0;
+    gl_FragColor = vec4(uTint * a, a);
+}`;
+    // (round 56) a body without its head: the sprite's frame drawn as the game draws it, the pixels within the head's circle (in the
+    // frame's own art pixels: uRect = the frame's place in its texture, uSize its size, uCut = the head x, y, radius) left out, the
+    // ones just around it (the neck) blood
+    const CUT_FRAG = () => `
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform lowp float opacity;
+uniform mediump vec4 uRect;
+uniform mediump vec2 uSize;
+uniform mediump vec3 uCut;
+uniform mediump vec2 uBody;   // the body's middle in frame px (the neck faces it)
+uniform mediump vec2 uChar;   // (round 57) charred by an explosion: amount, embers (fading)
+void main(void) {
+    lowp vec4 c = texture2D(samplerFront, vTex);
+    mediump vec2 p = floor((vTex - uRect.xy) / (uRect.zw - uRect.xy) * uSize) + 0.5;
+    mediump float d = length(p - uCut.xy);
+    mediump vec2 tb = uBody - uCut.xy;
+    mediump float side = dot(p - uCut.xy, tb) / max(0.001, d * length(tb));
+    if (d < uCut.z) c = vec4(0.0);
+    else if (side > 0.25) { if (d < uCut.z + 1.5 && c.a > 0.5) c = vec4(vec3(0.42, 0.02, 0.02) * c.a, c.a); }
+    else if (d < uCut.z + 3.0) c = vec4(0.0);
+    if (uChar.x > 0.0 && c.a > 0.0) {
+        c.rgb = mix(c.rgb, c.rgb * 0.16 + vec3(0.025, 0.02, 0.018) * c.a, uChar.x);
+        mediump float e = step(0.9, fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453));
+        c.rgb += vec3(1.0, 0.42, 0.08) * e * uChar.y * c.a;
+    }
+    gl_FragColor = c * opacity;
+}`;
+    // (round 57) heat haze: the frame so far wavering in up to 8 spots (fires, burning cars, hot barrels: a plume rising; radiation
+    // zones: round, a green hint), worked out per art pixel and pushed by whole pixels. Centres in texture units (y flipped as the frame
+    // copy is), radius in texture heights
+    const HAZE_FRAG = () => `
+precision mediump float;
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform vec4 uH[8];
+uniform vec4 uHp[8];   // stretch up, lift (radii), green tint, unused
+uniform vec4 uHT;      // count, time, aspect, unused
+uniform vec2 uPx;      // one art pixel in texture units
+void main(void) {
+    vec2 q = (floor(vTex / uPx) + 0.5) * uPx;
+    vec2 o = vec2(0.0);
+    float tint = 0.0;
+    for (int i = 0; i < 8; i++) {
+        if (float(i) >= uHT.x) break;
+        vec4 h = uH[i];
+        vec4 hp = uHp[i];
+        vec2 d = q - h.xy;
+        d.x *= uHT.z;
+        d.y -= h.z * hp.y;
+        d.y /= max(1.0, hp.x);
+        float w = 1.0 - smoothstep(0.0, h.z, length(d));
+        if (w <= 0.0) continue;
+        o += vec2(sin(q.y * 260.0 + uHT.y * 7.0 + float(i)), cos(q.x * 190.0 + uHT.y * 5.0)) * w * h.w;
+        tint += w * hp.z;
+    }
+    o = floor(o * vec2(1.6, 0.8) + 0.5) * uPx;
+    vec4 c = texture2D(samplerFront, vTex + o);
+    c.rgb += vec3(0.05, 0.25, 0.08) * min(tint, 1.0) * c.a;
+    gl_FragColor = c;
+}`;
+    // (round 57) the game behind a menu: a soft blur, a little darker
+    const BLUR_FRAG = () => `
+precision mediump float;
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform vec4 uBlur;    // step x, y (texture units), darken, unused
+void main(void) {
+    vec2 st = uBlur.xy;
+    vec4 c = texture2D(samplerFront, vTex) * 0.2;
+    c += (texture2D(samplerFront, vTex + vec2(st.x, 0.0)) + texture2D(samplerFront, vTex - vec2(st.x, 0.0)) + texture2D(samplerFront, vTex + vec2(0.0, st.y)) + texture2D(samplerFront, vTex - vec2(0.0, st.y))) * 0.12;
+    c += (texture2D(samplerFront, vTex + st * 2.0) + texture2D(samplerFront, vTex - st * 2.0) + texture2D(samplerFront, vTex + vec2(st.x, -st.y) * 2.0) + texture2D(samplerFront, vTex + vec2(-st.x, st.y) * 2.0)) * 0.08;
+    gl_FragColor = vec4(c.rgb * (1.0 - uBlur.z), c.a);
 }`;
     // One of the game's light sprites, tinted: its own colour and shape, added up.
     const MASK_FRAG = () => `
@@ -634,6 +873,7 @@ uniform mediump vec4 uVisA;   // strength, texel u, texel v, -
 uniform mediump vec4 uVisB;   // eye u, v; 1 / range in u, v
 uniform mediump vec4 uVisC;   // colour rgb, where the range edge starts to darken (0..1)
 uniform mediump vec4 uVisD;   // aim direction x/y, cone half-angle cosine, focus enabled
+uniform mediump vec4 uVisL0, uVisL1, uVisL2, uVisL3;   // (round 79 Q27) lit pools: centre u, v; range / radius; strength
 void main(void) {
     mediump vec2 px = uVisA.yz;
     mediump float m = texture2D(samplerFront, vTex).r;
@@ -648,7 +888,49 @@ void main(void) {
     mediump float r = smoothstep(uVisC.a, 1.0, length(delta));
     mediump float angle=dot(normalize(delta+vec2(0.000001)),uVisD.xy);
     mediump float cone=(1.0-smoothstep(uVisD.z-0.06,uVisD.z,angle))*uVisD.w;
+    mediump float lit = 0.0;
+    lit = max(lit, uVisL0.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL0.xy) * uVisB.zw) * uVisL0.z)));
+    lit = max(lit, uVisL1.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL1.xy) * uVisB.zw) * uVisL1.z)));
+    lit = max(lit, uVisL2.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL2.xy) * uVisB.zw) * uVisL2.z)));
+    lit = max(lit, uVisL3.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL3.xy) * uVisB.zw) * uVisL3.z)));
+    r *= 1.0 - lit; cone *= 1.0 - lit;
     mediump float a = max(max(clamp(m, 0.0, 1.0), r),cone) * uVisA.x;
+    gl_FragColor = vec4(uVisC.rgb * a, a);
+}`;
+    // (round 58c) a bush / tree in the line of sight's darkness: the ground's own darkening (VISCOMP_FRAG's maths) at this pixel's
+    // screen spot, read from the 'vis' texture on unit 4, times the sprite's alpha - drawn over the sprite with the normal blend
+    const VISOBJ_FRAG = () => `
+varying mediump vec2 vTex;
+uniform lowp sampler2D samplerFront;
+uniform lowp sampler2D samplerVis;
+uniform lowp float opacity;
+uniform mediump vec4 uVisA;   // strength, texel u, texel v, -
+uniform mediump vec4 uVisB;   // eye u, v; 1 / range in u, v
+uniform mediump vec4 uVisC;   // colour rgb, where the range edge starts to darken (0..1)
+uniform mediump vec4 uVisD;   // aim direction x/y, cone half-angle cosine, focus enabled
+uniform mediump vec4 uVisL0, uVisL1, uVisL2, uVisL3;   // (round 79 Q27) lit pools: centre u, v; range / radius; strength
+uniform mediump vec2 uScr;    // 1 / the render target's size
+void main(void) {
+    lowp float ca = texture2D(samplerFront, vTex).a * opacity;
+    mediump vec2 sv = gl_FragCoord.xy * uScr;
+    mediump vec2 px = uVisA.yz;
+    mediump float m = texture2D(samplerVis, sv).r;
+    m = max(m, texture2D(samplerVis, sv + vec2(px.x, 0.0)).r);
+    m = max(m, texture2D(samplerVis, sv - vec2(px.x, 0.0)).r);
+    m = max(m, texture2D(samplerVis, sv + vec2(0.0, px.y)).r);
+    m = max(m, texture2D(samplerVis, sv - vec2(0.0, px.y)).r);
+    mediump vec2 worldUV = vec2(sv.x, 1.0 - sv.y);
+    mediump vec2 delta = (worldUV - uVisB.xy) * uVisB.zw;
+    mediump float r = smoothstep(uVisC.a, 1.0, length(delta));
+    mediump float angle = dot(normalize(delta + vec2(0.000001)), uVisD.xy);
+    mediump float cone = (1.0 - smoothstep(uVisD.z - 0.06, uVisD.z, angle)) * uVisD.w;
+    mediump float lit = 0.0;
+    lit = max(lit, uVisL0.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL0.xy) * uVisB.zw) * uVisL0.z)));
+    lit = max(lit, uVisL1.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL1.xy) * uVisB.zw) * uVisL1.z)));
+    lit = max(lit, uVisL2.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL2.xy) * uVisB.zw) * uVisL2.z)));
+    lit = max(lit, uVisL3.w * (1.0 - smoothstep(0.45, 1.0, length((worldUV - uVisL3.xy) * uVisB.zw) * uVisL3.z)));
+    r *= 1.0 - lit; cone *= 1.0 - lit;
+    mediump float a = max(max(clamp(m, 0.0, 1.0), r), cone) * uVisA.x * ca;
     gl_FragColor = vec4(uVisC.rgb * a, a);
 }`;
     // A firefly: a bright core and a soft halo, added on (blend ONE, ONE).
@@ -882,11 +1164,16 @@ void main(void) {
     const VERT3 = 'attribute highp vec3 aPos;\nattribute mediump vec2 aTex;\nvarying mediump vec2 vTex;\nuniform highp mat4 matP;\nuniform highp mat4 matMV;\nvoid main(void) {\n\tgl_Position = matP * matMV * vec4(aPos.x, aPos.y, aPos.z, 1.0);\n\tvTex = aTex;\n}';
     const GRADE_UNIFORMS = ['uGradeA', 'uGradeB', 'uGradeC', 'uRayA', 'uRayB', 'uRayCol', 'uLight', 'uScreen'];
     const PROGRAMS = {
-        grade: { name: 'mdz_lighting', frag: GRADE_FRAG, uniforms: GRADE_UNIFORMS.concat(['uLights', 'uLightCol', 'uLightCount', 'uMask', 'samplerShade', 'uShade', 'samplerSun', 'uRayO', 'uCA', 'uNvg']) },
+        grade: { name: 'mdz_lighting', frag: GRADE_FRAG, uniforms: GRADE_UNIFORMS.concat(['uLights', 'uLightCol', 'uLightCount', 'uMask', 'samplerShade', 'uShade', 'samplerSun', 'uRayO', 'uCA', 'uNvg', 'uSkyA', 'uSkyO', 'uHurt', 'uRad', 'uArt']) },
         sil: { name: 'mdz_shadow_sil', frag: SIL_FRAG, uniforms: [] },
         comp: { name: 'mdz_shadow_comp', frag: COMP_FRAG, uniforms: ['uShadow', 'uPx'] },
         mask: { name: 'mdz_light_mask', frag: MASK_FRAG, uniforms: ['uTint', 'uAsAlpha'] },
-        wet: { name: 'mdz_wet_ground', frag: WET_FRAG, uniforms: ['uWet', 'uPud', 'uSky'] },
+        wet: { name: 'mdz_wet_ground', frag: WET_FRAG, uniforms: ['uWet', 'uPud', 'uSky', 'uRip', 'uRef', 'uRefCol', 'uRefS'] },
+        shock: { name: 'mdz_shock', frag: SHOCK_FRAG, uniforms: ['uW0', 'uW1', 'uW2', 'uW3', 'uAsp', 'uPx'] },   // (round 56) explosions' shock rings
+        pix: { name: 'mdz_fx_pixel', frag: PIX_FRAG, uniforms: ['uTint', 'uSteps'] },   // (round 56) the effects' pixel art
+        cut: { name: 'mdz_fx_cut', frag: CUT_FRAG, uniforms: ['uRect', 'uSize', 'uCut', 'uBody', 'uChar'] },   // (round 56) headshot kills: bodies without heads (57: charred)
+        haze: { name: 'mdz_fx_haze', frag: HAZE_FRAG, uniforms: ['uH', 'uHp', 'uHT', 'uPx'] },   // (round 57) heat haze, radiation shimmer
+        blur: { name: 'mdz_fx_blur', frag: BLUR_FRAG, uniforms: ['uBlur'] },                     // (round 57) behind menus
         foggen: { name: 'mdz_fog_gen', frag: FOGGEN_FRAG, uniforms: ['uFogA', 'uFogB', 'uFogS', 'uClear'] },
         fogcomp: { name: 'mdz_fog_comp', frag: FOGCOMP_FRAG, uniforms: ['uFogC'] },
         sparkle: { name: 'mdz_snow_sparkle', frag: SPARKLE_FRAG, uniforms: ['uSpA', 'uSpB'] },
@@ -898,7 +1185,8 @@ void main(void) {
         shine: { name: 'mdz_shine', frag: SHINE_FRAG, uniforms: [], params: 11 },
         water: { name: 'mdz_water', frag: WATER_FRAG, uniforms: ['uWatA', 'uWatB', 'uWatC', 'uWatD', 'uGlint', 'uComp', 'uIce'] },
         visgen: { name: 'mdz_vision_gen', frag: VISGEN_FRAG, uniforms: [] },
-        viscomp: { name: 'mdz_vision_comp', frag: VISCOMP_FRAG, uniforms: ['uVisA', 'uVisB', 'uVisC', 'uVisD'] },
+        viscomp: { name: 'mdz_vision_comp', frag: VISCOMP_FRAG, uniforms: ['uVisA', 'uVisB', 'uVisC', 'uVisD', 'uVisL0', 'uVisL1', 'uVisL2', 'uVisL3'] },
+        visobj: { name: 'mdz_vision_obj', frag: VISOBJ_FRAG, uniforms: ['uVisA', 'uVisB', 'uVisC', 'uVisD', 'uScr', 'samplerVis', 'uVisL0', 'uVisL1', 'uVisL2', 'uVisL3'] },   // (round 58c) bushes / trees in the dark
         aimcone: { name: 'mdz_aim_cone', frag: () => AIM_FRAG, uniforms: ['uAim', 'uAimB'] }
     };
 
@@ -946,18 +1234,31 @@ void main(void) {
     // crashed Humvee - were 'stand' (a tall projected silhouette): they cast as cars (their outline swept low)
     // (round 52, the user: "the shadow on this ee_bpla-sheet0 which is floating") the crashed drone (ee_bpla) too: it stood as a tall
     // caster and its shadow fell far off its body - a wreck flat on its wings, lower than the helicopter (DRONE_H)
-    const WRECK_RE = /^heli_crash|^hammer_crash|^ee_bpla-sheet/, WRECK_H = 26, DRONE_RE = /^ee_bpla-sheet/, DRONE_H = 20;
+    // (round 61b) + the 3/4-view vehicle props that were stood up like trees (Typhoon, KV-2, cars of the easter-egg places)
+    const WRECK_RE = /^heli_crash|^hammer_crash|^ee_bpla-sheet|^ee_(typhoon|kv2|bi_car|car_destroyed|chigur_car_\d|fallcar)-sheet/, WRECK_H = 26, DRONE_RE = /^ee_bpla-sheet/, DRONE_H = 20;
     // light-source shadows: people, zombies and animals only
     const ENTITY_CAST = Object.assign({ Zeds: 1, Survivors2: 1 }, PART_LAYERS);
     // casters that move by themselves: drawn every frame over the cached rest
     const DYN_LAYERS = Object.assign({ Zeds: 1, Survivors2: 1, vehicles: 1 }, PART_LAYERS);
     const imageName = inst => ((inst.mc && inst.mc.N && inst.mc.N.src) || '').split('/').pop();
+    // (round 61) a build's own image rules (window.MDZ_CASTS, see tools/round61/patch-shader-casts.cjs) - checked first
+    const CASTS = (typeof window !== 'undefined' && window.MDZ_CASTS) || null;
+    const CAST_RE = [], CAST_BOX = [];
+    if (CASTS) {
+        for (const k of ['none', 'ground', 'flat', 'car', 'stand']) if (CASTS[k]) try { CAST_RE.push([k, new RegExp(CASTS[k])]); } catch (e) { }
+        for (const [re, h] of Object.entries(CASTS.box || {})) try { CAST_BOX.push([new RegExp(re), +h]); } catch (e) { }
+    }
     function casterKind(inst) {
         const t = inst.type;
         if (t.__mdzCast !== undefined) return t.__mdzCast;
         const n = imageName(inst);
         if (!n) return 'stand';   // not known yet: ask again next frame
-        t.__mdzBox = DRONE_RE.test(n) ? DRONE_H : WRECK_RE.test(n) ? WRECK_H : /btr|truck|hammer/.test(n) ? BIG_VEHICLE_H : CAR_H;
+        if (CAST_RE.length) for (const [k, re] of CAST_RE) if (re.test(n)) {
+            const bx = CAST_BOX.find(e => e[0].test(n));
+            t.__mdzBox = bx ? bx[1] : CAR_H;
+            return (t.__mdzCast = k);
+        }
+        t.__mdzBox = DRONE_RE.test(n) ? DRONE_H : /^ee_(typhoon|kv2)-/.test(n) ? BIG_VEHICLE_H : WRECK_RE.test(n) ? WRECK_H : /btr|truck|hammer/.test(n) ? BIG_VEHICLE_H : CAR_H;
         // (round 10: "the shadow of the boat is detached from its object" - a boat lies flat on the water: stood up like a tree its
         // shadow slid off sideways at a low sun; 'flat' casts a thin shadow under it)
         return (t.__mdzCast = PROJECTILE_RE.test(n) ? 'none' : GROUND_RE.test(n) ? 'ground' : (CAR_RE.test(n) || WRECK_RE.test(n)) ? 'car' : FLAT_RE.test(n) ? 'flat' : 'stand');
@@ -990,6 +1291,18 @@ void main(void) {
     const layersOf = L => L && (L.ua || L.layers) || [];
     const instancesOf = t => t && (t.instances || t.q) || [];
     const typesOf = rt => rt && (rt.S || rt.types_by_index) || [];
+
+    // (round 62) the railway bridge's types by their picture (tielu_qiao): 2.4.1 t1489, the Reimagined merge t1941 (Reimagined's own t1489
+    // is a UI inset) - looked for every 2 s until found (it exists from island 5 on)
+    function railBridgeTypes(rt) {
+        const now = Date.now();
+        if (S.rbRt !== rt || (!S.rbFound && now - (S.rbAt || 0) > 2000)) {
+            S.rbRt = rt; S.rbAt = now;
+            S.rbTypes = typesOf(rt).filter(t => t && t.q && t.q.length && /^tielu_qiao-/.test(imageName(t.q[0])));
+            S.rbFound = S.rbTypes.length > 0;
+        }
+        return S.rbTypes || [];
+    }
     const GLW_NEEDS = ['Vk', 'hf', 'ld', 'le', 'clear', 'wc', 'wh', 'ay', 'Oe', 'Yv', 'dk', 'Cd', 'ke', 'scale', 'Kp', 'translate', 'Wd', 'td', 'deleteTexture', 'OG'];
 
     const S = {
@@ -1018,13 +1331,17 @@ void main(void) {
     function readGlobals(rt, now) {
         // Saves replace the records, so look them up again every couple of seconds.
         if (!S.globals || now - S.globalsAt > 2000) {
-            const want = { Timer_ALL: 1, Timer_Hours: 1, Timer_Minutes: 1, Rain: 1, Player_temperature: 1, helpmenu_on: 1, Inventory_opened: 1, perkmenu_on: 1, menu_achieves_open: 1 };
+            const want = { Timer_ALL: 1, Timer_Hours: 1, Timer_Minutes: 1, Rain: 1, Player_temperature: 1, helpmenu_on: 1, Inventory_opened: 1, perkmenu_on: 1, menu_achieves_open: 1, perk_xieyue: 1, Current_zoom_lvl: 1, r70_lens: 1, inBunker: 1 };   // (round 73: + inBunker)   // (round 57e: + the zoom)   // (round 57b: + the Blood Moon)
             S.globals = {};
             for (const g of globalsList(rt)) if (want[g.name]) S.globals[g.name] = g;
             S.globalsAt = now;
         }
         return S.globals;
     }
+    function bunkerNow(rt, now) { const g = readGlobals(rt, now); return !!(g.inBunker && +g.inBunker.data === 1); }   // (round 73)
+    // (round 73) the rooms: the hour's brightness, none of its colour, no shafts, no fog, faint short contact shadows
+    function bunkerLook(k) { const av = (k.tint[0] + k.tint[1] + k.tint[2]) / 3, lf = (k.lift[0] + k.lift[1] + k.lift[2]) / 3;
+        return Object.assign({}, k, { tint: [av * 0.99, av, av * 1.02], lift: [lf, lf, lf], sat: Math.max(0.8, Math.min(1, k.sat)), rays: 0, fog: 0, shAlpha: Math.min(0.12, k.shAlpha), shLen: 0.2 }); }
     function gameHour(rt, now) {
         const g = readGlobals(rt, now);
         if (g.Timer_ALL && isFinite(+g.Timer_ALL.data)) return (((+g.Timer_ALL.data) % 1440) + 1440) % 1440 / 60;
@@ -1199,7 +1516,11 @@ void main(void) {
         const hour = cfg.hour !== null && cfg.hour !== undefined && isFinite(cfg.hour) ? +cfg.hour : gameHour(rt, now);
         S.hour = hour;
         const g = readGlobals(rt, now);
-        const rainNow = cfg.weather && g.Rain && +g.Rain.data > 0 ? 1 : 0;
+        // (round 73) inside a bunker ($inBunker): no sky, weather, sun or snow
+        const inB = bunkerNow(rt, now);
+        if (inB && !S.inB) { S.rain = 0; S.winter = 0; S.strikeAt = 0; S.flakes = []; S.flies = []; }
+        S.inB = inB;
+        const rainNow = !inB && cfg.weather && g.Rain && +g.Rain.data > 0 ? 1 : 0;
         S.rain += (rainNow - S.rain) * Math.min(1, dt * 0.5); // ease over a couple of seconds
         // Snow: on the winter island the game's Rain drops snow_ground (t489)
         // where it elsewhere drops rain_ground (t375). Looked up twice a second;
@@ -1215,6 +1536,7 @@ void main(void) {
             if (sn || rn) S.snowing = sn > rn;
         }
         S.snow += ((S.snowing ? 1 : 0) - S.snow) * Math.min(1, dt * 0.5);
+        S.fall = S.snow * Math.min(1, S.rain * 1.3);   // (round 73) how hard it snows NOW (S.snow keeps the last kind of weather after it stops)
         // the ground soaks over ~20 s of rain and dries over ~60 s (snow makes no puddles)
         S.wet = clamp01(S.wet + (rainNow && !S.snowing ? dt / 20 : -dt / (S.snowing ? 15 : 60)));
         // lightning in heavy rain: a double flicker every 8-30 s
@@ -1232,21 +1554,30 @@ void main(void) {
         S.flash = flash * (0.55 + 0.45 * lampAmount(hour));
         // the snow island (its ground is ground_lvl5_tilemap): winter eases in and out
         const pl = localPlayer(rt, now);
-        S.winter += ((pl && inWinterRegion(rt, pl.x, pl.y) ? 1 : 0) - S.winter) * Math.min(1, dt * 0.6);
+        S.winter += ((pl && !inB && inWinterRegion(rt, pl.x, pl.y) ? 1 : 0) - S.winter) * Math.min(1, dt * 0.6);
         if (S.winter < 0.002) S.winter = 0;
         // body temperature: the HUD's number, below 0 is cold ("I'm very cold" about -9)
         const temp = g.Player_temperature ? +g.Player_temperature.data : 0;
         S.temp = isFinite(temp) ? temp : 0;
         S.cold += (clamp01((-S.temp - 2) / 13) - S.cold) * Math.min(1, dt * 0.4);
+        // (round 57) the Blood Moon ($perk_xieyue 1: the game's red night) and radiation (in a zone t1113, or the game's overlay t866)
+        S.bloodMoon = (S.bloodMoon || 0) + (((!inB && g.perk_xieyue && +g.perk_xieyue.data === 1) ? 1 : 0) - (S.bloodMoon || 0)) * Math.min(1, dt * 0.5);
+        try { S.radNow = (S.radNow || 0) + (radiationAt(rt, pl) - (S.radNow || 0)) * Math.min(1, dt * 1.5); } catch (e) { S.radNow = 0; }
+        // (round 57e) the zoom ($Current_zoom_lvl): the screen's own effects follow it
+        // (round 57f) its real range: 1 = the normal view and the nearest (the game's start value, the + button stops there),
+        // 0.55 = the furthest out (the - button steps 0.05 while it is >= 0.6) - 57e took 0.6 as normal, so nothing faded
+        { const zl = g.Current_zoom_lvl ? +g.Current_zoom_lvl.data : 1; S.zoomLvl = zl > 0.05 && isFinite(zl) ? zl : 1; }
+        S.zoomK = Math.max(0.5, Math.min(2.2, 1 / S.zoomLvl));   // (1 at normal, 1.82 at the furthest out: the northern lights stronger)
+        S.zoomFx = Math.max(0, Math.min(1, (S.zoomLvl - 0.65) / 0.3));   // (frost, radiation, hit blood, colour split: full at 0.95 - 1, half at 0.8, gone at 0.65 and below)
         try { updateHurt(rt, now, dt); } catch (e) { S.caAmt = 0; }
-        return { now, dt, t: (now - S.t0) / 1000, hour, k: lookAt(hour), dir: lightDir(hour), rain: S.rain };
+        return { now, dt, t: (now - S.t0) / 1000, hour, k: inB ? bunkerLook(lookAt(hour)) : lookAt(hour), dir: lightDir(hour), rain: S.rain };
     }
     // Colour split on a hit and at low blood. The player's blood is t181's
     // instance variable 15 (0-100: the game greys the screen by 50 - blood
     // below 50); a hit is the game's Hit_effect layout effect flashing on, or
     // the blood dropping.
     function updateHurt(rt, now, dt) {
-        if (!(cfg.aberration > 0)) { S.caAmt = 0; return; }
+        if (!(cfg.aberration > 0) && !(+cfg.screenFx > 0) && !(+cfg.gore > 0)) { S.caAmt = 0; return; }   // (round 57: hits also drive the screen blood and the trails)
         const me = localPlayer(rt, now);
         if (!S.body || now - S.bodyAt > 2000 || !S.body.cc) {
             S.bodyAt = now; S.body = null;
@@ -1269,6 +1600,8 @@ void main(void) {
         const hit = (hitFx > 0.01 && !(S.hitFxLast > 0.01)) || (blood !== null && S.bloodLast !== null && S.bloodLast !== undefined && blood < S.bloodLast - 3);
         S.hitFxLast = hitFx; S.bloodLast = blood;
         if (hit) S.hitPulse = 1;
+        S.hurtAmt = Math.max(0, (S.hurtAmt || 0) - dt / 1.6);
+        if (hit) { try { hurtFrom(rt, me); } catch (e) {} }   // (round 57) blood on the side it came from, a trail
         S.hitPulse = Math.max(0, (S.hitPulse || 0) - dt / 0.7);   // lingers past the game's own grey hit flash (0.2 s)
         // low blood: from 45 down, full at 10; nothing once dead
         const low = blood !== null && blood > 0 ? clamp01((45 - blood) / 35) : 0;
@@ -1285,7 +1618,9 @@ void main(void) {
         flare: { col: [1.0, 0.22, 0.12], r: 330, i: 1.2, flick: 0.12 },
         flash: { col: [1.0, 0.78, 0.28], r: 95, i: 0.6, flick: 0.0, fade: true },
         headlight: { col: [1.0, 0.93, 0.78], r: 170, i: 0.95, flick: 0.0 },          // round 9: a car's headlights
-        lamp: { col: [1.0, 0.78, 0.45], r: 200, i: 0.8, flick: 0.03 }
+        lamp: { col: [1.0, 0.78, 0.45], r: 200, i: 0.8, flick: 0.03 },
+        beacon: { col: [1.0, 0.16, 0.10], r: 70, i: 0.9, flick: 0.0 },   // (oilrig-lights) a rig's red obstruction light
+        blast: { col: [1.0, 0.70, 0.34], r: 340, i: 1.6, flick: 0.06, fade: true }        // (round 56) an explosion's flash
     };
     const LIGHT_TYPES = {
         t900: 'fire', t901: 'small', t262: 'fire', t284: 'fire', t902: 'fire', t904: 'fire', // flames, fireplaces, molotov
@@ -1318,6 +1653,12 @@ void main(void) {
         lightBuf.n = 0;
         S.lightWorld = [];
         S.lightsFrame = S.frameNo;
+        // (round 57) lightning: a far light for the flash's moment - everything in view throws a long sharp shadow away from the strike
+        if (cfg.lightningShadows !== false && (S.flash || 0) > 0.08 && cfg.shadows > 0 && spanX && spanY) {
+            if (!S.boltDir || S.boltAt !== S.strikeAt) { S.boltAt = S.strikeAt; const a = Math.random() * 6.283; S.boltDir = [Math.cos(a), Math.sin(a)]; }
+            S.lightWorld.push({ x: vl + spanX / 2 - S.boltDir[0] * 1400, y: vt + spanY / 2 - S.boltDir[1] * 1400, r: 6000, s: Math.min(1, S.flash * 1.3), bolt: true });
+            S.bolts = (S.bolts || 0) + 1;
+        }
         const amt = lampAmount(fs.hour) * cfg.lamps;
         if (amt < 0.01 || !spanX || !spanY) return;
         if (!S.lightTypes || S.lightTypesRt !== rt) {
@@ -1339,7 +1680,7 @@ void main(void) {
             // (the vehicle family t1067: a parked car may sit on another layer than "vehicles")
             if (!S.carFam || S.carFamRt !== rt) { S.carFamRt = rt; const fam = typesOf(rt).find(t => t && t.name === 't1067'); S.carFam = fam && fam.fg ? fam.fg : []; }
             for (const T of S.carFam) for (const c of instancesOf(T)) {
-                if (!c) continue;                                   // (the body is often invisible: the car is drawn by its parts)
+                if (!c || window.MDZBell && MDZBell.noPush && MDZBell.noPush(c)) continue;   // (the body is often invisible: the car is drawn by its parts; a Bell has its own light)
                 live.add(c.uid);
                 let tr = ct.get(c.uid); if (!tr) { ct.set(c.uid, { x: c.x, y: c.y, dx: 1, dy: 0, t: -1e9 }); continue; }
                 const mx = c.x - tr.x, my = c.y - tr.y, md = Math.hypot(mx, my);
@@ -1352,6 +1693,13 @@ void main(void) {
             }
             for (const k of ct.keys()) if (!live.has(k)) ct.delete(k);
         }
+        // (round 56) explosions' flash: first in line (d = 0) while it lasts
+        if (+cfg.blasts > 0) for (const f of S.fxFlash || []) if (!f.small) found.push({ i: { x: f.x, y: f.y, opacity: Math.max(0, 1 - f.age / f.life) }, kind: LIGHT_KIND.blast, d: 0 });
+        // (oilrig-lights) the OilRig sites' floodlights, flare and beacons (mdz_oilrig.js MDZOilRig.lightsIn)
+        if (window.MDZBell && typeof MDZBell.lightsIn === 'function') try { for (const L of MDZBell.lightsIn(vl, vt, spanX, spanY)) found.push({ i: { x: L.x, y: L.y, opacity: L.a }, kind: LIGHT_KIND[L.kind] || LIGHT_KIND.lamp, d: Math.hypot(L.x - cx, L.y - cy) }); } catch (e) { }   // (bell) the Bell 47G's beacon and ground light
+        // (round 79 Q27) the road lamps (mdz_props.js MDZProps.lightsIn)
+        if (window.MDZProps && typeof MDZProps.lightsIn === 'function') try { for (const L of MDZProps.lightsIn(vl, vt, spanX, spanY)) found.push({ i: { x: L.x, y: L.y, opacity: L.a }, kind: LIGHT_KIND[L.kind] || LIGHT_KIND.lamp, d: Math.hypot(L.x - cx, L.y - cy) }); } catch (e) { }
+        if (window.MDZOilRig && typeof MDZOilRig.lightsIn === 'function') try { for (const L of MDZOilRig.lightsIn(vl, vt, spanX, spanY)) found.push({ i: { x: L.x, y: L.y, opacity: L.a }, kind: LIGHT_KIND[L.kind] || LIGHT_KIND.lamp, d: Math.hypot(L.x - cx, L.y - cy) }); } catch (e) { }
         found.sort((a, b) => a.d - b.d);
         const max = Q() >= 1 ? 12 : 8;
         for (const f of found.slice(0, max)) {
@@ -1365,7 +1713,29 @@ void main(void) {
             lightBuf.pos[j * 4 + 3] = k.i * amt * fl * (k.fade ? Math.min(1, f.i.opacity) : 1);
             lightBuf.col[j * 3] = k.col[0]; lightBuf.col[j * 3 + 1] = k.col[1]; lightBuf.col[j * 3 + 2] = k.col[2];
             lightBuf.n++;
-            S.lightWorld.push({ x: f.i.x, y: f.i.y, r: k.r, s: lightBuf.pos[j * 4 + 3] });
+            // (12-23, the players: "fps drops during night near street lights") sk: the strength the dynamic shadow cache hashes - a steady
+            // light (lamps flicker 3 %, headlights, beacons) without its flicker, so a still scene under a road lamp is drawn once, not every
+            // frame; fires, flares and fading flashes keep their live value (their flickering shadows move)
+            const steady = k.flick < 0.1 && !k.fade;
+            S.lightWorld.push({ x: f.i.x, y: f.i.y, r: k.r, s: lightBuf.pos[j * 4 + 3], sk: steady ? Math.round(k.i * amt * 20) / 20 : lightBuf.pos[j * 4 + 3] });
+        }
+        // (round 56) the flashlight (t1122: the beam's picture, pinned to its holder and turned with them - inst.u its angle, its
+        // origin at the holder): a light for the SHADOWS only, a cone along the beam (the light mask draws the beam itself)
+        if (cfg.flashShadows !== false) {
+            if (!S.torchType || S.torchTypeRt !== rt) { S.torchTypeRt = rt; S.torchType = typesOf(rt).find(t => t && t.name === 't1122') || null; }
+            S.torches = 0;
+            const seenT = new Set();   // (beams on top of each other are one light: the game's spawn rule can leave copies)
+            for (const i of instancesOf(S.torchType)) {
+                if (!i || !i.visible || !(i.opacity > 0.05)) continue;
+                const len = Math.abs(i.width || 0), wid = Math.abs(i.height || 0);
+                if (len < 20 || i.x < vl - len || i.x > vl + spanX + len || i.y < vt - len || i.y > vt + spanY + len) continue;
+                const key = Math.round(i.x / 4) + ',' + Math.round(i.y / 4) + ',' + Math.round((i.u || 0) * 20);
+                if (seenT.has(key) || S.torches >= 4) continue;
+                seenT.add(key);
+                const a = i.u || 0, half = Math.min(1.1, Math.atan2(wid / 2, len) * 1.2);
+                S.lightWorld.push({ x: i.x, y: i.y, r: len * 1.05, s: Math.min(1, amt * 1.1), cone: { ux: Math.cos(a), uy: Math.sin(a), cos: Math.cos(half) } });
+                S.torches++;
+            }
         }
     }
     function gradeValues(rt, glw, fs) {
@@ -1379,6 +1749,9 @@ void main(void) {
         const sw = S.snow || 0;
         const tint = k.tint.map((v, i) => lerp(v, lerp([0.90, 0.95, 1.0][i], [0.97, 1.0, 1.05][i], sw), r * 0.5));
         const sat = k.sat * (1 - 0.35 * r);
+        // (round 57) the Blood Moon: the night's moonlight turns red (the game's own red overlay is on top of it)
+        const bm = (S.bloodMoon || 0) * lampAmount(fs.hour) * Math.min(1, +cfg.sky || 0);
+        if (bm > 0.001) { const av = (tint[0] + tint[1] + tint[2]) / 3; for (let j = 0; j < 3; j++) tint[j] = lerp(tint[j], [1.35, 0.6, 0.55][j] * av, bm * 0.8); }
         // shafts: the camera's movement is added up along the band axes (not
         // its absolute position - that would make the bands race sideways as
         // the sun angle turns through the day), wrapped every 64 bands
@@ -1412,6 +1785,8 @@ void main(void) {
         S.nvgNow = (S.nvgNow || 0) + ((nvgOn ? 1 : 0) - (S.nvgNow || 0)) * Math.min(1, (fs.dt || 0.016) * 6);
         if (nvgOn) S.nvgP45 = p45On ? 1 : 0;   // the tint follows the goggles last seen on
         if (S.nvgNow < 0.002) S.nvgNow = 0;
+        // (round 70) native lens: data.js $r70_lens (1 NVG / P45, 2 GPNVG-18, 3 Maska visor) - the game's own mask draws the tubes
+        { const g70 = readGlobals(rt, now); S.lens70 = g70.r70_lens ? (+g70.r70_lens.data || 0) : 0; }
         // our own look replaces the game's green; with it off, the game's shows
         // through a lighter grade as before
         if (nvgOn && !(cfg.nvg > 0)) mixAmt *= 0.25;
@@ -1421,8 +1796,8 @@ void main(void) {
             uGradeB: [k.lift[0], k.lift[1], k.lift[2], sat],
             uGradeC: [k.con, k.vig * cfg.vignette, k.grain * cfg.grain, wrap(Math.floor(t * 24) * 7.13, 64)],
             uRayA: [across, along, dir[0], dir[1]],
-            uRayB: [rays, spanX, spanY, RAY_BAND],
-            uRayCol: k.rayCol,
+            uRayB: [rays * (window.MDZBell && MDZBell.rayMul >= 0 ? MDZBell.rayMul : 1), spanX, spanY, RAY_BAND],
+            uRayCol: bm > 0.001 ? k.rayCol.map((v, j) => lerp(v, [1, 0.25, 0.2][j], bm)) : k.rayCol,
             uLight: [lx, ly, 0.30, k.pool * cfg.light],
             uScreen: [glw.width / Math.max(1, glw.height), 1, mixAmt, 0]
         };
@@ -1545,7 +1920,7 @@ void main(void) {
         return (0.3 + wave) * (0.45 + 0.55 * gust); // leans downwind, wobbles, gusts roll across
     }
     // (a tile kind - px - on a sprite: the foliage cover sprites, round 25, sway as their tiles did)
-    const swaySprite = (inst, kind, hh) => (kind.per100 ? Math.max(1, kind.per100 * hh / 100) : kind.px) * S.windNow * windWave(inst.x, inst.y, kind.speed);
+    const swaySprite = (inst, kind, hh) => (kind.per100 ? Math.max(1, kind.per100 * hh / 100) : kind.px) * S.windNow * windWave(inst.x, inst.y, kind.speed) + bendExtra(inst.x, inst.y, kind, hh);   // (round 57: + pushed / shaken)
     // round 25 (Native MP patch 97g): the bushes, tall grass and reeds are cover sprites now (one type, MDZNet marks it
     // __mdzFolSway; its frame = the tile: 0 tall grass 25, 1-4 bushes 26-29, 5 cattails 36, 6-9 snowy bushes 75-78)
     const FOL_SWAY = ['reed', 'bush', 'bush', 'bush', 'bush', 'reed', 'snowbush', 'snowbush', 'snowbush', 'snowbush'];
@@ -1630,7 +2005,8 @@ void main(void) {
                                x0 + (x1 - x0) * u1, y0 + (y1 - y0) * v1, x0 + (x1 - x0) * u0, y0 + (y1 - y0) * v1];
                     const UV = [bl(A, G, R, X, u0, v0), bl(J, V, O, Hh, u0, v0), bl(A, G, R, X, u1, v0), bl(J, V, O, Hh, u1, v0),
                                 bl(A, G, R, X, u1, v1), bl(J, V, O, Hh, u1, v1), bl(A, G, R, X, u0, v1), bl(J, V, O, Hh, u0, v1)];
-                    const off = kind.px * S.windNow * windWave(P[0], P[1], kind.speed), pw = kind.pow;
+                    const off = kind.px * S.windNow * windWave(P[0], P[1], kind.speed) + bendExtra(P[0] + 15, P[1] + 24, kind, 30), pw = kind.pow;   // (round 57: + pushed / shaken)
+                    if (off === 0) { glw.OG(P[0], P[1], P[2], P[3], P[4], P[5], P[6], P[7], UV[0], UV[1], UV[2], UV[3], UV[4], UV[5], UV[6], UV[7]); continue; }
                     drawStrips(glw, P, UV, kind.strips, false, (x, y, h) => { PT[0] = x + off * Math.pow(h, pw); PT[1] = y; });
                 }
             }
@@ -1666,7 +2042,7 @@ void main(void) {
                 const proto = Object.getPrototypeOf(inst), orig = proto.nb;
                 if (typeof orig === 'function') {
                     const drawSprite = function (glw) {
-                        const kind = S.windNow > 0 && swayOf(this);
+                        const kind = (S.windNow > 0 || S.bendOn) && swayOf(this);
                         let bent = false;
                         if (kind && this.Wb && this.mc && this.$n) {
                             try { drawSwaySprite(this, glw, kind); bent = true; }
@@ -1687,15 +2063,36 @@ void main(void) {
                         }
                     };
                     proto.nb = function (glw) {
+                        // (round 58) trees over the survivor see-through; the bush it stands in solid (unless bushFade)
+                        // (round 58b: bushes out of sight drawn normally, as the trees - the user: "dont make it dark")
+                        const ty = this.type;
+                        // (round 58c) bushes on the Zeds layer and trees: in the line of sight's darkness as the ground is
+                        const dark = V.on && !V.error && V.oFrame === S.frameNo && ty && ((ty.__mdzFolSway && !cfg.visionBushes && this.C && this.C.name === 'Zeds') || ty.__mdzTree);
+                        let o0 = this.opacity, changed = false;
+                        if (ty && ty.__mdzTree && TF.fade.size) {
+                            const v = TF.fade.get(this.uid);
+                            if (v > 0.001) { this.opacity = o0 * (1 - (1 - TREE_MIN) * v); changed = true; }
+                        } else if (ty && ty.__mdzFolSway && cfg.bushFade !== true && this.C && this.C.name === 'Buildings' && Math.abs(o0 - FOL_SEE_OPACITY) < 0.011) {
+                            this.opacity = 1; changed = true; S.bushSolid = (S.bushSolid || 0) + 1;
+                        }
+                        if (dark || changed) {
+                            try { drawSprite.call(this, glw); if (dark) visDarkOver(this, glw); return; }
+                            finally { if (changed) this.opacity = o0; }
+                        }
                         // line of sight: out of view, faded or not drawn at all
                         if (V.on && this.C && VIS_HIDE_LAYERS[this.C.name] && cfg.visionHide !== false && !V.error) {
                             const a = visAlpha(this);
                             if (a < 0.01) return;
-                            if (a < 0.995) {
-                                const o = this.opacity;
-                                this.opacity = o * a;
-                                try { return drawSprite.call(this, glw); } finally { this.opacity = o; }
-                            }
+                            // (round 79 Q7) VIS_IN: this sprite's draw has the line of sight in it (MDZLighting.visOf answers 1 for it meanwhile)
+                            const was = VIS_IN; VIS_IN = this;
+                            try {
+                                if (a < 0.995) {
+                                    const o = this.opacity;
+                                    this.opacity = o * a;
+                                    try { return drawSprite.call(this, glw); } finally { this.opacity = o; }
+                                }
+                                return drawSprite.call(this, glw);
+                            } finally { VIS_IN = was; }
                         }
                         return drawSprite.call(this, glw);
                     };
@@ -1710,7 +2107,7 @@ void main(void) {
                 if (typeof orig === 'function') {
                     proto.nb = function (glw) {
                         // (Low: the grass tufts hold still - splitting the tile runs costs a slow phone's CPU; trees still sway)
-                        if (!(S.windNow > 0) || Q() < 1 || !this.type || this.type.name !== SWAY_TILEMAP) return orig.apply(this, arguments);
+                        if (!(S.windNow > 0 || S.bendOn) || Q() < 1 || !this.type || this.type.name !== SWAY_TILEMAP) return orig.apply(this, arguments);
                         try { drawSwayTilemap(this, glw); }
                         catch (e) { S.windError = String(e && e.message || e); S.windOff = true; return orig.apply(this, arguments); }
                     };
@@ -1718,6 +2115,121 @@ void main(void) {
                 }
             }
         }
+    }
+
+    // ---------------------------------------------------------------
+    // (round 58) Trees see-through while they hide the survivor, as the buildings' outsides do when it goes in - but a tree stays a
+    // little visible (TREE_MIN). Works with the lighting look on or off (this runs from the layout hook, the fade in the sprite
+    // hook). Only this machine's survivor (t181, not a remote doll); a tree counts when it is drawn over the survivor (a higher
+    // layer, or the same layer and further down) and its solid pixels cover the body: 9 points of the body's box tested against a
+    // 4 px cell alpha mask of the tree's frame (read once per frame image, a few per frame of the game).
+    // ---------------------------------------------------------------
+    const TREE_MIN = 0.38, TREE_CELL = 4, TREE_HITS = 2, FOL_SEE_OPACITY = 0.55;   // (FOL_SEE_OPACITY: MDZNet folTick's FOL_SEE 55)
+    const TF = { fade: new Map(), types: null, rt: null, body: null, last: 0, hookAt: 0, budget: 0, covered: 0 };
+    function treeMask(frame) {
+        const known = frame.__mdzTreeMask;
+        if (known !== undefined) return known;
+        if (TF.budget <= 0) return null;
+        TF.budget--;
+        let m = false;
+        try {
+            const img = frame.N, w = frame.width | 0, h = frame.height | 0;
+            if (img && w > 0 && h > 0 && w * h <= 1 << 21) {
+                if (!footCanvas) { footCanvas = document.createElement('canvas'); footCtx = footCanvas.getContext('2d', { willReadFrequently: true }); }
+                footCanvas.width = w; footCanvas.height = h;
+                footCtx.clearRect(0, 0, w, h);
+                footCtx.drawImage(img, frame.jk ? frame.Wj : 0, frame.jk ? frame.Xj : 0, w, h, 0, 0, w, h);
+                const d = footCtx.getImageData(0, 0, w, h).data, cols = Math.ceil(w / TREE_CELL), rows = Math.ceil(h / TREE_CELL);
+                const cnt = new Uint16Array(cols * rows);
+                for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 140) cnt[((y / TREE_CELL) | 0) * cols + ((x / TREE_CELL) | 0)]++;
+                const bits = new Uint8Array(cols * rows), need = Math.max(1, (TREE_CELL * TREE_CELL) >> 2);
+                for (let k = 0; k < bits.length; k++) bits[k] = cnt[k] >= need ? 1 : 0;
+                m = { cols, rows, w, h, bits };
+            }
+        } catch (e) { m = false; }   // (unreadable: never see-through)
+        frame.__mdzTreeMask = m;
+        return m;
+    }
+    function treeCovers(t, m, px, py) {
+        const b = t.ka; if (!b) return false;
+        const bw = b.right - b.left, bh = b.bottom - b.top;
+        if (!(bw > 0 && bh > 0) || px < b.left || px >= b.right || py < b.top || py >= b.bottom) return false;
+        let u = (px - b.left) / bw, v = (py - b.top) / bh;
+        if (t.width < 0) u = 1 - u;
+        if (t.height < 0) v = 1 - v;
+        const cx = Math.min(m.cols - 1, (u * m.w / TREE_CELL) | 0), cy = Math.min(m.rows - 1, (v * m.h / TREE_CELL) | 0);
+        return m.bits[cy * m.cols + cx] === 1;
+    }
+    // (round 58c) the sprite drawn once more with 'visobj': the ground's darkness where it is out of sight (blend normal)
+    function visDarkOver(inst, glw) {
+        if (S.visDarkError || !inst.$n || !inst.mc || !inst.Wb) return;
+        try {
+            const p = program(glw, 'visobj'), gl = glw.T, u = V.ou;
+            if (!p || !p.loc.samplerVis || !u) return;
+            glw.ld(p.idx);
+            if (V.oSet !== S.frameNo || p !== V.oProg) {   // the frame's values, once (the program current after the flush)
+                glw.hf();
+                gl.uniform4f(p.loc.uVisA, u[0], u[1], u[2], 0);
+                gl.uniform4f(p.loc.uVisB, u[3], u[4], u[5], u[6]);
+                gl.uniform4f(p.loc.uVisC, 0.02, 0.025, 0.035, 0.8);
+                gl.uniform4f(p.loc.uVisD, u[7], u[8], u[9], u[10]); visLightUniforms(gl, p.loc);
+                gl.uniform2f(p.loc.uScr, 1 / Math.max(1, glw.width | 0), 1 / Math.max(1, glw.height | 0));
+                gl.uniform1i(p.loc.samplerVis, 4);
+                V.oSet = S.frameNo; V.oProg = p;
+            }
+            const kind = (S.windNow > 0 || S.bendOn) && !S.windOff ? swayOf(inst) : null;
+            glw.ay(); glw.wc(inst.$n); glw.Oe(inst.opacity);
+            drawGeom(inst, glw, kind);
+            glw.ld(0);
+            S.visDarkDrawn = (S.visDarkDrawn || 0) + 1;
+        } catch (e) { S.visDarkError = String(e && e.message || e); try { glw.ld(0); glw.ay(); } catch (_) {} }
+    }
+    function foliageFrame(rt, layout, now) {
+        const dt = Math.min(0.1, Math.max(0, (now - (TF.last || now)) / 1000)); TF.last = now;
+        S.bushSolid = 0; S.visDarkDrawn = 0;
+        if (!rt || !layout || layout.name !== 'Map') { TF.fade.clear(); return; }
+        // the sprite hook (the same one the wind and the line of sight use) - needed with everything else off too
+        if (!S.spriteHooked && now >= TF.hookAt) { TF.hookAt = now + 1000; hookWind(rt); }
+        if (TF.rt !== rt || !TF.types) {
+            TF.rt = rt; TF.body = null;
+            TF.types = typesOf(rt).filter(t => t && (SWAY_SPRITES[t.name] === 'tree' || SWAY_SPRITES[t.name] === 'pine'));
+            for (const t of TF.types) t.__mdzTree = true;
+        }
+        const covered = new Set();
+        if (cfg.treeFade !== false) {
+            if (!TF.body) TF.body = typesOf(rt).find(x => x && x.name === 't181') || null;
+            let body = null;
+            for (const i of instancesOf(TF.body)) if (i && !i.__mdzRemoteVisual && !i.__mdzHurtbox) { body = i; break; }
+            if (body && body.C) {   // (t181 itself is never drawn: its box is the survivor, the clothes / body layers draw it)
+                if (typeof body.la === 'function') body.la();
+                const bb = body.ka, li = body.C.index;
+                const L = bb ? bb.left : body.x - 10, R = bb ? bb.right : body.x + 10, T = bb ? bb.top : body.y - 30, B = bb ? bb.bottom : body.y;
+                const w = R - L, h = B - T, pts = [];
+                for (const fy of [0.3, 0.55, 0.8]) for (const fx of [0.3, 0.5, 0.7]) pts.push(L + w * fx, T + h * fy);
+                TF.budget = 3;
+                for (const ty of TF.types) for (const t of instancesOf(ty)) {
+                    if (!t || t.visible === false || !t.C || !t.mc) continue;
+                    // a cheap distance check first (the biggest tree clusters are a few hundred px)
+                    if (Math.abs(t.x - body.x) > 700 || Math.abs(t.y - body.y) > 700) continue;
+                    if (typeof t.la === 'function') t.la();
+                    const tb = t.ka; if (!tb || tb.right < L || tb.left > R || tb.bottom < T || tb.top > B) continue;
+                    const over = t.C.index > li || (t.C === body.C && t.y > body.y);
+                    if (!over) continue;
+                    const m = treeMask(t.mc); if (!m) continue;
+                    let hits = 0;
+                    for (let k = 0; k < pts.length && hits < TREE_HITS; k += 2) if (treeCovers(t, m, pts[k], pts[k + 1])) hits++;
+                    if (hits >= TREE_HITS) covered.add(t.uid);
+                }
+            }
+        } else TF.fade.clear();   // (the setting off: solid at once)
+        for (const uid of covered) if (!TF.fade.has(uid)) TF.fade.set(uid, 0);
+        for (const [uid, v0] of TF.fade) {
+            const target = covered.has(uid) ? 1 : 0;
+            let v = v0 + (target - v0) * Math.min(1, dt * (target > v0 ? 7 : 5));
+            if (Math.abs(v - target) < 0.02) v = target;
+            if (v <= 0 && !target) TF.fade.delete(uid); else TF.fade.set(uid, v);
+        }
+        TF.covered = covered.size;
     }
 
     // ---------------------------------------------------------------
@@ -1749,8 +2261,8 @@ void main(void) {
         const cxv = (vl + vr) / 2, cyv = (vt + vb) / 2, hwv = (vr - vl) / 2 + 64, hhv = (vb - vt) / 2 + 64, reach = 1.2 + Math.max(len, 1.5);
         const far = i => { const w = Math.abs(i.width || 0), h = Math.abs(i.height || 0), e = w + h * reach; return Math.abs(i.x - cxv) > hwv + e || Math.abs(i.y - cyv) > hhv + e; };
         // floors of the buildings that have the game's own shadow
-        const shells = new Set();
-        if (S.baseLayer) for (const b of instancesOf(S.baseLayer)) if (b && !far(b)) shells.add(Math.round(b.x / 2) + ',' + Math.round(b.y / 2));
+        const shells = new Set(), shellFloor = new Map();   // (round 61b) the floor piece of each shell, cut out of its shadow too
+        if (S.baseLayer) for (const b of instancesOf(S.baseLayer)) if (b && !far(b)) { const key = Math.round(b.x / 2) + ',' + Math.round(b.y / 2); shells.add(key); if (b.visible && b.$n && b.mc && b.Wb) shellFloor.set(key, b); }
         // gather first: characters need the lowest foot of all their parts
         const list = [], partFoot = new Map();
         for (const layer of S.casters) {
@@ -1762,6 +2274,7 @@ void main(void) {
                 // you stand behind it still casts its shadow.
                 if (!inst || !inst.visible || !inst.$n || !inst.mc || !inst.Wb || inst.__mdzHurtbox || far(inst)) continue;
                 if (inst.type && NO_SHADOW_TYPES[inst.type.name]) continue;
+                if (window.MDZSwim && MDZSwim.isDeep && MDZSwim.isDeep(inst)) continue;   // (round 71: a swimmer lies in the water - mdz_swim.js draws its shadow)
                 // out of the player's sight: no shadow either (last frame's answer)
                 if (visOn() && VIS_HIDE_LAYERS[layer.name] && inst.__mdzVa !== undefined && inst.__mdzVa < 0.5 && inst.__mdzVf >= V.frame - 1) continue;
                 const kind = casterKind(inst);
@@ -1811,7 +2324,10 @@ void main(void) {
                 // wall's height instead of being stood up and stretched.
                 const strip = hh > 320 || (hh > 150 && hh / ww > 3.2);
                 const up = strip ? WALL_H : it.box ? it.box : Math.max(0, base - top - (it.crown || 0));
-                const sx = dx * up, sy = dy * up;
+                let sx = dx * up, sy = dy * up;
+                // (round 61) vehicles: from offset 0, at most 1.6 x their box (3/4-view art: a long sweep floated under them)
+                const vehicle = !!it.box && !strip && !it.shell;
+                if (vehicle) { const L = Math.hypot(sx, sy), cap = it.box * 1.6; if (L > cap) { sx *= cap / L; sy *= cap / L; } }
                 // cull the object together with its shadow
                 if (Math.max(right, right + sx) < vl || Math.min(left, left + sx) > vr || Math.max(it.bottom, base + sy) < vt || Math.min(top, top + sy) > vb) continue;
                 const ox = round ? Math.round(inst.x) - inst.x : 0, oy = round ? Math.round(inst.y) - inst.y : 0;
@@ -1826,7 +2342,7 @@ void main(void) {
                     // light, so the shadow stays joined to its edges instead of
                     // floating beside it or being stood up and stretched
                     const steps = Math.max(1, Math.min(20, Math.ceil(Math.hypot(sx, sy) / 5)));
-                    for (let k = 1; k <= steps; k++) {
+                    for (let k = vehicle ? 0 : 1; k <= steps; k++) {
                         const fx = sx * k / steps, fy = sy * k / steps;
                         quad([q.eb + fx, q.fb + fy, q.Kb + fx, q.Lb + fy, q.yb + fx, q.zb + fy, q.wb + fx, q.xb + fy]);
                     }
@@ -1889,6 +2405,15 @@ void main(void) {
                 glw.wc(inst.$n);
                 if (sheet) glw.Cd(q.eb + ox, q.fb + oy, q.Kb + ox, q.Lb + oy, q.yb + ox, q.zb + oy, q.wb + ox, q.xb + oy, sheet);
                 else glw.dk(q.eb + ox, q.fb + oy, q.Kb + ox, q.Lb + oy, q.yb + ox, q.zb + oy, q.wb + ox, q.xb + oy);
+                // (round 61b) an open roof (the hangar's arch) does not cover the whole floor: the floor piece is cut out as well
+                const fl = shellFloor.get(Math.round(inst.x / 2) + ',' + Math.round(inst.y / 2));
+                if (fl && fl !== inst) {
+                    if (typeof fl.la === 'function') fl.la();
+                    const fq = fl.Wb, fs2 = fl.mc.jk && fl.mc.Ct ? fl.mc.Ct : null, fox = round ? Math.round(fl.x) - fl.x : 0, foy = round ? Math.round(fl.y) - fl.y : 0;
+                    glw.wc(fl.$n);
+                    if (fs2) glw.Cd(fq.eb + fox, fq.fb + foy, fq.Kb + fox, fq.Lb + foy, fq.yb + fox, fq.zb + foy, fq.wb + fox, fq.xb + foy, fs2);
+                    else glw.dk(fq.eb + fox, fq.fb + foy, fq.Kb + fox, fq.Lb + foy, fq.yb + fox, fq.zb + foy, fq.wb + fox, fq.xb + foy);
+                }
             }
             glw.hf();
             glw.ay();
@@ -1916,7 +2441,7 @@ void main(void) {
         // while plants sway.
         let live = false;
         sigReset(); mixView();
-        sigMix(cfg.tileShadows === false ? 0 : 1); sigMix(aoOn ? cfg.ao * 100 : -1); sigMix(replacePainted() ? 1 : 0); sigMix(shells.size);
+        sigMix(cfg.tileShadows === false ? 0 : 1); sigMix(aoOn ? cfg.ao * 100 : -1); sigMix(GR.built + GR.level * 7919 + GR.freed * 31);   // (round 60b: + the grass) sigMix(replacePainted() ? 1 : 0); sigMix(shells.size);
         for (const it of stat) {
             if (!nearView(it)) continue;
             mixItem(it);
@@ -1947,6 +2472,7 @@ void main(void) {
             }
             glw.hf();
             blendMax(gl, true);
+            if (cfg.tileShadows !== false && Q() >= 1) n += grassShadows(glw, dx, dy, ga);   // (round 60b) the grass's own sun shadow, like the bushes'
             n += drawCasters(stat);
             // contact shadows, under the same max blending as the silhouettes
             if (aoJobs.length) {
@@ -1967,8 +2493,18 @@ void main(void) {
         // result stands as it is.
         sigReset(); mixView(); sigMix(S.shStatic.at % 1e6);
         for (const it of dyn) if (nearView(it)) mixItem(it);
+        // (12-23, the players: "fps drops during night near street lights") a light in view used to force this pass (and the light
+        // shadows, and the cut of every caster in view) EVERY frame at night - round 79's road lamps put a light on screen along every
+        // road. Now the lights are in the hash instead (place, reach, steady strength sk, a flashlight's way): nothing moving under a
+        // lamp, last frame's result stands; a fire's flicker or anyone moving still redraws it
+        if (lit) {
+            sigMix(4093);
+            for (const L of S.lightWorld) { sigMix(L.x); sigMix(L.y); sigMix(L.r); sigMix(L.sk !== undefined ? L.sk : L.s); if (L.cone) { sigMix(L.cone.ux * 64); sigMix(L.cone.uy * 64); } }
+            sigMix(S.torches || 0);
+        }
         const dsig = SIG.h, DC = S.shDyn;
-        const dynOk = !S.noReuse && staticOk && !lit && !!DC && DC.sig === dsig && DC.tex === tex && DC.glw === glw;
+        const dynOk = !S.noReuse && staticOk && !!DC && DC.sig === dsig && DC.tex === tex && DC.glw === glw && DC.lit === lit;
+        if (lit) { if (dynOk) S.litReused = (S.litReused || 0) + 1; else S.litRedraws = (S.litRedraws || 0) + 1; }
         if (!dynOk) {
             dbg = S.debug ? [] : null;
             glw.hf();
@@ -1988,6 +2524,22 @@ void main(void) {
             const dn = drawCasters(dyn);
             glw.hf();
             blendMax(gl, false);
+            // (round 56) the flashlight's shadows of still things in its beam (trees, bushes, objects, parked cars): their sun shadows
+            // are cached, so their light jobs are found here, every frame - for the flashlight (a cone light) only
+            if (lit && S.torches) {
+                let tj = 0;
+                for (const it of stat) {
+                    if (it.shell || it.ent || it.hh > 320 || (it.hh > 150 && it.hh / it.ww > 3.2)) continue;   // (not buildings / walls)
+                    const inst = it.inst, base = it.key ? partFoot.get(it.key) : it.base;
+                    if (inst.x < vl - 60 || inst.x > vr + 60 || base < vt - 60 || base > vb + 200) continue;
+                    const near = lightShadows(inst.x, base).filter(L => L.cone);
+                    if (!near.length) continue;
+                    const ox = round ? Math.round(inst.x) - inst.x : 0, oy = round ? Math.round(inst.y) - inst.y : 0;
+                    lightJobs.push({ inst, q: it.q, base, ox, oy, sheet: inst.mc.jk && inst.mc.Ct ? inst.mc.Ct : null, near });
+                    tj++;
+                }
+                S.torchJobs = tj;
+            }
             if (dn && shellItems.length) cutShells(shellItems);
             // shadows the lights throw: where the grade holds that light back
             if (lightJobs.length) {
@@ -2004,9 +2556,20 @@ void main(void) {
                 glw.hf();
                 glw.wh(gl.ZERO, gl.ONE_MINUS_SRC_ALPHA);
                 glw.Oe(1);
+                // (12-23) only what stands where a light shadow can fall: the box of every job grown by its longest throw (3.2 x its
+                // height, its width across) - not every caster in view (a whole town each frame at night by a road lamp)
+                let jx0 = Infinity, jy0 = Infinity, jx1 = -Infinity, jy1 = -Infinity;
+                for (const j of lightJobs) {
+                    const q = j.q, l = Math.min(q.eb, q.Kb, q.yb, q.wb), r = Math.max(q.eb, q.Kb, q.yb, q.wb), t = Math.min(q.fb, q.Lb, q.zb, q.xb), b = Math.max(q.fb, q.Lb, q.zb, q.xb, j.base);
+                    const e = (b - t) * 3.3 + (r - l) + 12;
+                    if (l - e < jx0) jx0 = l - e; if (r + e > jx1) jx1 = r + e; if (t - e < jy0) jy0 = t - e; if (b + e > jy1) jy1 = b + e;
+                }
+                let cut = 0;
                 for (const it of list) {
                     const inst = it.inst, q = it.q;
                     if (inst.x < vl - 200 || inst.x > vr + 200 || inst.y < vt - 200 || inst.y > vb + 300) continue;
+                    if (it.right < jx0 || it.left > jx1 || it.bottom < jy0 || it.top > jy1) continue;
+                    cut++;
                     const ox = round ? Math.round(inst.x) - inst.x : 0, oy = round ? Math.round(inst.y) - inst.y : 0;
                     const sheet = inst.mc.jk && inst.mc.Ct ? inst.mc.Ct : null;
                     glw.wc(inst.$n);
@@ -2016,10 +2579,11 @@ void main(void) {
                 glw.hf();
                 glw.ay();
                 S.lsFrame = S.frameNo;
+                S.lightCutCount = cut;
             }
             S.lightShadowCount = lightJobs.length;
             glw.le(target);
-            S.shDyn = { sig: dsig, tex, glw, n: dn, ls: lightJobs.length > 0, lsTex: lightJobs.length && S.texs.lshadow ? S.texs.lshadow.tex : null };
+            S.shDyn = { sig: dsig, tex, glw, lit, n: dn, ls: lightJobs.length > 0, lsTex: lightJobs.length && S.texs.lshadow ? S.texs.lshadow.tex : null };
             if (S.debug) S.lastDrawn = (S.shStatic.drawn || []).concat(dbg || []);
         } else {
             if (DC.ls && S.texs.lshadow && DC.lsTex === S.texs.lshadow.tex) S.lsFrame = S.frameNo;
@@ -2132,11 +2696,13 @@ void main(void) {
         for (const L of S.lightWorld) {
             const ddx = x - L.x, ddy = y - L.y, d = Math.hypot(ddx, ddy), R = L.r * 0.85;
             if (d < 5 || d > R) continue;
+            // (round 56) a flashlight: only what is in its beam
+            if (L.cone && (ddx * L.cone.ux + ddy * L.cone.uy) / d < L.cone.cos) continue;
             const fall = 1 - d / R;
             const op = Math.min(0.7, L.s * fall * 1.3 * Math.min(1.5, cfg.shadows));
             if (op < 0.03) continue;
             const len = Math.min(3.2, 0.7 + d / 45);   // longer than the body, so a shadow thrown north still shows past the head
-            (out || (out = [])).push({ dx: ddx / d * len, dy: ddy / d * len, op, infl: Math.min(1, fall * L.s * 1.5) });
+            (out || (out = [])).push({ dx: ddx / d * len, dy: ddy / d * len, op, infl: Math.min(1, fall * L.s * 1.5), cone: !!L.cone });
         }
         if (!out) return NO_LIGHTS;
         out.sort((a, b) => b.op - a.op);
@@ -2360,8 +2926,22 @@ void main(void) {
         const hazeFog = cfg.fog > 0 && S.playerLayer ? fogValues(S.fs, S.playerLayer).fog : 0;
         const haze = maskAmt ? Math.min(1.2, 1.1 * (S.rain || 0) * (1 - 0.45 * (S.snow || 0)) + 0.8 * hazeFog) : 0;
         if (p.loc.uMask) gl.uniform4f(p.loc.uMask, maskAmt ? 0.55 * maskAmt : 0, 0.08, S.flash || 0, haze);
-        if (p.loc.uCA) gl.uniform4f(p.loc.uCA, S.caAmt || 0, 0, 0, 0);
-        if (p.loc.uNvg) gl.uniform4f(p.loc.uNvg, (S.nvgNow || 0) * Math.min(1, cfg.nvg || 0), wrap(Math.floor(S.fs.t * 24) * 3.71, 64), S.nvgP45 || 0, 0);
+        if (p.loc.uCA) gl.uniform4f(p.loc.uCA, (S.caAmt || 0) * (S.zoomFx !== undefined ? S.zoomFx : 1), 0, 0, 0);   // (round 57e: gone zoomed out)
+        if (p.loc.uNvg) gl.uniform4f(p.loc.uNvg, (S.nvgNow || 0) * Math.min(1, cfg.nvg || 0), wrap(Math.floor(S.fs.t * 24) * 3.71, 64), S.nvgP45 || 0, S.lens70 || 0);
+        // (round 57) sky (northern lights, cloud shadows), a hit's blood, radiation
+        {
+            const pl = S.playerLayer, vl = pl ? pl.Ca : 0, vt = pl ? pl.Da : 0, sx = pl ? pl.Ha - pl.Ca : w, sy = pl ? pl.Ga - pl.Da : h;
+            const night = lampAmount(S.hour), sky = Math.min(2, +cfg.sky || 0), tt = S.fs.t;
+            const aur = sky * (S.winter || 0) * night * (1 - 0.8 * (S.fall || 0)) * (1 - 0.7 * (S.rain || 0)) * (1 - (S.bloodMoon || 0)) * Math.min(2.2, Math.pow(S.zoomK || 1, 1.3));   // (round 57e: zoomed out, more of the sky)
+            const cloudy = clamp01(0.5 + 0.6 * Math.sin(tt / 230 + 1.3)) * (1 - (S.rain || 0)), cld = S.inB ? 0 : sky * cloudy * (1 - night) * 0.3;
+            S.auroraNow = aur; S.cloudNow = cld;
+            if (p.loc.uSkyA) gl.uniform4f(p.loc.uSkyA, aur, cld, tt % 6400, 0);
+            if (p.loc.uSkyO) gl.uniform4f(p.loc.uSkyO, wrap(vl / 600, 64), wrap(vt / 600, 64), sx / 600, sy / 600);
+            if (p.loc.uArt) gl.uniform2f(p.loc.uArt, sx / ART, sy / ART);
+            const hd = S.hurtDir || [0, 1];
+            if (p.loc.uHurt) gl.uniform4f(p.loc.uHurt, hd[0], hd[1], (S.hurtAmt || 0) * Math.min(2, +cfg.screenFx || 0) * (S.zoomFx !== undefined ? S.zoomFx : 1), S.hurtSeed || 0);   // (round 57e: gone zoomed out)
+            if (p.loc.uRad) gl.uniform4f(p.loc.uRad, (S.radNow || 0) * Math.min(2, +cfg.screenFx || 0) * (S.zoomFx !== undefined ? S.zoomFx : 1), tt % 600, 0, 0);   // (round 57e: gone zoomed out)
+        }
         if (lightBuf.n && p.loc.uLights) gl.uniform4fv(p.loc.uLights, lightBuf.pos.subarray(0, (Q() >= 1 ? 12 : 8) * 4));
         if (lightBuf.n && p.loc.uLightCol) gl.uniform3fv(p.loc.uLightCol, lightBuf.col.subarray(0, (Q() >= 1 ? 12 : 8) * 3));
         for (const name of GRADE_UNIFORMS) {
@@ -2398,6 +2978,23 @@ void main(void) {
         if (p.loc.uWet) gl.uniform4f(p.loc.uWet, S.wet * cfg.puddles, ((performance.now() - S.t0) / 1000) % 64, 1, S.rain || 0);
         if (p.loc.uPud) gl.uniform4f(p.loc.uPud, ((vl / PUD_CELL) % 64 + 64) % 64, ((vt / PUD_CELL) % 64 + 64) % 64, spanX / PUD_CELL, spanY / PUD_CELL);
         if (p.loc.uSky) gl.uniform3f(p.loc.uSky, sky[0], sky[1], sky[2]);
+        // (round 56) rain rings: more cells drop the harder it rains
+        // (round 57) the nearest lights (fires, lamps, headlights, muzzle flashes - the lit night only) mirrored in the puddles
+        if (p.loc.uRefS) {
+            if (S.lightsFrame !== S.frameNo && S.fs) gatherLights(rt, S.fs, vl, vt, spanX, spanY);
+            // (12-23) the two arrays kept (were made new every frame of rain: garbage for the collector on phones)
+            const n = +cfg.reflections > 0 ? Math.min(6, lightBuf.n) : 0, pos = S.refPos || (S.refPos = new Float32Array(24)), col = S.refCol || (S.refCol = new Float32Array(18)), k = Math.min(2, +cfg.reflections || 0);
+            pos.fill(0); col.fill(0);
+            for (let j = 0; j < n; j++) {
+                pos[j * 4] = lightBuf.pos[j * 4]; pos[j * 4 + 1] = lightBuf.pos[j * 4 + 1]; pos[j * 4 + 2] = 9 / spanY; pos[j * 4 + 3] = lightBuf.pos[j * 4 + 3] * k * 0.8;
+                col[j * 3] = lightBuf.col[j * 3]; col[j * 3 + 1] = lightBuf.col[j * 3 + 1]; col[j * 3 + 2] = lightBuf.col[j * 3 + 2];
+            }
+            if (p.loc.uRef) gl.uniform4fv(p.loc.uRef, pos);
+            if (p.loc.uRefCol) gl.uniform3fv(p.loc.uRefCol, col);
+            gl.uniform4f(p.loc.uRefS, n, spanX / ART, spanY / ART, spanX / spanY);
+            S.reflectN = n;
+        }
+        if (p.loc.uRip) gl.uniform4f(p.loc.uRip, Math.min(2, +cfg.ripples || 0), ((performance.now() - S.t0) / 1000) % 4096, Math.min(0.85, 0.15 + 0.7 * (S.rain || 0)) * ((S.rain || 0) > 0.02 ? 1 : 0), 0);
         glw.wh(gl.ONE, gl.ZERO);
         glw.Oe(1);
         glw.Yv();
@@ -2442,6 +3039,19 @@ void main(void) {
         glw.ld(mp.idx);
         glw.ay();
         for (const tm of maps) tm.nb(glw);
+        // (round 61e) the bridge is not water: every visible railway bridge (t1489, on this same Water layer) erased from the
+        // mask with its own alpha - no waves / glints on the deck and railings (user: "remove the wave/shine effect of the water
+        // on the bridge")
+        S.wBridgeTypes = railBridgeTypes(rt);
+        const cuts = [];
+        for (const T of S.wBridgeTypes) for (const i of instancesOf(T)) {
+            if (!i || !i.visible || i.C !== layer || typeof i.nb !== 'function') continue;
+            if (typeof i.la === 'function') i.la();
+            const b = i.ka; if (b && !(b.right < vl || b.left > vr || b.bottom < vt || b.top > vb)) cuts.push(i);
+        }
+        if (cuts.length) { glw.hf(); glw.wh(gl.ZERO, gl.ONE_MINUS_SRC_ALPHA); for (const i of cuts) i.nb(glw); glw.hf(); glw.ay(); S.waterBridgeCuts = cuts.length; } else S.waterBridgeCuts = 0;
+        // (oilrig-water) an OilRig is not water: its deck / legs / floors drawn so far erased from the mask (mdz_oilrig.js MDZOilRig.maskCut)
+        if (window.MDZOilRig && typeof MDZOilRig.maskCut === 'function') try { glw.hf(); glw.wh(gl.ZERO, gl.ONE_MINUS_SRC_ALPHA); S.waterRigCuts = MDZOilRig.maskCut(glw); glw.hf(); glw.ay(); glw.ld(mp.idx); } catch (e) { S.waterRigCuts = -1; }
         glw.hf();
         glw.le(target);
 
@@ -2510,12 +3120,18 @@ void main(void) {
                 if (out.length >= 40) break;
             }
         }
+        // (round 61c) amphibious vehicles: the BRDM-2's body (t1365, an invisible box on Buildings) - wakes / spray in water
+        if (!S.amphTypes || S.amphRt !== rt) { S.amphRt = rt; S.amphTypes = ['t1365'].map(n => typesOf(rt).find(t => t && t.name === n)).filter(Boolean); }
+        for (const T of S.amphTypes) for (const i of instancesOf(T)) {
+            if (!i || i.x < vl || i.x > vr || i.y < vt || i.y > vb || out.some(o => o.i === i)) continue;
+            out.push({ x: i.x, y: i.y, r: 100, i, veh: true, amph: true, bodyish: 0 });
+        }
         S.ents = out;
         return out;
     }
     function fogValues(fs, view) {
         const k = fs.k, r = fs.rain, t = fs.t, sw = S.snow || 0;
-        const fog = Math.min(1, (k.fog + 0.35 * r + 0.3 * (S.snow || 0) * (S.winter || 0) * Math.min(1.5, cfg.snowfall)) * cfg.fog);
+        const fog = Math.min(1, (k.fog + 0.35 * r + 0.3 * (S.fall || 0) * (S.winter || 0) * Math.min(1.5, cfg.snowfall)) * cfg.fog);
         // rain/snow haze is grey by day but dark at night (it glowed, and the
         // clearing around the player looked like a dark hole)
         const lit = 0.28 + 0.72 * (1 - lampAmount(fs.hour));
@@ -2667,6 +3283,9 @@ void main(void) {
         // shut doors: small thin plugs (the others are tree bases, fences, furniture)
         for (const i of instancesOf(V.plug)) {
             if (!i || !i.C || i.x < 0 || i.y < 0) continue;
+            // (round 79 last list 12-23, the user: "the road light poles are flickering, like they arent part of the game") the road props' foot blocks
+            // (net/mdz_props.js: a 5-9 x 6 t348 under each lamp / sign / traffic light) are no shut door: as a plug each threw a long dark wedge that swung with every step
+            if (i.__mdzProp) continue;
             const w = Math.abs(i.width), h = Math.abs(i.height);
             if (Math.min(w, h) > 10 || Math.max(w, h) > 32) continue;
             if (Math.abs(i.x - ex) > reach || Math.abs(i.y - ey) > reach) continue;
@@ -2693,7 +3312,7 @@ void main(void) {
         for (const i of instancesOf(V.bodyType)) if (i && !i.__mdzRemoteVisual && !i.__mdzHurtbox) { body = i; break; }
         const eye = body || me;
         V.ex = eye.x; V.ey = eye.y;
-        V.R = VIS_BASE_R * Math.max(0.3, Math.min(3, +cfg.visionRange || 1));
+        V.R = VIS_BASE_R * Math.max(0.3, Math.min(3, +cfg.visionRange || 1)) * (S.lens70 === 3 ? 0.9 : 1);   // (round 70) the Maska visor: 10% shorter
         V.R2 = V.R * V.R * 0.9;
         // Focus is a visual cone only. Native weapon/target/bullet distances are unchanged.
         V.focus=false;V.fx=1;V.fy=0;V.fcos=0;
@@ -2713,7 +3332,7 @@ void main(void) {
                     V.focus=true;V.fx=dx/d;V.fy=dy/d;V.fcos=Math.cos(half*Math.PI/180);
                     // Aimed firearms use their actual native acquisition range, including supported scopes.
                     // The host multiplier scales every player's baseline and aimed range equally.
-                    const weaponR=Math.max(1,(Number(read("weapon_r"))||400)*Math.max(.3,Math.min(3,+cfg.visionRange||1.5))/1.5);
+                    const weaponR=Math.max(1,(Number(read("weapon_r"))||400)*Math.max(.3,Math.min(3,+cfg.visionRange||1.5))/1.5)*(S.lens70===3?.9:1);   // (round 70) the Maska visor
                     // round 9 ("the aim cone range adapts when aiming at a target") / round 10 ("aiming cones are too short ... the
                     // entity is far out in the edge of the cone to the point it's hidden"): never shorter than the weapon's range,
                     // and always 160 px past a locked target (a scoped shot beyond the weapon's range included); it grows at once
@@ -2753,6 +3372,7 @@ void main(void) {
     }
     // How much of a sprite on a hidden-when-unseen layer shows (0..1), eased
     // so things fade in as they come into view and out as they leave it.
+    let VIS_IN = null;   // (round 79 Q7) the sprite whose draw the line of sight is in (proto.nb)
     function visAlpha(i) {
         if (i.__mdzVf === V.frame) return i.__mdzVa;
         // (round 28, the user: "i want the bushes to render always, the line of sight somewhat hides it") the bush / grass covers
@@ -2797,6 +3417,30 @@ void main(void) {
             console.warn('[MDZ Lighting] line of sight disabled:', V.error);
         }
     }
+    // (round 79 Q27, the user: "the lights on these road light poles are very small") the game's light cones t663 on a lit night layer (the road
+    // lamps of mdz_props.js, the floodlight towers t439) lift the line of sight's range darkness inside their pool - a lamp is seen from afar;
+    // the walls still hide it. The 4 nearest the view: V.ol = [u, v, range / radius, strength] x 4 (strength 0 = none)
+    const VIS_LIT = { rt: null, T: null, night: null };
+    function visLights(rt, vl, vt, spanX, spanY) {
+        const o = V.ol || (V.ol = new Float32Array(16)); o.fill(0); V.olN = 0;
+        try {
+            if (VIS_LIT.rt !== rt) { VIS_LIT.rt = rt; VIS_LIT.T = typesOf(rt).find(t => t && t.name === 't663') || null; VIS_LIT.night = null; }
+            if (!VIS_LIT.night || VIS_LIT.night.name !== 'night') { const ls = rt && rt.wa && rt.wa.ua; VIS_LIT.night = ls ? ls.find(l => l && l.name === 'night') || null : null; }
+            const L = VIS_LIT.night, T = VIS_LIT.T; S.nightGlows = T ? instancesOf(T).length : 0;   // (12-23 status: every light cone t663 there is - must stay flat while you stand still)
+            if (!L || !T || !L.visible || !(L.opacity > 0.05) || !(V.R > 0)) return;
+            const cx0 = vl + spanX / 2, cy0 = vt + spanY / 2, got = [];
+            for (const i of instancesOf(T)) {
+                if (!i || i.C !== L || !i.visible || !(i.opacity > 0.05)) continue;
+                const fr = i.mc, hx = fr && isFinite(fr.Mc) ? fr.Mc : 0.5, hy = fr && isFinite(fr.Nc) ? fr.Nc : 0;
+                const cx = i.x + (0.5 - hx) * i.width, cy = i.y + (0.5 - hy) * i.height, rad = 0.45 * Math.max(Math.abs(i.width), Math.abs(i.height));
+                if (!(rad > 10) || cx < vl - rad || cx > vl + spanX + rad || cy < vt - rad || cy > vt + spanY + rad) continue;
+                got.push([Math.hypot(cx - cx0, cy - cy0), cx, cy, rad, Math.min(0.92, i.opacity * 1.3 * Math.min(1, L.opacity / 0.9))]);
+            }
+            got.sort((a, b) => a[0] - b[0]);
+            for (let k = 0; k < Math.min(4, got.length); k++) { const g = got[k]; o[k * 4] = (g[1] - vl) / spanX; o[k * 4 + 1] = (g[2] - vt) / spanY; o[k * 4 + 2] = V.R / g[3]; o[k * 4 + 3] = g[4]; V.olN++; }
+        } catch (e) { o.fill(0); V.olN = 0; }
+    }
+    function visLightUniforms(gl, loc) { const o = V.ol; for (let k = 0; k < 4; k++) { const u = loc['uVisL' + k]; if (u) gl.uniform4f(u, o ? o[k * 4] : 0, o ? o[k * 4 + 1] : 0, o ? o[k * 4 + 2] : 1, o ? o[k * 4 + 3] : 0); } }
     function drawVision(glw, view) {
         const gl = glw.T, w = glw.width | 0, h = glw.height | 0;
         if (w < 2 || h < 2 || gl.isContextLost()) return;
@@ -2841,6 +3485,11 @@ void main(void) {
         if (L.uVisB) gl.uniform4f(L.uVisB, (ex - vl) / spanX, (ey - vt) / spanY, spanX / V.R, spanY / V.R);
         if (L.uVisC) gl.uniform4f(L.uVisC, 0.02, 0.025, 0.035, 0.8);
         if (L.uVisD) gl.uniform4f(L.uVisD,V.fx,V.fy,V.fcos,V.focus?1:0);
+        visLights(runtime(), vl, vt, spanX, spanY); visLightUniforms(gl, L);
+        // (round 58c) the same values and the texture for the bushes / trees drawn above (visobj), for the rest of this frame
+        V.ou = [str, 1.5 / fw, 1.5 / fh, (ex - vl) / spanX, (ey - vt) / spanY, spanX / V.R, spanY / V.R, V.fx, V.fy, V.fcos, V.focus ? 1 : 0];
+        gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, tex); gl.activeTexture(gl.TEXTURE0);
+        V.oFrame = S.frameNo; V.oBound = true; V.oSet = -1;
         glw.ay();
         glw.Oe(1);
         glw.Yv();
@@ -3158,14 +3807,26 @@ void main(void) {
         if (S.flySpots && now - S.flySpotsAt < 2500) return S.flySpots;
         S.flySpotsAt = now;
         const m = 220, vl = view.Ca - m, vt = view.Da - m, vr = view.Ha + m, vb = view.Ga + m;
-        const cells = new Map(), add = (x, y, kind) => { const k = Math.floor(x / FLY_CELL) + ',' + Math.floor(y / FLY_CELL); let c = cells.get(k); if (!c) cells.set(k, c = { t: 0, b: 0, w: 0, m: 0, l: 0, x: 0, y: 0, n: 0 }); c[kind]++; c.x += x; c.y += y; c.n++; };
+        const cells = new Map(), add = (x, y, kind) => { const k = Math.floor(x / FLY_CELL) + ',' + Math.floor(y / FLY_CELL); let c = cells.get(k); if (!c) cells.set(k, c = { t: 0, b: 0, g: 0, w: 0, m: 0, l: 0, r: 0, x: 0, y: 0, n: 0 }); c[kind]++; c.x += x; c.y += y; c.n++; };
         const inView = i => i && i.visible && i.x > vl && i.x < vr && i.y > vt && i.y < vb;
         const L = layoutOf(rt), treeLayers = layersOf(L).filter(l => l && (l.name === 'Trees' || l.name === 'Forests'));
-        let nT = 0;
-        for (const ly of treeLayers) for (const i of instancesOf(ly)) { if (nT > 1500) break; if (inView(i) && i.width > 20 && i.height > 20) { add(i.x, i.y, 't'); nT++; } }
-        for (const name of TREE_TYPES) { if (treeLayers.length) break; const t = typesOf(rt).find(x => x && x.name === name); for (const i of instancesOf(t)) if (inView(i)) add(i.x, i.y, 't'); }
+        // (round 62, the user 12-08: "the fireflies are not properly distributed ... they should be distributed around group of
+        // bushes/grass or a coupled forest or a wet land or lake" - r62flyspots: in a forest 0 spots, only water / swamp spots anywhere)
+        //   - a forest is mostly tree CLUMPS (t210, ~150 x 170: one sprite = a group of trees) on Trees - counted as 1 tree, a clump never
+        //     made a group: a big tree sprite (>= 120 x 120) now counts as a group by itself (3)
+        //   - single trees (t207 / t577 / t581 / t184 ...) mostly sit on Buildings_bg / Buildings (the depth sort moves them): only the
+        //     Trees / Forests layers were read - every tree type of SWAY_SPRITES now, on any layer
+        //   - bushes, tall grass and reeds are cover SPRITES since round 25 (one type MDZNet marks __mdzFolSway, its frame = the old tile:
+        //     0 tall grass, 1-4 bushes, 5 cattails, 6-9 snowy bushes) - the t230 tiles counted here were gone: those sprites now (reeds /
+        //     cattails = wet land, as the swamp markers)
+        let nT = 0; const seen = new Set();
+        const tree = i => { if (seen.has(i) || nT > 2500) return; seen.add(i); nT++; add(i.x, i.y, 't'); if (i.width >= 120 && i.height >= 120) { add(i.x, i.y, 't'); add(i.x, i.y, 't'); } };
+        for (const ly of treeLayers) for (const i of instancesOf(ly)) if (inView(i) && i.width > 20 && i.height > 20) tree(i);
+        for (const name of Object.keys(SWAY_SPRITES)) { const k = SWAY_SPRITES[name]; if (k !== 'tree' && k !== 'pine') continue; const t = typesOf(rt).find(x => x && x.name === name); for (const i of instancesOf(t)) if (inView(i)) tree(i); }
         const berry = typesOf(rt).find(x => x && x.name === 't296');
         for (const i of instancesOf(berry)) if (inView(i)) add(i.x, i.y, 'b');
+        for (const t of (S.folTypes = S.folTypes && S.folTypes.length ? S.folTypes : typesOf(rt).filter(x => x && x.__mdzFolSway))) for (const i of instancesOf(t)) {
+            if (!inView(i)) continue; const f = (i.__mdzFolFrame !== undefined ? i.__mdzFolFrame : i.Y) | 0; add(i.x, i.y, f === 5 ? 'r' : f === 0 ? 'g' : 'b'); }   // (tall grass 'g': a patch needs 6+)
         const bushT = []; tilesIn('t230', id => BUSH_TILES[id], vl, vt, vr, vb, bushT, 1500); bushT.forEach(p => add(p.x, p.y, 'b'));
         const edges = waterEdges();
         if (edges) { const w = []; tilesIn('t208', id => edges[id], vl, vt, vr, vb, w, 2500); w.forEach(p => add(p.x, p.y, 'w')); }
@@ -3178,15 +3839,16 @@ void main(void) {
             if (v === 52) { for (const dx of [-340, 0, 340]) for (const dy of [-340, 0, 340]) { const x = i.x + dx, y = i.y + dy; if (x > vl && x < vr && y > vt && y < vb) add(x, y, 'm'); } }
             else for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, x = i.x + Math.cos(a) * 360, y = i.y + Math.sin(a) * 360; if (x > vl && x < vr && y > vt && y < vb) add(x, y, 'l'); } }
         const spots = [];
-        for (const c of cells.values()) if (c.t >= 3 || c.b >= 3 || c.t + c.b >= 4 || c.w >= 2 || c.m || c.l)
-            spots.push({ x: c.x / c.n, y: c.y / c.n, kind: c.m ? 'marsh' : (c.w >= 2 || c.l) ? 'water' : c.t >= c.b ? 'trees' : 'bushes' });
+        // (round 62) a spot's weight = how big its group is (a dense wood or a reed bed more often than three trees); stepFireflies picks by it
+        for (const c of cells.values()) if (c.t >= 3 || c.b >= 4 || c.g >= 6 || c.t + c.b >= 5 || c.b + c.g >= 7 || c.w >= 2 || c.m || c.l || c.r >= 2)
+            spots.push({ x: c.x / c.n, y: c.y / c.n, kind: (c.m || c.r >= 2) ? 'marsh' : (c.w >= 2 || c.l) ? 'water' : c.t >= c.b ? 'trees' : 'bushes', wt: Math.min(8, 1 + c.t * 0.5 + c.b * 0.6 + c.g * 0.15 + c.w * 0.4 + c.r + (c.m || c.l ? 3 : 0)) });
         S.flySpots = spots; S.flySpotsKinds = spots.reduce((o, p) => { o[p.kind] = (o[p.kind] || 0) + 1; return o; }, {});
         return spots;
     }
     S.flies = [];
     function stepFireflies(rt, view, fs) {
         const dt = Math.min(0.1, fs.dt || 0.016), night = lampAmount(fs.hour);
-        const want = cfg.fireflies > 0 && night > 0.25 && fs.rain < 0.3 && !S.snowing;
+        const want = cfg.fireflies > 0 && night > 0.25 && fs.rain < 0.3 && !(S.fall > 0.3) && !(S.winter > 0.5) && !S.inB;
         const max = Math.round((Q() >= 2 ? 28 : Q() === 1 ? 18 : 10) * Math.min(1.6, cfg.fireflies));
         const ents = gatherEntities(rt, view);
         // now and then a few come out
@@ -3194,7 +3856,8 @@ void main(void) {
             S.flyNext = fs.t + 0.6;
             if (Math.random() < 0.35 * Math.min(1.6, cfg.fireflies) * night) {
                 const spots = flySpots(rt, view);
-                const sp = spots.length ? spots[(Math.random() * spots.length) | 0] : null;
+                // (round 62) by the spots' weights (the size of their groups)
+                let sp = null; if (spots.length) { let sum = 0; for (const p of spots) sum += p.wt || 1; let r = Math.random() * sum; for (const p of spots) { r -= p.wt || 1; if (r <= 0) { sp = p; break; } } sp = sp || spots[spots.length - 1]; }
                 if (sp && !ents.some(e => Math.hypot(e.x - sp.x, e.y - sp.y) < 120)) {
                     const n = 3 + ((Math.random() * 4) | 0);
                     for (let i = 0; i < n && S.flies.length < max; i++) {
@@ -3282,22 +3945,24 @@ void main(void) {
     // (ground_lvl5_tilemap, 60 px tiles, 5 per row); its snow tiles are told
     // from its asphalt and grass by their colour in the image.
     // ---------------------------------------------------------------
-    const SNOW_GROUND = 't980';
-    function winterGround(rt) {
-        if (!S.snowGroundType || S.snowGroundRt !== rt) { S.snowGroundRt = rt; S.snowGroundType = typesOf(rt).find(x => x && x.name === SNOW_GROUND) || null; }
-        return S.snowGroundType;
+    // (round 73) snow grounds: the 2.4.1 merge renumbered them (snow is t1138 / ground_lvl6 now, t980 a brown ground) - so every
+    // candidate's own picture says whether it is snow (8 or more snowy tiles) and which tiles are
+    const SNOW_GROUNDS = { t1138: 'images/ground_lvl6_tilemap.png', t980: 'images/ground_lvl5_tilemap.png' };
+    S.snowIds = {};   // type name -> { tile id: 1 } | null (read: not a snow ground); missing = not read yet
+    function winterGrounds(rt) {
+        if (!S.snowGroundTypes || S.snowGroundRt !== rt) { S.snowGroundRt = rt; S.snowGroundTypes = typesOf(rt).filter(x => x && SNOW_GROUNDS[x.name]); for (const t of S.snowGroundTypes) snowTileIds(t.name); }
+        return S.snowGroundTypes.filter(t => S.snowIds[t.name]);
     }
     function inWinterRegion(rt, x, y) {
-        for (const m of instancesOf(winterGround(rt))) if (m && x >= m.x && y >= m.y && x < m.x + m.width && y < m.y + m.height) { snowTileIds(); return true; }
+        for (const t of winterGrounds(rt)) for (const m of instancesOf(t)) if (m && x >= m.x && y >= m.y && x < m.x + m.width && y < m.y + m.height) return true;
         return false;
     }
-    function snowTileIds() {
-        if (S.snowTiles || S.snowTilesLoading) return S.snowTiles;
-        S.snowTilesLoading = true;
+    function snowTileIds(name) {
+        const L = S.snowIdsLoading || (S.snowIdsLoading = {}); if (L[name]) return; L[name] = 1;
         const img = new Image();
         img.onload = () => {
             try {
-                const T = 60, cols = Math.floor(img.width / T), rows = Math.floor(img.height / T), ids = {};
+                const T = 60, cols = Math.floor(img.width / T), rows = Math.floor(img.height / T), ids = {}; let k = 0;
                 const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
                 const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(img, 0, 0);
                 for (let t = 0; t < cols * rows; t++) {
@@ -3308,14 +3973,14 @@ void main(void) {
                         const l = d[i] * 0.299 + d[i + 1] * 0.587 + d[i + 2] * 0.114, ch = Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]);
                         if (l > 150 && ch < 40) snow++;
                     }
-                    if (n > T * T * 0.5 && snow > n * 0.6) ids[t] = 1;
+                    if (n > T * T * 0.5 && snow > n * 0.6) { ids[t] = 1; k++; }
                 }
-                S.snowTiles = ids;
-            } catch (e) { S.snowTiles = null; S.snowTilesAny = true; }
+                S.snowIds[name] = k >= 8 ? ids : null;
+            } catch (e) { S.snowIds[name] = name === 't1138' ? 'any' : null; }
+            S.snowCache = null;
         };
-        img.onerror = () => { S.snowTilesAny = true; };
-        img.src = 'images/ground_lvl5_tilemap.png';
-        return null;
+        img.onerror = () => { S.snowIds[name] = name === 't1138' ? 'any' : null; };
+        img.src = SNOW_GROUNDS[name];
     }
     // is the ground at (x, y) snow? cached per 20 px cell for a few seconds
     function snowAt(rt, x, y) {
@@ -3325,9 +3990,8 @@ void main(void) {
         let v = S.snowCache.get(key);
         if (v !== undefined) return v;
         v = false;
-        const ids = snowTileIds();
         // the ground is several overlapping tilemaps: the first real tile at the point decides
-        search: for (const m of instancesOf(winterGround(rt))) {
+        search: for (const gt of winterGrounds(rt)) { const ids = S.snowIds[gt.name]; for (const m of instancesOf(gt)) {
             if (!m || x < m.x || y < m.y || x >= m.x + m.width || y >= m.y + m.height || typeof m.kr !== 'function') continue;
             const ch = m.kr(Math.floor((x - m.x) / (m.Xb * m.jc)), Math.floor((y - m.y) / (m.lc * m.ic)));
             if (!ch) continue;
@@ -3335,11 +3999,11 @@ void main(void) {
             for (const r of ch.Ec) {
                 const k = r.Ta;
                 if (r.id === -1 || x < k.left + m.x || x >= k.right + m.x || y < k.top + m.y || y >= k.bottom + m.y) continue;
-                v = ids ? !!ids[r.id & TILE_ID] : !!S.snowTilesAny;
+                v = ids === 'any' || !!ids[r.id & TILE_ID];
                 break search;
             }
-        }
-        if (ids || S.snowTilesAny) S.snowCache.set(key, v);   // not before the tile image is read
+        } }
+        if (Object.keys(S.snowIds).length) S.snowCache.set(key, v);   // not before a tile image is read
         return v;
     }
     // a dot texture (4x4 white) for prints and flakes
@@ -3427,6 +4091,7 @@ void main(void) {
             if (!i || (!i.visible && !e.me)) continue;   // the player's anchor (t193) is invisible
             if (!e.veh && ((e.me && meIn) || cars.some(c => Math.abs(c.i.x - i.x) < Math.abs(c.i.width || 0) * 0.5 && Math.abs(c.i.y - i.y) < Math.abs(c.i.height || 0) * 0.5))) { S.tracks.delete(i.uid); continue; }
             const [x, y] = footOf(i);
+            if (window.MDZSwim && MDZSwim.isWet && MDZSwim.isWet(i)) { S.tracks.delete(i.uid); continue; }   // (swim test)
             const key = i.uid;
             seen.add(key);
             let tr = S.tracks.get(key);
@@ -3446,9 +4111,11 @@ void main(void) {
             if (e.veh) {
                 const half = Math.min(Math.abs(i.width), Math.abs(i.height)) * 0.33;
                 for (const sd of [-1, 1]) S.prints.push({ x: x - uy * half * sd, y: y - 6 + ux * half * sd, ux, uy, len: 7, wid: 3.6, t: now, a: 0.65, s: surf });
+                if (surf === 1 || surf === 2) fxKick(x, y, ux, uy, surf, true);   // (round 57)
             } else {
                 tr.side = -tr.side;
                 S.prints.push({ x: x - uy * 3 * tr.side, y: y + ux * 3 * tr.side, ux, uy, len: 4.5, wid: 3, t: now, a: 0.8, s: surf });
+                if ((surf === 1 || surf === 2) && Math.random() < 0.45) fxKick(x, y, ux, uy, surf, false);   // (round 57)
             }
         }
         for (const k of S.tracks.keys()) if (!seen.has(k)) S.tracks.delete(k);
@@ -3494,7 +4161,7 @@ void main(void) {
     // ---- snow sparkle (on the ground only: drawn right after it)
     function drawSparkle(rt, glw, view, fs) {
         const day = 1 - lampAmount(fs.hour), sunLow = 1 - Math.abs(fs.dir[1]);
-        const amt = S.winter * cfg.shine * (1 - 0.7 * (S.snow || 0)) * (day * (0.55 + 0.6 * sunLow) + (1 - day) * 0.25);
+        const amt = S.winter * cfg.shine * (1 - 0.7 * (S.fall || 0)) * (day * (0.55 + 0.6 * sunLow) + (1 - day) * 0.25);
         S.sparkleAmt = amt;
         if (amt < 0.02) return;
         S.sparkleFrames = (S.sparkleFrames || 0) + 1;
@@ -3521,7 +4188,7 @@ void main(void) {
     S.flakes = [];
     function drawSnowfall(rt, glw, view, fs) {
         const dt = Math.min(0.1, fs.dt || 0.016);
-        const heavy = S.snow || 0, blizzard = heavy * S.winter;
+        const heavy = S.fall || 0, blizzard = heavy * S.winter;
         const amt = S.winter * (0.1 + 0.9 * heavy) * cfg.snowfall;
         const maxN = Math.round((Q() >= 2 ? 220 : Q() === 1 ? 140 : 70) * Math.min(1.6, amt));
         const vl = view.Ca, vt = view.Da, vr = view.Ha, vb = view.Ga, W = vr - vl, H = vb - vt;
@@ -3622,7 +4289,7 @@ void main(void) {
             glw.ld(0);
             glw.wc(null);
         }
-        const amt = S.cold * cfg.frost;
+        const amt = S.cold * cfg.frost * (S.zoomFx !== undefined ? S.zoomFx : 1);   // (round 57e: gone zoomed out)
         S.frostNow = amt;
         if (amt < 0.02) return;
         const w = glw.width | 0, h = glw.height | 0;
@@ -4111,8 +4778,1786 @@ void main(void) {
     }
 
     // Called before every layer draws (or is skipped) while the Map is drawn.
+    // ---------------------------------------------------------------
+    // (round 56) EFFECTS - particles with a little physics (gore, bullet impacts, explosions), blood pools, shock rings, the
+    // flashlight's shadows (in gatherLights / drawShadows). The user: "do your top 5, gore on by default". Driven by what the
+    // game itself makes; no game code changed, nothing sent (each screen draws its own):
+    //   t317  a round hitting a wall or obstacle (the game's impact puff)     -> dust, chips, sparks back towards the shooter
+    //   t528  a round hitting a body (its blood splat)                        -> a blood spray along the shot, drops landing as splats
+    //   t510  the headshot icon (the 12 headshot rules of Bullets_dmg_deal)   -> a bigger spray and mist; if its target (the aim
+    //         target t1057 under it) is gone within 0.8 s - the headshot killed - the head bursts: gibs, drops, red mist, a pool
+    //   t268 / t269 / t869 explosions, t278 in water, t772 acid, t1864 a blood burst -> a shock ring, debris, sparks, smoke, a flash
+    // A particle lives in world px: a ground point (x, y) and a height z above it (drawn at y - z); gravity pulls z down, it
+    // bounces and settles; a landed blood drop becomes a splat on the ground. Caps follow the quality (phones fewer).
+    // ---------------------------------------------------------------
+    const FX_WATCH = { t317: 'impact', t528: 'blood', t510: 'head', t268: 'blast', t269: 'blast', t869: 'blast', t278: 'splash', t772: 'acid', t1864: 'burst', t263: 'muzzle' };   // (round 57: t263 the muzzle flash - smoke, barrel heat, crows)
+    // colour buckets (one tint change each)
+    const FX_COL = [
+        [0.40, 0.02, 0.02],  // 0 blood, dark
+        [0.60, 0.05, 0.04],  // 1 blood
+        [0.74, 0.20, 0.17],  // 2 flesh, light
+        [0.32, 0.04, 0.04],  // 3 flesh, dark
+        [0.56, 0.51, 0.43],  // 4 dust, light
+        [0.36, 0.32, 0.27],  // 5 dust / chips, dark
+        [0.24, 0.23, 0.22],  // 6 smoke
+        [1.00, 0.78, 0.38],  // 7 sparks, flash (added)
+        [0.45, 0.82, 0.25],  // 8 acid
+        [0.78, 0.86, 0.96],  // 9 water spray
+        [0.30, 0.22, 0.15],  // 10 dirt
+        [0.62, 0.62, 0.60],  // 11 (round 57) light smoke
+        [0.93, 0.95, 1.00],  // 12 snow kicked up
+        [0.74, 0.64, 0.47],  // 13 sand / sawdust
+        [0.05, 0.05, 0.06],  // 14 crows
+        [0.52, 0.36, 0.19],  // 15 wood splinters
+        [0.05, 0.045, 0.04], // 16 scorch
+        [1.00, 0.97, 0.85],  // 17 metal sparks, the ping
+        [0.62, 0.72, 0.85],  // 18 water drops
+        [0.82, 0.90, 0.98],  // 19 foam (wakes)
+        [0.10, 0.18, 0.05],  // 20 acid scorch
+        [0.40, 0.82, 1.00],  // 21 (round 65) Yamato cyan
+        [0.86, 0.96, 1.00],  // 22 (round 65) white-blue core
+        [0.16, 0.38, 1.00]   // 23 (round 65) deep blue embers
+    ];
+    S.fx = []; S.fxDecals = []; S.fxWaves = []; S.fxFlash = []; S.fxSeen = new Map(); S.fxIcons = [];
+    const FX_G = 420;   // gravity on the height (world px / s²)
+    const fxCap = () => (Q() >= 2 ? 520 : Q() === 1 ? 320 : 160);
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    function fxPart(kind, x, y, z, vx, vy, vz, col, size, life) {
+        if (S.fx.length >= fxCap()) S.fx.shift();
+        const o = { kind, x, y, z, vx, vy, vz, col, size, life, age: 0, rest: -1 };
+        S.fx.push(o);
+        return o;
+    }
+    function fxDecal(x, y, size, col, grow, life) {
+        if (S.fxDecals.length >= (Q() >= 1 ? 160 : 80)) S.fxDecals.shift();
+        S.fxDecals.push({ x, y, size, col, grow, life, age: 0, rot: Math.random() * 6.283, sq: rnd(0.55, 0.85) });
+    }
+    // a round on a wall: (ux, uy) the shot's way - the bits fly back towards the shooter. (round 57) by what it hit: metal (cars,
+    // barrels, gates, sheets) sparks bright and pings, wood throws splinters and sawdust, the rest dust, chips and a few sparks
+    function fxImpact(x, y, ux, uy) {
+        const k = Math.min(2, +cfg.impacts || 0); if (k <= 0) return;
+        const bx = -ux, by = -uy;
+        let m = 'stone'; try { m = fxMaterial(x, y); } catch (e) {}
+        if (m === 'metal') {
+            for (let i = 0; i < Math.round(9 * k); i++) fxPart('spark', x, y, rnd(5, 14), bx * rnd(80, 220) + rnd(-90, 90), by * rnd(80, 220) + rnd(-90, 90), rnd(30, 110), i % 3 === 0 ? 17 : 7, 1, rnd(0.15, 0.4));
+            for (let i = 0; i < Math.round(2 * k); i++) fxPart('chip', x, y, rnd(4, 10), bx * rnd(30, 80) + rnd(-30, 30), by * rnd(30, 80) + rnd(-30, 30), rnd(40, 100), 5, 2, rnd(2, 4));
+            S.fxFlash.push({ x, y, age: 0, life: 0.1, r: 18, col: 17, small: true });
+            S.fxImpactMetal = (S.fxImpactMetal || 0) + 1;
+        } else if (m === 'wood') {
+            for (let i = 0; i < Math.round(6 * k); i++) fxPart('chip', x, y, rnd(4, 12), bx * rnd(40, 120) + rnd(-40, 40), by * rnd(40, 120) + rnd(-40, 40), rnd(50, 130), 15, rnd(2, 4.5), rnd(5, 9));
+            for (let i = 0; i < Math.round(2 * k); i++) fxPart('puff', x, y, rnd(4, 10), bx * rnd(8, 20) + rnd(-6, 6), by * rnd(8, 20) + rnd(-6, 6), rnd(6, 14), 13, rnd(4, 7), rnd(0.4, 0.7));
+            S.fxImpactWood = (S.fxImpactWood || 0) + 1;
+        } else {
+            for (let i = 0; i < Math.round(3 * k); i++) fxPart('puff', x, y, rnd(4, 10), bx * rnd(8, 24) + rnd(-8, 8), by * rnd(8, 24) + rnd(-8, 8), rnd(6, 16), 4 + (i & 1), rnd(5, 9), rnd(0.5, 0.9));
+            for (let i = 0; i < Math.round(4 * k); i++) fxPart('chip', x, y, rnd(4, 12), bx * rnd(30, 90) + rnd(-30, 30), by * rnd(30, 90) + rnd(-30, 30), rnd(40, 110), 5, rnd(2, 3.5), rnd(3, 6));
+            for (let i = 0; i < Math.round(3 * k); i++) fxPart('spark', x, y, rnd(5, 12), bx * rnd(60, 170) + rnd(-60, 60), by * rnd(60, 170) + rnd(-60, 60), rnd(20, 80), 7, 1, rnd(0.12, 0.28));
+        }
+        S.fxImpacts = (S.fxImpacts || 0) + 1;
+    }
+    // a round in a body: drops along the shot (landing as splats) and a little red mist
+    // (round 57e) p: the round's power 0..1 (fxShotPower) - a .22 a few drops, an anti-materiel round the full spray
+    function fxBlood(x, y, ux, uy, n, mist, p) {
+        const k = Math.min(2, +cfg.gore || 0); if (k <= 0) return;
+        p = p === undefined ? 1 : p; const sp = 0.55 + 0.45 * p;
+        const walls = fxWallsNear(x, y, 150);   // (round 57) drops flying into a wall stick to it
+        for (let i = 0; i < Math.max(2, Math.round(n * k * p)); i++) { const s = rnd(30, 120) * sp; const o = fxPart('drop', x, y, rnd(8, 16), ux * s + rnd(-28, 28), uy * s + rnd(-28, 28), rnd(10, 80), i % 3 === 0 ? 0 : 1, rnd(2, 3.5), 3); if (walls) o.walls = walls; }
+        for (let i = 0; i < Math.max(1, Math.round(mist * 2 * k * p)); i++) fxPart('puff', x + rnd(-5, 5), y + rnd(-5, 5), rnd(8, 16), ux * rnd(10, 40) * sp + rnd(-10, 10), uy * rnd(10, 40) * sp + rnd(-10, 10), rnd(-2, 4), 1, rnd(4, 7) * sp, rnd(0.3, 0.6));
+        S.fxBloods = (S.fxBloods || 0) + 1;
+    }
+    // a head bursting (a headshot that kills): gibs and drops thrown out along the shot, a cloud of red mist, a pool spreading
+    function fxHeadBurst(x, y, ux, uy, hz, p) {
+        const k = Math.min(2, +cfg.gore || 0); if (k <= 0) return;
+        p = p === undefined ? 1 : p; const sp = 0.55 + 0.45 * p;   // (round 57e) the round's power
+        hz = hz === undefined ? 18 : hz;   // (the head's height over (x, y); about head height on the game's sprites)
+        for (let i = 0; i < Math.max(3, Math.round(14 * k * p)); i++) { const a = Math.random() * 6.283, s = rnd(40, 150) * sp; fxPart('gib', x, y, hz, Math.cos(a) * s * 0.6 + ux * s * 0.7, Math.sin(a) * s * 0.6 + uy * s * 0.7, rnd(60, 170), i % 3 === 0 ? 2 : 3, rnd(3, 5), rnd(10, 16)); }
+        const walls = fxWallsNear(x, y, 170);   // (round 57)
+        for (let i = 0; i < Math.max(4, Math.round(26 * k * p)); i++) { const a = Math.random() * 6.283, s = rnd(30, 140) * sp; const o = fxPart('drop', x, y, hz, Math.cos(a) * s * 0.5 + ux * s, Math.sin(a) * s * 0.5 + uy * s, rnd(30, 140), i & 1, rnd(2, 3.5), 3); if (walls) o.walls = walls; }
+        for (let i = 0; i < Math.max(3, Math.round(14 * k * p)); i++) fxPart('puff', x + rnd(-6, 6), y + rnd(-6, 6), hz + rnd(-4, 4), ux * rnd(10, 45) + rnd(-18, 18), uy * rnd(10, 45) + rnd(-18, 18), rnd(0, 12), i % 2, rnd(5, 9), rnd(0.5, 0.9));
+        fxDecal(x + ux * 8, y + uy * 8, rnd(20, 28) * (0.55 + 0.45 * p), 0, 1.6, 70);
+        S.fxBursts = (S.fxBursts || 0) + 1;
+        S.fxLastBurstP = p;
+    }
+    // an explosion: one per blast (the game makes several pieces at once) - a shock ring, debris and sparks, smoke (spray in water)
+    function fxBlast(x, y, kind) {
+        const k = Math.min(2, +cfg.blasts || 0); if (k <= 0) return;
+        if (kind === 'acid') return fxAcidPuff(x, y, k);   // (round 59) a hazmat's burst: small, no shock ring
+        if (S.fxWaves.some(w => w.age < 0.3 && Math.hypot(w.x - x, w.y - y) < 70)) return;
+        if (S.fxWaves.length >= 4) S.fxWaves.shift();
+        const acid = kind === 'acid', wet = kind === 'splash';
+        S.fxWaves.push({ x, y, age: 0, life: 0.5, R: 200, s: 0.45 });   // (round 59: was R 330, bend 1, 0.7 s - too much)
+        S.fxFlash.push({ x, y, age: 0, life: 0.35, r: wet ? 80 : 120, col: wet ? 9 : 7 });
+        const col = wet ? 9 : acid ? 8 : 10;
+        for (let i = 0; i < Math.round(14 * k); i++) { const a = Math.random() * 6.283, s = rnd(60, 220); fxPart('chip', x, y, rnd(2, 8), Math.cos(a) * s, Math.sin(a) * s * 0.75, rnd(90, 260), i % 4 === 0 ? 5 : col, rnd(2.5, 5), rnd(6, 10)); }
+        for (let i = 0; i < Math.round(10 * k); i++) { const a = Math.random() * 6.283, s = rnd(80, 260); fxPart('spark', x, y, rnd(4, 14), Math.cos(a) * s, Math.sin(a) * s * 0.75, rnd(40, 160), acid ? 8 : wet ? 9 : 7, 1, rnd(0.2, 0.5)); }
+        if (!wet) for (let i = 0; i < Math.round(7 * k); i++) { const a = Math.random() * 6.283, s = rnd(10, 45); fxPart('puff', x + Math.cos(a) * 10, y + Math.sin(a) * 8, rnd(4, 14), Math.cos(a) * s, Math.sin(a) * s * 0.7, rnd(6, 16), acid ? 8 : 6, rnd(20, 36), rnd(2.5, 4.5)); }
+        else for (let i = 0; i < Math.round(16 * k); i++) { const a = Math.random() * 6.283, s = rnd(20, 90); fxPart('drop', x, y, 4, Math.cos(a) * s, Math.sin(a) * s, rnd(80, 200), 9, rnd(2, 3.5), 2); }
+        S.fxBlasts = (S.fxBlasts || 0) + 1;
+        // (round 57) a scorch mark; the trees around shake; bodies laid down here now are charred; the crows take off
+        if (!wet) fxScorch(x, y, acid);
+        if (S.fxShakes.length >= 6) S.fxShakes.shift();
+        S.fxShakes.push({ x, y, age: 0, R: 260, amp: 0.8 });   // (round 59: R 360 -> 260)
+        S.fxBlastAt.push({ x, y, t: S.fs ? S.fs.t : 0 }); if (S.fxBlastAt.length > 8) S.fxBlastAt.shift();
+        if (+cfg.birds > 0) fxCrows(x, y, S.fs ? S.fs.t : 0);
+    }
+    // (round 59) a hazmat zombie's burst (t772): the game's sprite is the explosion - here only a hint: a small green flash, a few green
+    // puffs and drops; one per 1.5 s within 120 px
+    function fxAcidPuff(x, y, k) {
+        const t = S.fs ? S.fs.t : 0;
+        S.fxAcidAt = (S.fxAcidAt || []).filter(a => t - a.t < 1.5);
+        if (S.fxAcidAt.some(a => Math.hypot(a.x - x, a.y - y) < 120)) return;
+        S.fxAcidAt.push({ x, y, t });
+        S.fxFlash.push({ x, y, age: 0, life: 0.25, r: 40, col: 8 });
+        for (let i = 0; i < Math.round(4 * k); i++) { const a = Math.random() * 6.283, sp = rnd(8, 26); fxPart('puff', x + Math.cos(a) * 6, y + Math.sin(a) * 5, rnd(4, 10), Math.cos(a) * sp, Math.sin(a) * sp * 0.7, rnd(6, 12), 8, rnd(8, 14), rnd(0.9, 1.5)); }
+        for (let i = 0; i < Math.round(5 * k); i++) { const a = Math.random() * 6.283, sp = rnd(30, 90); fxPart('drop', x, y, rnd(3, 8), Math.cos(a) * sp, Math.sin(a) * sp * 0.75, rnd(60, 140), 8, rnd(1.5, 2.5), 1.5); }
+        S.fxAcidPuffs = (S.fxAcidPuffs || 0) + 1;
+    }
+    function fxTypes(rt) {
+        if (S.fxTypesRt === rt && S.fxTypes) return S.fxTypes;
+        S.fxTypesRt = rt;
+        S.fxTypes = typesOf(rt).filter(t => t && FX_WATCH[t.name]).map(t => ({ t, kind: FX_WATCH[t.name] }));
+        // the bodies a kill lays down: the people's t813 (players, bandits, companions - its animation is the skin) and every sprite
+        // with die animations (the infected's death sprites, t598 ...) - not the animals'
+        S.fxBodies = typesOf(rt).filter(t => t && t.qd && !FX_ANIMAL_BODIES.has(t.name) && (t.name === 't813' || t.qd.some(a => a && /^die/i.test(a.name || ''))));
+        return S.fxTypes;
+    }
+    // (round 56) a headshot kill cuts the head off the body. The animals' death sprites (wolf, deer x2, rabbit, dog, bear, chicken /
+    // pig) never are
+    const FX_ANIMAL_BODIES = new Set(['t477', 't480', 't617', 't728', 't894', 't1000', 't1223']);
+    const FULL_RECT = { left: 0, top: 0, right: 1, bottom: 1 };
+    let fxPixCv = null;
+    function fxFramePixels(f) {   // one animation frame's RGBA (its own art pixels)
+        const w = f.width | 0, h = f.height | 0, img = f.N; if (!img || w <= 0 || h <= 0) return null;
+        if (!fxPixCv) fxPixCv = document.createElement('canvas');
+        fxPixCv.width = w; fxPixCv.height = h;
+        const g = fxPixCv.getContext('2d', { willReadFrequently: true }); g.clearRect(0, 0, w, h);
+        if (f.jk) g.drawImage(img, f.Wj || 0, f.Xj || 0, w, h, 0, 0, w, h); else g.drawImage(img, 0, 0, w, h);
+        return g.getImageData(0, 0, w, h).data;
+    }
+    // where the head is on each frame of a death animation (frame px, cached on the animation): frame 0 stands - its head is the top
+    // 30% of the figure; those colours (hair, skin, hat, hood) against the rest of the body are looked for on the later frames, the
+    // best (2r+1)-px window near the last frame's head, the head the centre of its head colours. null: not a figure (or unreadable)
+    function fxHeadsOf(anim) {
+        if (anim.__mdzHeads !== undefined) return anim.__mdzHeads;
+        let out = null;
+        try {
+            const fr = anim.frames, px = fr.map(fxFramePixels), f0 = fr[0], d0 = px[0];
+            const key = (d, i) => ((d[i] >> 4) << 8) | ((d[i + 1] >> 4) << 4) | (d[i + 2] >> 4);
+            const mid = (d, w, h) => {   // [middle x, middle y, long axis x, y]
+                let x0 = 0, y0 = 0, n = 0; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] >= 200) { x0 += x + 0.5; y0 += y + 0.5; n++; }
+                if (!n) return [w / 2, h / 2, 0, 1, -1, 1];
+                x0 /= n; y0 /= n; let a = 0, b = 0, c = 0;
+                for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] >= 200) { const dx = x + 0.5 - x0, dy = y + 0.5 - y0; a += dx * dx; b += dx * dy; c += dy * dy; }
+                const th = 0.5 * Math.atan2(2 * b, a - c), vx = Math.cos(th), vy = Math.sin(th); let p0 = 0, p1 = 0;
+                for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] >= 200) { const t = (x + 0.5 - x0) * vx + (y + 0.5 - y0) * vy; if (t < p0) p0 = t; if (t > p1) p1 = t; }
+                return [x0, y0, vx, vy, p0, p1];   // (p0 / p1: the figure's two ends along it)
+            };
+            if (d0) {
+                const w0 = f0.width | 0, h0 = f0.height | 0;
+                let top = h0, bot = -1;
+                for (let y = 0; y < h0; y++) for (let x = 0; x < w0; x++) if (d0[(y * w0 + x) * 4 + 3] >= 200) { if (y < top) top = y; if (y > bot) bot = y; }
+                if (bot - top >= 8) {
+                    const hh = Math.max(5, Math.round((bot - top + 1) * 0.3)), Hc = new Map(), Bc = new Map();
+                    let sx = 0, sy = 0, sn = 0;
+                    for (let y = top; y <= bot; y++) for (let x = 0; x < w0; x++) {
+                        const i = (y * w0 + x) * 4; if (d0[i + 3] < 200) continue; const k = key(d0, i);
+                        if (y < top + hh) { Hc.set(k, (Hc.get(k) || 0) + 1); sx += x; sy += y; sn++; } else Bc.set(k, (Bc.get(k) || 0) + 1);
+                    }
+                    const wt = k => { const a = Hc.get(k) || 0; return a ? a / (a + 1.5 * (Bc.get(k) || 0)) : 0; };
+                    const r = Math.max(3, hh * 0.55), R = Math.round(r), m0 = mid(d0, w0, h0);
+                    out = [{ x: sx / sn + 0.5, y: sy / sn + 0.5, r, bx: m0[0], by: m0[1] }];
+                    for (let k = 1; k < fr.length; k++) {
+                        const d = px[k], fk = fr[k], w = fk.width | 0, h = fk.height | 0, last = out[k - 1];
+                        if (!d || w <= 2 * R || h <= 2 * R) { out.push(last); continue; }
+                        const mk = mid(d, w, h);
+                        const W = new Float32Array(w * h), O = new Uint8Array(w * h);
+                        for (let i = 0; i < w * h; i++) if (d[i * 4 + 3] >= 200) { O[i] = 1; W[i] = wt(key(d, i * 4)); }
+                        let best = -1e9, bx = R, by = R;
+                        for (let cy = R; cy < h - R; cy++) for (let cx = R; cx < w - R; cx++) {
+                            let sc = 0, op = 0; for (let y = cy - R; y <= cy + R; y++) for (let x = cx - R; x <= cx + R; x++) { sc += W[y * w + x]; op += O[y * w + x]; }
+                            // (a head moves a few px a frame, and is at an end of the figure: long dark hair also matches dark trousers)
+                            const ax = (cx + 0.5 - mk[0]) * mk[2] + (cy + 0.5 - mk[1]) * mk[3];   // (along the long axis: the head is at one end)
+                            // (a turned head has few of frame 0's colours: the geometry decides then - at an end, inside the figure)
+                            const L = ax >= 0 ? mk[5] : -mk[4], end = Math.max(0, Math.min(1, Math.abs(ax) / Math.max(1, L - 0.8 * R)));
+                            sc += 12 * end - 4 * (1 - op / ((2 * R + 1) * (2 * R + 1))) - 0.2 * Math.hypot(cx + 0.5 - last.x, cy + 0.5 - last.y);
+                            if (sc > best) { best = sc; bx = cx; by = cy; }
+                        }
+                        let mx = 0, my = 0, m = 0;
+                        for (let y = by - R; y <= by + R; y++) for (let x = bx - R; x <= bx + R; x++) { const v = W[y * w + x] + 0.35 * O[y * w + x]; mx += v * (x + 0.5); my += v * (y + 0.5); m += v; }   // (its colours, and the figure: a turned head)
+                        out.push(m > 0.5 ? { x: mx / m, y: my / m, r, bx: mk[0], by: mk[1] } : Object.assign({}, last, { bx: mk[0], by: mk[1] }));
+                    }
+                }
+            }
+        } catch (e) { out = null; S.fxCutError = String(e && e.message || e); }
+        anim.__mdzHeads = out;
+        return out;
+    }
+    // a cut body's own draw (the Sprite's drawGL, nb): the cut program round the game's own draw of it. A recycled instance (the
+    // game reuses destroyed objects) is not the cut body - its own draw back
+    function fxCutDraw(inst, glw) {
+        const proto = Object.getPrototypeOf(inst).nb;
+        const cut = inst.__mdzCut === inst.uid, burnt = inst.__mdzChar === inst.uid;
+        if (!cut && !burnt) { delete inst.nb; return proto.call(inst, glw); }
+        const f = inst.mc, an = inst.ab, on = cfg.enabled && f;
+        const heads = cut && an && on && Math.min(2, +cfg.gore || 0) > 0 ? fxHeadsOf(an) : null;
+        const hd = heads && heads[Math.min(heads.length - 1, Math.max(0, inst.Y | 0))];
+        const ch = burnt && on && +cfg.blasts > 0 ? 1 : 0;   // (round 57) charred by an explosion
+        if (!hd && !ch) return proto.call(inst, glw);
+        let p = null; try { p = program(glw, 'cut'); } catch (e) { S.fxCutError = String(e && e.message || e); }
+        if (!p || !p.loc.uCut) return proto.call(inst, glw);
+        const gl = glw.T, R = f.jk && f.Ct ? f.Ct : FULL_RECT;
+        glw.ld(p.idx); glw.hf();
+        gl.uniform4f(p.loc.uRect, R.left, R.top, R.right, R.bottom); gl.uniform2f(p.loc.uSize, f.width, f.height);
+        if (hd) { gl.uniform3f(p.loc.uCut, hd.x, hd.y, hd.r); if (p.loc.uBody) gl.uniform2f(p.loc.uBody, hd.bx, hd.by); }
+        else { gl.uniform3f(p.loc.uCut, -1000, -1000, 0); if (p.loc.uBody) gl.uniform2f(p.loc.uBody, 0, 0); }
+        if (p.loc.uChar) gl.uniform2f(p.loc.uChar, ch, ch ? Math.max(0, 1 - ((S.fs ? S.fs.t : 0) - (inst.__mdzCharT || 0)) / 8) : 0);
+        proto.call(inst, glw);
+        glw.hf(); glw.ld(0);
+        S.fxCutDrawn = (S.fxCutDrawn || 0) + 1;
+    }
+    // cut a body's head off: its draw swapped, the head bursting where it is on the body's frame now (the frame's corner quad Wb)
+    function fxDecap(inst, ic, noBurst) {
+        if (inst.__mdzCut === inst.uid || FX_ANIMAL_BODIES.has(inst.type && inst.type.name)) return false;   // (never an animal)
+        const an = inst.ab, heads = an ? fxHeadsOf(an) : null, f = inst.mc; if (!heads || !f) return false;
+        inst.__mdzCut = inst.uid;
+        inst.nb = function (glw) { fxCutDraw(this, glw); };
+        const hd = heads[Math.min(heads.length - 1, Math.max(0, inst.Y | 0))];
+        let wx = inst.x, wy = inst.y;
+        try { if (inst.la) inst.la(); const q = inst.Wb, u = hd.x / f.width, v = hd.y / f.height; wx = q.eb + (q.Kb - q.eb) * u + (q.wb - q.eb) * v; wy = q.fb + (q.Lb - q.fb) * u + (q.xb - q.fb) * v; } catch (e) { }
+        const hz = Math.max(0, Math.min(30, inst.y - wy));   // (the head's height over the body's spot: a standing first frame)
+        if (!noBurst) fxHeadBurst(wx, wy + hz, ic.ux, ic.uy, hz, ic.p === undefined ? 1 : ic.p);   // (round 57e: as hard as the round)
+        S.fxCuts = (S.fxCuts || 0) + 1;
+        return true;
+    }
+    // the shot's way at (x, y): from this player (a hit far from them - another shooter's: any way)
+    function fxShotDir(rt, x, y) {
+        const T = typesOf(rt)[193], me = T && instancesOf(T)[0];
+        if (me) { const dx = x - me.x, dy = y - me.y, d = Math.hypot(dx, dy); if (d > 4 && d < 900) return [dx / d, dy / d]; }
+        const a = Math.random() * 6.283; return [Math.cos(a), Math.sin(a)];
+    }
+    // new instances of the watched types this frame -> effects. The first frame of a layout (and a pause) only learns what is there
+    // (round 57e) the rounds in flight (family t1031: v0 = damage) this frame and the last: the one by a blood splat is the one that hit
+    function fxTrackShots(rt, view) {
+        if (!S.bulletFam || S.bulletFamRt !== rt) { S.bulletFamRt = rt; S.bulletFam = typesOf(rt).find(t => t && t.name === 't1031') || null; }
+        const F = S.bulletFam; S.shotPrev = S.shotNow || []; S.shotNow = [];
+        if (!F || !(F.Vf >= 0)) return;
+        const vl = view.Ca - 200, vt = view.Da - 200, vr = view.Ha + 200, vb = view.Ga + 200;
+        for (const T of F.fg || []) {
+            const off = T.ro ? T.ro[F.Vf] : -1; if (!(off >= 0)) continue;
+            for (const b of instancesOf(T)) { if (b && b.x > vl && b.x < vr && b.y > vt && b.y < vb && b.cc) S.shotNow.push({ x: b.x, y: b.y, d: +b.cc[off] || 0 }); }
+        }
+    }
+    function fxShotPower(x, y) {
+        let best = null, bd = 90;
+        for (const L of [S.shotNow || [], S.shotPrev || []]) for (const b of L) { const d = Math.hypot(b.x - x, b.y - y); if (d < bd) { bd = d; best = b; } }
+        const p = best && best.d > 0 ? Math.max(0.15, Math.min(1, Math.pow(best.d / 340, 0.6))) : 0.3;
+        S.fxLastPower = +p.toFixed(2);
+        return p;
+    }
+    function fxWatch(rt, fs, view) {
+        try { fxTrackShots(rt, view); } catch (e) { S.shotNow = []; }
+        const seen = S.fxSeen, frame = S.frameNo, quiet = S.fxLayout !== S.layoutRef || frame - (S.fxLastFrame || 0) > 30;
+        S.fxLayout = S.layoutRef; S.fxLastFrame = frame;
+        const vl = view.Ca - 120, vt = view.Da - 120, vr = view.Ha + 120, vb = view.Ga + 120;
+        for (const { t, kind } of fxTypes(rt)) for (const i of instancesOf(t)) {
+            if (!i) continue;
+            const was = seen.get(i.uid); seen.set(i.uid, frame);
+            if (was !== undefined || quiet) continue;
+            if (i.x < vl || i.x > vr || i.y < vt || i.y > vb) continue;   // (off the screen, or a template parked off the map)
+            const L = i.C; if (L && /^GUI|^Gui/.test(L.name || '')) continue;
+            const [ux, uy] = fxShotDir(rt, i.x, i.y);
+            if (kind === 'impact') fxImpact(i.x, i.y, ux, uy);
+            else if (kind === 'blood') { fxBlood(i.x, i.y, ux, uy, 7, 2, fxShotPower(i.x, i.y)); try { fx2Wound(rt, i.x, i.y); } catch (e) {} }   // (round 57: the one hit bleeds a trail)
+            else if (kind === 'muzzle') fxMuzzle(i);   // (round 57)
+            else if (kind === 'head') {
+                const hp = fxShotPower(i.x, i.y);   // (round 57e) the round's power: this spray, and the head burst if it kills
+                fxBlood(i.x, i.y, ux, uy, 12, 4, hp);
+                // remembered a second: a kill lays its body down in the same tick (an infected) or a moment after (a person's t813) -
+                // the icon is made where the round hit, measured up to 83 px from the body
+                S.fxIcons.push({ x: i.x, y: i.y, ux, uy, t: fs.t, p: hp });
+                S.fxHeadshots = (S.fxHeadshots || 0) + 1;
+            }
+            else if (kind === 'burst') { fxBlood(i.x, i.y, ux, uy, 6, 2, fxShotPower(i.x, i.y)); S.fxFangerHits = (S.fxFangerHits || 0) + 1; }   // (round 59) the Blood Fanger's hit: blood only (was an acid blast - the green smoke)
+            else fxBlast(i.x, i.y, kind);
+        }
+        // the bodies laid down: one new near a headshot icon of the last second (a person's: anim id_N, an infected's: a die anim -
+        // never a live one walking in) is a headshot kill - its head off. Not the animals' (FX_ANIMAL_BODIES)
+        if (S.fxIcons.length) S.fxIcons = S.fxIcons.filter(c => fs.t - c.t < 1.0);
+        // (round 57) every body laid down: a blood pool spreading under it (never the animals' - not in fxBodies), charred if an
+        // explosion just went off by it; near a headshot icon: the head off
+        for (const t of S.fxBodies || []) for (const i of instancesOf(t)) {
+            if (!i) continue;
+            const was = seen.get(i.uid); seen.set(i.uid, frame);
+            if (was !== undefined || quiet) continue;
+            const an = i.ab && i.ab.name || '';
+            if (!(t.name === 't813' ? /^id_/.test(an) : /^die/i.test(an))) continue;
+            if (i.x < vl - 300 || i.x > vr + 300 || i.y < vt - 300 || i.y > vb + 300) continue;
+            try { fxBodyLaid(i, fs); } catch (e) { S.fx2Error = 'body: ' + String(e && e.message || e); }
+            if (!S.fxIcons.length) continue;
+            let bi = -1, bd = 120;
+            S.fxIcons.forEach((c, k) => { const d = Math.hypot(c.x - i.x, c.y - i.y); if (d < bd) { bd = d; bi = k; } });
+            if (bi < 0 || Math.min(2, +cfg.gore || 0) <= 0) continue;
+            if (fxDecap(i, S.fxIcons[bi])) S.fxIcons.splice(bi, 1);
+        }
+        // forget what is gone (now and then)
+        if (frame % 120 === 0) for (const [u, f] of seen) if (frame - f > 2) seen.delete(u);
+    }
+    // ---------------------------------------------------------------
+    // (round 57, 57b fixes) MORE EFFECTS - the user: "do all of them" (the list after round 56). Still driven by what the game shows; local to
+    // this screen, nothing sent. Pixel art as the rest (ART-px squares, blocky discs):
+    //   material impacts (fxMaterial: the smallest box hit - vehicles / metal images spark, wood splinters), blood drops sticking to
+    //   walls (t345 / t348 boxes), trails from the wounded (a t528 hit marks the one hit; the player's hits and low blood), a pool
+    //   under every body laid down (fxBodies: never animals), charred bodies + scorch marks (a body laid within 1.5 s / 190 px of an
+    //   explosion), muzzle smoke + barrel heat (t263), smoke from fires (t900 / t901 ...) and burning cars (t819 smoking), heat haze
+    //   (drawHaze), drips from roof edges (b_* buildings) in and after rain, wakes in water (t208 tiles), snow / sand kicked up (the
+    //   footprints), grass pushed aside / trees shaking (bendExtra in the wind sway), crows off the trees (SWAY tree / pine) at gunfire
+    //   and blasts ((round 57d) no lit windows: no electricity left), hits shown on the screen edge they came from
+    //   (hurtFrom), radiation (radiationAt: in a t1113 zone or the game's overlay t866)
+    // ---------------------------------------------------------------
+    S.fxPools = []; S.fxScorch = []; S.fxWall = []; S.fxRings = []; S.fxCrows = []; S.fxShakes = []; S.fxHeat = []; S.haze = [];
+    S.fxBlastAt = []; S.fxWounds = new Map(); S.wakeTrack = new Map(); S.pushers = []; S.testSmokes = [];
+    const FX2_TREES = new Set(Object.keys(SWAY_SPRITES).filter(n => SWAY_SPRITES[n] === 'tree' || SWAY_SPRITES[n] === 'pine'));
+    const FX2_HIT_LAYERS = { vehicles: 1, Buildings: 1, Buildings_bg: 1, Obstacle_enviroment: 1, Trees: 1, Forests: 1, static_cars: 1 };
+    // (round 57b) matched against the picture's name without its '-sheetN.png'
+    const MAT_METAL = /car|truck|bus|tank|uaz|humvee|hummer|barrel|gate|metal|container|garage|hangar|plate|iron|steel|tractor|boat|heli|plane|kiosk|fridge|locker|safe|pipe|tower|antenna|generator|hammer|osv|btr|bmp/i;
+    const MAT_WOOD = /wood|plank|log|tree|stump|fence|crate|box|cabin|shack|barn|tent|deer_stand|pallet|table|chair|bench|shelf|cupboard|wardrobe|door|branch|bush/i;
+    const fx2Fail = (what, e, glw) => {
+        S.fx2Error = what + ': ' + String(e && e.message || e);
+        try { glw.hf(); glw.ay(); glw.ld(0); glw.wc(null); glw.Oe(1); const t = S.layoutRef && typeof S.layoutRef.el === 'function' ? S.layoutRef.el() : null; glw.le(t); } catch (x) {}
+        console.warn('[MDZ Lighting] effect off:', S.fx2Error);
+    };
+    function imgOf(i) { const s = i && i.mc && i.mc.N && i.mc.N.src; return s ? s.split('/').pop().replace(/-sheet\d+\.png$|\.png$/i, '') : ''; }
+    // what a round hit at (x, y): the smallest box there on the standing layers
+    function fxMaterial(x, y) {
+        if (!S.layoutRef) return 'stone';
+        let best = null, bd = 1e12;
+        for (const L of layersOf(S.layoutRef)) {
+            if (!L || !L.visible || !FX2_HIT_LAYERS[L.name]) continue;
+            for (const i of instancesOf(L)) {
+                if (!i || (!i.visible && L.name !== 'vehicles') || Math.abs(i.x - x) > 300 || Math.abs(i.y - y) > 300) continue;   // (57b: a car's body is invisible)
+                if (typeof i.la === 'function') i.la();
+                const b = i.ka; if (!b || x < b.left - 4 || x > b.right + 4 || y < b.top - 4 || y > b.bottom + 4) continue;
+                const a = Math.abs((b.right - b.left) * (b.bottom - b.top));
+                if (a < bd) { bd = a; best = i; }
+            }
+        }
+        if (!best) return 'stone';
+        if (best.C && best.C.name === 'vehicles') return 'metal';
+        const n = imgOf(best);
+        return MAT_METAL.test(n) ? 'metal' : MAT_WOOD.test(n) ? 'wood' : 'stone';
+    }
+    // the walls around (x, y): the line of sight's / bullets' blocks t345 and the walls and doorway plugs t348 (their boxes)
+    function fxWallsNear(x, y, R) {
+        const rt = runtime(); if (!rt) return null;
+        if (!S.wallTypes || S.wallTypesRt !== rt) { S.wallTypesRt = rt; const ts = typesOf(rt); S.wallTypes = ['t345', 't348'].map(n => ts.find(t => t && t.name === n)).filter(Boolean); }
+        const out = [];
+        for (const T of S.wallTypes) for (const i of instancesOf(T)) {
+            if (!i || i.x < 0 || Math.abs(i.x - x) > R || Math.abs(i.y - y) > R) continue;
+            if (typeof i.la === 'function') i.la(); const b = i.ka; if (!b) continue;
+            out.push([b.left, b.top, b.right, b.bottom]);
+            if (out.length > 24) break;
+        }
+        return out.length ? out : null;
+    }
+    function fxInWall(p) { for (const w of p.walls) if (p.x >= w[0] && p.x <= w[2] && p.y >= w[1] && p.y <= w[3]) return true; return false; }
+    function fxWallSplat(p) {
+        if (S.fxWall.length >= 60) S.fxWall.shift();
+        S.fxWall.push({ x: p.x, y: p.y - Math.max(4, p.z), size: p.size * rnd(1.4, 2.4), col: p.col, age: 0, life: 90, run: rnd(2, 7) });
+        S.fxWallSplats = (S.fxWallSplats || 0) + 1;
+    }
+    function fxScorch(x, y, acid) {
+        if (S.fxScorch.length >= 12) S.fxScorch.shift();
+        S.fxScorch.push({ x, y, size: rnd(56, 76) * (acid ? 0.7 : 1), sq: rnd(0.6, 0.8), col: acid ? 20 : 16, age: 0, life: 240 });
+    }
+    function fxRing(x, y, R, life) {
+        if (S.fxRings.length >= 60) S.fxRings.shift();
+        S.fxRings.push({ x, y, r: R, life, age: 0, col: 19 });
+    }
+    // a body laid down: a pool spreading under it; charred if an explosion just went off by it
+    function fxBodyLaid(i, fs) {
+        if (typeof i.la === 'function') i.la();
+        const b = i.ka, cx = b ? (b.left + b.right) / 2 : i.x, cy = b ? (b.top + b.bottom) / 2 + (b.bottom - b.top) * 0.15 : i.y;
+        if (Math.min(2, +cfg.gore || 0) > 0) {
+            if (S.fxPools.length >= 50) S.fxPools.shift();
+            S.fxPools.push({ x: cx + rnd(-3, 3), y: cy, size: rnd(18, 26), col: 0, grow: rnd(7, 10), life: 180, age: -0.4, sq: rnd(0.5, 0.7) });
+            S.fxPoolsMade = (S.fxPoolsMade || 0) + 1;
+        }
+        if (+cfg.blasts > 0 && S.fxBlastAt.some(q => fs.t - q.t < 1.5 && Math.hypot(q.x - cx, q.y - cy) < 190)) {
+            i.__mdzChar = i.uid; i.__mdzCharT = fs.t; i.nb = function (glw) { fxCutDraw(this, glw); };
+            S.fxChars = (S.fxChars || 0) + 1;
+        }
+    }
+    // the one a round hit (the nearest person / infected to its blood splat) bleeds a trail for a while
+    function fx2Wound(rt, x, y, me) {
+        if (!(+cfg.gore > 0)) return;
+        const until = (S.fs ? S.fs.t : 0) + 30;
+        if (me) { S.fxWounds.set('me', { until, d: 0, x: null, y: null, drip: 0 }); return; }
+        if (!S.playerLayer) return;
+        let best = null, bd = 40;
+        for (const e of gatherEntities(rt, S.playerLayer)) { if (e.veh || !e.i) continue; const d = Math.hypot(e.x - x, e.y - y); if (d < bd) { bd = d; best = e; } }
+        if (best) S.fxWounds.set(best.me ? 'me' : best.i.uid, { until, d: 0, x: null, y: null, drip: 0 });
+    }
+    // a hit on the player: from the nearest one around (else anywhere) - the screen's blood edge, and a trail
+    function hurtFrom(rt, me) {
+        let best = null, bd = 520;
+        if (me && S.playerLayer) for (const e of gatherEntities(rt, S.playerLayer)) { if (e.me || e.veh || !e.i) continue; const d = Math.hypot(e.x - me.x, e.y - me.y); if (d > 6 && d < bd) { bd = d; best = e; } }
+        if (best) S.hurtDir = [(best.x - me.x) / bd, (best.y - me.y) / bd];
+        else { const a = Math.random() * 6.283; S.hurtDir = [Math.cos(a), Math.sin(a)]; }
+        S.hurtAmt = 1; S.hurtSeed = Math.random() * 40; S.hurtHits = (S.hurtHits || 0) + 1;
+        if (me) fx2Wound(rt, me.x, me.y, true);
+    }
+    // radiation where the player stands: 1 in a zone (t1113) or with the game's overlay (t866) up, fading out 120 px from a zone
+    function radiationAt(rt, p) {
+        if (!p || !(+cfg.screenFx > 0)) return 0;
+        if (!S.radType || S.radTypeRt !== rt) { S.radTypeRt = rt; const ts = typesOf(rt); S.radType = ts.find(T => T && T.name === 't1113') || null; S.radOverlay = ts.find(T => T && T.name === 't866') || null; }
+        for (const o of instancesOf(S.radOverlay)) if (o && o.visible && o.opacity > 0.05) return 1;
+        let best = 0;
+        for (const z of instancesOf(S.radType)) {
+            if (!z || !z.visible) continue;
+            if (typeof z.la === 'function') z.la(); const b = z.ka; if (!b) continue;
+            const dx = Math.max(b.left - p.x, 0, p.x - b.right), dy = Math.max(b.top - p.y, 0, p.y - b.bottom), d = Math.hypot(dx, dy);
+            best = Math.max(best, d === 0 ? 1 : clamp01(1 - d / 120) * 0.6);
+        }
+        return best;
+    }
+    // a shot (the game's muzzle flash t263, turned the way it fires): smoke, the barrel heating up, the crows
+    function fxMuzzle(i) {
+        const a = i.u || 0, cx = Math.cos(a), cy = Math.sin(a), x = i.x, y = i.y, t = S.fs ? S.fs.t : 0;
+        if (+cfg.smoke > 0) { const k = Math.min(2, +cfg.smoke); for (let j = 0; j < Math.round(2 * k); j++) fxPart('puff', x + cx * rnd(2, 8), y + cy * rnd(2, 8), rnd(6, 12), cx * rnd(6, 20) + rnd(-5, 5), cy * rnd(6, 20) + rnd(-5, 5), rnd(5, 12), 11, rnd(2.5, 4.5), rnd(0.7, 1.3)); }
+        if (+cfg.heat > 0) {
+            let h = S.fxHeat.find(q => Math.hypot(q.x - x, q.y - y) < 50);
+            if (!h) { if (S.fxHeat.length >= 8) S.fxHeat.shift(); S.fxHeat.push(h = { x, y, h: 0, t }); }
+            h.x = x; h.y = y; h.t = t; h.h = Math.min(2, h.h + 0.2);
+        }
+        if (+cfg.birds > 0) fxCrows(x, y, t);
+        S.fxMuzzles = (S.fxMuzzles || 0) + 1;
+    }
+    // crows off the trees within 300 px of a shot or blast (each tree once a minute, about half of them have any)
+    function fxCrows(x, y, t) {
+        const rt = runtime(); if (!rt || S.fxCrows.length > 24) return;
+        if (!S.crowTypes || S.crowTypesRt !== rt) { S.crowTypesRt = rt; S.crowTypes = typesOf(rt).filter(T => T && FX2_TREES.has(T.name)); }
+        let n = 0;
+        for (const T of S.crowTypes) for (const tr of instancesOf(T)) {
+            if (!tr || !tr.visible || n >= 2 || Math.abs(tr.x - x) > 300 || Math.abs(tr.y - y) > 300) continue;
+            const d = Math.hypot(tr.x - x, tr.y - y); if (d > 300 || d < 20) continue;
+            if (tr.__mdzCrowAt && t - tr.__mdzCrowAt < 60) continue;
+            tr.__mdzCrowAt = t;
+            if (Math.random() > (S.crowsAlways ? 2 : 0.55)) continue;
+            n++;
+            if (typeof tr.la === 'function') tr.la();
+            const b = tr.ka, top = b ? b.top + (b.bottom - b.top) * 0.3 : tr.y - 40;
+            const away = Math.atan2(top - y, tr.x - x);
+            for (let c = 0, m = 2 + (Math.random() * 3 | 0); c < m; c++) {
+                const sp = rnd(70, 120), ang = away + rnd(-0.7, 0.7);
+                S.fxCrows.push({ x: tr.x + rnd(-12, 12), y: top + rnd(-8, 8), vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - rnd(10, 30), age: -rnd(0, 0.4), life: rnd(5, 8), ph: Math.random() * 6, col: 14 });
+            }
+            S.fxCrowFlocks = (S.fxCrowFlocks || 0) + 1;
+        }
+    }
+    // snow / sand kicked up by a step (or a wheel)
+    function fxKick(x, y, ux, uy, surf, veh) {
+        const col = surf === 1 ? 12 : 13;
+        for (let j = 0; j < (veh ? 2 : 1); j++) fxPart('puff', x + rnd(-2, 2), y, rnd(1, 3), -ux * rnd(5, 14) + rnd(-6, 6), -uy * rnd(5, 14) + rnd(-4, 4), rnd(4, 10), col, veh ? rnd(4, 7) : rnd(2.5, 4), rnd(0.4, 0.8));
+        S.fxKicks = (S.fxKicks || 0) + 1;
+    }
+    // plants: pushed aside by whoever stands in them (not trees), shaken by an explosion near (trees most) - world px, sideways
+    function bendExtra(x, y, kind, hh) {
+        const k = Math.min(2, +cfg.trample || 0); if (k <= 0) return 0;
+        const tree = kind === SWAY_KIND.tree || kind === SWAY_KIND.pine;
+        let o = 0;
+        if (!tree) for (const p of S.pushers) {
+            const dx = x - p.x, dy = y - p.y;
+            if (dx > p.r || dx < -p.r || dy > p.r || dy < -p.r) continue;
+            const d = Math.hypot(dx, dy * 1.4); if (d >= p.r) continue;
+            o += (dx >= 0 ? 1 : -1) * (1 - d / p.r) * 5 * k;
+        }
+        for (const s of S.fxShakes) {
+            const d = Math.hypot(x - s.x, y - s.y); if (d >= s.R) continue;
+            o += Math.sin(s.age * 24 + x * 0.07) * (1 - d / s.R) * Math.exp(-s.age * 2.2) * s.amp * k * (tree ? Math.max(3, hh * 0.06) : 3);
+        }
+        return o > 9 ? 9 : o < -9 ? -9 : o;
+    }
+    // is (x, y) water? (the water tilemap t208 has a tile there; cached per 20 px cell)
+    function waterAt(rt, x, y) {
+        if (!S.waterTilesType || S.waterTilesRt !== rt) { S.waterTilesRt = rt; S.waterTilesType = typesOf(rt).find(t => t && t.name === 't208') || null; }
+        const now = performance.now();
+        if (!S.waterCache || now - S.waterCacheAt > 4000 || S.waterCache.size > 6000) { S.waterCache = new Map(); S.waterCacheAt = now; }
+        const key = Math.floor(x / 20) + ',' + Math.floor(y / 20);
+        let v = S.waterCache.get(key);
+        if (v !== undefined) return v;
+        v = false;
+        search: for (const m of instancesOf(S.waterTilesType)) {
+            if (!m || !m.visible || x < m.x || y < m.y || x >= m.x + m.width || y >= m.y + m.height || typeof m.kr !== 'function') continue;
+            const ch = m.kr(Math.floor((x - m.x) / (m.Xb * m.jc)), Math.floor((y - m.y) / (m.lc * m.ic)));
+            if (!ch) continue;
+            ch.Xl();
+            for (const r of ch.Ec) { const k = r.Ta; if (r.id !== -1 && x >= k.left + m.x && x < k.right + m.x && y >= k.top + m.y && y < k.bottom + m.y) { v = true; break search; } }
+        }
+        // (oilrig-water) an OilRig's deck, landings, stairs and legs are not water (mdz_oilrig.js MDZOilRig.notWater)
+        if (v && window.MDZOilRig && typeof MDZOilRig.notWater === 'function') try { if (MDZOilRig.notWater(x, y)) v = false; } catch (e) { }
+        // (round 61d) a bridge over the water is not water: the railway bridge (t1489, 2.4.x) and the river bridge pieces (t977)
+        if (v) {
+            { if (!S.bridgeT977 || S.bridgeRt !== rt) { S.bridgeRt = rt; S.bridgeT977 = typesOf(rt).filter(t => t && t.name === 't977'); } S.bridgeTypes = railBridgeTypes(rt).concat(S.bridgeT977); }
+            bridge: for (const T of S.bridgeTypes) for (const b of instancesOf(T)) {
+                if (!b) continue;   // (visible or not: the game's own test, IsOverlapping, ignores visibility too)
+                if (typeof b.la === 'function') b.la();
+                const k = b.ka, MX = 32, MY = 120; if (k && x >= k.left - MX && x <= k.right + MX && y >= k.top - MY && y <= k.bottom + MY) { v = false; break bridge; }   // MX: a walker stays on the bridge while its collision overlaps it (its feet below that); MY: a railing shoves a survivor up to ~110 px out beside the deck
+            }
+        }
+        S.waterCache.set(key, v);
+        return v;
+    }
+    // the buildings' types: a picture b_<name>-sheetN (not the _int insides)
+    function bldTypes(rt) {
+        if (S.bldTypes && S.bldTypesRt === rt) return S.bldTypes;
+        S.bldTypesRt = rt;
+        S.bldTypes = typesOf(rt).filter(T => T && T.qd && T.qd.some(a => a && a.frames.some(f => f && f.N && /\/b_[a-z0-9_]+-sheet\d+\.png$/i.test(f.N.src || '') && !/_int-sheet/i.test(f.N.src || ''))));
+        return S.bldTypes;
+    }
+    // once a frame (from the effects' step): trails, plumes, heat, drips, wakes, crows, the pushers, the haze spots
+    function fx2Frame(rt, fs, view, dt) {
+        const t = fs.t, cxv = (view.Ca + view.Ha) / 2, cyv = (view.Da + view.Ga) / 2, spanX = view.Ha - view.Ca, spanY = view.Ga - view.Da;
+        const inReach = (x, y, m) => Math.abs(x - cxv) < spanX / 2 + m && Math.abs(y - cyv) < spanY / 2 + m;
+        const ents = gatherEntities(rt, S.playerLayer || view);
+        // ages
+        for (const L of [S.fxPools, S.fxScorch, S.fxWall, S.fxRings]) for (let k = L.length - 1; k >= 0; k--) { const q = L[k]; q.age += dt; if (q.age > q.life) L.splice(k, 1); }
+        for (let k = S.fxShakes.length - 1; k >= 0; k--) { const q = S.fxShakes[k]; q.age += dt; if (q.age > 2.2) S.fxShakes.splice(k, 1); }
+        for (let k = S.fxCrows.length - 1; k >= 0; k--) {
+            const c = S.fxCrows[k]; c.age += dt; if (c.age < 0) continue;
+            c.x += c.vx * dt; c.y += c.vy * dt + Math.sin(c.age * 3 + c.ph) * 6 * dt;
+            if (c.age > c.life) S.fxCrows.splice(k, 1);
+        }
+        // the plants' pushers: everyone's feet in view
+        S.pushers = +cfg.trample > 0 ? ents.filter(e => e.i && !(window.MDZBell && MDZBell.noPush && MDZBell.noPush(e.i))).map(e => { const f = footOf(e.i); return { x: f[0], y: f[1], r: e.veh ? 34 : 18 }; }) : [];
+        // trails: the wounded drip as they go (and now and then standing); the player at low blood too
+        if (+cfg.gore > 0) {
+            if (S.blood !== null && S.blood !== undefined && S.blood > 0 && S.blood < 35) { const w = S.fxWounds.get('me'); if (w) w.until = t + 5; else S.fxWounds.set('me', { until: t + 5, d: 0, x: null, y: null, drip: 0 }); }
+            for (const [key, w] of S.fxWounds) {
+                if (t > w.until) { S.fxWounds.delete(key); continue; }
+                const e = ents.find(z => key === 'me' ? z.me : z.i && z.i.uid === key);
+                if (!e || !e.i) continue;
+                const [fx, fy] = footOf(e.i);
+                if (w.x === null) { w.x = fx; w.y = fy; continue; }
+                const d = Math.hypot(fx - w.x, fy - w.y); w.x = fx; w.y = fy;
+                if (d > 40) continue;
+                w.d += d; w.drip += dt;
+                if (w.d > rnd(10, 18) || w.drip > 1.6) { w.d = 0; w.drip = 0; fxDecal(fx + rnd(-3, 3), fy - rnd(0, 4), rnd(2.5, 4.5), Math.random() < 0.4 ? 0 : 1, 0.1, 75); S.fxTrailDrops = (S.fxTrailDrops || 0) + 1; }
+            }
+        } else S.fxWounds.clear();
+        // fires and burning cars: smoke rising (a plume drifts with the wind), heat haze; hot barrels; radiation zones
+        if (!S.fireTypes || S.fireTypesRt !== rt) {
+            S.fireTypesRt = rt;
+            S.fireTypes = typesOf(rt).filter(T => T && (LIGHT_TYPES[T.name] === 'fire' || LIGHT_TYPES[T.name] === 'small')).map(T => ({ T, on: LIGHT_ON[T.name] }));
+            S.carSmokeType = typesOf(rt).find(T => T && T.name === 't819') || null;
+        }
+        const haze = [], smoke = Math.min(2, +cfg.smoke || 0), heat = Math.min(2, +cfg.heat || 0), drift = 5 + 12 * (S.rain || 0);
+        let plumeN = 0; for (const q of S.fx) if (q.plume) { plumeN++; q.x += drift * dt * Math.min(1, q.z / 60); }
+        for (const { T, on } of S.fireTypes) for (const i of instancesOf(T)) {
+            if (!i || !i.visible || (on && !on(i)) || !inReach(i.x, i.y, 500)) continue;
+            if (heat > 0 && inReach(i.x, i.y, 40)) haze.push({ x: i.x, y: i.y - 4, r: 16, s: 0.9 * heat, up: 1.2, st: 2.4, g: 0 });
+            if (smoke > 0 && plumeN < 90 && Math.random() < dt * 4 * smoke) { const o = fxPart('puff', i.x + rnd(-3, 3), i.y - 4, rnd(10, 16), rnd(-2, 2), rnd(-2, 2), rnd(16, 26), 11, rnd(3, 5), rnd(2.2, 3.4)); o.plume = 1; plumeN++; }
+        }
+        S.testSmokes = S.testSmokes.filter(q => q.until > t);
+        const cars = [];
+        for (const i of instancesOf(S.carSmokeType)) { const live = Array.isArray(i.Tb) ? i.Tb.length : 0; if (i && live > 0) cars.push({ x: i.x, y: i.y, heavy: Math.min(1, live / 25) }); }
+        for (const q of S.testSmokes) cars.push({ x: q.x, y: q.y, heavy: 1 });
+        for (const c of cars) {
+            if (!inReach(c.x, c.y, 700)) continue;
+            if (heat > 0 && inReach(c.x, c.y, 60)) haze.push({ x: c.x, y: c.y - 8, r: 26, s: (0.7 + 0.5 * c.heavy) * heat, up: 1.4, st: 2.6, g: 0 });
+            if (smoke > 0 && plumeN < 110 && Math.random() < dt * (5 + 8 * c.heavy) * smoke) { const o = fxPart('puff', c.x + rnd(-6, 6), c.y - 8, rnd(14, 24), rnd(-3, 3), rnd(-3, 3), rnd(26, 40), 6, rnd(7, 11), rnd(4, 6.5)); o.plume = 1; plumeN++; }
+        }
+        for (let k = S.fxHeat.length - 1; k >= 0; k--) {
+            const h = S.fxHeat[k]; h.h -= dt * 0.45;
+            if (h.h <= 0) { S.fxHeat.splice(k, 1); continue; }
+            if (heat > 0 && h.h > 0.55 && inReach(h.x, h.y, 30)) haze.push({ x: h.x, y: h.y, r: 10, s: Math.min(1, (h.h - 0.55) * 1.5) * heat, up: 1.0, st: 2.0, g: 0 });
+        }
+        if (+cfg.screenFx > 0) {
+            if (!S.radType || S.radTypeRt !== rt) radiationAt(rt, { x: 0, y: 0 });
+            for (const z of instancesOf(S.radType)) {
+                if (!z || !z.visible) continue;
+                if (typeof z.la === 'function') z.la(); const b = z.ka; if (!b) continue;
+                const zx = (b.left + b.right) / 2, zy = (b.top + b.bottom) / 2, R = Math.max(40, Math.min(b.right - b.left, b.bottom - b.top) * 0.5);
+                if (inReach(zx, zy, R)) haze.push({ x: zx, y: zy, r: R, s: 0.35 * Math.min(2, +cfg.screenFx), up: 0, st: 1, g: 0.12 });
+            }
+        }
+        haze.sort((a, b) => Math.hypot(a.x - cxv, a.y - cyv) - Math.hypot(b.x - cxv, b.y - cyv));
+        S.haze = haze.slice(0, 8);
+        // drips from the roof edges (the buildings' bottom edge: their front wall), in the rain and a while after it
+        if (+cfg.drips > 0 && cfg.weather && !S.snowing) {
+            const rain = S.rain || 0, wet = S.wet || 0, rate = rain > 0.2 ? rain : wet > 0.25 ? (wet - 0.25) * 0.8 : 0;
+            if (rate > 0.01) for (const T of bldTypes(rt)) for (const i of instancesOf(T)) {
+                if (!i || !i.visible || !(i.opacity > 0.5) || !inReach(i.x, i.y, 400)) continue;
+                if (typeof i.la === 'function') i.la(); const b = i.ka; if (!b) continue;
+                if (b.right < view.Ca || b.left > view.Ha || b.bottom < view.Da || b.top > view.Ga + 40) continue;
+                const w = b.right - b.left; if (w < 20 || Math.random() > rate * dt * w / 30 * Math.min(2, +cfg.drips)) continue;
+                const o = fxPart('drop', b.left + 6 + Math.random() * (w - 12), b.bottom - 1, BUILDING_H * rnd(0.55, 0.75), 0, 0, rnd(-10, 0), 18, 2, 3);
+                o.drip = 1; S.fxDripsMade = (S.fxDripsMade || 0) + 1;
+            }
+        }
+        // wakes: rings behind whoever moves through water (boats two more, to the sides)
+        if (+cfg.wakes > 0) {
+            for (const e of ents) {
+                if (!e.i) continue;
+                if (window.MDZSwim && MDZSwim.isWet && MDZSwim.isWet(e.i)) continue;   // (swim test)
+                const key = e.me ? 'me' : e.i.uid, ft = e.veh ? [e.i.x, e.i.y] : footOf(e.i), fx = ft[0], fy = ft[1];
+                let tr = S.wakeTrack.get(key);
+                if (!tr) { S.wakeTrack.set(key, { x: fx, y: fy, d: 0, t }); continue; }
+                const d = Math.hypot(fx - tr.x, fy - tr.y), ux = d > 0 ? (fx - tr.x) / d : 0, uy = d > 0 ? (fy - tr.y) / d : 0;
+                tr.x = fx; tr.y = fy; tr.t = t;
+                if (d > 60) { tr.d = 0; continue; }
+                // (round 61c) the BRDM-2 idling in water: a slow ring now and then (it bobs)
+                if (e.amph && d < 1) { if (t - (tr.idle || 0) > 1.2 && waterAt(rt, fx, fy)) { tr.idle = t; fxRing(fx, fy, 46, 2.6); } continue; }
+                tr.d += d; if (tr.d < (e.veh ? 10 : 9)) continue; tr.d = 0;
+                if (!waterAt(rt, fx, fy - (e.veh ? 0 : 4))) continue;
+                if (e.amph) {
+                    // (round 61c) its wake: a big ring, a V of side rings, spray off the bow
+                    fxRing(fx, fy, 52, 2.8); fxRing(fx - uy * 24, fy + ux * 24, 32, 2.2); fxRing(fx + uy * 24, fy - ux * 24, 32, 2.2);
+                    const bx = fx + ux * 32, by = fy + uy * 32, hd = Math.atan2(uy, ux);
+                    for (let k = 0; k < 6; k++) { const a = hd + (k % 2 ? 1 : -1) * rnd(0.5, 1.4), sp = rnd(35, 95); fxPart('drop', bx, by, 3, Math.cos(a) * sp, Math.sin(a) * sp * 0.8, rnd(60, 150), 9, rnd(2, 3.4), 1.6); }
+                    continue;
+                }
+                fxRing(fx, fy - (e.veh ? 0 : 3), e.veh ? 34 : 14, e.veh ? 2.2 : 1.4);
+                if (e.veh) { fxRing(fx - uy * 14, fy + ux * 14, 22, 1.6); fxRing(fx + uy * 14, fy - ux * 14, 22, 1.6); }
+            }
+            for (const [k, tr] of S.wakeTrack) if (t - tr.t > 2) S.wakeTrack.delete(k);
+        }
+    }
+    function fxStep(dt) {
+        for (let k = S.fx.length - 1; k >= 0; k--) {
+            const p = S.fx[k]; p.age += dt;
+            if (p.kind === 'puff') {
+                const drag = Math.max(0, 1 - 1.8 * dt);
+                p.x += p.vx * dt; p.y += p.vy * dt; p.z += p.vz * dt; p.vx *= drag; p.vy *= drag;
+                if (p.age >= p.life) S.fx.splice(k, 1);
+                continue;
+            }
+            if (p.kind === 'spark') {
+                p.x += p.vx * dt; p.y += p.vy * dt; p.z += p.vz * dt; p.vz -= FX_G * 0.5 * dt;
+                if (p.age >= p.life || p.z < 0) S.fx.splice(k, 1);
+                continue;
+            }
+            if (p.rest >= 0) { p.rest += dt; if (p.rest > p.life) S.fx.splice(k, 1); continue; }
+            p.x += p.vx * dt; p.y += p.vy * dt; p.z += p.vz * dt; p.vz -= FX_G * dt;
+            if (p.walls && p.kind === 'drop' && fxInWall(p)) { fxWallSplat(p); S.fx.splice(k, 1); continue; }   // (round 57) on a wall
+            if (p.z <= 0) {
+                p.z = 0;
+                if (p.kind === 'drop') { if (p.col <= 1) fxDecal(p.x, p.y, p.size * rnd(1.6, 2.6), p.col, 0.15, 45); else if (p.col === 18) fxPart('puff', p.x, p.y, 1, rnd(-8, 8), rnd(-4, 4), 2, 18, 2.5, 0.3); S.fx.splice(k, 1); continue; }   // (round 57: a water drop splashes)
+                if (p.vz < -45) { p.vz = -p.vz * 0.32; p.vx *= 0.55; p.vy *= 0.55; }   // a bounce
+                else { p.vz = 0; p.vx = 0; p.vy = 0; p.rest = 0; }                   // settled
+            }
+        }
+        for (let k = S.fxDecals.length - 1; k >= 0; k--) { const d = S.fxDecals[k]; d.age += dt; if (d.age > d.life) S.fxDecals.splice(k, 1); }
+        for (let k = S.fxWaves.length - 1; k >= 0; k--) { const w = S.fxWaves[k]; w.age += dt; if (w.age > w.life) S.fxWaves.splice(k, 1); }
+        for (let k = S.fxFlash.length - 1; k >= 0; k--) { const f = S.fxFlash[k]; f.age += dt; if (f.age > f.life) S.fxFlash.splice(k, 1); }
+    }
+    const fxOn = () => (+cfg.impacts > 0 || +cfg.gore > 0 || +cfg.blasts > 0 || +cfg.smoke > 0 || +cfg.heat > 0 || +cfg.birds > 0);   // (round 57: + muzzle smoke / heat / crows)
+    // the frame's step (from the ground pass: every frame of the Map while the look is on)
+    function fxFrame(rt, fs, view) {
+        if (S.fxFrameNo === S.frameNo) return;
+        S.fxFrameNo = S.frameNo;
+        const dt = Math.min(0.1, Math.max(0, fs.t - (S.fxT || fs.t))); S.fxT = fs.t;
+        if (fxOn()) fxWatch(rt, fs, view);
+        fxStep(dt);
+        try { fx2Frame(rt, fs, view, dt); } catch (e) { S.fx2Error = String(e && e.message || e); }   // (round 57)
+    }
+    // the world transform of a view (as the leaves have it)
+    function fxWorld(glw, view) {
+        const vl = view.Ca, vt = view.Da, vr = view.Ha, vb = view.Ga;
+        const sc = typeof view.Lc === 'function' ? view.Lc() : 1, ang = typeof view.ib === 'function' ? view.ib() : 0;
+        glw.hf();
+        glw.ke(); glw.scale(sc, sc); glw.Kp(-ang); glw.translate((vl + vr) / -2, (vt + vb) / -2); glw.Wd();
+    }
+    // draw a set (pick) of particles / decals, bucket by bucket: f(item) draws one
+    function fxDraw(glw, p, items, f) {
+        const gl = glw.T, byCol = new Map();
+        for (const it of items) { let a = byCol.get(it.col); if (!a) byCol.set(it.col, a = []); a.push(it); }
+        let n = 0;
+        for (const [col, a] of byCol) {
+            const c = FX_COL[col] || FX_COL[0];
+            glw.hf();
+            if (p.loc.uTint) gl.uniform3f(p.loc.uTint, c[0], c[1], c[2]);
+            for (const it of a) { f(it); n++; }
+        }
+        glw.hf();
+        return n;
+    }
+    // (round 56) pixel art, as the pixel fireflies: every effect drawn in whole art pixels on the game's grid (one world px each) -
+    // squares for drops / gibs / chips / sparks, blocky discs (the pix program samples a soft disc per art pixel, alpha in 4 steps)
+    // for mist, dust, smoke, pools and the flash
+    const ART = 2;   // one art pixel in world px (the game's sprites are drawn at half size)
+    const PX = v => Math.max(1, Math.round(v / ART)) * ART, SNAP = v => Math.round(v / ART) * ART;
+    function pxSquare(glw, x, y, n) { n = PX(n); const x0 = SNAP(x - n / 2), y0 = SNAP(y - n / 2); glw.dk(x0, y0, x0 + n, y0, x0 + n, y0 + n, x0, y0 + n); }
+    function pxDisc(glw, gl, p, x, y, w, h) {   // a w x h art-pixel disc around (x, y)
+        w = Math.max(2 * ART, PX(w)); h = Math.max(2 * ART, PX(h));
+        const x0 = SNAP(x - w / 2), y0 = SNAP(y - h / 2);
+        glw.hf(); if (p.loc.uSteps) gl.uniform2f(p.loc.uSteps, w / ART, h / ART);
+        glw.dk(x0, y0, x0 + w, y0, x0 + w, y0 + h, x0, y0 + h);
+    }
+    const pxDots = (glw, gl, p) => { glw.hf(); if (p.loc.uSteps) gl.uniform2f(p.loc.uSteps, 0, 0); };
+    // ground: scorch marks, pools under bodies, blood splats and trails, settled gibs and chips (under everything standing on the ground)
+    function drawFxGround(rt, glw, view, fs) {
+        fxFrame(rt, fs, view);
+        const settled = S.fx.filter(q => q.rest >= 0);
+        if (!S.fxDecals.length && !settled.length && !S.fxPools.length && !S.fxScorch.length) return;
+        const gl = glw.T, p = program(glw, 'pix');
+        const vl = view.Ca - 40, vt = view.Da - 40, vr = view.Ha + 40, vb = view.Ga + 40, inV = q => q.x > vl && q.x < vr && q.y > vt && q.y < vb;
+        const fadeOf = d => d.age > d.life * 0.75 ? 1 - (d.age - d.life * 0.75) / (d.life * 0.25) : 1;
+        fxWorld(glw, view);
+        glw.ld(p.idx); glw.hf(); glw.ay();
+        glw.wc(puffTex(glw));
+        // (round 57) scorch marks, then the pools spreading under the bodies (over the scorch, under the splats)
+        let n = fxDraw(glw, p, S.fxScorch.filter(inV), d => {
+            glw.Oe(Math.min(1, 1.3 * fadeOf(d)) * 0.9);
+            pxDisc(glw, gl, p, d.x, d.y, d.size, d.size * d.sq);
+        });
+        n += fxDraw(glw, p, S.fxPools.filter(q => q.age > 0 && inV(q)), d => {
+            const s = d.size * Math.min(1, 0.2 + 0.8 * d.age / d.grow);
+            glw.Oe(Math.min(1, 1.6 * fadeOf(d)));
+            pxDisc(glw, gl, p, d.x, d.y, s, s * d.sq);
+        });
+        n += fxDraw(glw, p, S.fxDecals.filter(inV), d => {
+            const s = d.size * Math.min(1, 0.35 + d.age / Math.max(0.01, d.grow));
+            glw.Oe(Math.min(1, 1.6 * fadeOf(d)));   // (the disc's soft edge, stepped: a solid pixel blob with a ragged rim)
+            pxDisc(glw, gl, p, d.x, d.y, s, s * d.sq);
+        });
+        glw.wc(dotTex(glw)); pxDots(glw, gl, p);
+        n += fxDraw(glw, p, settled.filter(inV), q => {
+            glw.Oe(q.rest > q.life - 1.5 ? Math.max(0, (q.life - q.rest) / 1.5) : 1);
+            pxSquare(glw, q.x, q.y, Math.max(1, PX(q.size)));
+        });
+        glw.hf(); glw.Oe(1); glw.ay(); glw.ld(0); glw.wc(null);
+        S.fxGroundDrawn = n;
+    }
+    // in the air: flying drops, gibs and chips, mist / dust / smoke (over the trees, under the night and the grade); (round 57) blood
+    // on the walls, the crows
+    function drawFxAir(rt, glw, view, fs) {
+        fxFrame(rt, fs, view);
+        const air = S.fx.filter(q => q.rest < 0 && q.kind !== 'spark');
+        if (!air.length && !S.fxWall.length && !S.fxCrows.length) return;
+        const gl = glw.T, p = program(glw, 'pix');
+        const vl = view.Ca - 40, vt = view.Da - 60, vr = view.Ha + 40, vb = view.Ga + 40, inV = q => q.x > vl && q.x < vr && q.y - (q.z || 0) > vt && q.y - (q.z || 0) < vb;
+        fxWorld(glw, view);
+        glw.ld(p.idx); glw.hf(); glw.ay();
+        glw.wc(puffTex(glw));
+        const SPREAD = { 6: 1.4, 8: 1.4, 11: 1.4 }, ALPHA = { 6: 0.75, 11: 0.55, 12: 0.8, 13: 0.7 };
+        let n = fxDraw(glw, p, air.filter(q => q.kind === 'puff' && inV(q)), q => {
+            const t = q.age / q.life, r = q.size * (1 + (SPREAD[q.col] || 0.5) * t);   // (smoke spreads; blood mist only a little)
+            glw.Oe(Math.pow(1 - t, 1.3) * (ALPHA[q.col] || 0.9));
+            pxDisc(glw, gl, p, q.x, q.y - q.z, r * 2, r * 2);
+        });
+        // blood on the walls: a splat where the drop hit, running down a little
+        n += fxDraw(glw, p, S.fxWall.filter(inV), d => {
+            glw.Oe(Math.min(1, 1.5 * (d.age > d.life * 0.75 ? 1 - (d.age - d.life * 0.75) / (d.life * 0.25) : 1)));
+            pxDisc(glw, gl, p, d.x, d.y, d.size, d.size * 0.9);
+        });
+        glw.wc(dotTex(glw)); pxDots(glw, gl, p);
+        n += fxDraw(glw, p, air.filter(q => q.kind !== 'puff' && inV(q)), q => {
+            glw.Oe(1);
+            pxSquare(glw, q.x, q.y - q.z, Math.max(1, PX(q.size)));
+        });
+        n += fxDraw(glw, p, S.fxWall.filter(inV), d => {
+            const run = Math.min(d.run, d.age * 3);
+            glw.Oe(0.9);
+            for (let j = 1; j <= run; j++) pxSquare(glw, d.x, d.y + j * ART, ART);
+        });
+        // crows: a body and two wings flapping (2 frames)
+        n += fxDraw(glw, p, S.fxCrows.filter(c => c.age >= 0 && inV(c)), c => {
+            const up = Math.floor((c.age + c.ph) * 9) % 2 ? -1 : 1, a = c.age > c.life - 1 ? Math.max(0, c.life - c.age) : 1;
+            glw.Oe(a);
+            pxSquare(glw, c.x, c.y, ART); pxSquare(glw, c.x - ART, c.y, ART); pxSquare(glw, c.x + ART, c.y, ART);
+            pxSquare(glw, c.x - 2 * ART, c.y + up * ART, ART); pxSquare(glw, c.x + 2 * ART, c.y + up * ART, ART);
+        });
+        glw.hf(); glw.Oe(1); glw.ay(); glw.ld(0); glw.wc(null);
+        S.fxAirDrawn = n;
+    }
+    // (round 57) a ring (32 px, 3 px line) for the wakes
+    function ringTex(glw) {
+        if (S.ring && S.ring.glw === glw) return S.ring.tex;
+        const N = 32, cv = document.createElement('canvas'); cv.width = cv.height = N;
+        const g = cv.getContext('2d'); g.strokeStyle = '#fff'; g.lineWidth = 3; g.beginPath(); g.arc(N / 2, N / 2, N / 2 - 2.5, 0, 6.283); g.stroke();
+        const tex = glw.td(N, N, true, false, false);
+        glw.Zy(cv, tex, false);
+        S.ring = { glw, tex };
+        return tex;
+    }
+    // (round 57) the wakes: pixel rings growing and fading on the water (right after the water layer)
+    function drawWakes(rt, glw, view, fs) {
+        const vl = view.Ca - 40, vt = view.Da - 40, vr = view.Ha + 40, vb = view.Ga + 40;
+        const list = S.fxRings.filter(q => q.x > vl && q.x < vr && q.y > vt && q.y < vb);
+        if (!list.length) return;
+        const gl = glw.T, p = program(glw, 'pix');
+        fxWorld(glw, view);
+        glw.ld(p.idx); glw.hf(); glw.ay();
+        glw.wc(ringTex(glw));
+        S.wakesDrawn = fxDraw(glw, p, list, q => {
+            const t = q.age / q.life, r = q.r * (0.25 + 0.75 * Math.sqrt(t));
+            glw.Oe(0.75 * Math.pow(1 - t, 1.4) * Math.min(1, +cfg.wakes || 0));
+            pxDisc(glw, gl, p, q.x, q.y, r * 2, r * 1.3);
+        });
+        glw.hf(); glw.Oe(1); glw.ay(); glw.ld(0); glw.wc(null);
+    }
+    // (round 57) heat haze / radiation shimmer: the frame so far wavering in the spots of the frame (S.haze)
+    function drawHaze(rt, glw, view) {
+        const gl = glw.T, w = glw.width | 0, h = glw.height | 0;
+        if (w < 2 || h < 2 || gl.isContextLost()) return;
+        const vl = view.Ca, vt = view.Da, spanX = view.Ha - view.Ca, spanY = view.Ga - view.Da;
+        if (!(spanX > 0 && spanY > 0)) return;
+        const p = program(glw, 'haze'), tex = texture(glw, 'frame', w, h, false);
+        const H = new Float32Array(32), Hp = new Float32Array(32), n = Math.min(8, S.haze.length);
+        for (let j = 0; j < n; j++) {
+            const q = S.haze[j];
+            H[j * 4] = (q.x - vl) / spanX; H[j * 4 + 1] = 1 - (q.y - vt) / spanY; H[j * 4 + 2] = q.r / spanY; H[j * 4 + 3] = q.s;
+            Hp[j * 4] = q.st; Hp[j * 4 + 1] = q.up; Hp[j * 4 + 2] = q.g;
+        }
+        glw.hf();
+        glw.wc(tex); glw.ld(p.idx);
+        glw.hf();
+        gl.copyTexSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 0, 0, w, h);
+        if (p.loc.uH) gl.uniform4fv(p.loc.uH, H);
+        if (p.loc.uHp) gl.uniform4fv(p.loc.uHp, Hp);
+        if (p.loc.uHT) gl.uniform4f(p.loc.uHT, n, (S.fs ? S.fs.t : 0) % 600, spanX / spanY, 0);
+        if (p.loc.uPx) gl.uniform2f(p.loc.uPx, ART / spanX, ART / spanY);
+        glw.wh(gl.ONE, gl.ZERO);
+        glw.Oe(1);
+        glw.Yv();
+        glw.hf();
+        glw.ay();
+        glw.ld(0);
+        glw.wc(null);
+        S.hazeDrawn = (S.hazeDrawn || 0) + 1;
+    }
+    // (round 57) the game behind a menu: blurred, a little darker
+    function drawBlur(rt, glw) {
+        const gl = glw.T, w = glw.width | 0, h = glw.height | 0;
+        if (w < 2 || h < 2 || gl.isContextLost()) return;
+        const p = program(glw, 'blur'), tex = texture(glw, 'frame', w, h, false);
+        glw.hf();
+        glw.wc(tex); glw.ld(p.idx);
+        glw.hf();
+        gl.copyTexSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 0, 0, w, h);
+        if (p.loc.uBlur) gl.uniform4f(p.loc.uBlur, 2.5 / w, 2.5 / h, 0.12, 0);
+        glw.wh(gl.ONE, gl.ZERO);
+        glw.Oe(1);
+        glw.Yv();
+        glw.hf();
+        glw.ay();
+        glw.ld(0);
+        glw.wc(null);
+        S.blurDrawn = (S.blurDrawn || 0) + 1;
+    }
+    // over the grade (they glow at night too): sparks as pixel trails, explosions' flash as a blocky glow, added on
+    function drawFxTop(rt, glw, view) {
+        const sparks = S.fx.filter(q => q.kind === 'spark');
+        if (!sparks.length && !S.fxFlash.length) return;
+        const gl = glw.T, p = program(glw, 'pix');
+        fxWorld(glw, view);
+        glw.ld(p.idx); glw.hf();
+        glw.wh(gl.ONE, gl.ONE);
+        glw.wc(puffTex(glw));
+        let n = fxDraw(glw, p, S.fxFlash, f => {
+            const t = f.age / f.life, r = f.r * (0.6 + 0.6 * t);
+            glw.Oe(Math.pow(1 - t, 2) * 0.9);
+            pxDisc(glw, gl, p, f.x, f.y, r * 2, r * 1.6);
+        });
+        glw.wc(dotTex(glw)); pxDots(glw, gl, p);
+        n += fxDraw(glw, p, sparks, q => {
+            // the head and two pixels behind it along the way it flies (a pixel streak)
+            const a = Math.max(0, 1 - q.age / q.life), vx = q.vx, vy = q.vy - q.vz, v = Math.hypot(vx, vy) || 1, step = Math.min(3, 1 + v * 0.008);
+            for (let k = 0; k < 3; k++) { glw.Oe(a * (1 - k * 0.35)); pxSquare(glw, q.x - vx / v * step * ART * k, q.y - q.z - vy / v * step * ART * k, ART); }
+        });
+        glw.hf(); glw.Oe(1); glw.ay(); glw.ld(0); glw.wc(null);
+        S.fxTopDrawn = n;
+    }
+    // the shock rings: the frame so far (graded) pushed outwards across each ring's front
+    function drawShock(rt, glw, view) {
+        if (!S.fxWaves.length) return;
+        const gl = glw.T, w = glw.width | 0, h = glw.height | 0;
+        if (w < 2 || h < 2 || gl.isContextLost()) return;
+        const p = program(glw, 'shock'), tex = texture(glw, 'frame', w, h, false);
+        const vl = view.Ca, vt = view.Da, spanX = view.Ha - view.Ca, spanY = view.Ga - view.Da;
+        if (!(spanX > 0 && spanY > 0)) return;
+        glw.hf();
+        glw.wc(tex); glw.ld(p.idx);
+        glw.hf();
+        gl.copyTexSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 0, 0, w, h);
+        const names = ['uW0', 'uW1', 'uW2', 'uW3'], k = Math.min(2, +cfg.blasts || 0);
+        for (let j = 0; j < 4; j++) {
+            const loc = p.loc[names[j]], W = S.fxWaves[j]; if (!loc) continue;
+            if (!W) { gl.uniform4f(loc, 0, 0, 0, 0); continue; }
+            const t = W.age / W.life, r = W.R * (0.12 + 0.88 * Math.sqrt(t));
+            gl.uniform4f(loc, (W.x - vl) / spanX, 1 - (W.y - vt) / spanY, r / spanY, W.s * (1 - t) * k);
+        }
+        if (p.loc.uAsp) gl.uniform1f(p.loc.uAsp, spanX / spanY);
+        if (p.loc.uPx) gl.uniform2f(p.loc.uPx, ART / spanX, ART / spanY);
+        glw.wh(gl.ONE, gl.ZERO);
+        glw.Oe(1);
+        glw.Yv();
+        glw.hf();
+        glw.ay();
+        glw.ld(0);
+        glw.wc(null);
+        S.fxWavesDrawn = (S.fxWavesDrawn || 0) + 1;
+    }
+    const fxFail = (what, e, glw) => {
+        S.fxError = what + ': ' + String(e && e.message || e); S.fx = []; S.fxDecals = []; S.fxWaves = []; S.fxFlash = []; S.fxIcons = [];
+        S.fxPools = []; S.fxScorch = []; S.fxWall = []; S.fxRings = []; S.fxCrows = []; S.fxShakes = []; S.fxHeat = []; S.haze = [];   // (round 57)
+        try { glw.hf(); glw.ay(); glw.ld(0); glw.wc(null); glw.Oe(1); } catch (x) {}
+        console.warn('[MDZ Lighting] effects off:', S.fxError);
+    };
+
+    // ---------------------------------------------------------------
+    // (round 60) Procedural grass. The user: "lets do the procedural foliage ... add alot of variants of foliage, make it lushy
+    // and dense and optimized/culling ... make sure it fits the game style".
+    //   - the art: pixel tufts painted here, in each ground's own colours (the mean of the ground tileset's open-ground tile 6,
+    //     pushed a little toward green / straw): short tufts, carpets, clover, flowers, medium and tall grass, very tall grass,
+    //     ferns, dry weeds; frosted straw on snow; 72 variants per ground, mirrored at random. One texel = one world px,
+    //     like the ground tiles and the game's own tufts (ground_enviroment)
+    //   - where: on open ground only - each spot reads the ground tile's own pixel there and grows only where it looks like that
+    //     ground's open ground (not on the cobble / rock / dirt tiles, nor under sand, asphalt, water or floor tilemaps); meadows,
+    //     bare patches, tall-grass and flower patches from smooth noise
+    //   - the same for everyone: everything comes from the world position and the ground tiles (a multiplayer world's ground is
+    //     the host's), nothing is sent
+    //   - cheap: built once per 480 px chunk into a GPU buffer (a few per frame, nearest first), only the chunks in view drawn
+    //     (one draw call each), the wind sway and the push-down by whoever walks through on the GPU; chunks re-checked against
+    //     the ground now and then (rebuilt when it changed), the least recently used freed past a cap
+    //   - drawn right under the ground details (rocks, logs, stumps, the game's tufts): floors, water, items, bodies, cars and
+    //     everyone standing are drawn over it; the night, the line of sight's darkness and the shader's grade darken it like the
+    //     ground. With the shader on or off (setting 'grass': 0 off, 1 low, 2 medium, 3 lush)
+    // ---------------------------------------------------------------
+    const GRASS_CHUNK = 480, GRASS_CELL = 60, GRASS_SLOT = 32, GRASS_ATLAS = 1024, GRASS_PROF_MAX = 8, GRASS_MAX_QUADS = 12000;
+    const GRASS_LEVEL = [0, 0.35, 0.65, 1];
+    const GRASS_DETAIL = 't230';   // ground_enviroment: drawn over the grass, never in the way of it
+    const GR = { chunks: new Map(), prof: new Map(), profList: [], masks: new Map(), queue: [], drawn: 0, quads: 0, built: 0, buildMs: 0, rebuilt: 0,
+        freed: 0, trail: [], trailAt: null, error: '', glErr: '', checkI: 0, level: -1, atlasDirty: false, atlasVer: 0, lastFrame: -1 };
+    const gsmooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+    function grassHash(x, y, s) {
+        let h = (Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263) + Math.imul(s | 0, 1442695041)) | 0;
+        h = Math.imul(h ^ (h >>> 13), 1274126177); h ^= h >>> 16;
+        return (h >>> 0) / 4294967296;
+    }
+    function grassNoise(x, y, s) {
+        const xi = Math.floor(x), yi = Math.floor(y), fx = x - xi, fy = y - yi, u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy);
+        const a = grassHash(xi, yi, s), b = grassHash(xi + 1, yi, s), c = grassHash(xi, yi + 1, s), d = grassHash(xi + 1, yi + 1, s);
+        return (a * (1 - u) + b * u) * (1 - v) + (c * (1 - u) + d * u) * v;
+    }
+    function grassRng(seed) {
+        let a = (seed * 4294967296) >>> 0 || 1;
+        return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    }
+    // ---- colours
+    function rgbHsl(r, g, b) {
+        r /= 255; g /= 255; b /= 255;
+        const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2;
+        if (mx === mn) return [0, 0, l];
+        const d = mx - mn, s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+        const h = mx === r ? ((g - b) / d + (g < b ? 6 : 0)) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+        return [h * 60, s, l];
+    }
+    function hslRgb(h, s, l) {
+        h = ((h % 360) + 360) % 360 / 360; s = Math.max(0, Math.min(1, s)); l = Math.max(0, Math.min(1, l));
+        if (s === 0) return [l * 255, l * 255, l * 255].map(Math.round);
+        const q = l < 0.5 ? l * (1 + s) : l + s - l * s, p = 2 * l - q;
+        const f = t => { t = t < 0 ? t + 1 : t > 1 ? t - 1 : t; return t < 1 / 6 ? p + (q - p) * 6 * t : t < 1 / 2 ? q : t < 2 / 3 ? p + (q - p) * (2 / 3 - t) * 6 : p; };
+        return [f(h + 1 / 3), f(h), f(h - 1 / 3)].map(v => Math.round(v * 255));
+    }
+    const hexRgb = h => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+    // a ground's grass: 'lush' (green), 'dry' (khaki, straw, autumn orange) or 'snow' (frosted straw); a 6-step ramp, dark to tip
+    function grassPalette(mean) {
+        const [h, s, l] = rgbHsl(mean[0], mean[1], mean[2]);
+        let kind = l > 0.6 && s < 0.2 ? 'snow' : h >= 52 && h <= 160 && s > 0.1 ? 'lush' : 'dry';
+        let ramp;
+        if (kind === 'snow') ramp = ['#3f3d2a', '#5b5839', '#77714b', '#948b5f', '#b0a679', '#cbc39b'].map(hexRgb);
+        else if (kind === 'dry') {
+            // dry ground (khaki, straw, autumn red-brown): golden ochre grass, lighter than the ground so it reads on it
+            const gh = h + (42 - h) * 0.65, gs = Math.min(0.6, s * 1.1 + 0.12), gl = Math.max(0.3, Math.min(0.55, l * 1.15));
+            ramp = [[gh + 6, gs, gl * 0.45], [gh + 4, gs, gl * 0.62], [gh + 2, gs * 0.98, gl * 0.82], [gh, gs * 0.95, gl],
+                [gh - 3, gs * 0.88, gl * 1.2], [gh - 6, gs * 0.75, Math.min(0.78, gl * 1.42)]].map(c => hslRgb(c[0], c[1], c[2]));
+        }
+        else {   // (round 60b) the game's tuft colours: darker, yellower olive (was brighter lime)
+            const gh = h + (60 - h) * 0.5;
+            const gs = Math.min(0.6, s * 1.3 + 0.16), gl = Math.max(0.2, Math.min(0.55, l));
+            ramp = [[gh - 18, gs * 0.7, gl * 0.36], [gh - 10, gs * 0.85, gl * 0.5], [gh - 4, gs, gl * 0.66], [gh, gs, gl * 0.82],
+                [gh - 2, gs * 1.05, gl * 1.0], [gh - 6, gs * 1.0, Math.min(0.7, gl * 1.2)]].map(c => hslRgb(c[0], c[1], c[2]));
+        }
+        const flowers = kind === 'lush' ? ['#ebe7d8', '#e6c63e', '#a487cf', '#cf5f48', '#86a9dc', '#ee9fb6', '#f2ecc2'] : ['#e5cd6c', '#ebe7d8', '#c99b47', '#d9b45a'];
+        return { kind, ramp, flowers: flowers.map(hexRgb), white: [238, 241, 244], snowShade: [196, 205, 214], dryRamp: ['#5a4a2e', '#7a6440', '#9a8255', '#b8a06c', '#cdb784', '#ddcb9c'].map(hexRgb) };
+    }
+    // ---- the painter: straight-alpha RGBA into the atlas pixels, clipped to the slot
+    function gput(P, x, y, c, a) {
+        x |= 0; y |= 0;
+        if (x < P.x0 || x >= P.x1 || y < P.y0 || y >= P.y1) return;
+        const A = GR.pix, i = (y * GRASS_ATLAS + x) * 4, sa = a === undefined ? 1 : a, da = A[i + 3] / 255, oa = sa + da * (1 - sa);
+        if (oa <= 0) return;
+        A[i] = (c[0] * sa + A[i] * da * (1 - sa)) / oa; A[i + 1] = (c[1] * sa + A[i + 1] * da * (1 - sa)) / oa; A[i + 2] = (c[2] * sa + A[i + 2] * da * (1 - sa)) / oa;
+        A[i + 3] = oa * 255;
+    }
+    function gellipse(P, cx, cy, rx, ry, c, a) {
+        for (let y = -ry; y <= ry; y++) for (let x = -rx; x <= rx; x++) {
+            const d = (x * x) / (rx * rx + 0.01) + (y * y) / (ry * ry + 0.01); if (d > 1) continue;
+            gput(P, cx + x, cy + y, c, a * (1 - d * 0.6));
+        }
+    }
+    // one blade from its foot up: dark at the foot, lighter to the tip; joined when it leans more than a pixel a row
+    function gblade(P, R, bx, by, h, lean, curve, ramp, shift, tip) {
+        let px = bx;
+        for (let i = 0; i < h; i++) {
+            const t = h > 1 ? i / (h - 1) : 1, x = bx + Math.round(lean * Math.pow(t, curve)), y = by - i;
+            const k = Math.max(0, Math.min(5, Math.floor(t * 3.6) + 1 + shift));
+            if (i > 0 && Math.abs(x - px) > 1) gput(P, (x + px) >> 1, y, ramp[k]);
+            gput(P, x, y, ramp[i === 0 ? Math.max(0, k - 1) : k]);
+            px = x;
+        }
+        if (tip) gput(P, px, by - h, ramp[5]);
+        return px;
+    }
+    const gpick = (R, arr) => arr[Math.floor(R() * arr.length) % arr.length];
+    const gint = (R, a, b) => a + Math.floor(R() * (b - a + 1));
+    function gtuft(P, R, pal, cx, by, n, spread, hMin, hMax, leanMax, curve, o) {
+        o = o || {};
+        const ramp = o.ramp || pal.ramp;
+        for (let k = 0; k < n; k++) {
+            const off = Math.round((R() + R() - 1) * spread), h = gint(R, hMin, hMax);
+            const lean = (R() * 2 - 1) * leanMax + off * 0.35, shift = R() < 0.25 ? -1 : R() < 0.15 ? 1 : 0;
+            const tx = gblade(P, R, cx + off, by - (R() < 0.3 ? 1 : 0), h, lean, curve, ramp, shift, o.tips && R() < o.tips);
+            if (o.seeds && h > hMin + 2 && R() < o.seeds) {   // a seed head: a few pixels around the tip
+                for (let s = 0; s < 4; s++) gput(P, tx + (s % 2 ? 1 : -1) * (R() < 0.6 ? 1 : 0), by - h + 1 + s, ramp[5 - (s > 1 ? 1 : 0)]);
+            }
+            if (o.snow && R() < o.snow) { gput(P, tx, by - h, pal.white); if (R() < 0.5) gput(P, tx, by - h + 1, pal.snowShade); }
+        }
+    }
+    function gfrond(P, R, pal, bx, by, len, ang, bend, ramp) {
+        let x = bx, y = by, a = ang;
+        for (let i = 0; i < len; i++) {
+            const t = i / len;
+            x += Math.sin(a); y -= Math.cos(a); a += bend / len;
+            gput(P, Math.round(x), Math.round(y), ramp[t < 0.3 ? 1 : 2]);
+            if (i % 2 === 1 && t > 0.12) {   // leaflets, both sides, shorter to the tip
+                const L = Math.max(1, Math.round((1 - t) * 4.5));
+                for (const side of [-1, 1]) for (let j = 1; j <= L; j++) {
+                    const lx = x + Math.cos(a) * side * j, ly = y + Math.sin(a) * side * j - j * 0.35;
+                    gput(P, Math.round(lx), Math.round(ly), ramp[j === L ? 4 : 3]);
+                }
+            }
+        }
+    }
+    // the variants: [name, count, slot rows (1 = 32 px, 2 = 64 px), painter(P, R, pal, cx, by)]
+    const GRASS_KINDS = [
+        ['short', 10, 1, (P, R, pal, cx, by) => { gellipse(P, cx, by + 1, 4, 1, [0, 0, 0], 0.16); gtuft(P, R, pal, cx, by, gint(R, 6, 10), 4, 4, 9, 2.5, 1.6, { tips: 0.2, snow: pal.kind === 'snow' ? 0.3 : 0 }); }],
+        ['medium', 10, 1, (P, R, pal, cx, by) => { gellipse(P, cx, by + 1, 6, 1, [0, 0, 0], 0.2); gtuft(P, R, pal, cx, by, gint(R, 9, 14), 6, 7, 15, 3, 1.7, { tips: 0.3, snow: pal.kind === 'snow' ? 0.35 : 0 }); }],
+        ['carpet', 8, 1, (P, R, pal, cx, by) => {
+            for (let k = 0; k < 10; k++) gput(P, cx + gint(R, -12, 12), by + gint(R, -1, 1), pal.ramp[gint(R, 0, 1)], 0.6);
+            gtuft(P, R, pal, cx, by, gint(R, 18, 26), 11, 2, 5, 1.5, 1.4, { tips: 0.15 });
+            gtuft(P, R, pal, cx + gint(R, -6, 6), by - 2, gint(R, 6, 10), 8, 2, 4, 1.5, 1.4, {});
+        }],
+        ['tall', 8, 1, (P, R, pal, cx, by) => {
+            gellipse(P, cx, by + 1, 7, 2, [0, 0, 0], 0.24);
+            gtuft(P, R, pal, cx, by, gint(R, 10, 16), 6, 13, 27, 6, 2.0, { tips: 0.25, seeds: pal.kind === 'lush' ? 0.25 : 0.45, snow: pal.kind === 'snow' ? 0.45 : 0 });
+            gtuft(P, R, pal, cx, by, gint(R, 4, 7), 4, 5, 9, 2, 1.6, {});
+        }],
+        ['clover', 6, 1, (P, R, pal, cx, by) => {
+            const n = gint(R, 3, 6);
+            for (let k = 0; k < n; k++) {
+                const x = cx + gint(R, -8, 8), y = by - gint(R, 0, 4), c1 = pal.ramp[gint(R, 2, 3)], c2 = pal.ramp[3];
+                gput(P, x, y + 1, pal.ramp[1]); gput(P, x - 1, y, c1); gput(P, x + 1, y, c1); gput(P, x, y - 1, c2); gput(P, x - 1, y - 1, c1, 0.7); gput(P, x + 1, y - 1, c1, 0.7);
+                if (R() < 0.18) { gput(P, x, y - 2, pal.flowers[0]); gput(P, x, y - 3, pal.flowers[0]); }
+            }
+        }],
+        ['flower', 8, 1, (P, R, pal, cx, by) => {
+            gtuft(P, R, pal, cx, by, gint(R, 4, 7), 4, 3, 7, 2, 1.6, {});
+            const n = gint(R, 1, 3), col = gpick(R, pal.flowers);
+            for (let k = 0; k < n; k++) {
+                const h = gint(R, 6, 12), tx = gblade(P, R, cx + gint(R, -5, 5), by, h, (R() * 2 - 1) * 2, 1.5, pal.ramp, 0, false), ty = by - h;
+                const c = R() < 0.75 ? col : gpick(R, pal.flowers), mid = c === pal.flowers[1] ? [150, 95, 40] : [236, 200, 70];
+                if (R() < 0.6) { gput(P, tx - 1, ty, c); gput(P, tx + 1, ty, c); gput(P, tx, ty - 1, c); gput(P, tx, ty + 1, c); gput(P, tx, ty, mid); }
+                else { gput(P, tx, ty, c); gput(P, tx + 1, ty, c); gput(P, tx, ty - 1, c); gput(P, tx + 1, ty - 1, c); }
+            }
+        }],
+        ['fern', 6, 1, (P, R, pal, cx, by) => {
+            gellipse(P, cx, by + 1, 6, 2, [0, 0, 0], 0.22);
+            const ramp = pal.kind === 'lush' ? pal.ramp : pal.dryRamp, n = gint(R, 3, 5);
+            for (let k = 0; k < n; k++) gfrond(P, R, pal, cx + gint(R, -2, 2), by, gint(R, 10, 17), (k / (n - 1 || 1) - 0.5) * 2.2 + (R() - 0.5) * 0.4, (R() - 0.5) * 1.2, ramp);
+        }],
+        ['weed', 8, 1, (P, R, pal, cx, by) => {
+            const ramp = pal.kind === 'lush' ? pal.ramp : pal.dryRamp;
+            gtuft(P, R, pal, cx, by, gint(R, 3, 5), 4, 3, 6, 2, 1.5, { ramp });
+            const n = gint(R, 2, 4);
+            for (let k = 0; k < n; k++) {
+                const h = gint(R, 11, 24), tx = gblade(P, R, cx + gint(R, -4, 4), by, h, (R() * 2 - 1) * 3, 1.4, ramp, 1, false), ty = by - h;
+                if (R() < 0.5) { for (let s = 0; s < 5; s++) gput(P, tx + gint(R, -2, 2), ty + gint(R, -1, 2), ramp[gint(R, 3, 5)]); }
+                else { gput(P, tx - 1, ty - 1, ramp[4]); gput(P, tx + 1, ty - 1, ramp[4]); gput(P, tx - 2, ty - 2, ramp[5]); gput(P, tx + 2, ty - 2, ramp[5]); }
+                if (pal.kind === 'snow' && R() < 0.6) gput(P, tx, ty - 1, pal.white);
+            }
+        }],
+        ['vtall', 6, 2, (P, R, pal, cx, by) => {
+            gellipse(P, cx, by + 1, 9, 2, [0, 0, 0], 0.28);
+            gtuft(P, R, pal, cx, by, gint(R, 6, 10), 6, 8, 16, 3, 1.7, {});
+            gtuft(P, R, pal, cx, by, gint(R, 12, 18), 7, 28, 54, 8, 2.2, { tips: 0.3, seeds: pal.kind === 'lush' ? 0.35 : 0.5, snow: pal.kind === 'snow' ? 0.5 : 0 });
+        }],
+        ['bigfern', 2, 2, (P, R, pal, cx, by) => {
+            gellipse(P, cx, by + 1, 9, 2, [0, 0, 0], 0.26);
+            const ramp = pal.kind === 'lush' ? pal.ramp : pal.dryRamp, n = gint(R, 5, 7);
+            for (let k = 0; k < n; k++) gfrond(P, R, pal, cx + gint(R, -2, 2), by, gint(R, 18, 28), (k / (n - 1) - 0.5) * 2.6 + (R() - 0.5) * 0.3, (R() - 0.5) * 1.4, ramp);
+        }],
+        ['tflower', 2, 2, (P, R, pal, cx, by) => {
+            gtuft(P, R, pal, cx, by, gint(R, 6, 9), 5, 6, 14, 3, 1.7, {});
+            const col = gpick(R, pal.flowers), n = gint(R, 2, 4);
+            for (let k = 0; k < n; k++) {
+                const h = gint(R, 20, 40), tx = gblade(P, R, cx + gint(R, -5, 5), by, h, (R() * 2 - 1) * 4, 1.6, pal.ramp, 0, false);
+                for (let s = 0; s < 6; s++) gput(P, tx + (s % 2 ? 1 : -1), by - h + s, s < 2 ? col : (s % 2 ? col : pal.ramp[3]));
+            }
+        }]
+    ];
+    const GRASS_OUTLINE = { short: 0.15, medium: 0.15, carpet: 0, tall: 0.15, clover: 0.5, flower: 0.2, fern: 0.5, weed: 0.15, vtall: 0.12, bigfern: 0.5, tflower: 0.15 };   // (round 60b: blades faint, like the game's tufts)
+    function goutline(P, col, a) {
+        if (!(a > 0)) return;
+        const A = GR.pix, w = P.x1 - P.x0, h = P.y1 - P.y0, al = new Uint8Array(w * h), at = (x, y) => (x < 0 || y < 0 || x >= w || y >= h) ? 0 : al[y * w + x];
+        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) al[y * w + x] = A[((P.y0 + y) * GRASS_ATLAS + P.x0 + x) * 4 + 3];
+        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+            if (al[y * w + x] > 20) continue;
+            if (at(x - 1, y) > 140 || at(x + 1, y) > 140 || at(x, y - 1) > 140 || at(x, y + 1) > 140) gput(P, P.x0 + x, P.y0 + y, col, a);
+        }
+    }
+    // the atlas: per ground (profile) a 1024 x 128 band - rows 0-1 the 32 px variants, rows 2-3 the 64 px ones
+    function grassAtlasPaint(pi) {
+        const p = GR.profList[pi], bandY = pi * 128, R = grassRng(grassHash(pi + 1, 7, 99));
+        let s1 = 0, s2 = 0;
+        p.slots = {};
+        for (let y = bandY; y < bandY + 128; y++) GR.pix.fill(0, (y * GRASS_ATLAS) * 4, (y * GRASS_ATLAS + GRASS_ATLAS) * 4);
+        for (const [name, count, rows, paint] of GRASS_KINDS) {
+            const list = p.slots[name] = [];
+            for (let v = 0; v < count; v++) {
+                let sx, sy;
+                if (rows === 1) { sx = (s1 % 32) * GRASS_SLOT; sy = bandY + Math.floor(s1 / 32) * GRASS_SLOT; s1++; }
+                else { sx = s2 * GRASS_SLOT; sy = bandY + 64; s2++; }
+                const sh = rows * GRASS_SLOT, P = { x0: sx + 1, y0: sy + 1, x1: sx + GRASS_SLOT - 1, y1: sy + sh - 1 };
+                paint(P, R, p.pal, sx + 16, sy + sh - 4);
+                goutline(P, p.pal.ramp[0].map(v => Math.round(v * 0.55)), GRASS_OUTLINE[name]);
+                list.push({ sx, sy, sh });
+            }
+        }
+        GR.atlasDirty = true;
+    }
+    // ---- the ground: which tileset, the tile under a point, its pixel
+    function grassImageOf(t) {
+        if (t && t.N && t.N.naturalWidth > 0) return t.N;
+        return null;
+    }
+    // per tileset image: alpha and how much each pixel looks like the open ground (tile 6), from a 5 x 5 average; told apart by
+    // colour more than by brightness (khaki grass and grey cobble are about as bright: their tint is what differs)
+    function grassMask(img, ground) {
+        const key = img.src + (ground ? '|ground' : '|cover');
+        let m = GR.masks.get(key);
+        if (m) return m;
+        const w = img.naturalWidth, h = img.naturalHeight, cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+        const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(img, 0, 0);
+        const d = cx.getImageData(0, 0, w, h).data;
+        m = { w, h, alpha: new Uint8Array(w * h), grass: null, prof: -1 };
+        for (let i = 0; i < w * h; i++) m.alpha[i] = d[i * 4 + 3];
+        if (ground) {
+            // the open ground: tile 6 (row 1, column 1 of the 60 px tiles) - its middle 40 x 40
+            const T = 60, x0 = T + 10, y0 = T + 10, avg = (x, y) => {
+                let r = 0, g = 0, b = 0, n = 0;
+                for (let yy = y - 2; yy <= y + 2; yy++) for (let xx = x - 2; xx <= x + 2; xx++) {
+                    if (xx < 0 || yy < 0 || xx >= w || yy >= h) continue; const i = (yy * w + xx) * 4; if (d[i + 3] < 128) continue;
+                    r += d[i]; g += d[i + 1]; b += d[i + 2]; n++;
+                }
+                return n ? [r / n, g / n, b / n] : null;
+            };
+            let mr = 0, mg = 0, mb = 0, mn = 0;
+            for (let y = y0; y < y0 + 40; y++) for (let x = x0; x < x0 + 40; x++) { const i = (y * w + x) * 4; mr += d[i]; mg += d[i + 1]; mb += d[i + 2]; mn++; }
+            const mean = [mr / mn, mg / mn, mb / mn];
+            const feat = c => [(c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11) * 0.6, (c[0] - c[2]) * 1.6, (c[1] - c[2]) * 1.6, (c[0] - c[1]) * 1.2], fm = feat(mean);
+            const dist = c => { const v = feat(c); return Math.hypot(v[0] - fm[0], v[1] - fm[1], v[2] - fm[2], v[3] - fm[3]); };
+            const ds = [];
+            for (let y = y0; y < y0 + 40; y += 2) for (let x = x0; x < x0 + 40; x += 2) ds.push(dist(avg(x, y)));
+            ds.sort((a, b) => a - b);
+            const t0 = Math.max(6, ds[Math.floor(ds.length * 0.9)]), t1 = t0 * 2.1 + 6;
+            m.grass = new Uint8Array(w * h);
+            for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+                const c = avg(x, y); if (!c) continue;
+                const v = (t1 - dist(c)) / (t1 - t0);
+                m.grass[y * w + x] = Math.round(255 * Math.max(0, Math.min(1, v)));
+            }
+            m.mean = mean.map(Math.round);
+            // its grass profile (one per ground look; at most GRASS_PROF_MAX)
+            const pal = grassPalette(mean);
+            const sig = pal.kind + ':' + m.mean.join(',');
+            let pi = GR.profList.findIndex(p => p.sig === sig);
+            if (pi < 0 && GR.profList.length < GRASS_PROF_MAX) { pi = GR.profList.length; GR.profList.push({ sig, pal, img: img.src.split('/').pop(), mean: m.mean }); grassAtlasPaint(pi); }
+            m.prof = pi < 0 ? GR.profList.length - 1 : pi;
+        }
+        GR.masks.set(key, m);
+        return m;
+    }
+    // the run of tilemap tm under (x, y) and the pixel of its tile image there: [run, px, py] or null
+    function grassTileAt(tm, x, y, out) {
+        if (x < tm.x || y < tm.y || x >= tm.x + tm.width || y >= tm.y + tm.height || !(tm.jc > 0)) return false;
+        const ch = tm.kr(Math.floor((x - tm.x) / (tm.Xb * tm.jc)), Math.floor((y - tm.y) / (tm.lc * tm.ic)));
+        if (!ch) return false;
+        ch.Xl();
+        for (const r of ch.Ec) {
+            const k = r.Ta;
+            if (r.id === -1 || x < k.left + tm.x || x >= k.right + tm.x || y < k.top + tm.y || y >= k.bottom + tm.y) continue;
+            const id = r.id & TILE_ID, x0 = k.left + tm.x, y0 = k.top + tm.y, fr = (k.right - k.left) / tm.jc, fb = (k.bottom - k.top) / tm.ic;
+            const uv = runUV(r, fr, fb), a = (x - x0) / (k.right - k.left), b = (y - y0) / (k.bottom - k.top);
+            const U = (uv[0] * (1 - a) + uv[2] * a) * (1 - b) + (uv[6] * (1 - a) + uv[4] * a) * b;
+            const Vv = (uv[1] * (1 - a) + uv[3] * a) * (1 - b) + (uv[7] * (1 - a) + uv[5] * a) * b;
+            const fu = U - Math.floor(U), fv = Vv - Math.floor(Vv);
+            out.id = id; out.u = fu; out.v = fv; out.tm = tm;
+            return true;
+        }
+        return false;
+    }
+    const GT = { id: 0, u: 0, v: 0, tm: null };
+    function grassMaskPixel(m, tm, id) {
+        const cols = Math.max(1, Math.floor(m.w / tm.jc)), tx = (id % cols) * tm.jc, ty = Math.floor(id / cols) * tm.ic;
+        const px = Math.min(m.w - 1, tx + Math.floor(GT.u * tm.jc)), py = Math.min(m.h - 1, ty + Math.floor(GT.v * tm.ic));
+        return py * m.w + px;
+    }
+    // the ground at (x, y): { prof, w } (w 0..1: how much it looks like open ground) or null (no grass here)
+    const GA = { prof: 0, w: 0 };
+    function grassGroundAt(ctx, x, y) {
+        for (const tm of ctx.occ) {
+            if (!grassTileAt(tm, x, y, GT)) continue;
+            const m = grassMask(tm.__mdzGrassImg, false);
+            if (m.alpha[grassMaskPixel(m, tm, GT.id)] > 110) return null;   // sand, asphalt, water, a floor
+        }
+        for (const tm of ctx.ground) {
+            if (!grassTileAt(tm, x, y, GT)) continue;
+            const m = grassMask(tm.__mdzGrassImg, true), i = grassMaskPixel(m, tm, GT.id);
+            if (m.alpha[i] < 128) continue;   // a see-through edge: the ground under it decides
+            if (m.prof < 0) return null;
+            GA.prof = m.prof; GA.w = m.grass[i] / 255;
+            return GA;
+        }
+        return null;
+    }
+    // the tilemaps that matter around a chunk: the ground (the 'bg' layer, the top one first) and what covers it under the
+    // grass's draw (sand, swamp, asphalt) or over it at floor level (water, floors) - not the ground details
+    function grassContext(rt, x0, y0, x1, y1) {
+        const ground = [], occ = [];
+        const L = S.groundLayer, top = S.shadowBoundary;
+        if (!L || !S.layoutRef) return null;
+        for (const l of layersOf(S.layoutRef)) {
+            if (l.index < L.index || (top && l.index > top.index)) continue;
+            const q = instancesOf(l);
+            for (let j = q.length - 1; j >= 0; j--) {
+                const tm = q[j];
+                if (!tm || typeof tm.kr !== 'function' || !tm.visible || !(tm.jc > 0) || !tm.type || tm.type.name === GRASS_DETAIL) continue;
+                if (tm.x > x1 || tm.y > y1 || tm.x + tm.width < x0 || tm.y + tm.height < y0) continue;
+                const img = grassImageOf(tm.type); if (!img) continue;
+                tm.__mdzGrassImg = img;
+                (l === L ? ground : occ).push(tm);
+            }
+        }
+        return { ground, occ, block: grassBlocks(x0, y0, x1, y1) };   // (round 60c: + the buildings' boxes)
+    }
+    // (round 60c) floors, roofs and placed structures over the ground: no grass inside their boxes (sprites; tilemap floors are
+    // handled by their pixels). Not the trees, plants and bush covers that visit the Buildings layer, not invisible zones
+    const GRASS_BLOCK_LAYERS = { Buildings_base: 1, Buildings_base_top: 1, Buildings: 1, Buildings_bg: 1 };
+    function grassBlocks(x0, y0, x1, y1) {
+        const out = [];
+        if (!S.layoutRef) return out;
+        for (const l of layersOf(S.layoutRef)) {
+            if (!GRASS_BLOCK_LAYERS[l.name]) continue;
+            for (const i of instancesOf(l)) {
+                if (!i || !i.type || typeof i.kr === 'function') continue;
+                const t = i.type;
+                if (t.__mdzTree || t.__mdzSway || t.__mdzFolSway || SWAY_SPRITES[t.name]) continue;
+                if (l.name === 'Buildings_bg' && !i.visible) continue;
+                if (typeof i.la === 'function') i.la();
+                const b = i.ka; if (!b) continue;
+                const w = b.right - b.left, h = b.bottom - b.top;
+                if (!(w >= 14 && h >= 14 && w <= 2400 && h <= 2400)) continue;
+                if (b.right < x0 || b.left > x1 || b.bottom < y0 || b.top > y1) continue;
+                out.push([b.left + 2, b.top + 2, b.right - 2, b.bottom - 2, i.uid | 0]);
+            }
+        }
+        return out;
+    }
+    const grassBlocked = (block, x, y) => { for (const b of block) if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) return true; return false; };
+    // a signature of the ground under a chunk (to see it changed): the tilemaps and a tile id per cell
+    function grassSig(ctx, cx, cy) {
+        if (!ctx) return 0;
+        let h = ctx.ground.length * 31 + ctx.occ.length * 7;
+        // (round 60c) the buildings too. (12-23, "grass flickers ... specially on mobile") in any ORDER: the game moves every big obstacle
+        // (family t1051 - the round 79 road lamps / signs / traffic lights, pillars) between Buildings_bg and Buildings as the survivor
+        // walks past it (Big_Obstacles_transparenting), which reordered this list - the hash changed, the chunk was thrown away, left
+        // out a frame and faded back in from nothing: the grass blinked by every pole. Each box is hashed alone and the hashes added
+        let bs = 0;
+        for (const b of ctx.block || []) { let k = Math.imul((b[4] | 0) ^ 0x2545F491, 0x9E3779B1) ^ Math.imul(Math.round(b[0]) | 0, 0x85EBCA77) ^ Math.imul(Math.round(b[1]) | 0, 0xC2B2AE3D) ^ Math.imul(Math.round(b[2] - b[0]) | 0, 0x27D4EB2F);
+            k ^= k >>> 15; k = Math.imul(k, 0x2C1B3C6D); k ^= k >>> 12; bs = (bs + k) | 0; }
+        h = (h * 31 + bs + (ctx.block || []).length) | 0;
+        for (const tm of ctx.ground.concat(ctx.occ)) h = (h * 33 + (tm.uid | 0)) | 0;
+        for (let iy = 0; iy < 8; iy++) for (let ix = 0; ix < 8; ix++) {
+            const x = cx * GRASS_CHUNK + ix * GRASS_CELL + 30, y = cy * GRASS_CHUNK + iy * GRASS_CELL + 30;
+            let v = 0;
+            for (const tm of ctx.ground.concat(ctx.occ)) if (grassTileAt(tm, x, y, GT)) { v = (v * 131 + GT.id + 1) | 0; }
+            h = (h * 31 + v) | 0;
+        }
+        return h;
+    }
+    // per cell, how many of each kind (before the ground's own say per spot): meadows, bare patches, tall-grass and flower patches
+    function grassCounts(kind, cx, cy, D) {
+        const m = 0.25 + 0.75 * gsmooth(0.25, 0.75, grassNoise(cx / 5.3, cy / 5.3, 11));
+        const tp = gsmooth(0.5, 0.8, grassNoise(cx / 3.7, cy / 3.7, 23)), fl = gsmooth(0.45, 0.85, grassNoise(cx / 3.1, cy / 3.1, 37));
+        const fe = gsmooth(0.55, 0.85, grassNoise(cx / 4.3, cy / 4.3, 41)), cl = gsmooth(0.4, 0.8, grassNoise(cx / 2.7, cy / 2.7, 53));
+        let c;
+        if (kind === 'lush') c = { carpet: 1 + 3 * m, short: 3 + 8 * m, medium: 0.8 + 4 * m, clover: 1.6 * cl * (1.2 - m) + 0.2, flower: 2.6 * m * fl * fl + 0.1,
+            tall: (0.2 + 4.5 * tp) * m, vtall: 2.2 * tp * tp * m, fern: 1.8 * fe, bigfern: 0.45 * fe * fe, weed: 0.35, tflower: 0.35 * m * fl };
+        else if (kind === 'dry') c = { carpet: 1 + 2.5 * m, short: 3 + 8 * m, medium: 1 + 4 * m, clover: 0, flower: 0.7 * m * fl, tall: (0.3 + 4.2 * tp) * m,
+            vtall: 2 * tp * tp * m, fern: 0.2 * fe, bigfern: 0, weed: 1.4, tflower: 0.15 * fl };
+        else c = { carpet: 0.4 + 1.2 * m, short: 2 + 3.5 * m, medium: 1 + 2.2 * m, clover: 0, flower: 0, tall: (0.3 + 2.2 * tp) * m, vtall: 0.9 * tp * tp * m, fern: 0, bigfern: 0,
+            weed: 1.5, tflower: 0 };
+        for (const k in c) c[k] *= D;
+        return c;
+    }
+    const GRASS_ORDER = ['carpet', 'clover', 'short', 'flower', 'medium', 'weed', 'fern', 'tall', 'tflower', 'bigfern', 'vtall'];
+    const GRASS_DETAIL_KINDS = { carpet: 1, clover: 1, short: 1 };   // tiny: drawn only at the nearer zooms
+    const GRASS_MINW = { carpet: 0.35, clover: 0.4, short: 0.3, flower: 0.5, medium: 0.4, weed: 0.3, fern: 0.55, tall: 0.55, tflower: 0.6, bigfern: 0.65, vtall: 0.65 };
+    // a chunk's quads: Int16 x 8 per vertex (corner x, y and foot x, y from the chunk's corner; u, v in atlas texels; height
+    // above the foot; a phase), 4 vertices a quad, tall ones in 2 - 3 stacked quads so they bend
+    function grassBuild(rt, cx, cy, D) {
+        const x0 = cx * GRASS_CHUNK, y0 = cy * GRASS_CHUNK;
+        const ctx = grassContext(rt, x0 - 2, y0 - 2, x0 + GRASS_CHUNK + 2, y0 + GRASS_CHUNK + 2);
+        const items = [];
+        if (ctx && ctx.ground.length && D > 0) {
+            for (let iy = 0; iy < 8; iy++) for (let ix = 0; ix < 8; ix++) {
+                const gx = x0 + ix * GRASS_CELL, gy = y0 + iy * GRASS_CELL, ccx = Math.floor(gx / GRASS_CELL), ccy = Math.floor(gy / GRASS_CELL);
+                const R = grassRng(grassHash(ccx, ccy, 1009));
+                // the cell's ground look: from a few spots
+                let prof = -1;
+                for (const [ax, ay] of [[30, 30], [10, 10], [50, 50], [10, 50], [50, 10]]) { const g = grassGroundAt(ctx, gx + ax, gy + ay); if (g) { prof = g.prof; break; } }
+                if (prof < 0) continue;
+                const p = GR.profList[prof], cnt = grassCounts(p.pal.kind, ccx, ccy, D);
+                // a few clump centres per cell: most things grow around them
+                const cents = [[gx + R() * 60, gy + R() * 60], [gx + R() * 60, gy + R() * 60], [gx + R() * 60, gy + R() * 60]];
+                for (const name of GRASS_ORDER) {
+                    const e = cnt[name] || 0; if (e <= 0) continue;
+                    const n = Math.floor(e) + (R() < e - Math.floor(e) ? 1 : 0), slots = p.slots[name];
+                    for (let k = 0; k < n; k++) {
+                        let x, y;
+                        if (R() < 0.6) { const c = cents[Math.floor(R() * 3)]; x = c[0] + (R() + R() - 1) * 16; y = c[1] + (R() + R() - 1) * 12; }
+                        else { x = gx + R() * 60; y = gy + R() * 60; }
+                        x = Math.round(x); y = Math.round(y);
+                        const vi = Math.floor(R() * slots.length), flip = R() < 0.5, ph = Math.floor(R() * 255), roll = R();
+                        if (ctx.block.length && grassBlocked(ctx.block, x, y)) continue;   // (round 60c) not inside a building / structure
+                        const g = grassGroundAt(ctx, x, y);
+                        if (!g || g.w < GRASS_MINW[name] || roll > g.w) continue;
+                        const sl = (GR.profList[g.prof].slots[name] || slots)[vi];
+                        items.push(x, y, sl.sx, sl.sy, sl.sh, flip ? 1 : 0, ph, GRASS_DETAIL_KINDS[name] ? 0 : 1);
+                    }
+                }
+            }
+        }
+        // back to front (the foot's y)
+        // the tiny kinds first (their own range), then the rest - each back to front
+        const n = items.length / 8, order = new Array(n);
+        for (let i = 0; i < n; i++) order[i] = i;
+        order.sort((a, b) => items[a * 8 + 7] - items[b * 8 + 7] || items[a * 8 + 1] - items[b * 8 + 1] || items[a * 8] - items[b * 8]);
+        const V = [];
+        let quads = 0, detail = 0;
+        for (const i of order) {
+            if (quads >= GRASS_MAX_QUADS - 3) break;
+            if (!items[i * 8 + 7]) detail = quads + (items[i * 8 + 4] > 40 ? 3 : items[i * 8 + 4] > 24 ? 2 : 1);
+            const o = i * 8, bx = items[o] - x0, by = items[o + 1] - y0, sx = items[o + 2], sy = items[o + 3], sh = items[o + 4], fl = items[o + 5], ph = items[o + 6];
+            const H = sh - 4, segs = sh > 40 ? 3 : sh > 24 ? 2 : 1;   // the foot is 4 texels above the slot's bottom
+            const uL = fl ? sx + GRASS_SLOT : sx, uR = fl ? sx : sx + GRASS_SLOT;
+            for (let s = 0; s < segs; s++) {
+                const vt = sy + Math.round(sh * s / segs), vb = sy + Math.round(sh * (s + 1) / segs), pw = Math.min(63, H) * 64 + (ph & 63);   // (round 60b) the height for the front pass
+                const yt = by - (sy + sh - 4 - vt), yb = by - (sy + sh - 4 - vb), ht = Math.max(0, by - yt), hb = Math.max(0, by - yb);
+                V.push(bx - 16, yt, bx, by, uL, vt, ht, pw,  bx + 16, yt, bx, by, uR, vt, ht, pw,  bx + 16, yb, bx, by, uR, vb, hb, pw,  bx - 16, yb, bx, by, uL, vb, hb, pw);
+                quads++;
+            }
+        }
+        return { data: new Int16Array(V), quads, detail, sig: grassSig(ctx, cx, cy), things: n, block: ctx ? ctx.block : [] };
+    }
+    // ---- GL (raw WebGL next to the engine's renderer: its program, buffers and texture unit 0 are put back after)
+    const GRASS_VS = [
+        'attribute vec4 aPos;', 'attribute vec4 aTex;',
+        'uniform mat4 uP;', 'uniform mat4 uMV;', 'uniform vec2 uOrigin;', 'uniform vec4 uWind;', 'uniform vec4 uPush[16];', 'uniform float uPushN;',
+        'uniform vec4 uMode;', 'uniform vec4 uEnt[12];', 'uniform float uEntN;', 'uniform vec2 uCam;', 'varying vec2 vW;',   // (round 60c) vW: from the view's centre   // (round 60b) mode, shadow dx dy; the people for the front pass
+        'varying vec2 vUV;',
+        'void main() {',
+        '  vec2 foot = uOrigin + aPos.zw; vec2 p = uOrigin + aPos.xy; float h = aTex.z;',
+        '  float qh = floor(aTex.w / 64.0), ph = aTex.w - qh * 64.0;',
+        '  vUV = aTex.xy / ' + GRASS_ATLAS.toFixed(1) + ';',
+        '  vW = p - uCam;',
+        '  if (uMode.x > 0.5 && uMode.x < 1.5) {',   // a shadow: each corner along the light by its height above the foot
+        '    float up = foot.y - p.y;',
+        '    gl_Position = uP * uMV * vec4(p.x + uMode.y * up, foot.y + uMode.z * up, 0.0, 1.0);',
+        '    return;',
+        '  }',
+        '  if (uMode.x > 1.5) {',   // the front pass: only what stands just in front of someone and reaches above their feet
+        '    bool keep = false;',
+        '    for (int i = 0; i < 12; i++) {',
+        '      if (float(i) >= uEntN) break;',
+        '      vec4 e = uEnt[i]; float dy = foot.y - e.y;',
+        '      if (dy > 0.0 && dy < qh - 1.0 && abs(foot.x - e.x) < e.z) keep = true;',
+        '    }',
+        '    if (!keep) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }',
+        '  }',
+        '  if (h > 0.5) {',
+        // (12-23, "grass flickers ... specially on mobile") the wind's phases come wrapped to 0..2 pi (uWind x / z / w, worked out on the
+        // CPU) and the place's phase is wrapped here: the clock only grows, and phone GPUs' sin() of a large argument jumps - the blades
+        // jittered more the longer the game ran (the same waves as before, sin being periodic)
+        '    float wave = sin(uWind.x + mod(foot.x * 0.013 + foot.y * 0.005, 6.2831853)) * 0.55 + sin(uWind.z + mod(foot.x * 0.029 - foot.y * 0.011, 6.2831853) + ph * 0.16) * 0.2;',
+        '    float gust = 0.5 + 0.5 * sin(uWind.w + mod(foot.x * 0.0019 - foot.y * 0.0011, 6.2831853));',
+        '    float off = (0.3 + wave) * (0.45 + 0.55 * gust) * uWind.y * pow(min(h / 24.0, 1.8), 1.3);',
+        '    float press = 0.0;',
+        '    for (int i = 0; i < 16; i++) {',
+        '      if (float(i) >= uPushN) break;',
+        '      vec4 q = uPush[i];',
+        '      if (q.z > 0.0) {',
+        '        vec2 d = foot - q.xy; d.y *= 1.5;',
+        '        float f = clamp(1.0 - length(d) / q.z, 0.0, 1.0) * q.w;',
+        '        off += (d.x >= 0.0 ? 1.0 : -1.0) * f * min(h, 16.0) * 0.5;',
+        '        press = max(press, f);',
+        '      }',
+        '    }',
+        '    p.x += off;',
+        '    p.y += (foot.y - p.y) * press * 0.55;',
+        '    vW = p - uCam;',
+        '  }',
+        '  gl_Position = uP * uMV * vec4(p, 0.0, 1.0);',
+        '}'].join('\n');
+    // (12-23, the players: "grass flickers in the shader mod, specially on mobile device") vUV in highp where the phone has it: at mediump
+    // (fp16 on phones - desktops ignore it) a texel coordinate of the 1024 atlas past 512 only resolves to half a texel, and with the
+    // point sampling the blades flickered between neighbouring texels / slots as the camera or the breeze moved them
+    const GRASS_FS = ['precision mediump float;', 'uniform sampler2D uTex;', 'uniform float uAlpha;',
+        // (round 60c) the front pass only inside the people's body boxes (from the view's centre, so mediump is near enough)
+        '#ifdef GL_FRAGMENT_PRECISION_HIGH', 'varying highp vec2 vW; varying highp vec2 vUV; uniform highp vec4 uRect[6];', '#else', 'varying vec2 vW; varying vec2 vUV; uniform vec4 uRect[6];', '#endif', 'uniform float uRectN;',
+        // (round 60b) uFMode: x 0 the grass, 1 a shadow silhouette (alpha x y, as the 'sil' program writes it), 2 the front pass with
+        // the line of sight's darkness (z = 1 when it is on this frame; the same maths as the 'visobj' program, round 58c)
+        'uniform vec4 uFMode;', 'uniform sampler2D samplerVis;', 'uniform vec4 uVisA;', 'uniform vec4 uVisB;', 'uniform vec4 uVisC;', 'uniform vec4 uVisD;', 'uniform vec2 uScr;', 'uniform vec4 uVisL0, uVisL1, uVisL2, uVisL3;',
+        'void main() {',
+        '  vec4 c = texture2D(uTex, vUV);',
+        '  if (uFMode.x > 0.5 && uFMode.x < 1.5) { float a = c.a * uFMode.y; gl_FragColor = vec4(a, a, a, a); return; }',
+        '  if (uFMode.x > 1.5) {',
+        '    bool inb = false;',
+        '    for (int i = 0; i < 6; i++) { if (float(i) >= uRectN) break; vec4 r = uRect[i]; if (vW.x >= r.x && vW.x <= r.z && vW.y >= r.y && vW.y <= r.w) inb = true; }',
+        '    if (!inb) discard;',
+        '  }',
+        '  c *= uAlpha;',
+        '  if (uFMode.x > 1.5 && uFMode.z > 0.5) {',
+        '    vec2 sv = gl_FragCoord.xy * uScr; vec2 px = uVisA.yz;',
+        '    float m = texture2D(samplerVis, sv).r;',
+        '    m = max(m, texture2D(samplerVis, sv + vec2(px.x, 0.0)).r); m = max(m, texture2D(samplerVis, sv - vec2(px.x, 0.0)).r);',
+        '    m = max(m, texture2D(samplerVis, sv + vec2(0.0, px.y)).r); m = max(m, texture2D(samplerVis, sv - vec2(0.0, px.y)).r);',
+        '    vec2 delta = (vec2(sv.x, 1.0 - sv.y) - uVisB.xy) * uVisB.zw;',
+        '    float r = smoothstep(uVisC.a, 1.0, length(delta));',
+        '    float ang = dot(normalize(delta + vec2(0.000001)), uVisD.xy);',
+        '    float cone = (1.0 - smoothstep(uVisD.z - 0.06, uVisD.z, ang)) * uVisD.w;',
+        '    vec2 wuv = vec2(sv.x, 1.0 - sv.y); float lit = 0.0;',
+        '    lit = max(lit, uVisL0.w * (1.0 - smoothstep(0.45, 1.0, length((wuv - uVisL0.xy) * uVisB.zw) * uVisL0.z)));',
+        '    lit = max(lit, uVisL1.w * (1.0 - smoothstep(0.45, 1.0, length((wuv - uVisL1.xy) * uVisB.zw) * uVisL1.z)));',
+        '    lit = max(lit, uVisL2.w * (1.0 - smoothstep(0.45, 1.0, length((wuv - uVisL2.xy) * uVisB.zw) * uVisL2.z)));',
+        '    lit = max(lit, uVisL3.w * (1.0 - smoothstep(0.45, 1.0, length((wuv - uVisL3.xy) * uVisB.zw) * uVisL3.z)));',
+        '    r *= 1.0 - lit; cone *= 1.0 - lit;',
+        '    float a = max(max(clamp(m, 0.0, 1.0), r), cone) * uVisA.x;',
+        '    c.rgb = c.rgb * (1.0 - a) + uVisC.rgb * a * c.a;',
+        '  }',
+        '  gl_FragColor = c;',
+        '}'].join('\n');
+    function grassGL(gl) {
+        if (GR.gl && GR.gl.ctx === gl && !gl.isContextLost()) return GR.gl;
+        const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error('grass shader: ' + gl.getShaderInfoLog(o)); return o; };
+        const prog = gl.createProgram();
+        gl.attachShader(prog, sh(gl.VERTEX_SHADER, GRASS_VS)); gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, GRASS_FS));
+        gl.bindAttribLocation(prog, 0, 'aPos'); gl.bindAttribLocation(prog, 1, 'aTex');
+        gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error('grass program: ' + gl.getProgramInfoLog(prog));
+        const loc = {};
+        for (const n of ['uP', 'uMV', 'uOrigin', 'uWind', 'uPush', 'uPushN', 'uTex', 'uAlpha', 'uMode', 'uEnt', 'uEntN', 'uFMode', 'samplerVis', 'uVisA', 'uVisB', 'uVisC', 'uVisD', 'uScr', 'uCam', 'uRect', 'uRectN', 'uVisL0', 'uVisL1', 'uVisL2', 'uVisL3']) loc[n] = gl.getUniformLocation(prog, n);
+        // one index buffer for every chunk: quads of 4 vertices
+        const idx = new Uint16Array(GRASS_MAX_QUADS * 6);
+        for (let q = 0, v = 0; q < GRASS_MAX_QUADS; q++, v += 4) idx.set([v, v + 1, v + 2, v, v + 2, v + 3], q * 6);
+        const prevE = gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING);
+        const ibo = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ibo); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, idx, gl.STATIC_DRAW);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, prevE);
+        GR.chunks.clear(); GR.atlasDirty = true;
+        GR.gl = { ctx: gl, prog, loc, ibo, tex: null, push: new Float32Array(64), ent: new Float32Array(48), rect: new Float32Array(24) };
+        return GR.gl;
+    }
+    function grassUploadAtlas(gl, G) {
+        if (!G.tex) G.tex = gl.createTexture();
+        gl.activeTexture(gl.TEXTURE5);
+        gl.bindTexture(gl.TEXTURE_2D, G.tex);
+        const pm = gl.getParameter(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL), fy = gl.getParameter(gl.UNPACK_FLIP_Y_WEBGL);
+        gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, GRASS_ATLAS, GRASS_ATLAS, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(GR.pix.buffer));
+        gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, pm); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, fy);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);   // (round 60b) point-sampled, no mipmaps: crisp pixels like the game's sprites
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+        gl.activeTexture(gl.TEXTURE0);
+        GR.atlasDirty = false; GR.atlasVer++;
+    }
+    function grassFreeChunk(gl, ch) { if (ch && ch.vbo) { try { gl.deleteBuffer(ch.vbo); } catch (e) {} ch.vbo = null; } }
+    function grassReset(gl) {
+        for (const ch of GR.chunks.values()) grassFreeChunk(gl, ch);
+        GR.chunks.clear();
+    }
+    // who presses the grass down: everyone standing in view (their feet) and the trail behind the survivor and cars
+    function grassPushers(rt, view, now) {
+        const P = GR.gl.push; P.fill(0);
+        const cxv = (view.Ca + view.Ha) / 2, cyv = (view.Da + view.Ga) / 2;
+        let ents = [];
+        try { ents = gatherEntities(rt, view); } catch (e) {}
+        const live = [];
+        for (const e of ents) { if (!e.i) continue; const f = footOf(e.i); live.push([f[0], f[1] - 2, e.veh ? 30 : 13, 1, Math.hypot(f[0] - cxv, f[1] - cyv), e.me, e.veh, e.i]); }
+        live.sort((a, b) => a[4] - b[4]);
+        // (round 60b) the people standing in view: the front pass draws the grass just below their feet again, over them
+        const E = GR.gl.ent; E.fill(0); let ne = 0;
+        // (round 60c) at most 6, nobody indoors; each with the box of its body (the pass is clipped to it)
+        const Rr = GR.gl.rect; Rr.fill(0);
+        for (const l of live) {
+            if (l[6] || ne >= 6) continue;
+            const fx = l[0], fy = l[1] + 2, ch = GR.chunks.get(Math.floor(fx / GRASS_CHUNK) + ',' + Math.floor(fy / GRASS_CHUNK));
+            if (ch && ch.block && ch.block.length && grassBlocked(ch.block, fx, fy)) continue;
+            let r = [fx - 11, fy - 34, fx + 11, fy + 3];
+            const i = l[7]; if (i && typeof i.la === 'function') { i.la(); const b = i.ka; if (b && b.bottom - b.top >= 8 && b.right - b.left >= 8) r = [b.left - 1, b.top - 1, b.right + 1, fy + 3]; }
+            E.set([fx, fy, 22, 0], ne * 4);
+            Rr.set([r[0] - cxv, r[1] - cyv, r[2] - cxv, r[3] - cyv], ne * 4);
+            ne++;
+        }
+        GR.entN = ne;
+        // the trail: a spot every 10 px behind the survivor (and cars in view), the grass standing up again over 3 s
+        for (const l of live.slice(0, 6)) {
+            if (!l[5] && !l[6]) continue;
+            const key = l[5] ? 'me' : 'car', last = GR.trailAt && GR.trailAt[key];
+            if (!last || Math.hypot(l[0] - last[0], l[1] - last[1]) > 10) { (GR.trailAt = GR.trailAt || {})[key] = [l[0], l[1]]; GR.trail.push([l[0], l[1], l[2] * 0.85, now]); }
+        }
+        GR.trail = GR.trail.filter(t => now - t[3] < 3000).slice(-24);
+        let n = 0;
+        for (const l of live) { if (n >= 9) break; P.set([l[0], l[1], l[2], l[3]], n * 4); n++; }
+        for (let i = GR.trail.length - 1; i >= 0 && n < 16; i--) {
+            const t = GR.trail[i], k = 1 - (now - t[3]) / 3000;
+            if (live.some(l => Math.hypot(l[0] - t[0], l[1] - t[1]) < 6)) continue;
+            P.set([t[0], t[1], t[2], 0.85 * k * k], n * 4); n++;
+        }
+        return n;
+    }
+    function grassPass(layer, glw) {
+        if (S.grassDone || !S.wetBoundary || !S.groundLayer || layer.index <= S.wetBoundary.index) return;
+        S.grassDone = true;
+        const lvl = Math.max(0, Math.min(3, Math.round(+cfg.grass || 0)));
+        const rt = runtime(); glw = glw || glwOf(rt);
+        if (!rt || !glw || !S.inMapDraw) return;
+        if (GR.error || bunkerNow(rt, performance.now())) return;   // (round 73) no grass over a bunker's rooms
+        const gl = glw.T, tp0 = performance.now();
+        try {
+            if (!lvl) { if (GR.level > 0 && GR.gl) grassReset(gl); GR.level = 0; GR.drawn = GR.quads = 0; return; }
+            const G = grassGL(gl);
+            if (lvl !== GR.level) { grassReset(gl); GR.level = lvl; }
+            const view = S.groundLayer, now = performance.now();
+            if (!(view.Ha > view.Ca)) return;
+            if (!GR.pix) GR.pix = new Uint8ClampedArray(GRASS_ATLAS * GRASS_ATLAS * 4);
+            // the chunks in view (and one around it, built ahead)
+            const pad = 70, c0 = Math.floor((view.Ca - pad) / GRASS_CHUNK), c1 = Math.floor((view.Ha + pad) / GRASS_CHUNK);
+            const r0 = Math.floor((view.Da - pad) / GRASS_CHUNK), r1 = Math.floor((view.Ga + pad) / GRASS_CHUNK);
+            const vcx = (view.Ca + view.Ha) / 2, vcy = (view.Da + view.Ga) / 2, want = [];
+            for (let cy = r0 - 1; cy <= r1 + 1; cy++) for (let cx = c0 - 1; cx <= c1 + 1; cx++) {
+                const key = cx + ',' + cy, ch = GR.chunks.get(key), inView = cx >= c0 && cx <= c1 && cy >= r0 && cy <= r1;
+                if (ch) { ch.used = now; continue; }
+                want.push([cx, cy, Math.hypot((cx + 0.5) * GRASS_CHUNK - vcx, (cy + 0.5) * GRASS_CHUNK - vcy) - (inView ? 1e5 : 0)]);
+            }
+            want.sort((a, b) => a[2] - b[2]);
+            // build: nearest first, about 4 ms a frame (at least one)
+            const tb = performance.now(), D = GRASS_LEVEL[lvl];
+            for (const [cx, cy] of want) {
+                if (performance.now() - tb > 4 && GR.builtThisFrame) break;
+                const t0 = performance.now(), b = grassBuild(rt, cx, cy, D);
+                GR.chunkMs = GR.chunkMs ? GR.chunkMs * 0.8 + (performance.now() - t0) * 0.2 : performance.now() - t0;
+                const ch = { cx, cy, n: b.quads, nd: b.detail, block: b.block, sig: b.sig, vbo: null, used: now, born: now, checked: now, things: b.things };
+                if (b.quads) { ch.vbo = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, ch.vbo); gl.bufferData(gl.ARRAY_BUFFER, b.data, gl.STATIC_DRAW); }
+                GR.chunks.set(cx + ',' + cy, ch); GR.built++; GR.builtThisFrame = true;
+            }
+            GR.builtThisFrame = false;
+            // the ground changed under a chunk (a region built, a garden dug): rebuilt - two chunks checked a frame
+            const vis = [];
+            for (let cy = r0; cy <= r1; cy++) for (let cx = c0; cx <= c1; cx++) { const ch = GR.chunks.get(cx + ',' + cy); if (ch) vis.push(ch); }
+            // (12-23, "grass flickers ... specially on mobile") a changed chunk is built again IN PLACE, at once, its old quads drawn up to
+            // that moment: it used to be thrown away - missing for a frame, then faded in from nothing over 0.3 s (a blink). One a frame
+            let redone = false;
+            for (let k = 0; k < 2 && vis.length; k++) {
+                const ch = vis[(GR.checkI++) % vis.length];
+                if (now - ch.checked < 1500) continue;
+                ch.checked = now;
+                const x0 = ch.cx * GRASS_CHUNK, y0 = ch.cy * GRASS_CHUNK;
+                if (grassSig(grassContext(rt, x0 - 2, y0 - 2, x0 + GRASS_CHUNK + 2, y0 + GRASS_CHUNK + 2), ch.cx, ch.cy) !== ch.sig) {
+                    if (redone) { ch.checked = 0; continue; }   // (the next frame)
+                    redone = true;
+                    const b = grassBuild(rt, ch.cx, ch.cy, D);
+                    grassFreeChunk(gl, ch);
+                    ch.n = b.quads; ch.nd = b.detail; ch.block = b.block; ch.sig = b.sig; ch.things = b.things;
+                    if (b.quads) { ch.vbo = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, ch.vbo); gl.bufferData(gl.ARRAY_BUFFER, b.data, gl.STATIC_DRAW); }
+                    GR.rebuilt++; GR.built++;   // (GR.built: the still shadows redraw with the new grass)
+                }
+            }
+            // the least recently used past the cap freed
+            const cap = Math.max(60, (c1 - c0 + 3) * (r1 - r0 + 3) + 24);
+            if (GR.chunks.size > cap) {
+                const old = [...GR.chunks.values()].sort((a, b) => a.used - b.used);
+                for (let i = 0; i < GR.chunks.size - cap && i < old.length; i++) { if (old[i].used === now) break; grassFreeChunk(gl, old[i]); GR.chunks.delete(old[i].cx + ',' + old[i].cy); GR.freed++; }
+            }
+            if (GR.atlasDirty && GR.profList.length) grassUploadAtlas(gl, G);
+            if (!G.tex || !vis.some(c => c.n)) { GR.drawn = 0; GR.quads = 0; return; }
+            // draw: the engine's batch flushed, its view transform worked out, then our program
+            glw.hf(); glw.ay(); glw.hf();
+            const sc = typeof view.Lc === 'function' ? view.Lc() : 1, ang = typeof view.ib === 'function' ? view.ib() : 0;
+            glw.ke(); glw.scale(sc, sc); glw.Kp(-ang); glw.translate((view.Ca + view.Ha) / -2, (view.Da + view.Ga) / -2);
+            const prevA = gl.getParameter(gl.ARRAY_BUFFER_BINDING), prevE = gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING);
+            gl.useProgram(G.prog);
+            gl.uniformMatrix4fv(G.loc.uP, false, glw.gp); gl.uniformMatrix4fv(G.loc.uMV, false, glw.Rd);
+            // the wind: the shader's own (with it on); a light breeze otherwise (unless the wind is set to 0)
+            const breeze = +cfg.wind > 0 ? 0.6 : 0, wind = Math.max(S.windNow || 0, breeze) * 1.8;
+            const ws = (S.windT || now / 1000) * 1.4, TAU = 6.283185307179586, wp = [(ws * 1.9) % TAU, wind, (ws * 3.3) % TAU, (ws * 0.37) % TAU];   // (12-23) the phases wrapped (see GRASS_VS)
+            gl.uniform4f(G.loc.uWind, wp[0], wp[1], wp[2], wp[3]);
+            if (+cfg.trample === 0) G.push.fill(0);
+            GR.entN = 0;
+            const np = +cfg.trample === 0 ? (grassPushers(rt, view, now), 0) : grassPushers(rt, view, now);   // (round 60b: the people for the front pass either way)
+            gl.uniform4fv(G.loc.uPush, G.push); gl.uniform1f(G.loc.uPushN, np); GR.pushN = np;
+            gl.uniform4f(G.loc.uMode, 0, 0, 0, 0); gl.uniform4f(G.loc.uFMode, 0, 0, 0, 0); gl.uniform1f(G.loc.uEntN, 0);
+            GR.windU = wp; GR.np = np; GR.vis = vis; GR.view = view;   // (round 60b) for the front pass and the shadows
+            gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, G.tex); gl.uniform1i(G.loc.uTex, 5); gl.activeTexture(gl.TEXTURE0);
+            gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, G.ibo);
+            gl.enableVertexAttribArray(0); gl.enableVertexAttribArray(1);
+            let drawn = 0, quads = 0;
+            const nearZoom = sc > 0.36;
+            vis.sort((a, b) => a.cy - b.cy || a.cx - b.cx);
+            for (const ch of vis) {
+                if (!ch.n || !ch.vbo) continue;
+                gl.bindBuffer(gl.ARRAY_BUFFER, ch.vbo);
+                gl.vertexAttribPointer(0, 4, gl.SHORT, false, 16, 0);
+                gl.vertexAttribPointer(1, 4, gl.SHORT, false, 16, 8);
+                gl.uniform2f(G.loc.uOrigin, ch.cx * GRASS_CHUNK, ch.cy * GRASS_CHUNK);
+                gl.uniform1f(G.loc.uAlpha, Math.min(1, (now - ch.born) / 300));
+                const first = nearZoom ? 0 : (ch.nd || 0);
+                if (ch.n > first) gl.drawElements(gl.TRIANGLES, (ch.n - first) * 6, gl.UNSIGNED_SHORT, first * 12);
+                drawn++; quads += ch.n - first;
+            }
+            // the engine's state back
+            gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, null); gl.activeTexture(gl.TEXTURE0);
+            gl.bindBuffer(gl.ARRAY_BUFFER, prevA); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, prevE);
+            gl.useProgram(glw.gj && glw.gj.Gm ? glw.gj.Gm : null);
+            GR.drawn = drawn; GR.quads = quads; GR.lastFrame = S.frameNo; GR.nearZoom = nearZoom;
+            GR.passMs = (GR.passMs || 0) * 0.9 + (performance.now() - tp0) * 0.1;
+            if (drawn && rt) rt.X = true;   // the breeze moves it: keep drawing
+        } catch (e) {
+            GR.error = String(e && e.message || e);
+            try { gl.useProgram(glw.gj && glw.gj.Gm ? glw.gj.Gm : null); gl.activeTexture(gl.TEXTURE0); } catch (x) {}
+            console.warn('[MDZ Lighting] grass off:', GR.error);
+        }
+    }
+    // (round 60b) the chunks drawn with our program: the engine's batch flushed, its state put back after
+    function grassDraw(glw, G, view, mode, set, near) {
+        const gl = glw.T;
+        glw.hf();
+        const prevA = gl.getParameter(gl.ARRAY_BUFFER_BINDING), prevE = gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING);
+        gl.useProgram(G.prog);
+        gl.uniformMatrix4fv(G.loc.uP, false, glw.gp); gl.uniformMatrix4fv(G.loc.uMV, false, glw.Rd);
+        set(gl);
+        gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, G.tex); gl.uniform1i(G.loc.uTex, 5); gl.activeTexture(gl.TEXTURE0);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, G.ibo);
+        gl.enableVertexAttribArray(0); gl.enableVertexAttribArray(1);
+        let quads = 0;
+        const now = performance.now();
+        for (const ch of GR.vis || []) {
+            if (!ch.n || !ch.vbo || (near && !near(ch))) continue;
+            const first = mode === 1 ? (ch.nd || 0) : 0;   // shadows: not the tiny kinds
+            if (ch.n <= first) continue;
+            gl.bindBuffer(gl.ARRAY_BUFFER, ch.vbo);
+            gl.vertexAttribPointer(0, 4, gl.SHORT, false, 16, 0);
+            gl.vertexAttribPointer(1, 4, gl.SHORT, false, 16, 8);
+            gl.uniform2f(G.loc.uOrigin, ch.cx * GRASS_CHUNK, ch.cy * GRASS_CHUNK);
+            gl.uniform1f(G.loc.uAlpha, Math.min(1, (now - ch.born) / 300));
+            gl.drawElements(gl.TRIANGLES, (ch.n - first) * 6, gl.UNSIGNED_SHORT, first * 12);
+            quads += ch.n - first;
+        }
+        gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, null); gl.activeTexture(gl.TEXTURE0);
+        gl.bindBuffer(gl.ARRAY_BUFFER, prevA); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, prevE);
+        gl.useProgram(glw.gj && glw.gj.Gm ? glw.gj.Gm : null);
+        return quads;
+    }
+    // (round 60b) the grass's sun shadow: called by drawShadows into its still-casters texture (world transform, max blending set)
+    function grassShadows(glw, ddx, ddy, ga) {
+        if (GR.error || !GR.gl || !GR.gl.tex || GR.lastFrame !== S.frameNo || !(GR.vis && GR.vis.length) || !(ga > 0.01)) return 0;
+        try {
+            const G = GR.gl;
+            const n = grassDraw(glw, G, GR.view, 1, gl => {
+                gl.uniform4f(G.loc.uMode, 1, ddx, ddy, 0); gl.uniform4f(G.loc.uFMode, 1, ga, 0, 0);
+                gl.uniform4f(G.loc.uWind, 0, 0, 0, 0); gl.uniform1f(G.loc.uPushN, 0); gl.uniform1f(G.loc.uEntN, 0);
+            });
+            GR.shadowQuads = n;
+            return n ? 1 : 0;
+        } catch (e) { GR.shadowError = String(e && e.message || e); try { glw.T.useProgram(glw.gj && glw.gj.Gm ? glw.gj.Gm : null); } catch (x) {} return 0; }
+    }
+    // (round 60b) the front pass: before the first layer over the characters (static_cars, else Buildings)
+    function grassFront(layer, glw) {
+        if (S.grassFrontDone || !S.layoutRef || !S.inMapDraw) return;
+        if (GR.frontRef !== S.layoutRef) { GR.frontRef = S.layoutRef; const ls = layersOf(S.layoutRef); GR.frontLayer = ls.find(l => l.name === 'static_cars') || ls.find(l => l.name === 'Buildings') || null; }
+        if (!GR.frontLayer || layer.index < GR.frontLayer.index) return;
+        S.grassFrontDone = true;
+        GR.frontQuads = 0;
+        if (GR.error || !GR.gl || !GR.gl.tex || GR.lastFrame !== S.frameNo || !GR.entN || !GR.vis) return;
+        const rt = runtime(); glw = glw || glwOf(rt);
+        if (!glw) return;
+        try {
+            const G = GR.gl, view = GR.view, E = G.ent, ne = GR.entN;
+            glw.hf(); glw.ay(); glw.hf();
+            const sc = typeof view.Lc === 'function' ? view.Lc() : 1, ang = typeof view.ib === 'function' ? view.ib() : 0;
+            glw.ke(); glw.scale(sc, sc); glw.Kp(-ang); glw.translate((view.Ca + view.Ha) / -2, (view.Da + view.Ga) / -2);
+            const visOk = V.on && V.oFrame === S.frameNo && V.ou && V.oBound;
+            const near = ch => { const x0 = ch.cx * GRASS_CHUNK - 40, y0 = ch.cy * GRASS_CHUNK - 10, x1 = x0 + GRASS_CHUNK + 80, y1 = y0 + GRASS_CHUNK + 80;
+                for (let i = 0; i < ne; i++) { const x = E[i * 4], y = E[i * 4 + 1]; if (x > x0 && x < x1 && y > y0 - 70 && y < y1) return true; } return false; };
+            GR.frontQuads = grassDraw(glw, G, view, 2, gl => {
+                gl.uniform4f(G.loc.uMode, 2, 0, 0, 0); gl.uniform4fv(G.loc.uEnt, E); gl.uniform1f(G.loc.uEntN, ne);
+                gl.uniform2f(G.loc.uCam, (view.Ca + view.Ha) / 2, (view.Da + view.Ga) / 2); gl.uniform4fv(G.loc.uRect, G.rect); gl.uniform1f(G.loc.uRectN, ne);   // (round 60c)
+                gl.uniform4f(G.loc.uWind, GR.windU[0], GR.windU[1], GR.windU[2] || 0, GR.windU[3] || 0); gl.uniform4fv(G.loc.uPush, G.push); gl.uniform1f(G.loc.uPushN, GR.np || 0);
+                gl.uniform4f(G.loc.uFMode, 2, 0, visOk ? 1 : 0, 0);
+                if (visOk) {
+                    const u = V.ou;
+                    gl.uniform4f(G.loc.uVisA, u[0], u[1], u[2], 0); gl.uniform4f(G.loc.uVisB, u[3], u[4], u[5], u[6]);
+                    gl.uniform4f(G.loc.uVisC, 0.02, 0.025, 0.035, 0.8); gl.uniform4f(G.loc.uVisD, u[7], u[8], u[9], u[10]); visLightUniforms(gl, G.loc);
+                    gl.uniform2f(G.loc.uScr, 1 / Math.max(1, glw.width | 0), 1 / Math.max(1, glw.height | 0)); gl.uniform1i(G.loc.samplerVis, 4);
+                }
+            }, near);
+        } catch (e) {
+            GR.frontError = String(e && e.message || e);
+            try { glw.T.useProgram(glw.gj && glw.gj.Gm ? glw.gj.Gm : null); glw.T.activeTexture(glw.T.TEXTURE0); } catch (x) {}
+        }
+    }
+    function grassStatus() {
+        let built = 0, quads = 0;
+        for (const ch of GR.chunks.values()) { if (ch.vbo) built++; quads += ch.n; }
+        return { level: +cfg.grass || 0, chunks: GR.chunks.size, withGrass: built, quadsHeld: quads, drawnChunks: GR.drawn, drawnQuads: GR.quads, builtTotal: GR.built,
+            rebuilt: GR.rebuilt, freed: GR.freed, chunkMs: +(GR.chunkMs || 0).toFixed(2), passMs: +(GR.passMs || 0).toFixed(3), nearZoom: !!GR.nearZoom, pushers: GR.pushN || 0,
+            glError: GR.gl && GR.gl.ctx ? GR.gl.ctx.getError() : -1, profiles: GR.profList.map(p => ({ img: p.img, kind: p.pal.kind, mean: p.mean })),
+            lastFrame: GR.lastFrame, error: GR.error,
+            front: GR.frontQuads || 0, people: GR.entN || 0, shadowQuads: GR.shadowQuads || 0, frontError: GR.frontError || '', shadowError: GR.shadowError || '' };   // (round 60b)
+    }
+    // (test / preview) the atlas as an image
+    function grassAtlasURL() {
+        if (!GR.pix) return '';
+        const cv = document.createElement('canvas'); cv.width = GRASS_ATLAS; cv.height = Math.max(128, GR.profList.length * 128);
+        const cx = cv.getContext('2d'), img = cx.createImageData(GRASS_ATLAS, cv.height);
+        img.data.set(GR.pix.subarray(0, GRASS_ATLAS * cv.height * 4)); cx.putImageData(img, 0, 0);
+        return cv.toDataURL('image/png');
+    }
+
     function beforeLayer(layer, glw) {
-        if (!cfg.enabled || !S.fs) { visionPass(layer, glw); aimPass(layer, glw); return; }
+        grassFront(layer, glw);   // (round 60b) the grass in front of the characters, over them
+        if (!cfg.enabled || !S.fs) { grassPass(layer, glw); visionPass(layer, glw); aimPass(layer, glw); return; }   // (round 60: + the grass)
+        // (round 56) effects on the ground: blood splats, pools, settled gibs - right after the ground layers
+        if (!S.fxGroundDone && S.printLayer && layer.index > S.printLayer.index) {
+            S.fxGroundDone = true;
+            if (!S.fxError) { const rt0 = runtime(), g0 = glw || glwOf(rt0); try { drawFxGround(rt0, g0, S.printLayer, S.fs); } catch (e) { fxFail('ground', e, g0); } }
+        }
+        // (round 56) effects in the air: over the trees
+        if (!S.fxAirDone && S.treesLayer && layer.index > S.treesLayer.index) {
+            S.fxAirDone = true;
+            if (!S.fxError) { const rt0 = runtime(), g0 = glw || glwOf(rt0); try { drawFxAir(rt0, g0, S.treesLayer, S.fs); } catch (e) { fxFail('air', e, g0); } }
+        }
         // ground: prints (snow and sand), snow sparkle, fallen leaves - right
         // after the ground layers, under everything standing on them
         if (!S.groundDone && S.printLayer && layer.index > S.printLayer.index) {
@@ -4135,7 +6580,7 @@ void main(void) {
         // items are drawn over it and puddles only land on open ground
         if (!S.wetDone && S.wetBoundary && layer.index > S.wetBoundary.index) {
             S.wetDone = true;
-            if (cfg.weather && cfg.puddles > 0 && S.wet > 0.01 && !S.wetError && Q() >= 1) {
+            if (cfg.weather && cfg.puddles > 0 && S.wet > 0.01 && !S.inB && !S.wetError && Q() >= 1) {
                 const rt0 = runtime(), g0 = glw || glwOf(rt0);
                 try { drawWet(rt0, g0, S.wetBoundary); }
                 catch (e) {
@@ -4145,6 +6590,7 @@ void main(void) {
                 }
             }
         }
+        grassPass(layer, glw);   // (round 60) the grass: over the wet ground, under the ground details
         if (!S.waterDone && S.waterBoundary && layer.index > S.waterBoundary.index) {
             S.waterDone = true;
             if (cfg.water > 0 && !S.waterError && Q() >= 1) {
@@ -4156,6 +6602,11 @@ void main(void) {
                     console.warn('[MDZ Lighting] water disabled:', S.waterError);
                 }
             }
+        }
+        // (round 57) rings in the water: right over it
+        if (!S.wakesDone && S.waterBoundary && layer.index > S.waterBoundary.index) {
+            S.wakesDone = true;
+            if (+cfg.wakes > 0 && !S.fxError && S.fxRings.length) { const rt0 = runtime(), g0 = glw || glwOf(rt0); try { drawWakes(rt0, g0, S.waterBoundary, S.fs); } catch (e) { fx2Fail('wakes', e, g0); } }
         }
         if (!S.shadowDone && S.shadowBoundary && layer.index > S.shadowBoundary.index) {
             S.shadowDone = true;
@@ -4193,6 +6644,10 @@ void main(void) {
                     if (S.fogFrame !== S.frameNo && S.playerLayer) drawFogField(rt, glw, S.playerLayer);
                     drawFogComposite(glw, fogShares()[1]);
                 }
+                // (round 56) explosions' shock rings bend the graded picture
+                if (!S.fxError && S.playerLayer && S.fxWaves.length && +cfg.blasts > 0) { try { drawShock(rt, glw, S.playerLayer); } catch (e) { fxFail('shock', e, glw); } }
+                // (round 57) heat haze and radiation shimmer
+                if (!S.hazeError && S.playerLayer && S.haze.length && Q() >= 1) { try { drawHaze(rt, glw, S.playerLayer); } catch (e) { S.hazeError = String(e && e.message || e); fx2Fail('haze', e, glw); } }
                 if (!S.winterError && S.playerLayer && (S.winter > 0.01 || S.flakes.length) && (cfg.snowfall > 0 || S.flakes.length)) {
                     try { drawSnowfall(rt, glw, S.playerLayer, S.fs); } catch (e) { winterFail('snowfall', e, glw); }
                 }
@@ -4207,6 +6662,8 @@ void main(void) {
                         console.warn('[MDZ Lighting] glow disabled:', S.glowError);
                     }
                 }
+                // (round 62, the user 12-08: "the shader ... doesnt show any fireflies anymore") round 57's menu-blur line had REPLACED
+                // this call (the fireflies were stepped / drawn nowhere since mp27c4_test) - back, before the blur
                 if (!S.flyError && S.playerLayer && (cfg.fireflies > 0 || S.flies.length)) {
                     try { drawFireflies(rt, glw, S.playerLayer, S.fs); }
                     catch (e) {
@@ -4215,6 +6672,8 @@ void main(void) {
                         console.warn('[MDZ Lighting] fireflies disabled:', S.flyError);
                     }
                 }
+                // (round 57) behind a menu: the game blurred (last, under the menu's own layers)
+                if (MENU.open && cfg.menuBlur !== false && !S.blurError) { try { drawBlur(rt, glw); } catch (e) { S.blurError = String(e && e.message || e); fx2Fail('blur', e, glw); } }
             }
             catch (e) {
                 S.error = String(e && e.message || e);
@@ -4264,6 +6723,7 @@ void main(void) {
             const vw = L.Ha - L.Ca, vh = L.Ga - L.Da;
             for (const i of instancesOf(L)) {
                 if (!i || !i.visible || !(i.opacity > 0.5)) continue;
+                if (typeof i.text === 'string') continue;   // (round 79 B5) a text box is not a menu: the MP chat overlay t1474 / t1475 (up to 800 x the view's height) blurred every session
                 if (Math.abs(i.width || 0) < vw * 0.4 || Math.abs(i.height || 0) < vh * 0.35) continue;
                 if (i.x < L.Ca || i.x > L.Ha || i.y < L.Da || i.y > L.Ga) continue;
                 open = true; break;
@@ -4303,6 +6763,9 @@ void main(void) {
             S.frameNo = (S.frameNo || 0) + 1;
             S.waterDrawn = 0; S.glowDrawn = 0;
             S.groundDone = S.leafAirDone = false; S.capDrawn = 0;
+            S.fxGroundDone = S.fxAirDone = false;   // (round 56) effects
+            S.grassDone = false; S.grassFrontDone = false;   // (round 60, 60b)
+            S.wakesDone = false;                    // (round 57)
             S.shineDrawn = 0;
             resolveLayers(this);
             const now = performance.now(), rt = runtime();
@@ -4319,6 +6782,9 @@ void main(void) {
             S.windT = (S.windT || 0) + wdt * (0.75 + 0.3 * Math.min(5, S.windNow || 0));
             S.windNow = cfg.enabled && !S.windOff && cfg.wind > 0 && this.name === 'Map' ? Math.min(5.5, cfg.wind * (1 + 1.3 * S.rain)) : 0;
             if (S.windNow > 0) { if (!S.spriteHooked || !S.tilemapHooked || !S.windTypesMarked) hookWind(rt); rt.X = true; }
+            // (round 57) plants pushed aside / shaken bend with the wind off too
+            S.bendOn = !!(cfg.enabled && this.name === 'Map' && +cfg.trample > 0 && Q() >= 1 && ((S.pushers && S.pushers.length) || (S.fxShakes && S.fxShakes.length)));
+            if (S.bendOn && (!S.spriteHooked || !S.tilemapHooked || !S.windTypesMarked)) hookWind(rt);
             S.extras = S.fs && this.name === 'Map' ? extrasFrame(S.fs) : null;
             if (S.extras && !S.spriteHooked) hookWind(rt);
             // line of sight works whether or not the rest of the look is on
@@ -4326,14 +6792,41 @@ void main(void) {
             // (round 32) the PC aim: its state, the view's zoom, the cursor
             try { aimFrame(rt, this, now); } catch (e) { AIM.on = false; AIM.error = String(e && e.message || e); }
             if (V.on && !S.spriteHooked) hookWind(rt);
+            // (round 58) trees see-through over the survivor; the sprite hook also serves the bushes (lighting look on or off)
+            try { foliageFrame(rt, this, now); } catch (e) { S.treeError = String(e && e.message || e); TF.fade.clear(); }
             S.inMapDraw = this.name === 'Map';
             try { return layoutDraw.apply(this, arguments); }
-            finally { S.inMapDraw = false; try { visionLabels(rt); } catch (e) {} }
+            finally {
+                S.inMapDraw = false; try { visionLabels(rt); } catch (e) {}
+                // (round 58c) the 'vis' texture off unit 4 (it is drawn into again next frame)
+                if (V.oBound) { V.oBound = false; try { const gl = glw.T; gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, null); gl.activeTexture(gl.TEXTURE0); } catch (e) {} }
+            }
         };
         layerProto.nb = function (glw) { beforeLayer(this, glw); return layerDraw.apply(this, arguments); };
         layerProto.mq = function () { beforeLayer(this, null); return layerSkip.apply(this, arguments); };
         const canvas = rt.canvas || document.getElementById('c2canvas');
-        if (canvas) canvas.addEventListener('webglcontextlost', () => { S.progs = {}; S.texs = {}; S.contact = null; S.dot = null; S.puff = null; S.leafAtlas = null; PAINTED.recs.clear(); PAINTED.queued.clear(); PAINTED.queue = []; PAINTED.tiles = false; }, false);
+        // (round 79 Q34 / Q36, the user: "i exit the game and came back and unpaused the area is white"; "the mercs, UN sometimes dont show what
+        // their wearing ... naked") a phone that leaves the app loses the WebGL context. C2 restores it with the SAME renderer (glw) and reloads
+        // its own textures, but every texture a mod script made with glw.fd (the rig / ship / bunker art, dyed garments, helicopters, the RV,
+        // swimming rings) is dead, and their caches are keyed by glw - nothing was ever made again (the rig drew garbage, garments nothing).
+        // Now glw.fd remembers what each texture was made from; after a loss the bind (glw.wc) of a dead one makes it again from the same
+        // image / canvas, once (REVIVE.map). window.MDZGLGen counts losses (mdz_dye.js / mdz_bell.js drop their caches on a new one). The bind
+        // wrapper exists only after the first loss: no cost before. The generation moves on "lost": C2's own handler for "restored" runs first
+        // and its new textures must already count as the new generation
+        if (!glw.__mdzRevive) {
+            const REVIVE = S.revive = { gen: 0, lost: false, info: new WeakMap(), map: new Map(), n: 0, on: false };
+            const fd0 = glw.fd; glw.__mdzRevive = 1; window.MDZGLGen = 0;
+            glw.fd = function () { const t = fd0.apply(this, arguments); try { if (t && typeof t === 'object') REVIVE.info.set(t, { gen: REVIVE.gen, a: Array.prototype.slice.call(arguments) }); } catch (e) {} return t; };
+            const reviveOn = () => { if (REVIVE.on) return; REVIVE.on = true; const wc0 = glw.wc;
+                glw.wc = function (t) {
+                    if (t && !REVIVE.lost) { const i = REVIVE.info.get(t); if (i && i.gen !== REVIVE.gen) { let n = REVIVE.map.get(t);
+                        if (!n) { try { n = fd0.apply(this, i.a); REVIVE.info.set(n, { gen: REVIVE.gen, a: i.a }); REVIVE.map.set(t, n); REVIVE.n++; } catch (e) { n = null; } }
+                        if (n) t = n; } }
+                    return wc0.call(this, t); }; };
+            if (canvas) { canvas.addEventListener('webglcontextlost', () => { REVIVE.lost = true; REVIVE.gen++; REVIVE.map.clear(); window.MDZGLGen = REVIVE.gen; reviveOn(); }, false);
+                canvas.addEventListener('webglcontextrestored', () => { REVIVE.lost = false; }, false); }
+        }
+        if (canvas) canvas.addEventListener('webglcontextlost', () => { S.progs = {}; S.texs = {}; S.contact = null; S.dot = null; S.puff = null; S.ring = null; S.leafAtlas = null; GR.gl = null; GR.chunks.clear(); PAINTED.recs.clear(); PAINTED.queued.clear(); PAINTED.queue = []; PAINTED.tiles = false; }, false);
         S.installed = true;
         try { S.tierInfo = detectTier(glw.T); applyTier(S.tierInfo, false); } catch (e) {}
         console.log('[MDZ Lighting] v' + VERSION + ' installed');
@@ -4347,7 +6840,8 @@ void main(void) {
     // SHARE_KEYS only ever grows at the end, so old codes keep working.
     const SHARE_KEYS = ['strength', 'shadows', 'fog', 'rays', 'raysMode', 'grain', 'vignette', 'light', 'wind', 'lamps', 'puddles', 'lightning',
         'water', 'fireflies', 'flySize', 'flyPixel', 'glow', 'snowfall', 'footprints', 'frost', 'snowCover', 'leaves', 'cleanShadows', 'fogMode',
-        'shine', 'weather', 'tileShadows', 'ao', 'aberration', 'nvg', 'vision', 'visionRange', 'visionHide'];
+        'shine', 'weather', 'tileShadows', 'ao', 'aberration', 'nvg', 'vision', 'visionRange', 'visionHide',
+        'ripples', 'impacts', 'gore', 'blasts', 'flashShadows', 'reflections', 'drips', 'wakes', 'lightningShadows', 'heat', 'smoke', 'sky', 'trample', 'birds', 'screenFx', 'menuBlur', 'treeFade', 'bushFade', 'grass'];   // (round 56, 57, 58, 60: at the end)
     const CHOICES = { raysMode: ['objects', 'static'], fogMode: ['both', 'ground', 'top'] };
     function exportCode() {
         const o = {};
@@ -4382,12 +6876,35 @@ void main(void) {
     const SECTIONS = {
         light: ['strength', 'shadows', 'cleanShadows', 'ao', 'lamps', 'glow', 'shine', 'rays', 'raysMode', 'light', 'vignette', 'grain', 'aberration', 'nvg'],
         nature: ['wind', 'water', 'fireflies', 'flySize', 'flyPixel', 'leaves', 'fog', 'fogMode', 'puddles', 'weather', 'lightning'],
-        snow: ['snowfall', 'frost', 'footprints', 'snowCover']
+        snow: ['snowfall', 'frost', 'footprints', 'snowCover'],
+        effects: ['ripples', 'impacts', 'gore', 'blasts', 'flashShadows', 'reflections', 'drips', 'wakes', 'lightningShadows', 'heat', 'smoke', 'sky', 'trample', 'birds', 'screenFx', 'menuBlur']   // (round 56, 57)
     };
     // Test hooks only for the test tools (window.MDZ_LIGHTING_TESTS, or a
     // page forced on with MDZ_LIGHTING_FORCE)
     const TESTS = !!(window.MDZ_LIGHTING_TESTS || window.MDZ_LIGHTING_FORCE);
+    // (round 65) MDZNet's Yamato "Judgement" (ymTick) asks for these; world px, the look's own clock
+    const YM = {
+        on: () => !!(cfg.enabled && S.fs && !S.fxError),
+        wave(x, y, R, life, s) { if (!(+cfg.blasts > 0)) return 0; if (S.fxWaves.length >= 4) S.fxWaves.shift(); S.fxWaves.push({ x, y, age: 0, life: life || 0.5, R: R || 200, s: s === undefined ? 0.6 : s }); S.ymWaves = (S.ymWaves || 0) + 1; return 1; },
+        flash(x, y, r, life, col) { S.fxFlash.push({ x, y, age: 0, life: life || 0.25, r: r || 60, col: col === undefined ? 21 : col, small: true }); S.ymFlashes = (S.ymFlashes || 0) + 1; },
+        sparks(x, y, n, speed, col) { const sp = speed || 200; for (let i = 0; i < (n || 12); i++) { const a = Math.random() * 6.283, v = rnd(0.35, 1) * sp; fxPart('spark', x, y, rnd(4, 16), Math.cos(a) * v, Math.sin(a) * v * 0.75, rnd(30, 140), col === undefined ? (i % 3 === 0 ? 22 : 21) : col, 1, rnd(0.2, 0.55)); } S.ymSparks = (S.ymSparks || 0) + (n || 12); },
+        mist(x, y, n) { for (let i = 0; i < (n || 6); i++) { const a = Math.random() * 6.283, v = rnd(10, 40); fxPart('puff', x + Math.cos(a) * 6, y + Math.sin(a) * 5, rnd(6, 16), Math.cos(a) * v, Math.sin(a) * v * 0.7, rnd(4, 14), 23, rnd(5, 9), rnd(0.5, 0.9)); } },
+        stats: () => ({ waves: S.ymWaves || 0, flashes: S.ymFlashes || 0, sparks: S.ymSparks || 0 })
+    };
     window.MDZLighting = {
+        yamato: YM,   // (round 65)
+        lightsNow: () => (S.lightWorld || []).map(L => ({ x: Math.round(L.x), y: Math.round(L.y), r: L.r, s: +(+L.s).toFixed(3) })),   // (round 79 last list, tests) the point lights in use this frame
+        // (round 79 Q7, the user: "gloves and boots arent hidden by the line of sight shader") net/mdz_dye.js draws the gloves / boots overlay after
+        // the doll's own draw: how much of a sprite the line of sight shows (0..1) - 1 where it hides nothing (its layer, the panel, off) or where this
+        // sprite's own draw already took it (the dye's hook inside the lighting's: VIS_IN) - so the hooks' order does not matter
+        visOf(i) { try { if (!(i && V.on && i.C && VIS_HIDE_LAYERS[i.C.name] && cfg.visionHide !== false && !V.error) || VIS_IN === i) return 1; return visAlpha(i); } catch (e) { return 1; } },
+        // (round 71) mdz_swim.js: the pixel rings of a wake / a splash off a swim stroke, only while this look is on
+        swim: {
+            ring(x, y, r, life) { if (!(cfg.enabled && S.fs && !S.fxError) || !(+cfg.wakes > 0)) return 0; fxRing(x, y, r, life); return 1; },
+            splash(x, y, ux, uy, n) { if (!(cfg.enabled && S.fs && !S.fxError) || !(+cfg.wakes > 0)) return 0; const hd = Math.atan2(uy || 0, ux || 0);
+                for (let k = 0; k < (n || 3); k++) { const a = hd + (k % 2 ? 1 : -1) * rnd(0.5, 1.4), sp = rnd(25, 70); fxPart('drop', x, y, 2, Math.cos(a) * sp, Math.sin(a) * sp * 0.8, rnd(40, 110), 9, rnd(1.6, 2.6), 1.2); }
+                return 1; }
+        },
         // (round 33) is the PC aim drawn by this file (Video Settings "Script aim visuals (old)")? MDZNet hides the game's own then
         aimScript: () => cfg.aimScript === true,
         version: VERSION,
@@ -4412,6 +6929,8 @@ void main(void) {
             if (Object.prototype.hasOwnProperty.call(o, 'snowCover') || Object.prototype.hasOwnProperty.call(o, 'shine') || Object.prototype.hasOwnProperty.call(o, 'water')) { S.capError = ''; S.extrasError = ''; }
             if (Object.prototype.hasOwnProperty.call(o, 'leaves')) S.leafError = '';
             if (Object.prototype.hasOwnProperty.call(o, 'fireflies')) S.flyError = '';
+            if (['impacts', 'gore', 'blasts'].some(k => Object.prototype.hasOwnProperty.call(o, k))) S.fxError = '';   // (round 56)
+            if (Object.prototype.hasOwnProperty.call(o, 'grass')) GR.error = '';   // (round 60)
             if (['vision', 'visionRange', 'visionHide'].some(k => Object.prototype.hasOwnProperty.call(o, k))) { V.error = ''; V.at = 0; }
             saveCfg();
             const rt = runtime(); if (rt) rt.X = true;
@@ -4436,10 +6955,31 @@ void main(void) {
         resetSection(name) { const keys = SECTIONS[name]; if (!keys) return null; const o = {}; for (const k of keys) o[k] = DEFAULTS[k]; return this.set(o); },
         reset() { Object.assign(cfg, DEFAULTS);syncMultiplayerVision(); S.error = S.shadowError = S.wetError = S.waterError = ''; S.qCap = 2; saveCfg(); return this.get(); },
         status: () => ({ tier: S.tierInfo ? S.tierInfo.tier : null, gpu: S.tierInfo ? S.tierInfo.gpu : '', version: VERSION, installed: S.installed, active: !!(cfg.enabled && S.boundary), error: S.error, shadowError: S.shadowError,
-            frames: S.frames, shadowFrames: S.shadowFrames, shadowCasters: S.shadowCount, hour: +S.hour.toFixed(2), rain: +S.rain.toFixed(2), quality: Q(), qualitySet: cfg.quality, fps: Math.round(S.fpsAvg || 0), wind: +S.windNow.toFixed(2), windHooks: [S.spriteHooked, S.tilemapHooked], windError: S.windError, lights: lightBuf.n, maskLights: S.maskCount || 0, wet: +S.wet.toFixed(2), snowing: !!S.snowing, flash: +(S.flash || 0).toFixed(2), wetError: S.wetError, water: S.waterDrawn, waterError: S.waterError, fogError: S.fogError || '', fogFrame: S.fogFrame === S.frameNo, lightShadows: S.lightShadowCount || 0, painted: [...PAINTED.recs.values()].filter(r => r.cleaned).length, paintedFailed: PAINTED.failed, nativeHidden: S.hiddenNative ? S.hiddenNative.size : 0, sparkleFrames: S.sparkleFrames || 0, sparkleAmt: +(S.sparkleAmt || 0).toFixed(2), winter: +(S.winter || 0).toFixed(2), temp: S.temp, cold: +(S.cold || 0).toFixed(2), flakes: S.flakesDrawn || 0, prints: S.prints.length, printsDrawn: S.printsDrawn || 0, frost: +(S.frostNow || 0).toFixed(2), breath: S.breath.length, snowCaps: S.capDrawn || 0, leaves: S.leaves.length, leavesDrawn: S.leavesDrawn || 0, leafError: S.leafError || '', extrasError: S.extrasError || '', winterError: S.winterError || '', capError: S.capError || '', glow: S.glowDrawn || 0, glowOccluders: S.glowOccluders || 0, glowError: S.glowError || '', fpsShown: S.fpsShown || 0, raysMode: cfg.raysMode, shadowReused: S.shadowReused || 0, staticRedraws: S.staticRedraws || 0, dynReused: S.dynReused || 0, fogReused: S.fogReused || 0, ao: S.aoCount || 0, ca: +(S.caAmt || 0).toFixed(5), nvg: +(S.nvgNow || 0).toFixed(2), mudPrints: S.prints.filter(q => q.s === 3).length, blood: S.blood, menuOpen: MENU.open, frameCap: frameCap(), textures: Object.keys(S.texs).length, texFreed: S.texFreed || 0, fireflies: S.flies.length, firefliesDrawn: S.flyDrawn || 0, flySpots: (S.flySpots || []).length, waterEdges: S.waterEdgeState || '', shine: S.shineDrawn || 0, shineError: S.shineError || '', flyError: S.flyError || '', ents: (S.ents || []).length, fpsCap: +cfg.fpsCap || 0, fpsCapLoadedEarly: FPS.early,
+            frames: S.frames, shadowFrames: S.shadowFrames, shadowCasters: S.shadowCount, hour: +S.hour.toFixed(2), rain: +S.rain.toFixed(2), quality: Q(), qualitySet: cfg.quality, fps: Math.round(S.fpsAvg || 0), wind: +S.windNow.toFixed(2), windHooks: [S.spriteHooked, S.tilemapHooked], windError: S.windError, lights: lightBuf.n, maskLights: S.maskCount || 0, wet: +S.wet.toFixed(2), snowing: !!S.snowing, flash: +(S.flash || 0).toFixed(2), wetError: S.wetError, water: S.waterDrawn, waterError: S.waterError, fogError: S.fogError || '', fogFrame: S.fogFrame === S.frameNo, lightShadows: S.lightShadowCount || 0, lightCut: S.lightCutCount || 0, litRedraws: S.litRedraws || 0, litReused: S.litReused || 0, lightWorld: (S.lightWorld || []).length, nightGlows: S.nightGlows || 0, visLit: V.olN || 0, visError: V.error || "", revive: S.revive ? { gen: S.revive.gen, made: S.revive.n, on: S.revive.on } : null, painted: [...PAINTED.recs.values()].filter(r => r.cleaned).length, paintedFailed: PAINTED.failed, nativeHidden: S.hiddenNative ? S.hiddenNative.size : 0, sparkleFrames: S.sparkleFrames || 0, sparkleAmt: +(S.sparkleAmt || 0).toFixed(2), winter: +(S.winter || 0).toFixed(2), temp: S.temp, cold: +(S.cold || 0).toFixed(2), flakes: S.flakesDrawn || 0, prints: S.prints.length, printsDrawn: S.printsDrawn || 0, frost: +(S.frostNow || 0).toFixed(2), breath: S.breath.length, snowCaps: S.capDrawn || 0, leaves: S.leaves.length, leavesDrawn: S.leavesDrawn || 0, leafError: S.leafError || '', extrasError: S.extrasError || '', winterError: S.winterError || '', capError: S.capError || '', glow: S.glowDrawn || 0, glowOccluders: S.glowOccluders || 0, glowError: S.glowError || '', fpsShown: S.fpsShown || 0, raysMode: cfg.raysMode, shadowReused: S.shadowReused || 0, staticRedraws: S.staticRedraws || 0, dynReused: S.dynReused || 0, fogReused: S.fogReused || 0, ao: S.aoCount || 0, ca: +(S.caAmt || 0).toFixed(5), nvg: +(S.nvgNow || 0).toFixed(2), mudPrints: S.prints.filter(q => q.s === 3).length, blood: S.blood, menuOpen: MENU.open, frameCap: frameCap(), textures: Object.keys(S.texs).length, texFreed: S.texFreed || 0, fireflies: S.flies.length, firefliesDrawn: S.flyDrawn || 0, flySpots: (S.flySpots || []).length, waterEdges: S.waterEdgeState || '', shine: S.shineDrawn || 0, shineError: S.shineError || '', flyError: S.flyError || '', ents: (S.ents || []).length, fpsCap: +cfg.fpsCap || 0, fpsCapLoadedEarly: FPS.early,
+            fx: { live: S.fx.length, decals: S.fxDecals.length, waves: S.fxWaves.length, acidPuffs: S.fxAcidPuffs || 0, fangerHits: S.fxFangerHits || 0, impacts: S.fxImpacts || 0, bloods: S.fxBloods || 0, headshots: S.fxHeadshots || 0, bursts: S.fxBursts || 0, cuts: S.fxCuts || 0, cutDrawn: S.fxCutDrawn || 0, cutError: S.fxCutError || '', blasts: S.fxBlasts || 0, ground: S.fxGroundDrawn || 0, air: S.fxAirDrawn || 0, top: S.fxTopDrawn || 0, shocks: S.fxWavesDrawn || 0, torches: S.torches || 0, torchJobs: S.torchJobs || 0, error: S.fxError || "" },   // (round 56)
+            foliage: { treeFade: cfg.treeFade !== false, bushFade: cfg.bushFade === true, covered: TF.covered, fading: TF.fade.size, fades: [...TF.fade.values()].map(v => +v.toFixed(2)), bushSolid: S.bushSolid || 0, visDark: S.visDarkDrawn || 0, visDarkError: S.visDarkError || '', hooked: !!S.spriteHooked, error: S.treeError || '', bushError: S.bushError || '' },   // (round 58)
+            grass: grassStatus(),   // (round 60)
+            fx2: { pools: S.fxPools.length, scorch: S.fxScorch.length, wall: S.fxWall.length, wallSplats: S.fxWallSplats || 0, trails: S.fxTrailDrops || 0, wounds: S.fxWounds.size, metal: S.fxImpactMetal || 0, wood: S.fxImpactWood || 0, muzzles: S.fxMuzzles || 0, heatSpots: S.fxHeat.length, haze: S.haze.length, hazeDrawn: S.hazeDrawn || 0, plumes: S.fx.filter(q => q.plume).length, rings: S.fxRings.length, wakesDrawn: S.wakesDrawn || 0, crows: S.fxCrows.length, flocks: S.fxCrowFlocks || 0, kicks: S.fxKicks || 0, drips: S.fx.filter(q => q.drip).length, dripsMade: S.fxDripsMade || 0, chars: S.fxChars || 0, shakes: S.fxShakes.length, pushers: (S.pushers || []).length, bendOn: !!S.bendOn, reflect: S.reflectN || 0, bolts: S.bolts || 0, bloodMoon: +(S.bloodMoon || 0).toFixed(2), aurora: +(S.auroraNow || 0).toFixed(2), clouds: +(S.cloudNow || 0).toFixed(2), hurt: +(S.hurtAmt || 0).toFixed(2), hurtHits: S.hurtHits || 0, zoomK: +(S.zoomK || 1).toFixed(2), zoomFx: +(S.zoomFx !== undefined ? S.zoomFx : 1).toFixed(2), power: S.fxLastPower || 0, burstPower: S.fxLastBurstP || 0, rad: +(S.radNow || 0).toFixed(2), blur: S.blurDrawn || 0, error: S.fx2Error || '', hazeError: S.hazeError || '', blurError: S.blurError || '' },   // (round 57)
             vision: V.on, visionError: V.error, visionWalls: V.n >> 2, visionDrawn: V.drawn, visionHidden: V.hid, visionLabelsHidden: V.labels })
     };
     if (TESTS) Object.assign(window.MDZLighting, {
+        // (round 56) fire one effect at a world point: 'impact' | 'blood' | 'burst' (a head bursting) | 'blast' | 'acid' | 'splash'
+        _fx(kind, x, y, ux, uy) { const a = Math.random() * 6.283; ux = ux === undefined ? Math.cos(a) : ux; uy = uy === undefined ? Math.sin(a) : uy;
+            if (kind === 'impact') fxImpact(x, y, ux, uy); else if (kind === 'blood') fxBlood(x, y, ux, uy, 7, 2); else if (kind === 'burst') fxHeadBurst(x, y, ux, uy); else fxBlast(x, y, kind);
+            const rt = runtime(); if (rt) rt.X = true; },
+        // (round 56) the bodies a headshot kill cuts, and the heads found on a type's animations ({ anim: [{x, y, r} per frame] })
+        _bodies() { const rt = runtime(); if (!rt) return []; fxTypes(rt); return (S.fxBodies || []).map(t => t.name); },
+        _heads(name) { const rt = runtime(), t = rt && typesOf(rt).find(y => y && y.name === name), o = {}; if (t && t.qd) t.qd.forEach(a => { if (a) o[a.name] = fxHeadsOf(a); }); return o; },
+        // (round 57) fire one of the new effects: 'muzzle' (x, y, angle), 'crows', 'ring', 'wound', 'hurt', 'plume' (a burning car's
+        // smoke source for 6 s), 'material' (what a round at x, y would hit)
+        _fx2(kind, x, y, a) { const rt = runtime(), t = S.fs ? S.fs.t : 0;
+            if (kind === 'muzzle') fxMuzzle({ x, y, u: a || 0 }); else if (kind === 'crows') { S.crowsAlways = true; try { fxCrows(x, y, t); } finally { S.crowsAlways = false; } } else if (kind === 'ring') fxRing(x, y, 14, 1.4);
+            else if (kind === 'wound') fx2Wound(rt, x, y); else if (kind === 'hurt') hurtFrom(rt, localPlayer(rt, performance.now()));
+            else if (kind === 'plume') S.testSmokes.push({ x, y, until: t + 6 }); else if (kind === 'material') return fxMaterial(x, y);
+            if (rt) rt.X = true; return true; },
+        _s(k, v) { if (v !== undefined) S[k] = v; return S[k]; },
+        grassAtlas() { return grassAtlasURL(); },   // (round 60) the grass art as a PNG data URL (preview / tests)   // (round 57) a state value read / set (e.g. winter for the northern lights)
+        _cut(uid, noBurst) { const rt = runtime(), i = rt && rt.tj(uid); if (!i) return false; const ok = fxDecap(i, { ux: 0, uy: -1 }, !!noBurst); rt.X = true; return ok; },
         // collect the uids that got a shadow in the last frame
         _debug(on) { S.debug = !!on; S.lastDrawn = []; },
         _drawn: () => (S.lastDrawn || []).slice(),
@@ -4465,6 +7005,7 @@ void main(void) {
         _aim: () => ({ on: AIM.on, aiming: AIM.aiming, locked: AIM.locked, gun: AIM.gun, k: AIM.k, ring: AIM.ring, half: AIM.half, R: AIM.R, eye: [AIM.ex, AIM.ey], at: [AIM.ax, AIM.ay], rays: AIM.rays.slice(), segs: AIM.segs.length, drawn: AIM.drawn, error: AIM.error, cursor: !!AIM.hidCursor, zoom: (runtime() && runtime().wa && runtime().wa.scale) || 1 }),
         _vision: () => ({ on: V.on, eye: [Math.round(V.ex), Math.round(V.ey)], R: V.R, segs: Array.from(V.segs).map(v => Math.round(v)), error: V.error, focus: V.focus, direction:[V.fx,V.fy], cone:V.fcos }),
         _visClear: (x, y) => visClear(x, y),
+        _visLights: () => ({ n: V.olN || 0, v: V.ol ? Array.from(V.ol).map(x => +x.toFixed(3)) : null }),
         // (round 9) the lights of the last frame: {x, y, r, s} (lamps, fires, headlights)
         _lights: () => (S.lightWorld || []).slice(),
         _cars: () => ({ fam: (S.carFam || []).length, tracked: S.carTrack ? Array.from(S.carTrack.entries()).slice(0, 5) : null, frame: S.lightsFrame })

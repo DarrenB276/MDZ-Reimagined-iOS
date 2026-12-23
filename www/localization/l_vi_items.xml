@@ -181,8 +181,8 @@
 <name>Dao đồ tể</name>
 </item>
 <item>
-<id>45</id>
-<name>Adrenalin</name>
+	<id>45</id>
+	<name>Morphin</name>
 </item>
 <item>
 <id>46</id>
@@ -600,7 +600,7 @@
 
 <item>
 	<id>149</id>
-	<name>Ống giảm thanh 7.62/.308</name>
+	<name>Bộ giảm thanh 7.62</name>
 </item>
 
 <item>
@@ -648,16 +648,16 @@
 <name>Chuồng chó</name>
 </item>
 <item>
-<id>710</id>
-<name>Chất kích thích</name>
+	<id>710</id>
+	<name>Adrenaline</name>
 </item>
 <item>
 <id>711</id>
 <name>Bộ đồ CBRN</name>
 </item>
 <item>
-<id>712</id>
-<name>Biểu đồ hải lý</name>
+	<id>712</id>
+	<name>Bản đồ nâng cao</name>
 </item>
 <item>
 <id>713</id>
@@ -1654,6 +1654,13 @@
 <id>790</id>
 <name>NVG P45</name>
 </item>
+
+<!--GPNVG-18 device (round 70)-->
+<item>
+	<id>823</id>
+	<name>GPNVG-18</name>
+</item>
+
 <item>
 <id>791</id>
 <name>Mũ bảo hiểm tấn công P45</name>
@@ -1683,1962 +1690,1962 @@
 <!-- round 40, Tarkov mode: the new items 1001-1384 (English for now) -->
 <item>
 	<id>1001</id>
-	<name>Rusty Bolts</name>
+	<name>Bu lông gỉ</name>
 </item>
 
 <item>
 	<id>1002</id>
-	<name>Hex Nuts</name>
+	<name>Đai ốc lục giác</name>
 </item>
 
 <item>
 	<id>1003</id>
-	<name>Metal Washers</name>
+	<name>Vòng đệm kim loại</name>
 </item>
 
 <item>
 	<id>1004</id>
-	<name>Nails</name>
+	<name>Đinh</name>
 </item>
 
 <item>
 	<id>1005</id>
-	<name>Screws</name>
+	<name>Ốc vít</name>
 </item>
 
 <item>
 	<id>1006</id>
-	<name>Ball Bearing</name>
+	<name>Vòng bi</name>
 </item>
 
 <item>
 	<id>1007</id>
-	<name>Steel Spring</name>
+	<name>Lò xo thép</name>
 </item>
 
 <item>
 	<id>1008</id>
-	<name>Scrap Metal</name>
+	<name>Sắt vụn</name>
 </item>
 
 <item>
 	<id>1009</id>
-	<name>Copper Wire</name>
+	<name>Dây đồng</name>
 </item>
 
 <item>
 	<id>1010</id>
-	<name>Insulated Wires</name>
+	<name>Dây điện bọc</name>
 </item>
 
 <item>
 	<id>1011</id>
-	<name>Electrical Tape</name>
+	<name>Băng keo điện</name>
 </item>
 
 <item>
 	<id>1012</id>
-	<name>Duct Tape</name>
+	<name>Băng keo vải</name>
 </item>
 
 <item>
 	<id>1013</id>
-	<name>Cable Ties</name>
+	<name>Dây rút nhựa</name>
 </item>
 
 <item>
 	<id>1014</id>
-	<name>Electrical Fuse</name>
+	<name>Cầu chì</name>
 </item>
 
 <item>
 	<id>1015</id>
-	<name>Light Bulb</name>
+	<name>Bóng đèn</name>
 </item>
 
 <item>
 	<id>1016</id>
-	<name>Spark Plug</name>
+	<name>Bugi</name>
 </item>
 
 <item>
 	<id>1017</id>
-	<name>AA Battery</name>
+	<name>Pin AA</name>
 </item>
 
 <item>
 	<id>1018</id>
-	<name>D Battery</name>
+	<name>Pin D</name>
 </item>
 
 <item>
 	<id>1019</id>
-	<name>Ceramic Insulator</name>
+	<name>Sứ cách điện</name>
 </item>
 
 <item>
 	<id>1020</id>
-	<name>Rechargeable Battery Pack</name>
+	<name>Khối pin sạc</name>
 </item>
 
 <item>
 	<id>1021</id>
-	<name>Circuit Board</name>
+	<name>Bảng mạch</name>
 </item>
 
 <item>
 	<id>1022</id>
-	<name>RAM Module</name>
+	<name>Thanh RAM</name>
 </item>
 
 <item>
 	<id>1023</id>
-	<name>Processor</name>
+	<name>Bộ xử lý</name>
 </item>
 
 <item>
 	<id>1024</id>
-	<name>Broken Smartphone</name>
+	<name>Điện thoại hỏng</name>
 </item>
 
 <item>
 	<id>1025</id>
-	<name>Cracked LCD Panel</name>
+	<name>Màn hình LCD nứt</name>
 </item>
 
 <item>
 	<id>1026</id>
-	<name>Computer Fan</name>
+	<name>Quạt máy tính</name>
 </item>
 
 <item>
 	<id>1027</id>
-	<name>Hard Drive</name>
+	<name>Ổ cứng</name>
 </item>
 
 <item>
 	<id>1028</id>
-	<name>Power Supply Unit</name>
+	<name>Bộ nguồn</name>
 </item>
 
 <item>
 	<id>1029</id>
-	<name>Electric Motor</name>
+	<name>Mô-tơ điện</name>
 </item>
 
 <item>
 	<id>1030</id>
-	<name>Electrical Relay</name>
+	<name>Rơ-le điện</name>
 </item>
 
 <item>
 	<id>1031</id>
-	<name>Capacitors</name>
+	<name>Tụ điện</name>
 </item>
 
 <item>
 	<id>1032</id>
-	<name>Transformer</name>
+	<name>Biến áp</name>
 </item>
 
 <item>
 	<id>1033</id>
-	<name>Wrench</name>
+	<name>Cờ lê</name>
 </item>
 
 <item>
 	<id>1034</id>
-	<name>Pliers</name>
+	<name>Kìm</name>
 </item>
 
 <item>
 	<id>1035</id>
-	<name>Screwdriver</name>
+	<name>Tua vít</name>
 </item>
 
 <item>
 	<id>1036</id>
-	<name>Hammer</name>
+	<name>Búa</name>
 </item>
 
 <item>
 	<id>1037</id>
-	<name>Hacksaw</name>
+	<name>Cưa sắt</name>
 </item>
 
 <item>
 	<id>1038</id>
-	<name>Measuring Tape</name>
+	<name>Thước dây</name>
 </item>
 
 <item>
 	<id>1039</id>
-	<name>Metal File</name>
+	<name>Giũa kim loại</name>
 </item>
 
 <item>
 	<id>1040</id>
-	<name>Hand Drill</name>
+	<name>Khoan tay</name>
 </item>
 
 <item>
 	<id>1041</id>
-	<name>Empty Tin Can</name>
+	<name>Lon thiếc rỗng</name>
 </item>
 
 <item>
 	<id>1042</id>
-	<name>Crushed Aluminium Can</name>
+	<name>Lon nhôm bẹp</name>
 </item>
 
 <item>
 	<id>1043</id>
-	<name>Empty Glass Bottle</name>
+	<name>Chai thủy tinh rỗng</name>
 </item>
 
 <item>
 	<id>1044</id>
-	<name>Broken Glass</name>
+	<name>Mảnh kính vỡ</name>
 </item>
 
 <item>
 	<id>1045</id>
-	<name>Silica Gel Packet</name>
+	<name>Gói hút ẩm</name>
 </item>
 
 <item>
 	<id>1046</id>
-	<name>Rubber Hose</name>
+	<name>Ống cao su</name>
 </item>
 
 <item>
 	<id>1047</id>
-	<name>Rubber Scraps</name>
+	<name>Mảnh cao su</name>
 </item>
 
 <item>
 	<id>1048</id>
-	<name>Worn Tyre Chunk</name>
+	<name>Mảnh lốp xe</name>
 </item>
 
 <item>
 	<id>1049</id>
-	<name>Pressure Gauge</name>
+	<name>Đồng hồ áp suất</name>
 </item>
 
 <item>
 	<id>1050</id>
-	<name>Valve Wheel</name>
+	<name>Tay quay van</name>
 </item>
 
 <item>
 	<id>1051</id>
-	<name>Pipe Elbow</name>
+	<name>Co nối ống</name>
 </item>
 
 <item>
 	<id>1052</id>
-	<name>Rusty Pipe</name>
+	<name>Ống gỉ</name>
 </item>
 
 <item>
 	<id>1053</id>
-	<name>Bicycle Chain</name>
+	<name>Xích xe đạp</name>
 </item>
 
 <item>
 	<id>1054</id>
-	<name>Gear Cog</name>
+	<name>Bánh răng</name>
 </item>
 
 <item>
 	<id>1055</id>
-	<name>Padlock</name>
+	<name>Ổ khóa</name>
 </item>
 
 <item>
 	<id>1056</id>
-	<name>Key Ring</name>
+	<name>Chùm chìa khóa</name>
 </item>
 
 <item>
 	<id>1057</id>
-	<name>Sewing Thread</name>
+	<name>Chỉ may</name>
 </item>
 
 <item>
 	<id>1058</id>
-	<name>Fabric Scraps</name>
+	<name>Mảnh vải vụn</name>
 </item>
 
 <item>
 	<id>1059</id>
-	<name>Leather Scraps</name>
+	<name>Mảnh da vụn</name>
 </item>
 
 <item>
 	<id>1060</id>
-	<name>Rope</name>
+	<name>Dây thừng</name>
 </item>
 
 <item>
 	<id>1061</id>
-	<name>Soap</name>
+	<name>Xà phòng</name>
 </item>
 
 <item>
 	<id>1062</id>
-	<name>Toothpaste</name>
+	<name>Kem đánh răng</name>
 </item>
 
 <item>
 	<id>1063</id>
-	<name>Empty Oil Tin</name>
+	<name>Thùng dầu rỗng</name>
 </item>
 
 <item>
 	<id>1064</id>
-	<name>Air Filter</name>
+	<name>Lọc gió</name>
 </item>
 
 <item>
 	<id>1065</id>
-	<name>Gold Wristwatch</name>
+	<name>Đồng hồ vàng</name>
 </item>
 
 <item>
 	<id>1066</id>
-	<name>Silver Pocket Watch</name>
+	<name>Đồng hồ quả quýt bạc</name>
 </item>
 
 <item>
 	<id>1067</id>
-	<name>Gold Chain</name>
+	<name>Dây chuyền vàng</name>
 </item>
 
 <item>
 	<id>1068</id>
-	<name>Ruby Ring</name>
+	<name>Nhẫn hồng ngọc</name>
 </item>
 
 <item>
 	<id>1069</id>
-	<name>Pearl Necklace</name>
+	<name>Vòng cổ ngọc trai</name>
 </item>
 
 <item>
 	<id>1070</id>
-	<name>Golden Brooch</name>
+	<name>Trâm cài vàng</name>
 </item>
 
 <item>
 	<id>1071</id>
-	<name>Silver Bracelet</name>
+	<name>Vòng tay bạc</name>
 </item>
 
 <item>
 	<id>1072</id>
-	<name>Gold Ingot</name>
+	<name>Thỏi vàng</name>
 </item>
 
 <item>
 	<id>1073</id>
-	<name>Silver Ingot</name>
+	<name>Thỏi bạc</name>
 </item>
 
 <item>
 	<id>1074</id>
-	<name>Old Coins</name>
+	<name>Đồng xu cổ</name>
 </item>
 
 <item>
 	<id>1075</id>
-	<name>Banknote Roll</name>
+	<name>Cuộn tiền giấy</name>
 </item>
 
 <item>
 	<id>1076</id>
-	<name>Leather Wallet</name>
+	<name>Ví da</name>
 </item>
 
 <item>
 	<id>1077</id>
-	<name>Passport</name>
+	<name>Hộ chiếu</name>
 </item>
 
 <item>
 	<id>1078</id>
-	<name>Classified Documents</name>
+	<name>Tài liệu mật</name>
 </item>
 
 <item>
 	<id>1079</id>
-	<name>Red Access Keycard</name>
+	<name>Thẻ ra vào đỏ</name>
 </item>
 
 <item>
 	<id>1080</id>
-	<name>Blue Access Keycard</name>
+	<name>Thẻ ra vào xanh</name>
 </item>
 
 <item>
 	<id>1081</id>
-	<name>USB Flash Drive</name>
+	<name>USB</name>
 </item>
 
 <item>
 	<id>1082</id>
-	<name>SD Memory Card</name>
+	<name>Thẻ nhớ SD</name>
 </item>
 
 <item>
 	<id>1083</id>
-	<name>Solid-State Drive</name>
+	<name>Ổ SSD</name>
 </item>
 
 <item>
 	<id>1084</id>
-	<name>Graphics Card</name>
+	<name>Card đồ họa</name>
 </item>
 
 <item>
 	<id>1085</id>
-	<name>Handheld Radio</name>
+	<name>Bộ đàm</name>
 </item>
 
 <item>
 	<id>1086</id>
-	<name>Digital Camera</name>
+	<name>Máy ảnh số</name>
 </item>
 
 <item>
 	<id>1087</id>
-	<name>Camera Lens</name>
+	<name>Ống kính máy ảnh</name>
 </item>
 
 <item>
 	<id>1088</id>
-	<name>Handheld Game Console</name>
+	<name>Máy chơi game cầm tay</name>
 </item>
 
 <item>
 	<id>1089</id>
-	<name>Radiation Dosimeter</name>
+	<name>Máy đo phóng xạ</name>
 </item>
 
 <item>
 	<id>1090</id>
-	<name>Digital Multimeter</name>
+	<name>Đồng hồ vạn năng</name>
 </item>
 
 <item>
 	<id>1091</id>
-	<name>Compass</name>
+	<name>La bàn</name>
 </item>
 
 <item>
 	<id>1092</id>
-	<name>Binoculars (broken)</name>
+	<name>Ống nhòm (hỏng)</name>
 </item>
 
 <item>
 	<id>1093</id>
-	<name>Brass Telescope</name>
+	<name>Kính viễn vọng đồng</name>
 </item>
 
 <item>
 	<id>1094</id>
-	<name>Stopwatch</name>
+	<name>Đồng hồ bấm giờ</name>
 </item>
 
 <item>
 	<id>1095</id>
-	<name>Security Key Fob</name>
+	<name>Móc khóa an ninh</name>
 </item>
 
 <item>
 	<id>1096</id>
-	<name>GPS Receiver</name>
+	<name>Máy thu GPS</name>
 </item>
 
 <item>
 	<id>1097</id>
-	<name>Golden Cat Figurine</name>
+	<name>Tượng mèo vàng</name>
 </item>
 
 <item>
 	<id>1098</id>
-	<name>Bronze Horse Figurine</name>
+	<name>Tượng ngựa đồng</name>
 </item>
 
 <item>
 	<id>1099</id>
-	<name>Wooden Bear Figurine</name>
+	<name>Tượng gấu gỗ</name>
 </item>
 
 <item>
 	<id>1100</id>
-	<name>Porcelain Teacup</name>
+	<name>Tách sứ</name>
 </item>
 
 <item>
 	<id>1101</id>
-	<name>Silver Spoon</name>
+	<name>Thìa bạc</name>
 </item>
 
 <item>
 	<id>1102</id>
-	<name>Brass Candlestick</name>
+	<name>Chân nến đồng</name>
 </item>
 
 <item>
 	<id>1103</id>
-	<name>Jade Pendant</name>
+	<name>Mặt dây ngọc bích</name>
 </item>
 
 <item>
 	<id>1104</id>
-	<name>Purple Gemstone</name>
+	<name>Đá quý tím</name>
 </item>
 
 <item>
 	<id>1105</id>
-	<name>Coffee Bag</name>
+	<name>Túi cà phê</name>
 </item>
 
 <item>
 	<id>1106</id>
-	<name>Tea Box</name>
+	<name>Hộp trà</name>
 </item>
 
 <item>
 	<id>1107</id>
-	<name>Chocolate Bar</name>
+	<name>Thanh sô-cô-la</name>
 </item>
 
 <item>
 	<id>1108</id>
-	<name>Sugar Packet</name>
+	<name>Gói đường</name>
 </item>
 
 <item>
 	<id>1109</id>
-	<name>Chewing Gum</name>
+	<name>Kẹo cao su</name>
 </item>
 
 <item>
 	<id>1110</id>
-	<name>Cigarette Carton</name>
+	<name>Cây thuốc lá</name>
 </item>
 
 <item>
 	<id>1111</id>
-	<name>Cigar Case</name>
+	<name>Hộp xì gà</name>
 </item>
 
 <item>
 	<id>1112</id>
-	<name>Matchbox</name>
+	<name>Hộp diêm</name>
 </item>
 
 <item>
 	<id>1113</id>
-	<name>Fuel Conditioner</name>
+	<name>Phụ gia nhiên liệu</name>
 </item>
 
 <item>
 	<id>1114</id>
-	<name>Gun Oil</name>
+	<name>Dầu súng</name>
 </item>
 
 <item>
 	<id>1115</id>
-	<name>Sewing Kit</name>
+	<name>Bộ kim chỉ</name>
 </item>
 
 <item>
 	<id>1116</id>
-	<name>Copper Foil</name>
+	<name>Lá đồng</name>
 </item>
 
 <item>
 	<id>1117</id>
-	<name>Silicone Sealant</name>
+	<name>Keo silicon</name>
 </item>
 
 <item>
 	<id>1118</id>
-	<name>Instant Glue</name>
+	<name>Keo dán nhanh</name>
 </item>
 
 <item>
 	<id>1119</id>
-	<name>Polishing Paste</name>
+	<name>Kem đánh bóng</name>
 </item>
 
 <item>
 	<id>1120</id>
-	<name>Metal Rivets</name>
+	<name>Đinh tán</name>
 </item>
 
 <item>
 	<id>1121</id>
-	<name>Document Pouch</name>
+	<name>Túi đựng tài liệu</name>
 </item>
 
 <item>
 	<id>1122</id>
-	<name>Technical Blueprint</name>
+	<name>Bản vẽ kỹ thuật</name>
 </item>
 
 <item>
 	<id>1123</id>
-	<name>Microfilm Reel</name>
+	<name>Cuộn vi phim</name>
 </item>
 
 <item>
 	<id>1124</id>
-	<name>Cassette Tape</name>
+	<name>Băng cát-xét</name>
 </item>
 
 <item>
 	<id>1125</id>
-	<name>VHS Tape</name>
+	<name>Băng VHS</name>
 </item>
 
 <item>
 	<id>1126</id>
-	<name>Floppy Disk</name>
+	<name>Đĩa mềm</name>
 </item>
 
 <item>
 	<id>1127</id>
-	<name>Military Dog Tags</name>
+	<name>Thẻ bài quân nhân</name>
 </item>
 
 <item>
 	<id>1128</id>
-	<name>Stamp Album</name>
+	<name>Album tem</name>
 </item>
 
 <item>
 	<id>1129</id>
-	<name>Sterile Swab Tube</name>
+	<name>Ống tăm bông vô trùng</name>
 </item>
 
 <item>
 	<id>1130</id>
-	<name>Specimen Jar</name>
+	<name>Lọ đựng mẫu</name>
 </item>
 
 <item>
 	<id>1131</id>
-	<name>Petri Dish</name>
+	<name>Đĩa Petri</name>
 </item>
 
 <item>
 	<id>1132</id>
-	<name>Test Tube Rack</name>
+	<name>Giá ống nghiệm</name>
 </item>
 
 <item>
 	<id>1133</id>
-	<name>Microscope Slide Box</name>
+	<name>Hộp lam kính</name>
 </item>
 
 <item>
 	<id>1134</id>
-	<name>Glass Pipette</name>
+	<name>Ống hút thủy tinh</name>
 </item>
 
 <item>
 	<id>1135</id>
-	<name>Graduated Cylinder</name>
+	<name>Ống đong</name>
 </item>
 
 <item>
 	<id>1136</id>
-	<name>Conical Flask</name>
+	<name>Bình tam giác</name>
 </item>
 
 <item>
 	<id>1137</id>
-	<name>Amber Reagent Vial</name>
+	<name>Lọ thuốc thử</name>
 </item>
 
 <item>
 	<id>1138</id>
-	<name>Litmus Paper Booklet</name>
+	<name>Giấy quỳ</name>
 </item>
 
 <item>
 	<id>1139</id>
-	<name>Chromatography Strip Tin</name>
+	<name>Hộp que thử</name>
 </item>
 
 <item>
 	<id>1140</id>
-	<name>Glass Stirring Rod</name>
+	<name>Đũa thủy tinh</name>
 </item>
 
 <item>
 	<id>1141</id>
-	<name>Porcelain Crucible</name>
+	<name>Chén nung sứ</name>
 </item>
 
 <item>
 	<id>1142</id>
-	<name>Mortar and Pestle</name>
+	<name>Cối và chày</name>
 </item>
 
 <item>
 	<id>1143</id>
-	<name>Glass Funnel</name>
+	<name>Phễu thủy tinh</name>
 </item>
 
 <item>
 	<id>1144</id>
-	<name>Laboratory Powder Scoop</name>
+	<name>Thìa xúc bột</name>
 </item>
 
 <item>
 	<id>1145</id>
-	<name>Surgical Scissors</name>
+	<name>Kéo phẫu thuật</name>
 </item>
 
 <item>
 	<id>1146</id>
-	<name>Hemostat Forceps</name>
+	<name>Kẹp cầm máu</name>
 </item>
 
 <item>
 	<id>1147</id>
-	<name>Precision Tweezers</name>
+	<name>Nhíp chính xác</name>
 </item>
 
 <item>
 	<id>1148</id>
-	<name>Scalpel</name>
+	<name>Dao mổ</name>
 </item>
 
 <item>
 	<id>1149</id>
-	<name>Dental Mirror</name>
+	<name>Gương nha khoa</name>
 </item>
 
 <item>
 	<id>1150</id>
-	<name>Dental Probe</name>
+	<name>Que thăm nha khoa</name>
 </item>
 
 <item>
 	<id>1151</id>
-	<name>Stethoscope</name>
+	<name>Ống nghe</name>
 </item>
 
 <item>
 	<id>1152</id>
-	<name>Otoscope</name>
+	<name>Đèn soi tai</name>
 </item>
 
 <item>
 	<id>1153</id>
-	<name>Pulse Oximeter</name>
+	<name>Máy đo nồng độ oxy</name>
 </item>
 
 <item>
 	<id>1154</id>
-	<name>Digital Thermometer</name>
+	<name>Nhiệt kế điện tử</name>
 </item>
 
 <item>
 	<id>1155</id>
-	<name>Blood Pressure Cuff</name>
+	<name>Vòng bít đo huyết áp</name>
 </item>
 
 <item>
 	<id>1156</id>
-	<name>Ophthalmoscope</name>
+	<name>Đèn soi đáy mắt</name>
 </item>
 
 <item>
 	<id>1157</id>
-	<name>Reflex Hammer</name>
+	<name>Búa phản xạ</name>
 </item>
 
 <item>
 	<id>1158</id>
-	<name>Tongue Depressor Pack</name>
+	<name>Gói que đè lưỡi</name>
 </item>
 
 <item>
 	<id>1159</id>
-	<name>Dental Crown</name>
+	<name>Mão răng</name>
 </item>
 
 <item>
 	<id>1160</id>
-	<name>Denture Case</name>
+	<name>Hộp răng giả</name>
 </item>
 
 <item>
 	<id>1161</id>
-	<name>Saline IV Bag</name>
+	<name>Túi truyền nước muối</name>
 </item>
 
 <item>
 	<id>1162</id>
-	<name>Blood Bag</name>
+	<name>Túi máu</name>
 </item>
 
 <item>
 	<id>1163</id>
-	<name>IV Drip Tubing</name>
+	<name>Dây truyền dịch</name>
 </item>
 
 <item>
 	<id>1164</id>
-	<name>Sterile Syringe</name>
+	<name>Ống tiêm vô trùng</name>
 </item>
 
 <item>
 	<id>1165</id>
-	<name>Sterile Needle Packet</name>
+	<name>Gói kim vô trùng</name>
 </item>
 
 <item>
 	<id>1166</id>
-	<name>Suture Kit</name>
+	<name>Bộ khâu vết thương</name>
 </item>
 
 <item>
 	<id>1167</id>
-	<name>Tourniquet</name>
+	<name>Garô</name>
 </item>
 
 <item>
 	<id>1168</id>
-	<name>Medical Splint</name>
+	<name>Nẹp y tế</name>
 </item>
 
 <item>
 	<id>1169</id>
-	<name>Instant Cold Pack</name>
+	<name>Túi chườm lạnh</name>
 </item>
 
 <item>
 	<id>1170</id>
-	<name>Heat Patch</name>
+	<name>Miếng dán giữ nhiệt</name>
 </item>
 
 <item>
 	<id>1171</id>
-	<name>Burn Gel Sachet</name>
+	<name>Gói gel trị bỏng</name>
 </item>
 
 <item>
 	<id>1172</id>
-	<name>Alcohol Wipe Sachet</name>
+	<name>Khăn tẩm cồn</name>
 </item>
 
 <item>
 	<id>1173</id>
-	<name>Inhaler</name>
+	<name>Ống hít</name>
 </item>
 
 <item>
 	<id>1174</id>
-	<name>Nasal Spray</name>
+	<name>Thuốc xịt mũi</name>
 </item>
 
 <item>
 	<id>1175</id>
-	<name>Eye Drops</name>
+	<name>Thuốc nhỏ mắt</name>
 </item>
 
 <item>
 	<id>1176</id>
-	<name>Dental Cement Pot</name>
+	<name>Xi măng nha khoa</name>
 </item>
 
 <item>
 	<id>1177</id>
-	<name>Protective Goggles</name>
+	<name>Kính bảo hộ</name>
 </item>
 
 <item>
 	<id>1178</id>
-	<name>Surgical Glove Pack</name>
+	<name>Găng tay phẫu thuật</name>
 </item>
 
 <item>
 	<id>1179</id>
-	<name>Bouffant Cap</name>
+	<name>Mũ trùm tóc</name>
 </item>
 
 <item>
 	<id>1180</id>
-	<name>Shoe Cover Pack</name>
+	<name>Bọc giày</name>
 </item>
 
 <item>
 	<id>1181</id>
-	<name>Folded Sterile Drape</name>
+	<name>Khăn vô trùng</name>
 </item>
 
 <item>
 	<id>1182</id>
-	<name>Folded Laboratory Apron</name>
+	<name>Tạp dề phòng thí nghiệm</name>
 </item>
 
 <item>
 	<id>1183</id>
-	<name>Biohazard Sample Case</name>
+	<name>Hộp mẫu sinh học</name>
 </item>
 
 <item>
 	<id>1184</id>
-	<name>Film Radiation Badge</name>
+	<name>Phim đo liều phóng xạ</name>
 </item>
 
 <item>
 	<id>1185</id>
-	<name>Microscope Objective</name>
+	<name>Vật kính hiển vi</name>
 </item>
 
 <item>
 	<id>1186</id>
-	<name>Centrifuge Rotor</name>
+	<name>Rô-to máy ly tâm</name>
 </item>
 
 <item>
 	<id>1187</id>
-	<name>Microscope Eyepiece</name>
+	<name>Thị kính hiển vi</name>
 </item>
 
 <item>
 	<id>1188</id>
-	<name>Vacuum Flask Stopper</name>
+	<name>Nút bình chân không</name>
 </item>
 
 <item>
 	<id>1189</id>
-	<name>Rubber Lab Stopper</name>
+	<name>Nút cao su</name>
 </item>
 
 <item>
 	<id>1190</id>
-	<name>Test Tube Brush</name>
+	<name>Chổi rửa ống nghiệm</name>
 </item>
 
 <item>
 	<id>1191</id>
-	<name>Reagent Bottle Caps</name>
+	<name>Nắp chai thuốc thử</name>
 </item>
 
 <item>
 	<id>1192</id>
-	<name>Specimen Transport Envelope</name>
+	<name>Phong bì gửi mẫu</name>
 </item>
 
 <item>
 	<id>1193</id>
-	<name>Ratchet Driver</name>
+	<name>Cần tự động</name>
 </item>
 
 <item>
 	<id>1194</id>
-	<name>Socket Set Case</name>
+	<name>Hộp bộ đầu khẩu</name>
 </item>
 
 <item>
 	<id>1195</id>
-	<name>Hex Key Set</name>
+	<name>Bộ lục giác</name>
 </item>
 
 <item>
 	<id>1196</id>
-	<name>Bolt Cutters</name>
+	<name>Kìm cộng lực</name>
 </item>
 
 <item>
 	<id>1197</id>
-	<name>Crowbar</name>
+	<name>Xà beng</name>
 </item>
 
 <item>
 	<id>1198</id>
-	<name>Pipe Wrench</name>
+	<name>Mỏ lết răng</name>
 </item>
 
 <item>
 	<id>1199</id>
-	<name>Wire Strippers</name>
+	<name>Kìm tuốt dây</name>
 </item>
 
 <item>
 	<id>1200</id>
-	<name>Tin Snips</name>
+	<name>Kéo cắt tôn</name>
 </item>
 
 <item>
 	<id>1201</id>
-	<name>Chisel</name>
+	<name>Đục</name>
 </item>
 
 <item>
 	<id>1202</id>
-	<name>Centre Punch</name>
+	<name>Đột dấu</name>
 </item>
 
 <item>
 	<id>1203</id>
-	<name>Bench Vise</name>
+	<name>Ê-tô</name>
 </item>
 
 <item>
 	<id>1204</id>
-	<name>G Clamp</name>
+	<name>Kẹp chữ C</name>
 </item>
 
 <item>
 	<id>1205</id>
-	<name>Spirit Level</name>
+	<name>Thước thủy</name>
 </item>
 
 <item>
 	<id>1206</id>
-	<name>Vernier Calipers</name>
+	<name>Thước kẹp</name>
 </item>
 
 <item>
 	<id>1207</id>
-	<name>Soldering Iron</name>
+	<name>Mỏ hàn</name>
 </item>
 
 <item>
 	<id>1208</id>
-	<name>Solder Spool</name>
+	<name>Cuộn thiếc hàn</name>
 </item>
 
 <item>
 	<id>1209</id>
-	<name>Drill Bit Set</name>
+	<name>Bộ mũi khoan</name>
 </item>
 
 <item>
 	<id>1210</id>
-	<name>Grinding Disc</name>
+	<name>Đá mài</name>
 </item>
 
 <item>
 	<id>1211</id>
-	<name>Cutting Disc</name>
+	<name>Đĩa cắt</name>
 </item>
 
 <item>
 	<id>1212</id>
-	<name>Sandpaper Sheets</name>
+	<name>Giấy nhám</name>
 </item>
 
 <item>
 	<id>1213</id>
-	<name>Wire Brush</name>
+	<name>Bàn chải sắt</name>
 </item>
 
 <item>
 	<id>1214</id>
-	<name>Welding Electrode Bundle</name>
+	<name>Bó que hàn</name>
 </item>
 
 <item>
 	<id>1215</id>
-	<name>Propane Cylinder</name>
+	<name>Bình propan</name>
 </item>
 
 <item>
 	<id>1216</id>
-	<name>Blowtorch Head</name>
+	<name>Đầu đèn khò</name>
 </item>
 
 <item>
 	<id>1217</id>
-	<name>Hydraulic Jack</name>
+	<name>Kích thủy lực</name>
 </item>
 
 <item>
 	<id>1218</id>
-	<name>Pulley Block</name>
+	<name>Ròng rọc</name>
 </item>
 
 <item>
 	<id>1219</id>
-	<name>Turnbuckle</name>
+	<name>Tăng đơ</name>
 </item>
 
 <item>
 	<id>1220</id>
-	<name>Carabiner</name>
+	<name>Móc khóa leo núi</name>
 </item>
 
 <item>
 	<id>1221</id>
-	<name>Steel Cable Reel</name>
+	<name>Cuộn cáp thép</name>
 </item>
 
 <item>
 	<id>1222</id>
-	<name>Chain Hook</name>
+	<name>Móc xích</name>
 </item>
 
 <item>
 	<id>1223</id>
-	<name>Lifting Shackle</name>
+	<name>Ma ní</name>
 </item>
 
 <item>
 	<id>1224</id>
-	<name>Lifting Strap</name>
+	<name>Dây cáp vải nâng</name>
 </item>
 
 <item>
 	<id>1225</id>
-	<name>Plumbing Tee</name>
+	<name>Tê nối ống</name>
 </item>
 
 <item>
 	<id>1226</id>
-	<name>Pipe Flange</name>
+	<name>Mặt bích ống</name>
 </item>
 
 <item>
 	<id>1227</id>
-	<name>Water Tap</name>
+	<name>Vòi nước</name>
 </item>
 
 <item>
 	<id>1228</id>
-	<name>Brass Coupler</name>
+	<name>Khớp nối đồng</name>
 </item>
 
 <item>
 	<id>1229</id>
-	<name>Radiator Cap</name>
+	<name>Nắp két nước</name>
 </item>
 
 <item>
 	<id>1230</id>
-	<name>Thermostat Housing</name>
+	<name>Vỏ van hằng nhiệt</name>
 </item>
 
 <item>
 	<id>1231</id>
-	<name>Engine Piston</name>
+	<name>Piston</name>
 </item>
 
 <item>
 	<id>1232</id>
-	<name>Connecting Rod</name>
+	<name>Tay biên</name>
 </item>
 
 <item>
 	<id>1233</id>
-	<name>Camshaft</name>
+	<name>Trục cam</name>
 </item>
 
 <item>
 	<id>1234</id>
-	<name>Crankshaft</name>
+	<name>Trục khuỷu</name>
 </item>
 
 <item>
 	<id>1235</id>
-	<name>Alternator</name>
+	<name>Máy phát điện xe</name>
 </item>
 
 <item>
 	<id>1236</id>
-	<name>Starter Motor</name>
+	<name>Củ đề</name>
 </item>
 
 <item>
 	<id>1237</id>
-	<name>Clutch Plate</name>
+	<name>Lá côn</name>
 </item>
 
 <item>
 	<id>1238</id>
-	<name>Brake Pads</name>
+	<name>Má phanh</name>
 </item>
 
 <item>
 	<id>1239</id>
-	<name>Brake Disc</name>
+	<name>Đĩa phanh</name>
 </item>
 
 <item>
 	<id>1240</id>
-	<name>Fuel Filter</name>
+	<name>Lọc nhiên liệu</name>
 </item>
 
 <item>
 	<id>1241</id>
-	<name>Ceramic Tile</name>
+	<name>Gạch men</name>
 </item>
 
 <item>
 	<id>1242</id>
-	<name>Clay Brick</name>
+	<name>Gạch đất nung</name>
 </item>
 
 <item>
 	<id>1243</id>
-	<name>Cement Bag</name>
+	<name>Bao xi măng</name>
 </item>
 
 <item>
 	<id>1244</id>
-	<name>Plaster Bag</name>
+	<name>Bao thạch cao</name>
 </item>
 
 <item>
 	<id>1245</id>
-	<name>Roofing Shingles</name>
+	<name>Ngói lợp</name>
 </item>
 
 <item>
 	<id>1246</id>
-	<name>Insulation Foam</name>
+	<name>Xốp cách nhiệt</name>
 </item>
 
 <item>
 	<id>1247</id>
-	<name>Plywood Boards</name>
+	<name>Tấm ván ép</name>
 </item>
 
 <item>
 	<id>1248</id>
-	<name>Fibreglass Roll</name>
+	<name>Cuộn bông thủy tinh</name>
 </item>
 
 <item>
 	<id>1249</id>
-	<name>Gunpowder Jar</name>
+	<name>Hũ thuốc súng</name>
 </item>
 
 <item>
 	<id>1250</id>
-	<name>Sulphur Bag</name>
+	<name>Bao lưu huỳnh</name>
 </item>
 
 <item>
 	<id>1251</id>
-	<name>Coal Lump</name>
+	<name>Cục than đá</name>
 </item>
 
 <item>
 	<id>1252</id>
-	<name>Charcoal Lump</name>
+	<name>Cục than củi</name>
 </item>
 
 <item>
 	<id>1253</id>
-	<name>Lead Scrap</name>
+	<name>Chì vụn</name>
 </item>
 
 <item>
 	<id>1254</id>
-	<name>Zinc Scrap</name>
+	<name>Kẽm vụn</name>
 </item>
 
 <item>
 	<id>1255</id>
-	<name>Steel Rebar Bundle</name>
+	<name>Bó thép cây</name>
 </item>
 
 <item>
 	<id>1256</id>
-	<name>Aluminium Extrusion</name>
+	<name>Thanh nhôm định hình</name>
 </item>
 
 <item>
 	<id>1257</id>
-	<name>Wedding Photograph</name>
+	<name>Ảnh cưới</name>
 </item>
 
 <item>
 	<id>1258</id>
-	<name>Portrait Frame</name>
+	<name>Khung chân dung</name>
 </item>
 
 <item>
 	<id>1259</id>
-	<name>Military Medal</name>
+	<name>Huân chương quân đội</name>
 </item>
 
 <item>
 	<id>1260</id>
-	<name>Award Ribbon</name>
+	<name>Thanh ruy băng</name>
 </item>
 
 <item>
 	<id>1261</id>
-	<name>Enamel Pin</name>
+	<name>Ghim men</name>
 </item>
 
 <item>
 	<id>1262</id>
-	<name>Sheriff Badge</name>
+	<name>Huy hiệu cảnh sát trưởng</name>
 </item>
 
 <item>
 	<id>1263</id>
-	<name>Hockey Mask</name>
+	<name>Mặt nạ khúc côn cầu</name>
 </item>
 
 <item>
 	<id>1264</id>
-	<name>Ceramic Vase</name>
+	<name>Bình gốm</name>
 </item>
 
 <item>
 	<id>1265</id>
-	<name>Harmonica</name>
+	<name>Kèn harmonica</name>
 </item>
 
 <item>
 	<id>1266</id>
-	<name>Music Box</name>
+	<name>Hộp nhạc</name>
 </item>
 
 <item>
 	<id>1267</id>
-	<name>Chess Knight</name>
+	<name>Quân mã cờ vua</name>
 </item>
 
 <item>
 	<id>1268</id>
-	<name>Domino Tiles</name>
+	<name>Quân domino</name>
 </item>
 
 <item>
 	<id>1269</id>
-	<name>Playing Cards</name>
+	<name>Bộ bài</name>
 </item>
 
 <item>
 	<id>1270</id>
-	<name>Dice Pair</name>
+	<name>Cặp xúc xắc</name>
 </item>
 
 <item>
 	<id>1271</id>
-	<name>Puzzle Cube</name>
+	<name>Khối rubik</name>
 </item>
 
 <item>
 	<id>1272</id>
-	<name>Yo-Yo</name>
+	<name>Yo-yo</name>
 </item>
 
 <item>
 	<id>1273</id>
-	<name>Toothbrush</name>
+	<name>Bàn chải đánh răng</name>
 </item>
 
 <item>
 	<id>1274</id>
-	<name>Comb</name>
+	<name>Lược</name>
 </item>
 
 <item>
 	<id>1275</id>
-	<name>Folding Razor</name>
+	<name>Dao cạo gập</name>
 </item>
 
 <item>
 	<id>1276</id>
-	<name>Shaving Brush</name>
+	<name>Chổi cạo râu</name>
 </item>
 
 <item>
 	<id>1277</id>
-	<name>Razor Blade Pack</name>
+	<name>Gói lưỡi dao cạo</name>
 </item>
 
 <item>
 	<id>1278</id>
-	<name>Nail Clippers</name>
+	<name>Bấm móng tay</name>
 </item>
 
 <item>
 	<id>1279</id>
-	<name>Hand Mirror</name>
+	<name>Gương cầm tay</name>
 </item>
 
 <item>
 	<id>1280</id>
-	<name>Hair Clip</name>
+	<name>Kẹp tóc</name>
 </item>
 
 <item>
 	<id>1281</id>
-	<name>Dishcloth</name>
+	<name>Khăn lau bát</name>
 </item>
 
 <item>
 	<id>1282</id>
-	<name>Cleaning Sponge</name>
+	<name>Miếng rửa chén</name>
 </item>
 
 <item>
 	<id>1283</id>
-	<name>Steel Wool</name>
+	<name>Bùi nhùi thép</name>
 </item>
 
 <item>
 	<id>1284</id>
-	<name>Scouring Powder Tin</name>
+	<name>Hộp bột tẩy rửa</name>
 </item>
 
 <item>
 	<id>1285</id>
-	<name>Detergent Packet</name>
+	<name>Gói nước rửa</name>
 </item>
 
 <item>
 	<id>1286</id>
-	<name>Laundry Powder Box</name>
+	<name>Hộp bột giặt</name>
 </item>
 
 <item>
 	<id>1287</id>
-	<name>Beeswax Block</name>
+	<name>Sáp ong</name>
 </item>
 
 <item>
 	<id>1288</id>
-	<name>Shoe Polish Tin</name>
+	<name>Hộp xi đánh giày</name>
 </item>
 
 <item>
 	<id>1289</id>
-	<name>Empty Food Jar</name>
+	<name>Hũ thủy tinh rỗng</name>
 </item>
 
 <item>
 	<id>1290</id>
-	<name>Can Opener</name>
+	<name>Đồ khui hộp</name>
 </item>
 
 <item>
 	<id>1291</id>
-	<name>Corkscrew</name>
+	<name>Đồ khui nút chai</name>
 </item>
 
 <item>
 	<id>1292</id>
-	<name>Tea Strainer</name>
+	<name>Lưới lọc trà</name>
 </item>
 
 <item>
 	<id>1293</id>
-	<name>Fork</name>
+	<name>Nĩa</name>
 </item>
 
 <item>
 	<id>1294</id>
-	<name>Ladle</name>
+	<name>Muôi</name>
 </item>
 
 <item>
 	<id>1295</id>
-	<name>Saucepan</name>
+	<name>Nồi nhỏ</name>
 </item>
 
 <item>
 	<id>1296</id>
-	<name>Mess Tin</name>
+	<name>Cặp lồng quân dụng</name>
 </item>
 
 <item>
 	<id>1297</id>
-	<name>Fishing Line Spool</name>
+	<name>Cuộn dây câu</name>
 </item>
 
 <item>
 	<id>1298</id>
-	<name>Fish Hook Packet</name>
+	<name>Gói lưỡi câu</name>
 </item>
 
 <item>
 	<id>1299</id>
-	<name>Fishing Sinkers</name>
+	<name>Chì câu</name>
 </item>
 
 <item>
 	<id>1300</id>
-	<name>Fishing Bobber</name>
+	<name>Phao câu</name>
 </item>
 
 <item>
 	<id>1301</id>
-	<name>Metal Fishing Lure</name>
+	<name>Mồi giả kim loại</name>
 </item>
 
 <item>
 	<id>1302</id>
-	<name>Foam Fishing Float</name>
+	<name>Phao xốp</name>
 </item>
 
 <item>
 	<id>1303</id>
-	<name>Folded Gill Net</name>
+	<name>Lưới rê gấp</name>
 </item>
 
 <item>
 	<id>1304</id>
-	<name>Folded Crab Trap</name>
+	<name>Bẫy cua gấp</name>
 </item>
 
 <item>
 	<id>1305</id>
-	<name>Tent Peg Bundle</name>
+	<name>Bó cọc lều</name>
 </item>
 
 <item>
 	<id>1306</id>
-	<name>Folded Tarpaulin</name>
+	<name>Bạt gấp</name>
 </item>
 
 <item>
 	<id>1307</id>
-	<name>Rolled Sleeping Mat</name>
+	<name>Đệm ngủ cuộn</name>
 </item>
 
 <item>
 	<id>1308</id>
-	<name>Emergency Foil Blanket</name>
+	<name>Chăn bạc cứu sinh</name>
 </item>
 
 <item>
 	<id>1309</id>
-	<name>Mosquito Net</name>
+	<name>Màn chống muỗi</name>
 </item>
 
 <item>
 	<id>1310</id>
-	<name>Survival Whistle</name>
+	<name>Còi sinh tồn</name>
 </item>
 
 <item>
 	<id>1311</id>
-	<name>Signal Mirror</name>
+	<name>Gương phát tín hiệu</name>
 </item>
 
 <item>
 	<id>1312</id>
-	<name>Hand Warmer Packet</name>
+	<name>Túi sưởi tay</name>
 </item>
 
 <item>
 	<id>1313</id>
-	<name>Empty Map Case</name>
+	<name>Hộp đựng bản đồ rỗng</name>
 </item>
 
 <item>
 	<id>1314</id>
-	<name>Waterproof Notebook</name>
+	<name>Sổ tay chống nước</name>
 </item>
 
 <item>
 	<id>1315</id>
-	<name>Pencil Bundle</name>
+	<name>Bó bút chì</name>
 </item>
 
 <item>
 	<id>1316</id>
-	<name>Fountain Pen</name>
+	<name>Bút máy</name>
 </item>
 
 <item>
 	<id>1317</id>
-	<name>Ink Bottle</name>
+	<name>Lọ mực</name>
 </item>
 
 <item>
 	<id>1318</id>
-	<name>Magnifying Glass</name>
+	<name>Kính lúp</name>
 </item>
 
 <item>
 	<id>1319</id>
-	<name>Old Hardcover Book</name>
+	<name>Sách bìa cứng cũ</name>
 </item>
 
 <item>
 	<id>1320</id>
-	<name>Binocular Case</name>
+	<name>Bao ống nhòm</name>
 </item>
 
 <item>
 	<id>1321</id>
-	<name>Rigid Solar Panel</name>
+	<name>Tấm pin mặt trời cứng</name>
 </item>
 
 <item>
 	<id>1322</id>
-	<name>Folding Solar Panel</name>
+	<name>Tấm pin mặt trời gập</name>
 </item>
 
 <item>
 	<id>1323</id>
-	<name>Cracked Solar Panel</name>
+	<name>Tấm pin mặt trời nứt</name>
 </item>
 
 <item>
 	<id>1324</id>
-	<name>Loose Photovoltaic Cell</name>
+	<name>Tế bào quang điện rời</name>
 </item>
 
 <item>
 	<id>1325</id>
-	<name>Solar Mounting Rail</name>
+	<name>Thanh ray lắp pin</name>
 </item>
 
 <item>
 	<id>1326</id>
-	<name>Panel Tilt Bracket</name>
+	<name>Giá nghiêng tấm pin</name>
 </item>
 
 <item>
 	<id>1327</id>
-	<name>Solar Junction Box</name>
+	<name>Hộp nối pin mặt trời</name>
 </item>
 
 <item>
 	<id>1328</id>
-	<name>MC4 Connector Pair</name>
+	<name>Cặp đầu nối MC4</name>
 </item>
 
 <item>
 	<id>1329</id>
-	<name>PWM Charge Controller</name>
+	<name>Bộ sạc PWM</name>
 </item>
 
 <item>
 	<id>1330</id>
-	<name>MPPT Charge Controller</name>
+	<name>Bộ sạc MPPT</name>
 </item>
 
 <item>
 	<id>1331</id>
-	<name>Power Inverter</name>
+	<name>Bộ đổi điện</name>
 </item>
 
 <item>
 	<id>1332</id>
-	<name>DC-DC Converter</name>
+	<name>Bộ chuyển đổi DC-DC</name>
 </item>
 
 <item>
 	<id>1333</id>
-	<name>DC Circuit Breaker</name>
+	<name>Cầu dao DC</name>
 </item>
 
 <item>
 	<id>1334</id>
-	<name>Inline Fuse Holder</name>
+	<name>Đế cầu chì dọc dây</name>
 </item>
 
 <item>
 	<id>1335</id>
-	<name>Busbar Block</name>
+	<name>Khối thanh cái</name>
 </item>
 
 <item>
 	<id>1336</id>
-	<name>Grounding Rod</name>
+	<name>Cọc tiếp địa</name>
 </item>
 
 <item>
 	<id>1337</id>
-	<name>Deep-Cycle Battery</name>
+	<name>Ắc quy xả sâu</name>
 </item>
 
 <item>
 	<id>1338</id>
-	<name>Lithium Storage Battery</name>
+	<name>Pin lưu trữ lithium</name>
 </item>
 
 <item>
 	<id>1339</id>
-	<name>Battery Isolator Switch</name>
+	<name>Công tắc ngắt ắc quy</name>
 </item>
 
 <item>
 	<id>1340</id>
-	<name>Battery Terminal Clamps</name>
+	<name>Kẹp cực ắc quy</name>
 </item>
 
 <item>
 	<id>1341</id>
-	<name>Heavy Battery Leads</name>
+	<name>Dây ắc quy dày</name>
 </item>
 
 <item>
 	<id>1342</id>
-	<name>Battery Balancer Board</name>
+	<name>Mạch cân bằng pin</name>
 </item>
 
 <item>
 	<id>1343</id>
-	<name>Panel-Mount Voltmeter</name>
+	<name>Đồng hồ vôn gắn bảng</name>
 </item>
 
 <item>
 	<id>1344</id>
-	<name>Battery Hydrometer</name>
+	<name>Tỷ trọng kế ắc quy</name>
 </item>
 
 <item>
 	<id>1345</id>
-	<name>Compact Wind Turbine</name>
+	<name>Tua-bin gió mini</name>
 </item>
 
 <item>
 	<id>1346</id>
-	<name>Micro Water Turbine</name>
+	<name>Tua-bin nước mini</name>
 </item>
 
 <item>
 	<id>1347</id>
-	<name>Hand-Crank Dynamo</name>
+	<name>Máy phát quay tay</name>
 </item>
 
 <item>
 	<id>1348</id>
-	<name>Thermoelectric Module</name>
+	<name>Mô-đun nhiệt điện</name>
 </item>
 
 <item>
 	<id>1349</id>
-	<name>Pedal Generator</name>
+	<name>Máy phát đạp chân</name>
 </item>
 
 <item>
 	<id>1350</id>
-	<name>Generator Pull Starter</name>
+	<name>Bộ giật nổ máy phát</name>
 </item>
 
 <item>
 	<id>1351</id>
-	<name>Generator Regulator Module</name>
+	<name>Mô-đun ổn áp máy phát</name>
 </item>
 
 <item>
 	<id>1352</id>
-	<name>Generator Carbon Brushes</name>
+	<name>Chổi than máy phát</name>
 </item>
 
 <item>
 	<id>1353</id>
-	<name>Extension Cord Reel</name>
+	<name>Cuộn dây điện nối dài</name>
 </item>
 
 <item>
 	<id>1354</id>
-	<name>Outdoor Power Strip</name>
+	<name>Ổ cắm ngoài trời</name>
 </item>
 
 <item>
 	<id>1355</id>
-	<name>Weatherproof Socket</name>
+	<name>Ổ cắm chống nước</name>
 </item>
 
 <item>
 	<id>1356</id>
-	<name>Terminal Strip</name>
+	<name>Cầu đấu dây</name>
 </item>
 
 <item>
 	<id>1357</id>
-	<name>Crimp Terminal Box</name>
+	<name>Hộp đầu cốt</name>
 </item>
 
 <item>
 	<id>1358</id>
-	<name>Cable Gland Set</name>
+	<name>Bộ ốc siết cáp</name>
 </item>
 
 <item>
 	<id>1359</id>
-	<name>Heat-Shrink Tubing</name>
+	<name>Ống co nhiệt</name>
 </item>
 
 <item>
 	<id>1360</id>
-	<name>Electrical Conduit Bend</name>
+	<name>Co ống luồn dây</name>
 </item>
 
 <item>
 	<id>1361</id>
-	<name>LED Work Light</name>
+	<name>Đèn LED công trường</name>
 </item>
 
 <item>
 	<id>1362</id>
-	<name>Solar Lantern</name>
+	<name>Đèn lồng mặt trời</name>
 </item>
 
 <item>
 	<id>1363</id>
-	<name>Motion Detector</name>
+	<name>Cảm biến chuyển động</name>
 </item>
 
 <item>
 	<id>1364</id>
-	<name>Photocell Sensor</name>
+	<name>Cảm biến ánh sáng</name>
 </item>
 
 <item>
 	<id>1365</id>
-	<name>Timer Switch</name>
+	<name>Công tắc hẹn giờ</name>
 </item>
 
 <item>
 	<id>1366</id>
-	<name>Float Switch</name>
+	<name>Công tắc phao</name>
 </item>
 
 <item>
 	<id>1367</id>
-	<name>Thermostat Switch</name>
+	<name>Công tắc nhiệt</name>
 </item>
 
 <item>
 	<id>1368</id>
-	<name>Electrical Enclosure</name>
+	<name>Tủ điện</name>
 </item>
 
 <item>
 	<id>1369</id>
-	<name>Submersible Water Pump</name>
+	<name>Bơm chìm</name>
 </item>
 
 <item>
 	<id>1370</id>
-	<name>Diaphragm Water Pump</name>
+	<name>Bơm màng</name>
 </item>
 
 <item>
 	<id>1371</id>
-	<name>Inline Water Strainer</name>
+	<name>Lọc rác dọc đường</name>
 </item>
 
 <item>
 	<id>1372</id>
-	<name>Sediment Filter Cartridge</name>
+	<name>Lõi lọc cặn</name>
 </item>
 
 <item>
 	<id>1373</id>
-	<name>Ceramic Water Filter</name>
+	<name>Lõi lọc nước gốm</name>
 </item>
 
 <item>
 	<id>1374</id>
-	<name>Rainwater Diverter</name>
+	<name>Bộ chuyển nước mưa</name>
 </item>
 
 <item>
 	<id>1375</id>
-	<name>Drip Irrigation Nozzle</name>
+	<name>Đầu tưới nhỏ giọt</name>
 </item>
 
 <item>
 	<id>1376</id>
-	<name>Hose Quick Connector</name>
+	<name>Khớp nối nhanh ống</name>
 </item>
 
 <item>
 	<id>1377</id>
-	<name>Foldable Antenna</name>
+	<name>Ăng-ten gập</name>
 </item>
 
 <item>
 	<id>1378</id>
-	<name>Coaxial Cable</name>
+	<name>Cáp đồng trục</name>
 </item>
 
 <item>
 	<id>1379</id>
-	<name>PoE Injector</name>
+	<name>Bộ cấp nguồn PoE</name>
 </item>
 
 <item>
 	<id>1380</id>
-	<name>Ethernet Switch</name>
+	<name>Switch mạng</name>
 </item>
 
 <item>
 	<id>1381</id>
-	<name>Wireless Access Point</name>
+	<name>Bộ phát Wi-Fi</name>
 </item>
 
 <item>
 	<id>1382</id>
-	<name>Ceramic Heating Element</name>
+	<name>Thanh nhiệt gốm</name>
 </item>
 
 <item>
 	<id>1383</id>
-	<name>Power Resistor</name>
+	<name>Điện trở công suất</name>
 </item>
 
 <item>
 	<id>1384</id>
-	<name>Copper Heat Sink</name>
+	<name>Tản nhiệt đồng</name>
 </item>
 
 <item>
 	<id>1385</id>
-	<name>Red Key</name>
+	<name>Chìa khóa đỏ</name>
 </item>
 
 <item>
 	<id>1386</id>
-	<name>Blue Key</name>
+	<name>Chìa khóa xanh dương</name>
 </item>
 
 <item>
 	<id>1387</id>
-	<name>Green Key</name>
+	<name>Chìa khóa xanh lá</name>
 </item>
 
 <item>
 	<id>1388</id>
-	<name>Yellow Key</name>
+	<name>Chìa khóa vàng</name>
 </item>
 
 <item>
 	<id>1389</id>
-	<name>Orange Key</name>
+	<name>Chìa khóa cam</name>
 </item>
 
 <item>
 	<id>1390</id>
-	<name>White Key</name>
+	<name>Chìa khóa trắng</name>
 </item>
 
 <item>
 	<id>1391</id>
-	<name>Purple Key</name>
+	<name>Chìa khóa tím</name>
 </item>
 
 <item>
 	<id>1392</id>
-	<name>Black Key</name>
+	<name>Chìa khóa đen</name>
 </item>
 
 <item>
@@ -3654,7 +3661,7 @@
 
 <item>
 	<id>463</id>
-	<name>ALICE Backpack</name>
+	<name>Ba lô ALICE</name>
 </item>
 
 <!-- round 44: the weapon attachments 797-815 -->
@@ -3765,6 +3772,68 @@
 	<name>Mũ T65</name>
 </item>
 
+<!--GPNVG-18, Ops-Core FAST MT, Maska-1SCh Killa (round 70)-->
+<item>
+	<id>279</id>
+	<name>GPNVG-18</name>
+</item>
+
+<item>
+	<id>280</id>
+	<name>Mũ bảo hiểm tấn công GPNVG-18</name>
+</item>
+
+<item>
+	<id>281</id>
+	<name>Mũ bảo hiểm tấn công GPNVG-18</name>
+</item>
+
+<item>
+	<id>282</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>283</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>284</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>285</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>286</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>287</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>288</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>289</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>290</id>
+	<name>Maska-1SCh Killa</name>
+</item>
+
+
 <item>
 	<id>816</id>
 	<name>Bộ giảm thanh Sig Sauer Spear QD</name>
@@ -3795,4 +3864,179 @@
 	<id>820</id>
 	<name>Chân chống Harris</name>
 </item>
+<item>
+	<id>1410</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>850</id>
+	<name>M14</name>
+</item>
+<item>
+	<id>1394</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>1395</id>
+	<name>Ống ngắm 1P21</name>
+</item>
+<item>
+	<id>1397</id>
+	<name>Bộ giảm thanh .308</name>
+</item>
+<item>
+	<id>1398</id>
+	<name>Găng tay len</name>
+</item>
+<item>
+	<id>1399</id>
+	<name>Găng tay chiến đấu</name>
+</item>
+<item>
+	<id>1400</id>
+	<name>Giày chiến đấu</name>
+</item>
+<item>
+	<id>1401</id>
+	<name>Ủng đi mưa</name>
+</item>
+<item>
+	<id>1402</id>
+	<name>Đào vàng đóng hộp</name>
+</item>
+<item>
+	<id>1403</id>
+	<name>Mì Ý đóng hộp</name>
+</item>
+<item>
+	<id>1404</id>
+	<name>Hộp không nhãn</name>
+</item>
+<item>
+	<id>1405</id>
+	<name>Thịt cua đóng hộp</name>
+</item>
+<item>
+	<id>1406</id>
+	<name>Lưỡi lê 6x4</name>
+</item>
+<item>
+	<id>1407</id>
+	<name>Lưỡi lê M9</name>
+</item>
+<item>
+	<id>1408</id>
+	<name>Chìa khóa phòng thuyền trưởng</name>
+</item>
+<item>
+	<id>1409</id>
+	<name>Thẻ ra vào cấp cao</name>
+</item>
+<item>
+	<id>1411</id>
+	<name>Găng tay phẫu thuật</name>
+</item>
+<item>
+	<id>1412</id>
+	<name>Giày leo núi</name>
+</item>
+<item>
+	<id>1413</id>
+	<name>Giày lao động</name>
+</item>
+<item>
+	<id>1414</id>
+	<name>Giày mùa đông</name>
+</item>
+<item>
+	<id>1415</id>
+	<name>Găng tay công vụ</name>
+</item>
+<item>
+	<id>1416</id>
+	<name>Găng tay độn</name>
+</item>
+<!--Vulkan helmet, UN Army Helmet (round 73)-->
+<item>
+	<id>291</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>292</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>293</id>
+	<name>LShZ-2DTM Vulkan (kính che mặt)</name>
+</item>
+<item>
+	<id>294</id>
+	<name>LShZ-2DTM Vulkan (kính che mặt)</name>
+</item>
+<item>
+	<id>295</id>
+	<name>LShZ-2DTM Vulkan (tấm thép che mặt)</name>
+</item>
+<item>
+	<id>296</id>
+	<name>LShZ-2DTM Vulkan (tấm thép che mặt)</name>
+</item>
+<item>
+	<id>297</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>298</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>299</id>
+	<name>Mũ quân đội LHQ</name>
+</item>
+<item>
+	<id>1422</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1423</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1424</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1425</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1426</id>
+	<name>Kính che mặt Vulkan</name>
+</item>
+<item>
+	<id>1427</id>
+	<name>Tấm thép che mặt Vulkan</name>
+</item>
+
+
+<!--QGF-03 UN Helmet (round 78)-->
+<item>
+	<id>875</id>
+	<name>Mũ LHQ QGF-03</name>
+</item>
+<!--Yellow King Helmet (round 78)-->
+<item>
+	<id>876</id>
+	<name>Mũ Vua Áo Vàng</name>
+</item>
+<!--Potato / Carrot (round 79)-->
+<item>
+	<id>880</id>
+	<name>Khoai tây</name>
+</item>
+<item>
+	<id>881</id>
+	<name>Cà rốt</name>
+</item>
+
 </list>

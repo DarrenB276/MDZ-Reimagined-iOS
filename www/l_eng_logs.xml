@@ -1132,5 +1132,25 @@
 	<id>255</id>
 	<name>The gun is out of power.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>I can't get out of the vehicle in the water.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>It's raining acid; I'd better have rain protection.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>I need the captain's cabin key.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>This motorcycle looks broken; maybe I can fix it.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>I've entered a heavy radiation zone.</name>
+</text>
 
 </list>

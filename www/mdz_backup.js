@@ -148,7 +148,9 @@
         var out = {}, done = 0;
         return ents.reduce(function (pr, en) { return pr.then(function () {
             var start = en.loc + 30 + v.getUint16(en.loc + 26, true) + v.getUint16(en.loc + 28, true), data = u8.subarray(start, start + en.csize);
-            var got = en.method === 0 ? Promise.resolve(data) : en.method === 8 && typeof DecompressionStream === "function" ? streamBytes(data, DecompressionStream, "deflate-raw") : Promise.reject(new Error(tr("this device cannot open that .zip")));
+            // (round 79) no DecompressionStream "deflate-raw" (older Android WebViews, iOS < 16.4), or it failed: MDZFiles.inflate (net/mdz_savecfg.js)
+            var js = function () { return window.MDZFiles ? Promise.resolve().then(function () { return window.MDZFiles.inflate(data); }) : Promise.reject(new Error(tr("this device cannot open that .zip"))); };
+            var got = en.method === 0 ? Promise.resolve(data) : en.method !== 8 ? Promise.reject(new Error(tr("this device cannot open that .zip"))) : typeof DecompressionStream === "function" ? streamBytes(data, DecompressionStream, "deflate-raw").catch(js) : js();
             return got.then(function (raw) { if (crc32(raw) !== en.crc) throw new Error(trf("that .zip is damaged ({0})", en.name)); out[en.name] = dec.decode(raw); done++; if (onFile) onFile(done, ents.length); });
         }); }, Promise.resolve()).then(function () { return out; });
     }
@@ -171,10 +173,10 @@
     }
     function saveFile(u8, name) {
         if (nativeFiles()) {
-            var f = window.cordova.file, dirs = [];
-            if (f.externalRootDirectory) dirs.push({ url: f.externalRootDirectory + "Download/", label: "Download" });
+            var f = window.cordova.file, dirs = (window.MDZFiles && window.MDZFiles.dirs()) || [];   // (round 79) iOS: the Files app
+            if (!dirs.length) { if (f.externalRootDirectory) dirs.push({ url: f.externalRootDirectory + "Download/", label: "Download" });
             if (f.externalDataDirectory) dirs.push({ url: f.externalDataDirectory, label: "Android/data/" + (f.externalDataDirectory.split("/Android/data/")[1] || "").replace(/\/+$/, "") });
-            if (f.dataDirectory) dirs.push({ url: f.dataDirectory, label: "app storage" });
+            if (f.dataDirectory) dirs.push({ url: f.dataDirectory, label: "app storage" }); }
             var i = 0, next = function () { if (i >= dirs.length) return Promise.reject(new Error(tr("the phone did not let the game write the file"))); var d = dirs[i++];
                 return writeNative(d.url, name, u8).then(function () { return d.label + "/" + name; }, next); };
             return next();
@@ -190,6 +192,7 @@
         var inp = document.getElementById("mdz_backup_file");
         if (!inp) { inp = document.createElement("input"); inp.type = "file"; inp.id = "mdz_backup_file"; inp.accept = ".zip,application/zip";
             inp.style.cssText = "position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0"; document.body.appendChild(inp); }
+        inp.accept = window.MDZFiles ? window.MDZFiles.accept(false) : "application/zip,.zip";   // (round 79) Android: "" (any file; the content is checked)
         inp.value = ""; inp.onchange = function () { var f = inp.files && inp.files[0]; if (f) cb(f); }; inp.click();
     }
 

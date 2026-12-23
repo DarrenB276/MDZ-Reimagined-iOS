@@ -44,9 +44,11 @@
         if (document.getElementById("mdz-menu-extras-css")) return;
         var s = document.createElement("style"); s.id = "mdz-menu-extras-css";
         s.textContent =
-            "#mdz-cl{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,92vw);height:min(470px,86vh);z-index:9000;" +
+            "#mdz-cl{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(900px,96vw);height:min(470px,86vh);z-index:9000;" +
             "box-sizing:border-box;padding:18px 20px 14px;border:14px solid transparent;border-image:url(" + BG + ") 14 fill stretch;image-rendering:pixelated;" +
-            "display:flex;flex-direction:column;font-family:'Times New Roman',serif;color:#231f18;box-shadow:0 6px 24px rgba(0,0,0,.6)}" +
+            "display:flex;flex-direction:row;gap:12px;font-family:'Times New Roman',serif;color:#231f18;box-shadow:0 6px 24px rgba(0,0,0,.6)}" +
+            "#mdz-cl .mdz-cl-splash{height:100%;width:auto;max-width:40%;object-fit:contain;flex:0 0 auto;image-rendering:auto;border:2px solid #2d2217;background:#111}" +
+            "#mdz-cl .mdz-cl-col{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}" +
             "#mdz-cl h1{margin:0 0 8px;font-size:clamp(15px,2.6vh,22px);text-align:center;font-weight:bold}" +
             "#mdz-cl pre{flex:1;margin:0;overflow:auto;white-space:pre-wrap;font-family:inherit;font-size:clamp(11px,2vh,15px);line-height:1.35;" +
             "padding:6px 8px;background:rgba(0,0,0,.06);border:1px solid rgba(35,31,24,.25);-webkit-overflow-scrolling:touch}" +
@@ -70,7 +72,10 @@
             var close = document.createElement("button"); close.textContent = tr("Close");
             close.onclick = function () { if (cb.checked) lsSet(HIDE_KEY, title); else lsSet(HIDE_KEY, ""); panel.remove(); panel = null; };
             row.appendChild(lab); row.appendChild(close);
-            panel.appendChild(h); panel.appendChild(pre); panel.appendChild(row);
+            // (round 78, 12-21) the splash picture on the left, the text in a column on the right (tools/round78/build-r78changelog.cjs)
+            var pic = document.createElement("img"); pic.className = "mdz-cl-splash"; pic.src = "images/mdz_r78/changelog_splash.jpg"; pic.alt = ""; pic.draggable = false;
+            var col = document.createElement("div"); col.className = "mdz-cl-col"; col.appendChild(h); col.appendChild(pre); col.appendChild(row);
+            panel.appendChild(pic); panel.appendChild(col);
             // every part of a press stays in the panel (the game also acts on the release: pointerup / touchend on the document)
             ["pointerdown", "pointerup", "pointermove", "pointercancel", "touchstart", "touchend", "touchmove", "touchcancel", "mousedown", "mouseup", "mousemove",
                 "click", "dblclick", "contextmenu", "wheel"].forEach(function (t) { panel.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
@@ -94,7 +99,7 @@
         if (!cb && wiki) { var wb = boxOf(wiki); if (wb) { var up = (wb.b - wb.t) * 40 / 39; cb = { l: wb.l, r: wb.r, t: wb.t - up, b: wb.b - up }; } }
         if (onMain && cb) { var sz = Math.max(28, Math.min(48, (cb.b - cb.t) * 1.15)); button.style.width = button.style.height = sz + "px"; button.style.left = (Math.min(cb.r, window.innerWidth) - sz - 6) + "px"; button.style.top = (cb.t - sz - 8) + "px"; button.style.display = "block"; }
         else button.style.display = "none";
-        if (onMain && !shownOnce) {
+        if (onMain && !shownOnce && !(window.MDZFirstRun && window.MDZFirstRun.active())) {   // (round 78 G1: after the first-run steps)
             shownOnce = true;
             if (!navigator.webdriver) load(function () { if (title && lsGet(HIDE_KEY) !== title) open(); });   // (not under test automation: the probes tap the canvas)
         }

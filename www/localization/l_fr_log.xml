@@ -880,4 +880,24 @@
 <id>255</id>
 <name>L'arme n'est plus alimentée.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Je ne peux pas descendre du véhicule dans l'eau.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Il pleut de l'acide ; j'aurais intérêt à me protéger de la pluie.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Il me faut la clé de la cabine du capitaine.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Cette moto a l'air en panne ; je peux peut-être la réparer.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Je suis entré dans une zone fortement irradiée.</name>
+</text>
 </list>

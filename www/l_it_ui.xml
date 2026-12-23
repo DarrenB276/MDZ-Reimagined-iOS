@@ -2625,4 +2625,152 @@ Difficoltà richiesta: "Leggendario".</name>
 Sbloccato
 Dove trovarlo: bunker sotterranei (la grande cassa d'armi)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Vuoi entrare nel sottomarino irradiato?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Vuoi uscire dal sottomarino irradiato?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Isola B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Isola C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Fuoristrada leggero UAZ
+Si può rinforzare (rinforzato, gli urti non consumano durabilità)
+Durabilità: 800
+Serbatoio: 150
+Velocità: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Berlina Volga
+Si può rinforzare (rinforzata, gli urti non consumano durabilità)
+Durabilità: 550
+Serbatoio: 100
+Velocità: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Humvee militare
+Si può rinforzare (rinforzato, gli urti non consumano durabilità)
+Durabilità: 800
+Serbatoio: 150
+Velocità: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Camion V3S
+Si può rinforzare (rinforzato, gli urti non consumano durabilità), danni da speronamento +50%
+Durabilità: 800
+Serbatoio: 300
+Velocità: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Blindato anfibio BRDM-2
+Non si può rinforzare; gli urti non consumano durabilità; danni da proiettile ridotti
+Durabilità: 800
+Serbatoio: 200
+Velocità: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Moto pesante Ural M62
+Durabilità: 100
+Serbatoio: 100
+Velocità: 300</name>
+</text>
+<text>
+	<id>707</id>
+	<name>Camper
+Una casa su ruote di prima dell'epidemia. Parcheggialo e la cabina si apre: porta con serratura, cucina con bagagliaio da 9 posti, spazio per barili e un letto.
+Smonta il campo e tutto quello che c'è dentro viaggia con te.
+Posti: 2. Si corazza 3 volte con lamiere, ogni volta meno danni.
+Si trova all'aeroporto o fuori dal grande centro commerciale, dall'isola 5
+Durabilità: 1200
+Serbatoio: 200
+Velocità: 164</name>
+</text>
+<text>
+	<id>708</id>
+	<name>Bell 47G
+Un elicottero a due posti, consumato. Avvia il motore, lascia girare il rotore e sali. Più voli in alto, meno ti colpiscono.
+Basso su una città urta tetti, pali, torri e alberi. Atterra solo in campo aperto.
+Posti: 2. Il pilota non può sparare, il passeggero sì.
+Si ripara con la fiamma ossidrica. Rifornimento con una tanica o su un eliporto.
+Si trova al grande aeroporto, dall'isola 5, ma non sempre. Se distrutto torna dopo un giorno.
+Durabilità: 400
+Serbatoio: 100</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Granatiere infetto
+Questo infetto porta ancora diverse granate inutilizzate; attaccalo nel modo giusto e mantieni le distanze.
+Salute: 100 / 200 (zona radioattiva)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Distruttore
+Uno degli arti di questo terribile infetto si è atrofizzato ed è stato sostituito da un enorme, possente artiglio.
+Salute: nessuna / 1500 (zona radioattiva)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Ribelle in armatura pesante
+Una delle unità più forti della fazione ostile, con armi eccellenti e l'armatura più resistente.
+Salute: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ribelle in tuta ghillie
+Una delle unità più forti della fazione ostile, molto furtiva e aggressiva.
+Salute: 300</name>
+</text>
+
+<!-- round 65 c: the Vergil achievement (id 34) -->
+<text>
+	<id>134</id>
+	<name>Morirai</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Uccidi un nemico con il Giudizio della Yamato con Picchiatore al livello 2</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Gommone
+Un piccolo gommone con motore fuoribordo. Consuma carburante come un'auto e va solo sull'acqua: portalo su una spiaggia per scendere.
+Fermalo in mare e scendi: resti in piedi dentro, puoi camminare, pescare e sparare. Se esci dal bordo, nuoti.
+Posti: 4. Carico: 3 spazi. Si ripara con un kit attrezzi per auto.
+Si trova in acqua al largo delle coste.</name>
+</text>
+<text>
+	<id>710</id>
+	<name>UH-1Y Venom
+Un elicottero militare bimotore: pilota, mitragliere di portellone e tre passeggeri. Più veloce e robusto del Bell 47G.
+Il mitragliere spara con una minigun M134 o una PKM dal portellone destro. L'arma si cambia a terra (X). Il rifornimento ricarica il nastro.
+Posti: 5. Carico: 18 spazi. Si ripara con una fiamma ossidrica.
+Si trova sull'aeroporto della seconda parte dell'isola (spesso danneggiato) o si prende ai mercenari dopo il loro atterraggio su una piattaforma petrolifera.</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Casco blu dell'ONU]
+Pattuglia le strade in squadre di tre, guidate da un soldato col basco blu. Combattono banditi e infetti, offrono provviste ai sopravvissuti e chiedono aiuto nelle missioni.
+Alcune squadre portano un ricercatore armato in tuta NBC blu: brevi raffiche di lanciafiamme, poi una Glock 17 silenziata. Può avere la tessera blu.
+Alcune pattuglie arrivano in convoglio: sei soldati e un Humvee bianco dietro di loro, la cui torretta spara a ciò che combattono. Nessuno può guidarlo finché uno di loro è vivo.
+Sparano a vista a chi ha un cattivo karma.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Salute: 260</name>
+</text>
+
 </list>

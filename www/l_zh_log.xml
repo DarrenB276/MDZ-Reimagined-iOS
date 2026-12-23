@@ -880,4 +880,24 @@
 <id>255</id>
 <name>这把枪没电了。</name>
 </text>
+<text>
+	<id>256</id>
+	<name>我不能在水里下车</name>
+</text>
+<text>
+	<id>257</id>
+	<name>天空下起了酸雨，我最好有防雨措施</name>
+</text>
+<text>
+	<id>258</id>
+	<name>我需要艇长室钥匙</name>
+</text>
+<text>
+	<id>259</id>
+	<name>这辆摩托看起来损坏了，我或许能修好它</name>
+</text>
+<text>
+	<id>260</id>
+	<name>我进入了重辐射区</name>
+</text>
 </list>

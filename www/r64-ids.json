@@ -1,0 +1,49 @@
+{
+ "aa12": {
+  "item": 851,
+  "weapon": 61,
+  "type": 2019
+ },
+ "yamato": {
+  "item": 219,
+  "melee": 23,
+  "type": 2020,
+  "frame": 23
+ },
+ "stabvest": {
+  "item": 416,
+  "vest": 17,
+  "type": 2021,
+  "icon": 17,
+  "portrait": 13
+ },
+ "foods": [
+  {
+   "item": 821,
+   "name": "zagorky",
+   "type": 2022
+  },
+  {
+   "item": 822,
+   "name": "pajka",
+   "type": 2023
+  }
+ ],
+ "rv": {
+  "kind": 77,
+  "type": 2024,
+  "crates": [
+   120,
+   121
+  ],
+  "props": {
+   "workstation": 2025,
+   "pole": 2026,
+   "coop": 2027
+  }
+ },
+ "quotes": [
+  1461,
+  1462
+ ]
+}

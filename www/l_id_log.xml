@@ -880,4 +880,24 @@
 <id>255</id>
 <name>Senjatanya kehabisan daya.</name>
 </text>
+<text>
+	<id>256</id>
+	<name>Aku tidak bisa keluar dari kendaraan di dalam air.</name>
+</text>
+<text>
+	<id>257</id>
+	<name>Sedang hujan asam; sebaiknya aku punya pelindung hujan.</name>
+</text>
+<text>
+	<id>258</id>
+	<name>Aku butuh kunci kabin kapten.</name>
+</text>
+<text>
+	<id>259</id>
+	<name>Motor ini tampak rusak; mungkin bisa kuperbaiki.</name>
+</text>
+<text>
+	<id>260</id>
+	<name>Aku sudah memasuki zona radiasi berat.</name>
+</text>
 </list>

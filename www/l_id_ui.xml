@@ -2727,4 +2727,152 @@ Tingkat kesulitan: "Legendaris".</name>
 Terbuka
 Lokasi: bunker bawah tanah (peti senjata besar)</name>
 </text>
+<text>
+	<id>676</id>
+	<name>Masuk ke kapal selam yang terkontaminasi radiasi?</name>
+</text>
+<text>
+	<id>677</id>
+	<name>Keluar dari kapal selam yang terkontaminasi radiasi?</name>
+</text>
+<text>
+	<id>678</id>
+	<name>Pulau B</name>
+</text>
+<text>
+	<id>679</id>
+	<name>Pulau C</name>
+</text>
+<text>
+	<id>701</id>
+	<name>Mobil offroad ringan UAZ
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 800
+Tangki bahan bakar: 150
+Kecepatan: 225</name>
+</text>
+<text>
+	<id>702</id>
+	<name>Sedan Volga
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 550
+Tangki bahan bakar: 100
+Kecepatan: 275</name>
+</text>
+<text>
+	<id>703</id>
+	<name>Kendaraan militer Humvee
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan)
+Ketahanan: 800
+Tangki bahan bakar: 150
+Kecepatan: 275</name>
+</text>
+<text>
+	<id>704</id>
+	<name>Truk V3S
+Bisa diperkuat (setelah diperkuat, tabrakan tidak mengurangi ketahanan), kerusakan tabrakan +50%
+Ketahanan: 800
+Tangki bahan bakar: 300
+Kecepatan: 175</name>
+</text>
+<text>
+	<id>705</id>
+	<name>Kendaraan lapis baja amfibi BRDM-2
+Tidak bisa diperkuat; tabrakan tidak mengurangi ketahanan; kerusakan peluru berkurang
+Ketahanan: 800
+Tangki bahan bakar: 200
+Kecepatan: 250</name>
+</text>
+<text>
+	<id>706</id>
+	<name>Sepeda motor berat Ural M62
+Ketahanan: 100
+Tangki bahan bakar: 100
+Kecepatan: 300</name>
+</text>
+<text>
+	<id>707</id>
+	<name>Mobil karavan
+Rumah berjalan dari masa sebelum wabah. Parkirkan dan kabinnya terbuka: pintu yang bisa dikunci, dapur dengan bagasi 9 slot, ruang untuk tong dan kasur.
+Kemasi, dan semua isinya ikut bersamamu.
+Kursi: 2. Bisa dilapisi lembaran logam 3 kali, tiap kali kerusakan berkurang.
+Ada di lapangan terbang atau di luar mal besar, mulai pulau 5
+Ketahanan: 1200
+Tangki bahan bakar: 200
+Kecepatan: 164</name>
+</text>
+<text>
+	<id>708</id>
+	<name>Bell 47G
+Helikopter usang dua kursi. Nyalakan mesin, tunggu baling-baling berputar penuh, lalu naik. Makin tinggi, makin sulit kena tembak.
+Terbang rendah di atas kota akan menabrak atap, tiang, menara, dan pohon. Mendarat hanya di tempat terbuka.
+Kursi: 2. Pilot tidak bisa menembak, penumpang bisa.
+Diperbaiki dengan obor las. Isi bahan bakar dengan jeriken atau di helipad.
+Ada di lapangan terbang besar, mulai pulau 5, tapi tidak selalu. Yang hancur kembali setelah sehari.
+Ketahanan: 400
+Tangki bahan bakar: 100</name>
+</text>
+<text>
+	<id>641</id>
+	<name>Infected Grenadier
+Terinfeksi ini masih membawa beberapa granat yang belum dipakai; serang dengan cara yang benar dan jaga jarak.
+Nyawa: 100 / 200 (zona radiasi)</name>
+</text>
+<text>
+	<id>642</id>
+	<name>Wrecker
+Salah satu anggota tubuh terinfeksi mengerikan ini telah layu, diganti cakar raksasa yang kuat.
+Nyawa: tidak ada / 1500 (zona radiasi)</name>
+</text>
+<text>
+	<id>643</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+<text>
+	<id>644</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+
+<!-- round 65 c: the Vergil achievement (id 34) -->
+<text>
+	<id>134</id>
+	<name>Kau akan mati</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Bunuh musuh dengan Penghakiman Yamato saat Petinju di level 2</name>
+</text>
+<!--face shields (round 73)-->
+<text>
+	<id>709</id>
+	<name>Perahu Karet
+Perahu karet kecil dengan motor tempel. Memakai bahan bakar seperti mobil dan hanya bisa di air: bawa ke pantai untuk turun.
+Hentikan di laut lalu keluar: kamu berdiri di dalamnya, bisa berjalan, memancing, dan menembak. Melangkah keluar dari tepinya berarti berenang.
+Kursi: 4. Penyimpanan: 3 kotak. Diperbaiki dengan Kotak Peralatan Mobil.
+Ditemukan di air lepas pantai.</name>
+</text>
+<text>
+	<id>710</id>
+	<name>UH-1Y Venom
+Helikopter militer bermesin ganda: pilot, penembak pintu, dan tiga penumpang. Lebih cepat dan lebih kuat dari Bell 47G.
+Penembak pintu menembakkan minigun M134 atau PKM dari pintu kanan. Ganti senjata di darat (X). Mengisi bahan bakar juga mengisi sabuk peluru.
+Kursi: 5. Penyimpanan: 18 kotak. Diperbaiki dengan Obor Las.
+Ada di lapangan udara bagian pulau kedua (sering rusak), atau direbut dari tentara bayaran setelah mereka mendarat di anjungan minyak.</name>
+</text>
+<text>
+	<id>711</id>
+	<name>[Pasukan Perdamaian PBB]
+Berpatroli di jalan dalam regu tiga orang, dipimpin prajurit berbaret biru. Mereka melawan bandit dan yang terinfeksi, menawarkan perbekalan kepada penyintas dan meminta bantuan untuk misi.
+Beberapa regu membawa peneliti lab bersenjata berbaju CBRN biru: semburan pendek penyembur api, lalu Glock 17 berperedam. Mungkin membawa Kartu Kunci Biru.
+Beberapa patroli datang sebagai konvoi: enam tentara dan Humvee putih di belakang mereka, turetnya menembak apa yang mereka lawan. Tak seorang pun boleh mengemudikannya selama salah satu dari mereka hidup.
+Mereka langsung menembak siapa pun yang karmanya buruk.
+ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ ̶ 
+Kesehatan: 260</name>
+</text>
+
 </list>

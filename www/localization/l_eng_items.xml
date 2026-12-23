@@ -231,7 +231,7 @@
 
 <item>
 	<id>45</id>
-	<name>Adrenaline</name>
+	<name>Morphine</name>
 </item>
 
 <item>
@@ -751,7 +751,7 @@
 
 <item>
 	<id>149</id>
-	<name>7.62/.308 Suppressor</name>
+	<name>7.62 Suppressor</name>
 </item>
 
 <item>
@@ -811,7 +811,7 @@
 
 <item>
 	<id>710</id>
-	<name>Stimulants</name>
+	<name>Adrenaline</name>
 </item>
 
 <item>
@@ -821,7 +821,7 @@
 
 <item>
 	<id>712</id>
-	<name>Nautical Chart</name>
+	<name>Advanced Map</name>
 </item>
 
 <item>
@@ -1542,7 +1542,7 @@
 	<name>PKM</name>
 </item>
 
-<!--Meele-->
+<!--Melee-->
 
 <item>
 	<id>200</id>
@@ -2081,6 +2081,13 @@
 	<name>NVG P45</name>
 </item>
 
+<!--GPNVG-18 device (round 70)-->
+<item>
+	<id>823</id>
+	<name>GPNVG-18</name>
+</item>
+
+
 <item>
 	<id>791</id>
 	<name>Assault Helmet P45</name>
@@ -2210,7 +2217,7 @@
 
 <item>
 	<id>1020</id>
-	<name>Rechargeable Battery Pack</name>
+	<name>Battery Pack</name>
 </item>
 
 <item>
@@ -3070,7 +3077,7 @@
 
 <item>
 	<id>1192</id>
-	<name>Specimen Transport Envelope</name>
+	<name>Specimen Envelope</name>
 </item>
 
 <item>
@@ -3865,12 +3872,12 @@
 
 <item>
 	<id>1351</id>
-	<name>Generator Regulator Module</name>
+	<name>Generator Regulator</name>
 </item>
 
 <item>
 	<id>1352</id>
-	<name>Generator Carbon Brushes</name>
+	<name>Carbon Brushes</name>
 </item>
 
 <item>
@@ -4197,6 +4204,68 @@
 	<name>T65 Helmet</name>
 </item>
 
+<!--GPNVG-18, Ops-Core FAST MT, Maska-1SCh Killa (round 70)-->
+<item>
+	<id>279</id>
+	<name>GPNVG-18</name>
+</item>
+
+<item>
+	<id>280</id>
+	<name>Assault Helmet GPNVG-18</name>
+</item>
+
+<item>
+	<id>281</id>
+	<name>Assault Helmet GPNVG-18</name>
+</item>
+
+<item>
+	<id>282</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>283</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>284</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>285</id>
+	<name>Ops-Core FAST MT</name>
+</item>
+
+<item>
+	<id>286</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>287</id>
+	<name>Ops-Core FAST MT P45</name>
+</item>
+
+<item>
+	<id>288</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>289</id>
+	<name>Ops-Core FAST MT GPNVG-18</name>
+</item>
+
+<item>
+	<id>290</id>
+	<name>Maska-1SCh Killa</name>
+</item>
+
+
 <item>
 	<id>816</id>
 	<name>Sig Sauer Spear QD Suppressor</name>
@@ -4227,4 +4296,179 @@
 	<id>820</id>
 	<name>Harris Bipod</name>
 </item>
+<item>
+	<id>1410</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>850</id>
+	<name>M14</name>
+</item>
+<item>
+	<id>1394</id>
+	<name>Skorpion vz. 61</name>
+</item>
+<item>
+	<id>1395</id>
+	<name>1P21 Scope</name>
+</item>
+<item>
+	<id>1397</id>
+	<name>.308 Suppressor</name>
+</item>
+<item>
+	<id>1398</id>
+	<name>Wool Gloves</name>
+</item>
+<item>
+	<id>1399</id>
+	<name>Combat Gloves</name>
+</item>
+<item>
+	<id>1400</id>
+	<name>Combat Boots</name>
+</item>
+<item>
+	<id>1401</id>
+	<name>Rain Boots</name>
+</item>
+<item>
+	<id>1402</id>
+	<name>Canned Yellow Peaches</name>
+</item>
+<item>
+	<id>1403</id>
+	<name>Canned Spaghetti</name>
+</item>
+<item>
+	<id>1404</id>
+	<name>Unknown Can</name>
+</item>
+<item>
+	<id>1405</id>
+	<name>Canned Crab Meat</name>
+</item>
+<item>
+	<id>1406</id>
+	<name>6x4 Bayonet</name>
+</item>
+<item>
+	<id>1407</id>
+	<name>M9 Bayonet</name>
+</item>
+<item>
+	<id>1408</id>
+	<name>Captain's Cabin Key</name>
+</item>
+<item>
+	<id>1409</id>
+	<name>Advanced Access Card</name>
+</item>
+<item>
+	<id>1411</id>
+	<name>Surgical Gloves</name>
+</item>
+<item>
+	<id>1412</id>
+	<name>Hiking Boots</name>
+</item>
+<item>
+	<id>1413</id>
+	<name>Work Boots</name>
+</item>
+<item>
+	<id>1414</id>
+	<name>Winter Boots</name>
+</item>
+<item>
+	<id>1415</id>
+	<name>Service Gloves</name>
+</item>
+<item>
+	<id>1416</id>
+	<name>Padded Gloves</name>
+</item>
+<!--Vulkan helmet, UN Army Helmet (round 73)-->
+<item>
+	<id>291</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>292</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>293</id>
+	<name>LShZ-2DTM Vulkan (Face Shield)</name>
+</item>
+<item>
+	<id>294</id>
+	<name>LShZ-2DTM Vulkan (Face Shield)</name>
+</item>
+<item>
+	<id>295</id>
+	<name>LShZ-2DTM Vulkan (Armored Face Shield)</name>
+</item>
+<item>
+	<id>296</id>
+	<name>LShZ-2DTM Vulkan (Armored Face Shield)</name>
+</item>
+<item>
+	<id>297</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>298</id>
+	<name>LShZ-2DTM Vulkan</name>
+</item>
+<item>
+	<id>299</id>
+	<name>UN Army Helmet</name>
+</item>
+<item>
+	<id>1422</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1423</id>
+	<name>LShZ-2DTM Vulkan P45</name>
+</item>
+<item>
+	<id>1424</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1425</id>
+	<name>LShZ-2DTM Vulkan GPNVG-18</name>
+</item>
+<item>
+	<id>1426</id>
+	<name>Vulkan Face Shield</name>
+</item>
+<item>
+	<id>1427</id>
+	<name>Vulkan Armored Face Shield</name>
+</item>
+
+
+<!--QGF-03 UN Helmet (round 78)-->
+<item>
+	<id>875</id>
+	<name>QGF-03 UN Helmet</name>
+</item>
+<!--Yellow King Helmet (round 78)-->
+<item>
+	<id>876</id>
+	<name>Yellow King Helmet</name>
+</item>
+<!--Potato / Carrot (round 79)-->
+<item>
+	<id>880</id>
+	<name>Potato</name>
+</item>
+<item>
+	<id>881</id>
+	<name>Carrot</name>
+</item>
+
 </list>

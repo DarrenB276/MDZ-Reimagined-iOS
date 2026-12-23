@@ -49,7 +49,7 @@
     // ---------------------------------------------------------------
     // Text, in the game's own languages (the "Language" global)
     // ---------------------------------------------------------------
-    const KEYS = ["title","shader","on","off","offHint","preset","presetPick","cinematic","balanced","subtle","performance","strength","shadows","wind","lamps","water","fog","rays","vignette","grain","pool","hour","game","quality","qLow","qMed","qHigh","auto","autoTip","weather","strike","reset","credits","discord","missing","close","fireflies","shine","fps","fpsOff","extreme","fogMode","fogBoth","fogGround","fogTop","flySize","flyPixel","cleanShadows","glow","snowfall","frost","footprints","snowCover","leaves","detected","raysMode","raysObjects","raysStatic","showFps","warnHigh","thisDevice","keep","goBack","ao","aberration","menuSaver","share","copyCode","applyCode","copied","applied","badCode","secLight","secNature","secSnow","secReset","tip","gotIt","nvg","secVision","vision","visionDark","visionRange","visionHide","custom","visionBushes","aimScript"];
+    const KEYS = ["title","shader","on","off","offHint","preset","presetPick","cinematic","balanced","subtle","performance","strength","shadows","wind","lamps","water","fog","rays","vignette","grain","pool","hour","game","quality","qLow","qMed","qHigh","auto","autoTip","weather","strike","reset","credits","discord","missing","close","fireflies","shine","fps","fpsOff","extreme","fogMode","fogBoth","fogGround","fogTop","flySize","flyPixel","cleanShadows","glow","snowfall","frost","footprints","snowCover","leaves","detected","raysMode","raysObjects","raysStatic","showFps","warnHigh","thisDevice","keep","goBack","ao","aberration","menuSaver","share","copyCode","applyCode","copied","applied","badCode","secLight","secNature","secSnow","secReset","tip","gotIt","nvg","secVision","vision","visionDark","visionRange","visionHide","custom","visionBushes","aimScript","secEffects","ripples","impacts","gore","blasts","flashShadows","reflections","drips","wakes","heat","smoke","sky","trample","birds","screenFx","lightningShadows","menuBlur","secFoliage","treeFade","bushFade","grass","grassOff","grassLow","grassMed","grassLush"];
     const L10N = {
   "EN": [
     "Video Settings",
@@ -138,7 +138,32 @@
     "Hide what you can't see",
     "Custom",
     "Line of sight hides bushes",
-    "Script aim visuals (old, PC)"
+    "Script aim visuals (old, PC)",
+    "Effects",
+    "Rain ripples",
+    "Bullet impacts",
+    "Gore (0 = off)",
+    "Explosions",
+    "Flashlight shadows",
+    "Puddle reflections",
+    "Roof drips",
+    "Water wakes",
+    "Heat haze",
+    "Smoke",
+    "Sky (blood moon, aurora, clouds)",
+    "Plants react",
+    "Crows",
+    "Screen effects",
+    "Lightning shadows",
+    "Blur behind menus",
+    "Trees & bushes",
+    "See-through trees when you're behind them",
+    "See-through bushes when you're in them",
+    "Grass (beta/experimental)",
+    "Off",
+    "Low",
+    "Medium",
+    "Lush"
   ],
   "RU": [
     "Настройки видео",
@@ -227,7 +252,32 @@
     "Скрывать то, чего не видно",
     "Пользовательский",
     "Линия видимости скрывает кусты",
-    "Прицел скриптом (старый, ПК)"
+    "Прицел скриптом (старый, ПК)",
+    "Эффекты",
+    "Круги от дождя",
+    "Попадания пуль",
+    "Кровь (0 = выкл.)",
+    "Взрывы",
+    "Тени от фонарика",
+    "Отражения в лужах",
+    "Капли с крыш",
+    "Круги на воде",
+    "Марево от жара",
+    "Дым",
+    "Небо (кровавая луна, сияние, облака)",
+    "Растения реагируют",
+    "Вороны",
+    "Эффекты на экране",
+    "Тени от молний",
+    "Размытие за меню",
+    "Деревья и кусты",
+    "Прозрачные деревья, когда вы за ними",
+    "Прозрачные кусты, когда вы в них",
+    "Трава (бета/экспериментально)",
+    "Выкл",
+    "Мало",
+    "Средне",
+    "Густо"
   ],
   "DE": [
     "Videoeinstellungen",
@@ -316,7 +366,32 @@
     "Verbergen, was du nicht siehst",
     "Benutzerdefiniert",
     "Sichtlinie verdeckt Büsche",
-    "Skript-Zielanzeige (alt, PC)"
+    "Skript-Zielanzeige (alt, PC)",
+    "Effekte",
+    "Regenringe",
+    "Einschläge",
+    "Blut (0 = aus)",
+    "Explosionen",
+    "Taschenlampen-Schatten",
+    "Pfützenspiegelung",
+    "Tropfen von Dächern",
+    "Wellen im Wasser",
+    "Hitzeflimmern",
+    "Rauch",
+    "Himmel (Blutmond, Polarlicht, Wolken)",
+    "Pflanzen reagieren",
+    "Krähen",
+    "Bildschirmeffekte",
+    "Blitzschatten",
+    "Unschärfe hinter Menüs",
+    "Bäume & Büsche",
+    "Bäume durchsichtig, wenn du dahinter bist",
+    "Büsche durchsichtig, wenn du drin bist",
+    "Gras (Beta/experimentell)",
+    "Aus",
+    "Wenig",
+    "Mittel",
+    "Dicht"
   ],
   "ES": [
     "Ajustes de vídeo",
@@ -405,7 +480,32 @@
     "Ocultar lo que no ves",
     "personalizado",
     "La línea de visión oculta los arbustos",
-    "Mira por script (antigua, PC)"
+    "Mira por script (antigua, PC)",
+    "Efectos",
+    "Ondas de lluvia",
+    "Impactos de bala",
+    "Sangre (0 = no)",
+    "Explosiones",
+    "Sombras de linterna",
+    "Reflejos en charcos",
+    "Goteo de tejados",
+    "Estelas en el agua",
+    "Calima",
+    "Humo",
+    "Cielo (luna de sangre, aurora, nubes)",
+    "Plantas reaccionan",
+    "Cuervos",
+    "Efectos de pantalla",
+    "Sombras de rayos",
+    "Desenfoque tras menús",
+    "Árboles y arbustos",
+    "Árboles translúcidos cuando estás detrás",
+    "Arbustos translúcidos cuando estás dentro",
+    "Hierba (beta/experimental)",
+    "No",
+    "Poca",
+    "Media",
+    "Densa"
   ],
   "FR": [
     "Paramètres vidéo",
@@ -494,7 +594,32 @@
     "Cacher ce que tu ne vois pas",
     "Personnalisé",
     "La ligne de vue cache les buissons",
-    "Visée par script (ancienne, PC)"
+    "Visée par script (ancienne, PC)",
+    "Effets",
+    "Ronds de pluie",
+    "Impacts de balles",
+    "Gore (0 = non)",
+    "Explosions",
+    "Ombres de la lampe",
+    "Reflets dans les flaques",
+    "Gouttes des toits",
+    "Sillages dans l'eau",
+    "Brume de chaleur",
+    "Fumée",
+    "Ciel (lune de sang, aurore, nuages)",
+    "Plantes réactives",
+    "Corbeaux",
+    "Effets d'écran",
+    "Ombres des éclairs",
+    "Flou derrière les menus",
+    "Arbres et buissons",
+    "Arbres transparents quand vous êtes derrière",
+    "Buissons transparents quand vous êtes dedans",
+    "Herbe (bêta/expérimental)",
+    "Non",
+    "Peu",
+    "Moyenne",
+    "Dense"
   ],
   "IT": [
     "Impostazioni video",
@@ -583,7 +708,32 @@
     "Nascondi ciò che non vedi",
     "Personalizzato",
     "La linea di vista nasconde i cespugli",
-    "Mira via script (vecchia, PC)"
+    "Mira via script (vecchia, PC)",
+    "Effetti",
+    "Cerchi di pioggia",
+    "Impatti dei proiettili",
+    "Sangue (0 = no)",
+    "Esplosioni",
+    "Ombre della torcia",
+    "Riflessi nelle pozzanghere",
+    "Gocce dai tetti",
+    "Scie nell'acqua",
+    "Foschia di calore",
+    "Fumo",
+    "Cielo (luna di sangue, aurora, nuvole)",
+    "Piante reattive",
+    "Corvi",
+    "Effetti schermo",
+    "Ombre dei fulmini",
+    "Sfocatura dietro i menu",
+    "Alberi e cespugli",
+    "Alberi trasparenti quando sei dietro",
+    "Cespugli trasparenti quando ci sei dentro",
+    "Erba (beta/sperimentale)",
+    "No",
+    "Poca",
+    "Media",
+    "Fitta"
   ],
   "CZ": [
     "Nastavení videa",
@@ -672,7 +822,32 @@
     "Skrýt, co nevidíš",
     "Vlastní",
     "Linie pohledu skrývá keře",
-    "Skriptové míření (staré, PC)"
+    "Skriptové míření (staré, PC)",
+    "Efekty",
+    "Kruhy od deště",
+    "Zásahy kulek",
+    "Krev (0 = vyp.)",
+    "Výbuchy",
+    "Stíny od baterky",
+    "Odrazy v loužích",
+    "Kapky ze střech",
+    "Vlnky na vodě",
+    "Tetelení horka",
+    "Kouř",
+    "Obloha (krvavý měsíc, polární záře, mraky)",
+    "Rostliny reagují",
+    "Vrány",
+    "Efekty obrazovky",
+    "Stíny blesků",
+    "Rozmazání za menu",
+    "Stromy a keře",
+    "Průhledné stromy, když jste za nimi",
+    "Průhledné keře, když jste v nich",
+    "Tráva (beta/experimentální)",
+    "Vyp",
+    "Málo",
+    "Středně",
+    "Hustě"
   ],
   "PT": [
     "Configurações de vídeo",
@@ -761,7 +936,32 @@
     "Ocultar o que você não vê",
     "Personalizado",
     "A linha de visão esconde os arbustos",
-    "Mira por script (antiga, PC)"
+    "Mira por script (antiga, PC)",
+    "Efeitos",
+    "Ondas da chuva",
+    "Impactos de bala",
+    "Sangue (0 = não)",
+    "Explosões",
+    "Sombras da lanterna",
+    "Reflexos nas poças",
+    "Gotas dos telhados",
+    "Rastros na água",
+    "Névoa de calor",
+    "Fumaça",
+    "Céu (lua de sangue, aurora, nuvens)",
+    "Plantas reagem",
+    "Corvos",
+    "Efeitos de tela",
+    "Sombras de raios",
+    "Desfoque atrás dos menus",
+    "Árvores e arbustos",
+    "Árvores translúcidas quando você está atrás",
+    "Arbustos translúcidos quando você está dentro",
+    "Grama (beta/experimental)",
+    "Não",
+    "Pouca",
+    "Média",
+    "Densa"
   ],
   "VI": [
     "Cài đặt video",
@@ -850,7 +1050,32 @@
     "Ẩn những gì bạn không thể nh��n thấy",
     "tùy chỉnh",
     "Tầm nhìn che khuất bụi cây",
-    "Ngắm bằng script (cũ, PC)"
+    "Ngắm bằng script (cũ, PC)",
+    "Hiệu ứng",
+    "Gợn mưa",
+    "Vết đạn",
+    "Máu (0 = tắt)",
+    "Vụ nổ",
+    "Bóng đèn pin",
+    "Phản chiếu vũng nước",
+    "Giọt nước mái nhà",
+    "Gợn nước",
+    "Hơi nóng",
+    "Khói",
+    "Bầu trời (trăng máu, cực quang, mây)",
+    "Cây cỏ phản ứng",
+    "Quạ",
+    "Hiệu ứng màn hình",
+    "Bóng chớp",
+    "Làm mờ sau menu",
+    "Cây và bụi cây",
+    "Cây trong suốt khi bạn ở phía sau",
+    "Bụi cây trong suốt khi bạn ở bên trong",
+    "Cỏ (beta/thử nghiệm)",
+    "Tắt",
+    "Ít",
+    "Vừa",
+    "Rậm"
   ]
 };
     let lang = 'EN';
@@ -1202,9 +1427,26 @@
         { key: 'leaves', label: 'leaves', min: 0, max: 2, step: 0.1 },
         { key: 'fog', label: 'fog', min: 0, max: 2, step: 0.1 },
         { key: 'snowfall', label: 'snowfall', min: 0, max: 2, step: 0.1, sec: 'snow' },
-        { key: 'frost', label: 'frost', min: 0, max: 2, step: 0.1 }
+        { key: 'frost', label: 'frost', min: 0, max: 2, step: 0.1 },
+        // (round 56) effects: rain rings, bullet impacts, gore (0 = off), explosions; the flashlight's shadows (a check under them)
+        { key: 'ripples', label: 'ripples', min: 0, max: 2, step: 0.1, sec: 'effects' },
+        { key: 'impacts', label: 'impacts', min: 0, max: 2, step: 0.1 },
+        { key: 'gore', label: 'gore', min: 0, max: 2, step: 0.1 },
+        { key: 'blasts', label: 'blasts', min: 0, max: 2, step: 0.1 },
+        // (round 57) more effects: puddle reflections, roof drips, wakes, heat haze, smoke, sky, plants, crows, screen
+        { key: 'reflections', label: 'reflections', min: 0, max: 2, step: 0.1 },
+        { key: 'drips', label: 'drips', min: 0, max: 2, step: 0.1 },
+        { key: 'wakes', label: 'wakes', min: 0, max: 2, step: 0.1 },
+        { key: 'heat', label: 'heat', min: 0, max: 2, step: 0.1 },
+        { key: 'smoke', label: 'smoke', min: 0, max: 2, step: 0.1 },
+        { key: 'sky', label: 'sky', min: 0, max: 2, step: 0.1 },
+        { key: 'trample', label: 'trample', min: 0, max: 2, step: 0.1 },
+        { key: 'birds', label: 'birds', min: 0, max: 2, step: 0.1 },
+        { key: 'screenFx', label: 'screenFx', min: 0, max: 2, step: 0.1 }
     ];
-    const SEC_TITLE = { light: 'secLight', nature: 'secNature', snow: 'secSnow' };
+    // checks shown under a slider: [setting, its row's name]
+    const SLIDER_CHECKS = { frost: [['footprints', 'fpRow'], ['snowCover', 'scRow']], blasts: [['flashShadows', 'torchRow']], sky: [['lightningShadows', 'boltRow']], screenFx: [['menuBlur', 'blurRow']] };   // (round 57)
+    const SEC_TITLE = { light: 'secLight', nature: 'secNature', snow: 'secSnow', effects: 'secEffects' };
     const PRESETS = ['extreme', 'cinematic', 'balanced', 'subtle', 'performance'];
     function injectCss() {
         if (document.getElementById(STYLE_ID)) return;
@@ -1266,6 +1508,8 @@
             P + ' .sgDiscord{height:32px;padding:0 14px;border:0;cursor:pointer;color:#fff;font:bold 13px Arial,sans-serif;background:#5865f2;border-radius:3px;}',
             P + ' .sgDiscord:hover{background:#6b76f5;}',
             '@media (max-height:480px){' + P + ' .sgHead{padding:7px 12px;}' + P + ' .sgTitle{font-size:18px;}' + P + ' .sgRow{min-height:30px;}' + P + ' .sgFoot{padding:6px 12px;}}',
+            // (round 67) compact on a short screen (a phone on its side): more rows in view
+            '@media (max-height:420px){' + P + ' .sgShell{max-height:98vh;width:min(600px,96vw);}' + P + ' .sgHead{padding:4px 10px;}' + P + ' .sgTitle{font-size:15px;letter-spacing:1px;}' + P + ' .sgClose{width:28px;height:28px;font-size:17px;}' + P + ' .sgBody{padding:4px 10px 6px;}' + P + ' .sgMaster{padding:4px 8px;margin-bottom:2px;}' + P + ' .sgMaster span{font-size:14px;}' + P + ' .sgSwitch{min-width:70px;height:26px;font-size:13px;}' + P + ' .sgSec{margin:6px 0 1px;padding:2px 2px 3px;font-size:11px;}' + P + ' .sgRow{min-height:24px;gap:8px;}' + P + ' .sgRow label,' + P + ' .sgRow .sgLbl{font-size:12px;}' + P + ' .sgCheck{font-size:12px;}' + P + ' .sgCheck input{width:15px;height:15px;}' + P + ' .sgRow select{height:24px;font-size:12px;}' + P + ' .sgRow input[type=range]{height:20px;}' + P + ' .sgVal{font-size:11px;}' + P + ' .sgHint{font-size:11px;margin:1px 2px 4px;}' + P + ' .sgFoot{padding:3px 10px;font-size:11px;}' + P + ' .sgDiscord{height:24px;padding:0 10px;font-size:11px;}' + P + ' .sgBtn{height:26px;font-size:12px;}' + P + ' .sgSecBtn{height:20px;font-size:11px;}' + P + ' .sgSmall{height:24px;font-size:12px;}}',
             '@media (max-width:420px){' + P + ' .sgRow label,' + P + ' .sgRow .sgLbl{width:104px;font-size:13px;}}'
         ].join('\n');
         document.head.appendChild(s);
@@ -1343,8 +1587,8 @@
                 settings.appendChild(cr);
                 extra.cleanRow = cr; extra.cleanChk = cc; extra.cleanTxt = ct;
             }
-            if (d.key === 'frost') {
-                for (const [key, name] of [['footprints', 'fpRow'], ['snowCover', 'scRow']]) {
+            if (SLIDER_CHECKS[d.key]) {
+                for (const [key, name] of SLIDER_CHECKS[d.key]) {
                     const r2 = el('div', 'sgRow'), w2 = el('label', 'sgCheck'), c2 = el('input'), t2 = el('span');
                     c2.type = 'checkbox';
                     c2.onchange = () => { const l = L(); if (l) l.set({ [key]: c2.checked }); };
@@ -1506,8 +1750,26 @@
         aimWrap.append(aimChk, aimTxt); aimWrap.style.width = 'auto';
         aimRow.appendChild(aimWrap);
         vis.append(visHead, visOnRow, visDark.row, visRange.row, visHideRow, visBushRow, aimRow);
+        // (round 58) trees and bushes: their own block, usable with the shader on or off
+        const fol = el('div', 'sgVision'), folHead = el('div', 'sgSec'), folTitle = el('span');
+        folHead.appendChild(folTitle);
+        const folCheck = key => {
+            const r = el('div', 'sgRow'), wrap = el('label', 'sgCheck'), inp = el('input'), txt = el('span');
+            inp.type = 'checkbox';
+            inp.onchange = () => { const l = L(); if (l) l.set({ [key]: inp.checked }); };
+            wrap.append(inp, txt); wrap.style.width = 'auto'; r.appendChild(wrap);
+            return { row: r, inp, txt };
+        };
+        const folTree = folCheck('treeFade'), folBush = folCheck('bushFade');
+        // (round 60) the procedural grass: Off / Low / Medium / Lush
+        const grRow = el('div', 'sgRow'), grLbl = el('span', 'sgLbl'), grSel = el('select');
+        for (let v = 0; v < 4; v++) { const o = el('option'); o.value = String(v); grSel.appendChild(o); }
+        grSel.onchange = () => { const l = L(); if (l) l.set({ grass: parseInt(grSel.value, 10) || 0 }); };
+        grRow.append(grLbl, grSel);
+        fol.append(folHead, folTree.row, folBush.row, grRow);
+        extra.fol = { box: fol, title: folTitle, tree: folTree, bush: folBush, grassRow: grRow, grassLbl: grLbl, grass: grSel };
         extra.vis = { box: vis, title: visTitle, on: visOn, onTxt: visOnTxt, dark: visDark, range: visRange, hide: visHide, hideTxt: visHideTxt, hideRow: visHideRow, bush: visBush, bushTxt: visBushTxt, bushRow: visBushRow, aim: aimChk, aimTxt: aimTxt, aimRow: aimRow, setLast: v => { visLast = v; } };
-        body.append(master, hint, missing, vis, settings);
+        body.append(master, hint, missing, vis, extra.fol.box, settings);   // (round 58: + trees & bushes)
 
         const foot = el('div', 'sgFoot'), credit = el('span'), discord = el('button', 'sgDiscord');
         discord.type = 'button';
@@ -1581,6 +1843,9 @@
         p.extra.cleanTxt.textContent = t('cleanShadows');
         p.extra.fpRow.txt.textContent = t('footprints');
         p.extra.scRow.txt.textContent = t('snowCover');
+        if (p.extra.torchRow) p.extra.torchRow.txt.textContent = t('flashShadows');
+        if (p.extra.boltRow) p.extra.boltRow.txt.textContent = t('lightningShadows');   // (round 57)
+        if (p.extra.blurRow) p.extra.blurRow.txt.textContent = t('menuBlur');
         p.fpsLbl.textContent = t('fps');
         p.fps.innerHTML = '';
         [['0', t('fpsOff')], ['60', '60'], ['45', '45'], ['30', '30']].forEach(([v, txt]) => { const o = el('option', '', txt); o.value = v; p.fps.appendChild(o); });
@@ -1609,6 +1874,22 @@
         V.range.lbl.textContent = t('visionRange');
         V.hideTxt.textContent = t('visionHide');
         V.bushTxt.textContent = t('visionBushes');
+        // (round 58) trees & bushes (older mdz_lighting.js without them: the block is hidden)
+        if (p.extra.fol) {
+            const F = p.extra.fol;
+            F.title.textContent = t('secFoliage'); F.tree.txt.textContent = t('treeFade'); F.bush.txt.textContent = t('bushFade');
+            F.box.style.display = c && c.treeFade !== undefined ? '' : 'none';
+            if (c && c.treeFade !== undefined) { F.tree.inp.checked = c.treeFade !== false; F.bush.inp.checked = c.bushFade === true; }
+            // (round 60) grass (older mdz_lighting.js without it: the row is hidden)
+            if (F.grass) {
+                // (round 61e) "Grass (beta/experimental)": the parenthesis on its own smaller line (the label column is narrow)
+                { const s = String(t('grass')), k = s.indexOf(' ('); F.grassLbl.textContent = k > 0 ? s.slice(0, k) : s;
+                  if (k > 0) { const sm = document.createElement('small'); sm.textContent = s.slice(k + 1); sm.style.cssText = 'display:block;font-size:0.72em;opacity:0.75;line-height:1.15;white-space:normal'; F.grassLbl.appendChild(sm); } }
+                ['grassOff', 'grassLow', 'grassMed', 'grassLush'].forEach((k, i) => { if (F.grass.options[i]) F.grass.options[i].textContent = t(k); });
+                F.grassRow.style.display = c && c.grass !== undefined ? '' : 'none';
+                if (c && c.grass !== undefined && document.activeElement !== F.grass) F.grass.value = String(Math.max(0, Math.min(3, Math.round(+c.grass || 0))));
+            }
+        }
         V.aimTxt.textContent = t('aimScript');
         V.aimRow.style.display = c && c.aimScript !== undefined ? '' : 'none';
         if (c && c.aimScript !== undefined) V.aim.checked = c.aimScript === true;
@@ -1665,7 +1946,7 @@
         p.extra.pixChk.checked = c.flyPixel !== false;
         p.extra.cleanRow.style.display = c.cleanShadows === undefined ? 'none' : '';
         p.extra.cleanChk.checked = c.cleanShadows !== false;
-        for (const x of [p.extra.fpRow, p.extra.scRow]) { x.row.style.display = c[x.key] === undefined ? 'none' : ''; x.chk.checked = c[x.key] !== false; }
+        for (const x of [p.extra.fpRow, p.extra.scRow, p.extra.torchRow, p.extra.boltRow, p.extra.blurRow].filter(Boolean)) { x.row.style.display = c[x.key] === undefined ? 'none' : ''; x.chk.checked = c[x.key] !== false; }
         p.preset.parentElement.style.display = typeof l.preset === 'function' ? '' : 'none';
     }
     // mode: 'menu' (centred, from the Options screen) or 'side' (docked, in game)

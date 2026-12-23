@@ -53,12 +53,17 @@ jobs:
   ipa:
     name: Build the .ipa (${{ matrix.variant }})
     needs: anticheat-webkit
-    runs-on: macos-15
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        variant: [full, noshader]
+        # (3.0.0-mp29b) the full build runs on an Intel Mac: the arm64 Macs were not handed out for it 4 times in a row
+        include:
+          - variant: full
+            runner: macos-15-intel
+          - variant: noshader
+            runner: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
